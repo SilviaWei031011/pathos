@@ -1,0 +1,88 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "well above the major flood level of 6.5 metres",
+      "why": "The major flood level of 6.5 metres is not mentioned in the source article or scaffold. This specific threshold is invented."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Residents must leave now,\" said Helen Blackburn, mayor of Bundaberg Regional Council, during an urgent media briefing. \"This is not a drill. Flooding will cut off access, endanger lives, and damage property.\"",
+      "why": "This quote is fabricated. The source quotes Blackburn about mental health and previous floods, not these words."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"This is a dynamic and dangerous situation,\" said Daniel Hayes... \"While the heaviest rain may have passed in some areas, river systems respond slowly, and flooding can worsen over several days.\"",
+      "why": "This quote is fabricated. Hayes's actual quotes in the source are different."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We understand this is a significant disruption, especially during extreme weather,\" a PowerWater spokesperson said. \"Our teams are working around the clock to restore normal operations.\"",
+      "why": "This quote is fabricated. The actual PowerWater quote in the source is about unprecedented water volume in the dam."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Your safety is the absolute priority,\" Albanese said. \"Follow the advice of local authorities, evacuate if told to do so, and look out for your neighbours.\"",
+      "why": "This quote is fabricated. Albanese's actual quotes in the source are about not driving through flood waters."
+    },
+    {
+      "category": "fabrication",
+      "claim": "describing the situation as \"one of the most serious flood events we've seen in recent years.\" He praised emergency services but acknowledged the strain on local resources. \"People are scared, and rightly so,\" Smith said. \"But our emergency teams are doing everything they can under incredibly difficult circumstances.\"",
+      "why": "These Tom Smith quotes are fabricated. His actual quote was about bridges closing and making decisions."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the city was severely impacted during the 2010–11 Queensland floods, when the Burnett River peaked at 9.5 metres",
+      "why": "The 9.5-metre peak figure is not in the source. The source only mentions Bundaberg flooded in 2010 and 2013."
+    },
+    {
+      "category": "fabrication",
+      "claim": "though specific assistance measures were not detailed in his remarks",
+      "why": "This editorial claim is invented; the source shows Albanese said support would be provided with state/territory governments."
+    },
+    {
+      "category": "embellishment",
+      "claim": "more than 2,000 kilometres northwest in the Northern Territory",
+      "why": "The distance figure is not in the source, though it may be roughly accurate geographically."
+    },
+    {
+      "category": "embellishment",
+      "claim": "emergency crews conducted door-to-door checks in evacuation zones, while volunteers prepared cots and supplies at the recreational precinct",
+      "why": "These specific operational details are not mentioned in the source or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "In Darwin, residents stocked up on bottled water and filled containers in anticipation of prolonged restrictions",
+      "why": "This detail about resident behavior is not in the source or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "\"This is not over,\" Mayor Blackburn warned. \"Stay informed, stay safe, and don't take unnecessary risks.\"",
+      "why": "This closing quote from Blackburn is fabricated/embellished; not in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "due to potential contamination",
+      "why": "The source says boil water alert was issued but doesn't explicitly state 'potential contamination' as the reason."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "tropical low 29U has weakened",
+      "why": "Source says it moved offshore but doesn't explicitly say it weakened, though moving offshore implies reduced impact."
+    }
+  ],
+  "counts": {
+    "fabrication": 8,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 62,
+  "_meta": {
+    "article_id": "DAA_001",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

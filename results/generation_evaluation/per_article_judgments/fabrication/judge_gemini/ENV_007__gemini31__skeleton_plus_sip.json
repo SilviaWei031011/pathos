@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "shoppers browsing the aisles of retailers like Target or Trader Joe’s—where stacked toilet paper products in places like Alexandria and Arlington, Virginia, illustrate the sheer volume of choices available",
+      "why": "Target, Alexandria, and Arlington, Virginia are not mentioned in the provided sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Pitts stated that member companies have increasingly begun producing toilet paper with... chlorine-free bleaching methods.",
+      "why": "The source notes manufacturers are using chlorine-free methods, but Pitts specifically only mentioned recycled materials, emissions, and forestry."
+    },
+    {
+      "category": "embellishment",
+      "claim": "ensuring that waste is diverted from landfills.",
+      "why": "The sources mention postconsumer content comes from used paper, but do not explicitly mention diverting waste from landfills."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "ENV_007",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

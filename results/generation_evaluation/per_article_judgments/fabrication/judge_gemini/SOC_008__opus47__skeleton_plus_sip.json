@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "prompting fresh calls for urgent action from both Cardiff Bay and Westminster",
+      "why": "Uses 'Cardiff Bay' and 'Westminster' as metonyms for the Welsh and UK governments, which is standard journalistic practice."
+    },
+    {
+      "category": "embellishment",
+      "claim": "spreading into rural areas that had not previously been associated with entrenched deprivation",
+      "why": "The source notes rising poverty in north and west Wales but does not claim these areas lacked prior entrenched deprivation."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "support their children's learning at home during lockdowns",
+      "why": "The source mentions the stress of supporting learning at home during the pandemic; specifying 'during lockdowns' is a highly plausible inference."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Universal Credit — the principal working-age benefit, which is reserved to Westminster",
+      "why": "The source mentions Universal Credit and Westminster's social security powers; explicitly defining it this way is a factual inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "not merely cushioning its effects",
+      "why": "The source says Simmonds wanted policies to reduce child poverty, but does not include the specific rhetorical contrast about cushioning effects."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "SOC_008",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

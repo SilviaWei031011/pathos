@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"The emphasis on domestic demand is a clear recognition that the old export-led model faces severe challenges,\" said an analyst from the research firm Capital Economics",
+      "why": "This quote is fabricated. Capital Economics is quoted in the source but with different words about technological development and self-sufficiency."
+    },
+    {
+      "category": "embellishment",
+      "claim": "presented to the nearly 3,000 delegates of the legislature",
+      "why": "The number '3,000 delegates' is not mentioned in the scaffold or source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "amid a property sector slump and uncertain income growth",
+      "why": "Neither the scaffold nor the source article mentions a property sector slump or uncertain income growth."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "success in high-tech sectors could create new, high-skilled employment opportunities and elevate living standards",
+      "why": "Plausible inference from the plans' goals but not explicitly stated in the source or scaffold."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a sustained weakness in Chinese demand would ripple through commodity markets and the export-oriented economies that supply it",
+      "why": "Reasonable inference from the source's statement that China's choices affect countries and jobs worldwide."
+    },
+    {
+      "category": "embellishment",
+      "claim": "an attempt to forge a parallel innovation ecosystem less susceptible to Western leverage",
+      "why": "Characterization not directly stated in source, though consistent with the general thrust."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The administration of U.S. President Donald Trump has maintained a posture of economic confrontation, employing tariffs and export controls",
+      "why": "Source mentions Trump's tariffs and U.S. restrictions on Chinese tech access; 'posture of economic confrontation' is inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "crucial minerals for everything from EVs to fighter jets—ensures that resource diplomacy will remain a contentious front in international relations",
+      "why": "Source mentions rare earths for tech/military products but 'resource diplomacy' and 'contentious front' are editorial embellishment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "This mismatch could lead to increased trade tensions if surplus production is exported at competitive prices, potentially triggering fresh rounds of tariffs and accusations of market distortion",
+      "why": "Source discusses oversupply risk and undercutting competitors; 'accusations of market distortion' is a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "which, while robust by global standards",
+      "why": "The characterization of 4.5-5% as 'robust by global standards' is not in the source or scaffold."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 4,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "EBF_007",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

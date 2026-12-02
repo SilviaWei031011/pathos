@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "benchmark Brent crude briefly surged to nearly $120 a barrel",
+      "why": "The source article says 'Oil on Monday briefly spiked to nearly $120 per barrel' without specifying Brent crude as the benchmark."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Stagflation is the nightmare scenario,\" said one economist familiar with central bank deliberations, speaking on background. \"You can't solve an oil shortage with monetary policy.\"",
+      "why": "This quote and attributed source do not appear in the scaffold or human source article. It is an invented quote from a fabricated source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Retirees may need to temporarily reduce spending or adjust withdrawal rates to preserve capital,\" Saglimbene noted. \"The goal is to avoid depleting the portfolio too early, especially when markets eventually recover.\"",
+      "why": "This quote is not attributed to Saglimbene in the source article or scaffold. The retirement advice is general guidance, not a Saglimbene quote."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a scenario that would dramatically increase costs for consumers and businesses alike while straining central banks' ability to manage inflation without crushing economic activity",
+      "why": "Editorializing beyond what the source states; the source mentions stagflation risk but not this specific framing."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Will oil producers elsewhere—such as the U.S., Saudi Arabia, or members of OPEC+—ramp up output to compensate?",
+      "why": "The U.S., Saudi Arabia, and OPEC+ are not mentioned in the source or scaffold. This is a plausible but unsupported inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Any sign of de-escalation or restoration of safe passage through the Strait could quickly reverse oil's ascent and calm markets.",
+      "why": "Speculative narration not present in the source materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "former President Donald Trump",
+      "why": "The scaffold and source describe Trump as 'President of the United States,' not 'former President.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "the emotional toll of watching account balances swing wildly within hours",
+      "why": "Flavor language not directly stated in the source, though the general point about newer investors is supported."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Lower stock prices during downturns can even enhance long-term returns for those continuing to invest regularly.",
+      "why": "The source says drops may be 'like stocks going on sale' but doesn't explicitly mention regular investing enhancing returns."
+    },
+    {
+      "category": "embellishment",
+      "claim": "developments in the Persian Gulf",
+      "why": "The source and scaffold refer to the Strait of Hormuz but never use the term 'Persian Gulf' explicitly."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 52,
+  "_meta": {
+    "article_id": "EBF_004",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

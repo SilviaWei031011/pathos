@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "He noted that Deezer appears to be the only major streaming platform currently labeling such content for listeners.",
+      "why": "Falsely attributes this observation to Ajder and contradicts the source, which explicitly calls Deezer a \"smaller\" player, not a \"major\" one."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Pinterest was among the first major platforms to respond with a concrete product change.",
+      "why": "The source material does not state that Pinterest was among the first major platforms to respond; this is added narrative framing."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the tools to generate synthetic content have proliferated far faster than the tools to detect, label, or filter it.",
+      "why": "This is an analytical conclusion added by the AI to expand on Ajder's analogy, not present in the provided text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "AI-generated works can appear alongside — or even displace — their own in recommendation feeds",
+      "why": "While the source mentions AI works flooding platforms, the specific detail about them \"displacing\" artists' own works is added flavor."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 0,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "SAT_006",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

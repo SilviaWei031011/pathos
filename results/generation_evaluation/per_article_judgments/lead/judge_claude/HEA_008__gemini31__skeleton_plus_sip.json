@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": false,
+    "where": false,
+    "why": true,
+    "how": true
+  },
+  "matches_human_lead_type": false,
+  "differences_vs_human": "Human lead is softer/narrative, names Lauren Macpherson, specifies August bank holiday and London. Generated lead is harder news style, omits name and specific time/place but adds campaign angle and age.",
+  "quality_0_to_100": 62,
+  "notes": "Covers key story arc but lacks personal detail and specificity. Missing name weakens it. Tries to pack too much into one sentence.",
+  "_meta": {
+    "article_id": "HEA_008",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

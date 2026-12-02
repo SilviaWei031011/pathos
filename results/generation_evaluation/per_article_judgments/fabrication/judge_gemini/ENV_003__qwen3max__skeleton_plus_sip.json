@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Blue Mountains, New South Wales — June 2024",
+      "why": "The specific date of June 2024 is not provided in the source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "following decades of campaigning to protect its unique pagoda rock formations, rare flora",
+      "why": "The source mentions pagoda landforms and banksia, but 'decades of campaigning' and 'rare flora' are added narrative flourishes."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Calling these cabins ‘bush camps’ is misleading,\" Muir said. \"Eighteen twin cabins—that’s 36 beds—in a pristine conservation area? That’s a resort...\"",
+      "why": "This is a fabricated direct quote. The source material only paraphrases Muir's arguments and does not contain this exact wording or the '36 beds' math."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Well-managed, low-impact tourism can generate revenue, create jobs, and even fund on-ground conservation work,\" Mitchell said.",
+      "why": "This is a fabricated direct quote. The source paraphrases Mitchell's views on supporting communities and protecting the environment but does not quote this."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Historically, Australian parks were managed for conservation and independent public recreation,\" Buckley explained. \"But in recent years...\"",
+      "why": "This is a fabricated direct quote. The source paraphrases Buckley's historical context and provides different direct quotes regarding recent years."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Not everyone has the experience, confidence, or physical capacity to undertake demanding self-supported walks,\" Lynch said. \"Our model allows...\"",
+      "why": "This is a fabricated direct quote. The source quotes Lynch differently ('We provide a pathway into wilderness for people who may not otherwise go there...')."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"These are public lands, held in trust for all Australians,\" Brown said. \"Turning them into private playgrounds for the wealthy compromises...\"",
+      "why": "This is a completely fabricated direct quote attributed to Bob Brown."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"You’re creating two-tier access: one for those who can afford thousands of dollars, and another for everyone else,\" he [Buckley] said.",
+      "why": "This is a fabricated direct quote attributed to Ralf Buckley."
+    }
+  ],
+  "counts": {
+    "fabrication": 7,
+    "reasonable_inference": 0,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "ENV_003",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Heat pumps have become an increasingly prominent technology in climate policy debates because they can replace fossil-fuel heating systems in homes while also offering cooling in many cases.",
+      "why": "The source text explains how heat pumps work but does not mention their ability to offer cooling or their prominence in climate policy debates."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Critics of consumer-focused climate messaging have long argued that personal choices alone cannot solve a problem shaped by infrastructure, regulation and industry.",
+      "why": "The source notes climate change is often viewed as too big for individual action, but does not specifically mention critics citing infrastructure or regulation."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Supporters of household-level action counter that consumer demand, social norms and cumulative behavior shifts can still play an important role.",
+      "why": "The source discusses the impact of personal choices adding up, but does not explicitly mention supporters arguing about consumer demand or social norms."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 0,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "ENV_005",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Darmanin praised the \"bravery\" of firefighters",
+      "why": "The source says Darmanin praised firefighters' \"remarkable courage\", not \"bravery\". The quoted word is fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The fire spread extremely fast,\" said Manon Jacquart",
+      "why": "Her actual quote was \"Everything went so fast - the fire too, was big, big, big.\" The generated article fabricates a different direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"I'm still frightened,\" she added",
+      "why": "Her actual words were \"I'm just worried, I'm afraid… I'm not ok… I want to forget this week.\" This is a fabricated direct quote."
+    },
+    {
+      "category": "embellishment",
+      "claim": "continued to spread through tinder-dry pine forests",
+      "why": "Pine forests not specified in source materials; \"tinder-dry\" is embellishment beyond what was stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "strained firefighting resources to their limits",
+      "why": "Not stated in source; editorial embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "offering a stark tableau of a continent grappling with a climate-fueled crisis",
+      "why": "Editorializing not present in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "She warned of risks ranging from heatstroke and overwhelmed health systems",
+      "why": "\"Overwhelmed health systems\" is not mentioned in source; inferred from death toll and health risks discussed."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Rising temperatures are a clear sign of climate change\"",
+      "why": "Actual quote was \"rising temperatures are a signature of climate change\" — \"clear sign\" vs \"signature\" changes the direct quote."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a brutal preview of a future that climate experts warn is becoming the new normal",
+      "why": "Editorial framing not present in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "leaving communities to wonder when—or if—they could safely return home",
+      "why": "Speculative narration not supported by source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the \"whole street\" began moving",
+      "why": "Paraphrase of McCurdy's quote; she said \"everybody along the street was on the move\" — close but slightly reworded as a direct quote."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 2,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "DAA_010",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": false,
+    "what": true,
+    "when": false,
+    "where": true,
+    "why": true,
+    "how": false
+  },
+  "matches_human_lead_type": false,
+  "differences_vs_human": "Generated text is a headline, not a lead paragraph. Missing key details: WHO warning, satellite images, Monday timing. No proper sentence structure for a lead.",
+  "quality_0_to_100": 10,
+  "notes": "This is a headline, not a lead paragraph. Fails the task of providing an opening paragraph for the article.",
+  "_meta": {
+    "article_id": "ENV_008",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

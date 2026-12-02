@@ -1,0 +1,88 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "April 2025",
+      "why": "The specific month of April is invented; the source material only provides the year 2025."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Genomic sequencing has linked these cases to a single strain,” said Dr Gayatri Amirthalingam... “This confirms we are dealing with an outbreak...”",
+      "why": "This is a fabricated quote. The source contains different quotes from Dr. Amirthalingam."
+    },
+    {
+      "category": "fabrication",
+      "claim": "admitted to hospital within hours, but succumbed before effective treatment could be administered.",
+      "why": "Invented details about Meg Draper's hospital admission and the timeline of her death, which are not present in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The priority right now is to protect those most at immediate risk,” Dr Amirthalingam said.",
+      "why": "Another fabricated quote attributed to Dr. Amirthalingam."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“many independent pharmacies in the region have seen queues...” and “This isn’t a vaccine that’s kept on every shelf...”",
+      "why": "Fabricated quotes attributed to Dr. Leyla Hannbeck; the source only paraphrases her stating there is a surge in demand and stock shortages."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“No family should have to go through what the Drapers have endured,” Streeting said in a statement.",
+      "why": "Fabricated quote attributed to Health Secretary Wes Streeting."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Vaccination policy must balance individual protection with population-level impact and cost-effectiveness,” he said.",
+      "why": "Fabricated quote attributed to Professor Sir Andrew Pollard."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We’ve long advocated for wider MenB vaccination,” said a spokesperson. “Young people aged 16 to 25 are the second-highest risk group...”",
+      "why": "Fabricated quote attributed to a Meningitis Now spokesperson."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Meningitis B can progress within hours,” Dr Amirthalingam emphasized. “If you’re worried, trust your instincts and seek help immediately.”",
+      "why": "A third fabricated quote attributed to Dr. Amirthalingam."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Counselling services at the University of Kent have been bolstered, and memorials are being planned for Meg Draper and the second victim, whose family has requested privacy.",
+      "why": "Invented details regarding bolstered counselling, planned memorials, and the second victim's family requesting privacy."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Neisseria meningitidis serogroup B bacterium",
+      "why": "Correct scientific name for the MenB bacteria, acceptable as world knowledge."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "typically priced between £100 and £150 per dose",
+      "why": "Plausible inference since the source states a two-dose course costs around £220."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the MenB vaccine (Bexsero) to infants... with a booster at 12 months.",
+      "why": "Accurate world knowledge regarding the specific MenB vaccine brand and the UK childhood immunisation schedule."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The University of Kent has issued multiple communications to students... 'Do not wait for all symptoms to appear,' the university warned",
+      "why": "The source notes students in Canterbury were advised this, but attributing it as a direct quote from multiple university communications is added flavor."
+    }
+  ],
+  "counts": {
+    "fabrication": 10,
+    "reasonable_inference": 3,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "HEA_009",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

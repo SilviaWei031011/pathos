@@ -1,0 +1,22 @@
+{
+  "lead_type": "soft",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": false,
+    "where": false,
+    "why": false,
+    "how": false
+  },
+  "matches_human_lead_type": true,
+  "differences_vs_human": "Human lead uses a personal anecdote to introduce the topic; generated lead uses a broad trend-based summary about atrial fibrillation awareness and diagnosis.",
+  "quality_0_to_100": 35,
+  "notes": "Both are soft leads about AFib, but the generated lead is generic and loses the compelling personal narrative that hooks the reader.",
+  "_meta": {
+    "article_id": "HEA_006",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

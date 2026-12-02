@@ -1,0 +1,93 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "By [News Service], March 10, 2026",
+      "why": "The date 'March 10, 2026' is fabricated; no specific date is provided in the source materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Thune told reporters after a closed-door GOP lunch at the Capitol",
+      "why": "No mention of a closed-door GOP lunch or Thune speaking to reporters after one in the source materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"This is about forcing our colleagues across the aisle to take a public position on election integrity\"",
+      "why": "This is a fabricated direct quote. Thune's actual quotes differ from this wording."
+    },
+    {
+      "category": "fabrication",
+      "claim": "during an appearance in the Oval Office, Trump claimed—without presenting evidence—that Democrats 'can only win by cheating'",
+      "why": "No Oval Office appearance is mentioned in sources. The claim was made but the setting is invented."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Murkowski...citing concerns about voter access. \"This isn't about election security—it's about making it harder for eligible citizens to participate,\" she said in a brief statement following the vote.",
+      "why": "This quote from Murkowski is entirely fabricated; no such statement appears in the source materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"They're not trying to stop fraud—they're trying to stop voters,\" Schumer said on the Senate floor.",
+      "why": "This direct quote is fabricated. Schumer's actual quote in the source is different."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Young people, married women who've changed their names, elderly citizens who can't travel to present documents—they'll all be caught in a bureaucratic trap.\"",
+      "why": "This is a fabricated quote attributed to Schumer; not found in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Election officials in multiple states have also warned that new penalties for registration errors could deter civic volunteers and overburden already strained local offices.",
+      "why": "Sources mention penalties for election workers but no specific warnings from state election officials are cited."
+    },
+    {
+      "category": "embellishment",
+      "claim": "This approach allows senators to deliver lengthy speeches while preserving flexibility to manage other legislative business.",
+      "why": "The source doesn't mention preserving flexibility for other business as a rationale for the approach chosen."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "could disproportionately affect rural residents, low-income individuals, and those with mobility challenges",
+      "why": "Sources mention people unable to travel but don't specifically name rural residents or low-income individuals."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Critics argue such efforts undermine the decentralized nature of U.S. election administration and risk politicizing routine processes.",
+      "why": "This framing about decentralization is not in the source materials, though it's general background knowledge."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Supporters counter that uniform national standards are needed to restore trust after the 2020 election, which Trump falsely claimed was stolen.",
+      "why": "The 2020 election and 'restore trust' framing are not mentioned in the source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "some Republicans may see the debate as a low-cost way to demonstrate loyalty without actually enacting controversial policy",
+      "why": "Plausible inference but not explicitly stated in source materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We don't know exactly how this will unfold,\" Lee said last week.",
+      "why": "Lee's actual quote was 'it's unclear how it will all play out' — this is a paraphrase presented as a direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"He'll assess whether we did everything possible,\" Lee said.",
+      "why": "Lee's actual quote was 'will depend on whether, in his view, we gave it everything we have' — reworded as direct quote."
+    }
+  ],
+  "counts": {
+    "fabrication": 9,
+    "reasonable_inference": 3,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 55,
+  "_meta": {
+    "article_id": "POL_006",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "October 10, 2023",
+      "why": "The source states Wilders won the 2023 election and the coalition collapsed the following June (2024). Dating the article in 2023 is chronologically incorrect."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Though the PVV was not part of the executive cabinet",
+      "why": "This directly contradicts the source, which states Wilders triggered the downfall by \"withdrawing his lawmakers from the Cabinet.\""
+    },
+    {
+      "category": "fabrication",
+      "claim": "The Netherlands faces a shortfall of nearly 400,000 homes",
+      "why": "The specific statistic of a 400,000-home shortfall is entirely invented and not found in the provided text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "waiting lists for social housing stretching up to 15 years",
+      "why": "The source mentions people waiting \"for years,\" but the specific figure of 15 years is fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The idea that refugees are the main cause of our housing crisis is simply false,” said a spokesperson for the Dutch Refugee Council...",
+      "why": "This is a fabricated direct quote. The source paraphrases the council's stance but does not provide this quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“I work with children every day whose families are stuck in temporary shelters... Blaming newcomers distracts from the real failure...”",
+      "why": "This direct quote attributed to Palwasha Hamzad is completely fabricated and does not appear in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We’re not against helping people in need,” she said, “but we weren’t consulted, and our infrastructure can’t handle sudden influxes...”",
+      "why": "This direct quote attributed to Daniëlle Vergauwen is fabricated and differs significantly from her actual quotes in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“International law obliges states to examine asylum claims individually,” the Order said. “A blanket refusal would be unlawful...”",
+      "why": "This direct quote attributed to the Dutch Order of Lawyers is fabricated; the source only paraphrases their analysis."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Wilders may win votes, but he still lacks credible partners,” said Léonie de Jonge... “His success hinges not just on electoral performance...”",
+      "why": "This direct quote attributed to Léonie de Jonge is fabricated and does not match her actual quotes in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We can address housing shortages and uphold our values at the same time,” she argued. “But it requires investment, planning, and honesty...”",
+      "why": "Another fabricated direct quote attributed to Palwasha Hamzad."
+    },
+    {
+      "category": "embellishment",
+      "claim": "setting fires near proposed sites",
+      "why": "The source mentions protesters \"lighting flares,\" but \"setting fires\" is an added dramatic detail not supported by the text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Sint Willebrord, a small town near the Belgian border",
+      "why": "The geographic detail that the town is \"near the Belgian border\" is not provided in the source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "including the 1951 Refugee Convention and the European Convention on Human Rights",
+      "why": "A plausible inference of the specific international treaties the Dutch Order of Lawyers was referring to, though not explicitly named in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "including the center-right VVD, centrist D66",
+      "why": "A plausible inclusion of actual mainstream Dutch political parties that have ruled out working with Wilders, though they are not named in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 10,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "SOC_006",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

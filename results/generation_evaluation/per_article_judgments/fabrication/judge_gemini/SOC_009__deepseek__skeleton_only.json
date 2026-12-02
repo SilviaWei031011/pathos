@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“It was like a sinkhole,” she said.",
+      "why": "This quote attributed to Sharon Williams is entirely invented and does not appear in the source text or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“It’s an accident waiting to happen for somebody else,” she added.",
+      "why": "Another fabricated quote attributed to Sharon Williams that is not present in the provided materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The roads are like a battlefield at the moment,” said Hannah Jones",
+      "why": "This quote is fabricated; the source only quotes Hannah Jones saying her garage was getting \"busier and busier\"."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "she fell into a water-filled pothole",
+      "why": "The source notes she didn't see the pothole and the RAC mentions potholes hidden in puddles, making this a plausible inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "from blown tyres to misaligned wheels",
+      "why": "While blown tyres are mentioned in the source, misaligned wheels are an added specific detail not present in the source or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "often seen as mere “patch and dash” solutions",
+      "why": "The source mentions Sharon calling the repairs \"patchwork,\" but \"patch and dash\" is an added phrase not found in the text."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 45,
+  "_meta": {
+    "article_id": "SOC_009",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

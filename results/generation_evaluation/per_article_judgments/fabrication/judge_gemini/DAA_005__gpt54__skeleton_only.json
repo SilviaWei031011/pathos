@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "struck northern Cebu",
+      "why": "The source mentions Bogo in Cebu province. Bogo is located in northern Cebu, making this a geographically accurate inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "adding to concerns about access and the movement of supplies",
+      "why": "The source mentions the seaport collapsed, but the specific concern about access and supplies is added narrative flavor."
+    },
+    {
+      "category": "embellishment",
+      "claim": "complicating the movement of rescue teams in the first hours after the shaking stopped",
+      "why": "The source notes damaged roads and bridges, but the specific impact on rescue teams in the first hours is an added detail."
+    },
+    {
+      "category": "embellishment",
+      "claim": "places the Cebu earthquake among the Philippines’ deadlier recent seismic events",
+      "why": "The source does not explicitly rank the earthquake's deadliness compared to other recent seismic events."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "DAA_005",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

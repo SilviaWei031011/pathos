@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"We want to reduce tariffs as much as possible and reinforce the treaty's dispute-settlement system so trade conflicts can be handled through clearer and faster procedures,\" Mexican Economy Secretary Marcelo Ebrard said",
+      "why": "Presented as a direct quote but the scaffold only paraphrases Ebrard's statements; the human source does not use this exact wording as a single quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "stating the three nations \"need to advance together.\"",
+      "why": "The actual Ebrard quote is \"We must move forward together; otherwise, we will not succeed.\" The generated article fabricates a different quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The agreement needs stronger provisions if it is to produce the high-wage U.S. manufacturing base and more balanced trade that Trump promised,\" she said.",
+      "why": "Wallach's actual quote includes \"and we need\" and says \"powerhouse\" not \"base.\" The generated article alters the quote while presenting it in quotation marks."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "just five years into its 16-year initial term",
+      "why": "The scaffold says the pact took effect July 1, 2020; calling it a \"16-year initial term\" is a reasonable inference from the renewal/expiration structure."
+    },
+    {
+      "category": "embellishment",
+      "claim": "especially in automotive and aerospace manufacturing",
+      "why": "Aerospace is not mentioned in the scaffold or human source; only automotive/auto parts are referenced."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Our immediate objective is to preserve free trade with the United States while negotiating,\" a Mexican government official stated.",
+      "why": "This is presented as a direct quote from an unnamed official, but no such quote appears in the source; the scaffold has it as a paraphrased institutional response."
+    },
+    {
+      "category": "embellishment",
+      "claim": "investor confidence",
+      "why": "Neither the scaffold nor the human source mentions investor confidence; the source says security issues \"could affect economic matters.\""
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Canada...must prepare for the possibility of U.S. withdrawal and a scramble for new bilateral terms",
+      "why": "Plausible inference from Trump's suggestion of separate deals and withdrawal threat, though not explicitly stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the world's largest trade bloc",
+      "why": "Neither the scaffold nor the human source describes USMCA as \"the world's largest trade bloc.\""
+    },
+    {
+      "category": "embellishment",
+      "claim": "high-wire diplomatic and economic act",
+      "why": "Narrative embellishment not found in source materials."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "EBF_003",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

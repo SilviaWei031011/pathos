@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": false,
+    "what": true,
+    "when": true,
+    "where": false,
+    "why": true,
+    "how": false
+  },
+  "matches_human_lead_type": false,
+  "differences_vs_human": "Human lead uses a soft, anecdotal approach introducing a specific person; generated lead uses a hard news approach focusing on regulatory scrutiny and controversial bets.",
+  "quality_0_to_100": 42,
+  "notes": "Mismatches the article's tone/structure. Human lead is a soft feature lead; generated lead imposes a hard news frame that may overstate urgency.",
+  "_meta": {
+    "article_id": "EBF_009",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

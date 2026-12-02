@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“We are going to take this fight directly to Donald Trump and his MAGA allies,” and “reclaim democratic control for the people.”",
+      "why": "These quotes are fabricated. The source provides different exact quotes for Stratton."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We must come together as Democrats and as Americans around our shared ideals of freedom and opportunity.”",
+      "why": "This quote is fabricated. The source provides a different exact quote for Krishnamoorthi."
+    },
+    {
+      "category": "fabrication",
+      "claim": "since Mark Kirk lost to Democrat Tammy Duckworth in 2016.",
+      "why": "The specific year 2016 is not in the source text, which only states the loss happened \"a decade ago.\""
+    },
+    {
+      "category": "fabrication",
+      "claim": "“I don’t want my tax dollars going to support Israel right now,” she said.",
+      "why": "This quote is fabricated. The source paraphrases Brockenborough's stance on tax dollars but does not quote her saying this."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Voters are looking for change. They’re looking for a Congress that functions,”",
+      "why": "This quote is fabricated. The source provides a slightly different exact quote for Bean."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“This race was about whether we as Democrats are going to stand by our progressive priorities and protect the most vulnerable among us,”",
+      "why": "This quote is fabricated. The source provides a different exact quote for Biss."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We’ve seen what a disaster a Trump presidency is for Illinois and for America,”",
+      "why": "This quote is fabricated. The source notes Pritzker called Trump's presidency an \"unmitigated disaster\" but does not provide this full quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“I want to work with Democrats across this state who feel they’ve been left behind,” and “Together, we can fix this state.”",
+      "why": "These quotes are fabricated. The source provides different exact quotes for Bailey."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "whom Pritzker defeated by a wide margin in 2022.",
+      "why": "The source says Pritzker \"handily defeated\" Bailey, making \"wide margin\" a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "with control of the narrowly divided chamber a national backdrop.",
+      "why": "The source does not mention the Senate being narrowly divided, though it is a plausible contextual addition."
+    }
+  ],
+  "counts": {
+    "fabrication": 8,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "POL_005",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

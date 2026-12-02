@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": true,
+    "where": true,
+    "why": true,
+    "how": true
+  },
+  "matches_human_lead_type": true,
+  "differences_vs_human": "Generated lead adds specific dates (28 Feb war, January protests), mentions war context, omits details like checkpoints, mass text warnings. Slightly more contextual framing.",
+  "quality_0_to_100": 72,
+  "notes": "Good coverage of 5Ws but introduces specific dates/context not in human lead; omits concrete details like checkpoints and text warnings.",
+  "_meta": {
+    "article_id": "UCW_008",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

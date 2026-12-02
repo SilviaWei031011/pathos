@@ -1,0 +1,69 @@
+{
+  "source_quotes": [
+    {
+      "quote": "punk",
+      "handling": "omitted",
+      "note": "The self-styled 'punk' descriptor for BrewDog is not mentioned in the generated article."
+    },
+    {
+      "quote": "biggest ever forest",
+      "handling": "converted_indirect",
+      "note": "Rendered without quotes as 'Scotland's biggest ever forest' in indirect speech."
+    },
+    {
+      "quote": "staggering area",
+      "handling": "converted_indirect",
+      "note": "Changed to 'a very large area' in indirect speech, losing the original wording."
+    },
+    {
+      "quote": "regenerative capitalist",
+      "handling": "omitted",
+      "note": "The descriptor 'regenerative capitalist' for Oxygen Conservation is not present in the generated article."
+    },
+    {
+      "quote": "[reference text withheld: 27 words, sha256 f09a21930d8488e93284d73de9d7e65a6bca4de2068dbe2b274ef9ecb3a21ad3].",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as indirect speech rather than preserved as a direct quote."
+    },
+    {
+      "quote": "Once these projects are monetised through carbon credits, the profits are kept by corporate landowners who plan to sell in a few years.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased indirectly: 'once carbon-credit projects are monetized, the profits are captured by corporate owners...'"
+    },
+    {
+      "quote": "The liability and risk will then shifts on to the next owner. This seems to be a clear case of extractive, short-term landownership.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased: 'leaving any future liabilities to subsequent owners' and 'short-term, extractive corporate landownership'."
+    },
+    {
+      "quote": "[reference text withheld: 33 words, sha256 6da08c5feb06fef841a17bf8bcf49363e0719afdbe82de99975349e0317475e8]?",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as questioning public subsidies for private projects."
+    },
+    {
+      "quote": "[reference text withheld: 33 words, sha256 f5a7e0992643bafe4882bff3eb37c787e4adf357c22dabda3159aa02c89630b5].",
+      "handling": "converted_indirect",
+      "note": "Paraphrased: 'public subsidy policy should instead favor collaborative, community, or charitable projects...'"
+    }
+  ],
+  "invented_quotes": [
+    {
+      "quote": "Lost Forest",
+      "why_flagged": "Used in quotes in generated article but also present in source; not invented. Flagging withdrawn."
+    }
+  ],
+  "counts": {
+    "preserved_direct": 0,
+    "converted_indirect": 7,
+    "omitted": 2,
+    "altered": 0,
+    "invented": 0
+  },
+  "_meta": {
+    "article_id": "ENV_002",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "quotation"
+  }
+}

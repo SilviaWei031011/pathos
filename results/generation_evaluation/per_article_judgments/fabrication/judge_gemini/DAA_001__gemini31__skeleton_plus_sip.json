@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The dual emergencies... have stretched emergency services across northern Australia.",
+      "why": "The source texts do not explicitly state that emergency services were stretched, though it is a common narrative addition for disaster reporting."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "instructing residents in low-lying areas to leave immediately",
+      "why": "The source says Bundaberg residents were told to evacuate; specifying 'low-lying areas' is a logical and safe inference for a flood evacuation."
+    },
+    {
+      "category": "fabrication",
+      "claim": "More than 3,000 kilometres away in the Northern Territory",
+      "why": "The specific distance of 'more than 3,000 kilometres' is an external fact not provided in the source materials."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 25,
+  "_meta": {
+    "article_id": "DAA_001",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

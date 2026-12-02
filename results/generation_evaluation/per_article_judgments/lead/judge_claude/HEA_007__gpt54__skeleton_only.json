@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": true,
+    "where": false,
+    "why": true,
+    "how": true
+  },
+  "matches_human_lead_type": false,
+  "differences_vs_human": "Human lead is soft/feature-style, setting a seasonal context. Generated lead is hard news-style, attributing the piece to AP and summarizing its thesis more explicitly.",
+  "quality_0_to_100": 42,
+  "notes": "Treats the article as a news event rather than being the article itself; meta-framing feels awkward and self-referential. Year 2026 may be fabricated.",
+  "_meta": {
+    "article_id": "HEA_007",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

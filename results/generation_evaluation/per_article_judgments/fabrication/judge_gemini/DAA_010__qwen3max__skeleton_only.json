@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "French Interior Minister Gérald Darmanin confirmed that campsite staff were removed from affected areas",
+      "why": "The source states authorities evacuated guards and Darmanin praised firefighters, but does not state that Darmanin confirmed the staff removal."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "its second-highest warning level",
+      "why": "The source mentions a 'high orange alert' but does not explicitly state it is the second-highest warning level, though this is factually accurate."
+    },
+    {
+      "category": "embellishment",
+      "claim": "temperatures hovered near 40°C (104°F) in Crete",
+      "why": "The source mentions severe heat across the Mediterranean but does not specify temperatures near 40°C specifically for Crete."
+    },
+    {
+      "category": "embellishment",
+      "claim": "government data indicated that more than 1,000 deaths in recent days were likely attributable to extreme heat",
+      "why": "The source notes the deaths have been attributed to heat but does not specify that 'government data' was the source of this figure."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "rockfall risk caused by melting permafrost",
+      "why": "The source attributes rockfall risk to 'exceptional climatic conditions'; melting permafrost is a plausible scientific inference for Alpine rockfalls."
+    },
+    {
+      "category": "fabrication",
+      "claim": "European Union civil protection mechanisms have facilitated the sharing of aerial assets and personnel",
+      "why": "The source mentions deployed aircraft and firefighters but does not mention the involvement of European Union civil protection mechanisms."
+    },
+    {
+      "category": "fabrication",
+      "claim": "similarly destructive fire seasons in 2017, 2019, and 2021, when Greece, Turkey, and Italy experienced devastating blazes",
+      "why": "The source only mentions the 2017 fire season in Portugal, completely inventing the 2019 and 2021 details for Greece, Turkey, and Italy."
+    },
+    {
+      "category": "fabrication",
+      "claim": "temporary shelters have been set up in gymnasiums and community centers, while local volunteers have mobilized",
+      "why": "The source mentions a shelter near Teste-de-Buch but invents specific details about gymnasiums, community centers, and local volunteers."
+    },
+    {
+      "category": "fabrication",
+      "claim": "In Spain, regional governments have activated emergency housing protocols, and in Morocco, military units have assisted",
+      "why": "The source does not mention emergency housing protocols in Spain or military units assisting in Morocco."
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "DAA_010",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

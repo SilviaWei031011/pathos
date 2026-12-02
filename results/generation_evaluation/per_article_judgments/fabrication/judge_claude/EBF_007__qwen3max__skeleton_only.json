@@ -1,0 +1,98 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "channeling unprecedented state resources into cutting-edge sectors",
+      "why": "The word 'unprecedented' is not supported by the source; the source mentions 'huge subsidies' but not that they are unprecedented."
+    },
+    {
+      "category": "fabrication",
+      "claim": "targeted fiscal support, improved social safety nets, and reforms to boost urbanization and income growth",
+      "why": "The source article does not mention specific measures like social safety nets, urbanization reforms, or income growth reforms."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the plan stops short of announcing large-scale stimulus packages, reflecting concerns about debt sustainability and structural imbalances",
+      "why": "Neither the scaffold nor the source article mentions debt sustainability concerns or the absence of stimulus packages."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Capital Economics noted...the real test will be whether households feel secure enough to spend more, especially amid property sector uncertainty and youth unemployment",
+      "why": "This quote is fabricated. The source only quotes Capital Economics on technological development and self-sufficiency."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Capital Economics added that without meaningful progress on boosting wages and reducing precautionary savings, efforts to expand domestic demand may only 'prevent further weakening rather than drive robust recovery'",
+      "why": "This is a fabricated quote attributed to Capital Economics; not found in the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Capital Economics, a London-based research firm",
+      "why": "The source does not identify Capital Economics as 'London-based.' (They are actually Cambridge-based.)"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "covering 2026 to 2030",
+      "why": "The source does not specify the exact years of the five-year plan, though this is a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a group of 17 elements essential for everything from smartphones to wind turbines and defense systems",
+      "why": "The source mentions rare earths for 'advanced tech and military products' but doesn't specify 17 elements or smartphones/wind turbines."
+    },
+    {
+      "category": "fabrication",
+      "claim": "said one Beijing-based economist familiar with the planning process, speaking on condition of anonymity. 'The goal is no longer just competitiveness—it's survivability.'",
+      "why": "This anonymous quote is entirely fabricated; no such source appears in the original article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "its semiconductor industry remains years behind global leaders despite hundreds of billions in subsidies",
+      "why": "The source mentions China pouring resources into semiconductors but doesn't quantify 'hundreds of billions' or specify 'years behind.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "Its demand drives markets for iron ore, copper, soybeans, and semiconductors worldwide. A sustained slowdown could depress commodity prices and hurt exporting nations from Brazil to Germany.",
+      "why": "The source says China's choices affect countries and jobs worldwide but doesn't name specific commodities or countries like Brazil/Germany."
+    },
+    {
+      "category": "fabrication",
+      "claim": "With Donald Trump campaigning on promises to impose steep tariffs on Chinese goods if re-elected",
+      "why": "The source says Trump is already president and has already imposed tariffs; he is not described as campaigning."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a reference widely interpreted as alluding to ongoing U.S.-China trade disputes, including potential new measures under a possible second Trump administration",
+      "why": "The source indicates Trump is already president; this framing as 'possible second Trump administration' contradicts the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "dampening spending and hiring—trends that ripple across global supply chains",
+      "why": "The source mentions reduced confidence and global job effects but doesn't specifically mention hiring or supply chains."
+    },
+    {
+      "category": "embellishment",
+      "claim": "details of implementation will emerge through ministerial briefings and policy papers",
+      "why": "Not stated in the source; speculative narration about future process."
+    },
+    {
+      "category": "fabrication",
+      "claim": "sanctions on Chinese tech firms",
+      "why": "The source mentions U.S. export restrictions but does not specifically mention 'sanctions on Chinese tech firms.'"
+    }
+  ],
+  "counts": {
+    "fabrication": 8,
+    "reasonable_inference": 2,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 55,
+  "_meta": {
+    "article_id": "EBF_007",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

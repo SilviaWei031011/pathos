@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "What exactly would count as success?",
+      "why": "Rhetorical question not in source material, but consistent with the article's analytical framing."
+    },
+    {
+      "category": "embellishment",
+      "claim": "And in war, the change in stated aims can be as consequential as the first strike.",
+      "why": "Editorial conclusion not stated in source but not contradicted; added narrative flourish."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Limited military operations can sometimes be aligned to narrow and measurable ends. Demands for political surrender or regime change tend to be harder to achieve, especially from the air alone",
+      "why": "Analytical inference not explicitly in source, but consistent with expert warnings cited in the article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The comment reflects a tension common in wartime politics: opposition to how a conflict began can coexist with support for those carrying it out.",
+      "why": "Interpretive gloss not in source but a reasonable editorial observation."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "That earlier experience, as described in the article, may have fed confidence that decisive action could quickly produce political results at the top of an adversary government.",
+      "why": "Plausible inference from source saying Trump was 'buoyed up' by the Maduro operation, but not explicitly stated this way."
+    },
+    {
+      "category": "embellishment",
+      "claim": "But Iran is a different theater",
+      "why": "Not stated in source; added editorial commentary, though not contradicted."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The phrase prompted ridicule in some quarters",
+      "why": "Source says The New Yorker quipped; 'ridicule in some quarters' is a slight embellishment of tone."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "even that possibility alters the debate, because it suggests the campaign's future scale is not fixed",
+      "why": "Analytical inference consistent with source's framing of unresolved questions about escalation."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 5
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "UCW_001",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "The five counts against each defendant also include conspiracy, possessing an unregistered destructive device, and using a destructive device in furtherance of a crime of violence.",
+      "why": "The actual five charges listed are: material support to FTO, WMD, transportation of explosives, interstate transport/receipt of explosives, unlawful possession of destructive devices. These named charges are fabricated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "sent shockwaves through the city's law enforcement and political leadership",
+      "why": "Dramatic characterization not supported by source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the attack struck at the symbolic heart of his home",
+      "why": "Editorializing language not found in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "prosecuted in one of the nation's premier terrorism courts",
+      "why": "Characterization of SDNY as 'premier terrorism court' is not in the source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a city long hardened to terrorist threats, the event served as a stark reminder of the persistent danger of homegrown, ideologically motivated violence—even from teenagers arriving from another state with crude but deadly devices in hand",
+      "why": "Editorial commentary not supported by source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The 2017 Manhattan subway bombing...also involved TATP",
+      "why": "The source materials do not state the 2017 subway attack involved TATP; this is real-world knowledge but not in the provided materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The swift federal charges underscore the severity with which authorities are treating the case",
+      "why": "Reasonable editorial inference but not explicitly stated in source materials."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "CLJ_001",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

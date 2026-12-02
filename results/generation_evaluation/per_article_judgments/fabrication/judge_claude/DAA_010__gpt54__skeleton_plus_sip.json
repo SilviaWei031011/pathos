@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "threatening a major tourist area",
+      "why": "The source says Gironde is a 'popular tourist region' but doesn't say it was 'threatened' in those terms."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the week's events had left her frightened and emotionally shaken",
+      "why": "Paraphrase of her quotes but 'emotionally shaken' is an embellishment beyond her actual words ('worried', 'afraid', 'not ok')."
+    },
+    {
+      "category": "embellishment",
+      "claim": "tourism disrupted in peak season",
+      "why": "Not explicitly stated in source materials, though it is a reasonable inference from mass evacuations in tourist areas."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a volatile start to the summer fire season",
+      "why": "Not stated in sources; characterization inferred from the scale of events described."
+    },
+    {
+      "category": "embellishment",
+      "claim": "One resident in south-west France described the forest fires as feeling 'post-apocalyptic'",
+      "why": "This detail from the human source article was omitted from the generated article — not an issue in the generated text."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The current heatwave has compounded those pressures, with the country among the hardest hit in western Europe",
+      "why": "Not explicitly stated but reasonably inferred from 47C temps and fire/death data in Portugal."
+    },
+    {
+      "category": "embellishment",
+      "claim": "where severe drought had left stretches of the Po River drastically depleted",
+      "why": "Source says 'no more than a trickle in some places'; 'drastically depleted' is a mild embellishment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "emergency services were still engaged as flames spread in hot, dry conditions",
+      "why": "Source says fires broke out near Zadar/Sibenik but doesn't explicitly say emergency services were 'still engaged'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "She estimated that heatwaves cause about 2,000 additional deaths each year in the UK",
+      "why": "Source says '2,000 extra deaths a year were attributable to heatwaves' — 'estimated' slightly mischaracterizes; she stated it as fact."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Public records cited by Lo in the report",
+      "why": "Source says 'Public records show' and 'she said' — attributing the citation specifically to Lo is a slight inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 4,
+    "embellishment": 5
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "DAA_010",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

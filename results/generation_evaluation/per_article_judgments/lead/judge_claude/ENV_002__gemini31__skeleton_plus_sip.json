@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": true,
+    "where": true,
+    "why": false,
+    "how": false
+  },
+  "matches_human_lead_type": true,
+  "differences_vs_human": "Omits the knockdown price angle (key news value), doesn't mention the £8.5m purchase vs £8.85m sale disparity, and lacks context about BrewDog's financial troubles and James Watt's departure.",
+  "quality_0_to_100": 62,
+  "notes": "Captures core facts but misses the central 'knockdown price' angle that makes this newsworthy. Carbon credits detail is good but secondary.",
+  "_meta": {
+    "article_id": "ENV_002",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

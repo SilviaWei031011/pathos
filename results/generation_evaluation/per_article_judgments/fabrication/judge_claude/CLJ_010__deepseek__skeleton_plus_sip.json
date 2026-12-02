@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The proposed 'Trans Law,' a flagship initiative of the Equality Ministry and its far-left coalition partner Unidas Podemos",
+      "why": "Calling it a 'flagship initiative' is editorializing not supported by the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a politically charged countdown to the polls",
+      "why": "Dramatic narration not directly supported by source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The legislation would dismantle current requirements, which vary by region, that often mandate years of hormone therapy, psychological diagnosis, or even surgical intervention",
+      "why": "Sources mention Madrid's regional requirements; 'vary by region' and 'often mandate' are reasonable inferences but not explicitly stated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Unidas Podemos has publicly accused its senior partner, the Socialist party, of attempting to 'sabotage' the legislation",
+      "why": "The source uses the word 'torpedo,' not 'sabotage.' The generated article puts 'sabotage' in quotes as if it were the actual word used."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Legal experts are divided on whether this safeguard is sufficient",
+      "why": "No mention of legal experts being divided in the sources; only Redondo says loopholes remain."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The article's reporting materials note, however, that no scientific evidence has shown self-identification laws increase rates of medical body-altering treatment",
+      "why": "Breaking the fourth wall by referencing 'reporting materials' is odd but the fact itself is supported by the human source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a victory for the People's Party would almost certainly end the bill's prospects",
+      "why": "Sara Laguna said it would 'spell the end of the law'; 'almost certainly' is a slight softening but reasonable."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Spain joins a small group of nations in granting legal gender self-determination",
+      "why": "Sources don't specify how many nations have such laws; 'small group' is inferred but not stated."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 3,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "CLJ_010",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

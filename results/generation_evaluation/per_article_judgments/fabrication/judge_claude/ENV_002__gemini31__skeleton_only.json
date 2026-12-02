@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "provisions through the Registers of Scotland that allowed them to withhold the disclosure of the purchase price without incurring a fee",
+      "why": "The source says the loophole avoids making the price public *without paying a fee* — i.e., disclosure requires a fee, not that withholding avoids a fee."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "When subtracting the estimated £4.8 million value of the transferred carbon-credit assets from the £8.85 million final sale price, the implied value of the physical land itself appears to have stagnated, or potentially even depreciated",
+      "why": "This arithmetic inference is not explicitly stated in the source but is a plausible deduction from the reported figures."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the acquisition was heralded as the cornerstone of the brand's ambitious environmental strategy",
+      "why": "The source does not describe the purchase as a 'cornerstone'; this is narrative embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Three years later, the corporate landscape has shifted dramatically",
+      "why": "Narrative framing not directly supported by the source; also it was five years later (2020 to October 2025)."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Three years later",
+      "why": "The estate was bought in 2020 and sold in October last year; the source indicates roughly five years, not three."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the speculative fervor surrounding natural capital investments in the Highlands is slowing down",
+      "why": "Characterizing it as 'speculative fervor' is editorial embellishment not found in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Kinrara estate stands as a high-profile monument to the complexities and controversies of Scotland's nascent carbon economy",
+      "why": "Purely editorial/narrative flourish not supported by the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the departure of co-founder James Watt",
+      "why": "The source says Watt was 'replaced as chief executive' but does not describe it as a 'departure'; slight embellishment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the brewer opted to offload the Cairngorms property rather than see its long-term ecological projects through to completion",
+      "why": "Reasonable inference from the facts but not explicitly stated in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "strategic expansion of its natural capital portfolio",
+      "why": "The source does not describe Oxygen Conservation's motivations in these terms."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 28,
+  "_meta": {
+    "article_id": "ENV_002",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

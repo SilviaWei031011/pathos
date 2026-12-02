@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "card shops, cinemas and streaming queues fill with a familiar promise",
+      "why": "Flavor text adding specific examples of Valentine's Day media and commerce that are not mentioned in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Their answer, drawn from social psychology, neuroscience, biology and even mathematics",
+      "why": "Neuroscience is not mentioned in the source or scaffold as one of the fields providing evidence against soulmates."
+    },
+    {
+      "category": "embellishment",
+      "claim": "users may cycle through dozens of potential matches in a single evening",
+      "why": "The source mentions going through 'dozens of people' but does not specify 'in a single evening'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"It is exhausting, and it rests on a premise — that one uniquely right person is waiting — that the research does not support.\"",
+      "why": "This is a fabricated quote attributed to Viren Swami. The source contains different quotes from him."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"People often imagine they are looking for a completed puzzle piece,\" Carroll said. \"But what the research suggests is that fulfilling relationships come...\"",
+      "why": "This is a fabricated quote attributed to Jason Carroll. He does not use the 'puzzle piece' analogy in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"What some people read as soulmate-level chemistry is often anxiety,\" Pavitt said. \"It's the nervous system responding to someone who is unpredictable...\"",
+      "why": "This is a fabricated quote attributed to Vicki Pavitt. While it paraphrases her ideas, the exact wording is invented."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Intermittent reinforcement — the same pattern that makes slot machines compelling",
+      "why": "The analogy comparing trauma bonds to the intermittent reinforcement of slot machines is not in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"It is not that any two people will work,\" Leo said of the model's implications. \"It is that, for most of us, there is likely more than one person...\"",
+      "why": "This is a fabricated quote attributed to Greg Leo. The source material contains no direct quotes from him."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The research does not tell us love isn't meaningful,\" Carroll said. \"It tells us meaning is something we build.\"",
+      "why": "This is another fabricated quote attributed to Jason Carroll, not found in the source text."
+    }
+  ],
+  "counts": {
+    "fabrication": 6,
+    "reasonable_inference": 0,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "SOC_010",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

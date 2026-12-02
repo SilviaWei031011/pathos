@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "The warning reflected the Iranian government's awareness that prolonged bombardment and economic strain could generate internal pressure...",
+      "why": "Infers the government's underlying motives and awareness regarding the economic and military strain, which is plausible but not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "...adding to a pattern of incidents involving humanitarian personnel in conflict zones that has drawn repeated international criticism during the campaign.",
+      "why": "The source mentions a single strike on an ambulance; it does not mention a broader pattern of incidents or repeated international criticism."
+    },
+    {
+      "category": "embellishment",
+      "claim": "...a toll that has placed enormous strain on the country's already fragile health and civil infrastructure.",
+      "why": "Adds flavor about the strain on Lebanon's health and civil infrastructure, which is not mentioned in the provided text."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "UCW_002",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

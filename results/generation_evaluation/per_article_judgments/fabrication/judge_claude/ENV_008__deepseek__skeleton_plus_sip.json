@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"People in Tehran are exposed to a huge range of substances in this black rain - not just oil,\" he said",
+      "why": "This quote is attributed to Akshay Deoras, but in the source article it was said by Doug Weir of the Conflict and Environment Observatory."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The events have transformed a geopolitical conflict into a palpable environmental emergency",
+      "why": "Editorializing language not found in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "with a legacy of health risks that may persist long after the fires are finally extinguished",
+      "why": "Dramatic concluding language not directly stated in source, though loosely supported by expert quotes."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "contaminate soil and waterways",
+      "why": "Source says 'rivers and other waterways'; 'soil' is not explicitly mentioned but is a reasonable inference from ground contamination discussion."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "ENV_008",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

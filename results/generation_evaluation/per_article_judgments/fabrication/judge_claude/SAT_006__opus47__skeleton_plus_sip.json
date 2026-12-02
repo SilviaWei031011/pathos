@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "several of the world's best-known digital platforms",
+      "why": "The source doesn't characterize these platforms as 'the world's best-known'; minor embellishment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "labeling on Deezer identifies synthetic tracks without blocking them",
+      "why": "The source says Deezer labels AI tracks but doesn't explicitly say it doesn't block them; reasonable inference from context."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The most prominent newcomer is diVine",
+      "why": "The source doesn't rank diVine as the 'most prominent' newcomer; editorial characterization not supported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the controls are arriving after the spill",
+      "why": "Metaphorical flourish extending Ajder's pollution analogy beyond what he specifically said."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Users seeking a fully human internet will have to settle, for now, for a somewhat quieter one",
+      "why": "Editorial commentary/narration not directly supported by source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "leaving users of other services to navigate an expanding catalog of machine-made tracks without clear signposting",
+      "why": "Source says only Deezer labels AI songs among streaming platforms; this is a reasonable inference from that fact."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "SAT_006",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

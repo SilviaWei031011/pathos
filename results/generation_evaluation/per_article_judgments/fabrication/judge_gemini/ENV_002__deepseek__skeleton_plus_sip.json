@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Land registration records show that Oxygen Conservation paid £8.85 million for the 6,080-hectare estate...",
+      "why": "The 6,080-hectare figure applies to the Dorback estate, not Kinrara. Kinrara's exact size is not explicitly stated in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The danger with this model is that once you’ve monetised the carbon, the profits are captured by the corporate owner, who may then look to sell the asset on quickly,” Doble said.",
+      "why": "This is a fabricated quote. It alters the original quote from Josh Doble, putting paraphrased and invented words inside direct quotation marks."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The Kinrara deal closed just months before BrewDog’s separate, controversial sale of brewery assets...",
+      "why": "The exact time gap isn't explicitly stated, but inferring 'just months before' based on the October sale and the recent 'Monday' announcement is plausible."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The Kinrara deal ultimately underscores a growing tension in the Scottish Highlands: the clash between global carbon finance... and longstanding concerns...",
+      "why": "This is narrative flavor and thematic summarization that is not explicitly stated in the source but aligns with the provided facts."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "ENV_002",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The laboratory's statement noted his role in 'a scientific journey that has changed the world' but did not mention the controversies",
+      "why": "The scaffold says CSHL announced his death but does not describe the content of the statement or any omission of controversies."
+    },
+    {
+      "category": "fabrication",
+      "claim": "while working as a young postdoctoral researcher at the University of Cambridge in England",
+      "why": "The human source says it was 1953 and Watson was 24, but does not specify he was a postdoc at Cambridge. Scaffold doesn't mention Cambridge."
+    },
+    {
+      "category": "fabrication",
+      "claim": "published in a one-page paper in the journal Nature",
+      "why": "Neither the scaffold nor the human source mentions the Nature paper or its length."
+    },
+    {
+      "category": "fabrication",
+      "claim": "'We have found the secret of life,' Crick famously declared at the time.",
+      "why": "This quote is not in the scaffold or human source article. It is a well-known historical quote but not supported by given sources."
+    },
+    {
+      "category": "fabrication",
+      "claim": "an X-ray diffraction image known as 'Photograph 51'",
+      "why": "Neither the scaffold nor the human source mentions 'Photograph 51' by name."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Franklin's work, shared without her full knowledge through her colleague Maurice Wilkins",
+      "why": "The human source does not state Franklin's data was shared without her knowledge."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the 1962 Nobel Prize in Physiology or Medicine",
+      "why": "The year 1962 and the specific Nobel category are not mentioned in the scaffold or human source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "died of cancer in 1958 at age 37",
+      "why": "The human source says Franklin died in 1958 but does not mention cancer or her age of 37."
+    },
+    {
+      "category": "fabrication",
+      "claim": "He also made disparaging comments about women in science",
+      "why": "The 2007 remarks in the human source are about race/Africa; no mention of disparaging women in science in that context."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Watson apologized, calling his words 'stupid'",
+      "why": "The human source says he apologized but does not quote him calling his words 'stupid'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "revoking his honorary titles of Chancellor Emeritus, Oliver R. Grace Professor Emeritus, and Honorary Trustee",
+      "why": "These specific title names are not in the scaffold or human source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "stating his remarks were 'unsubstantiated and reckless' and 'completely and utterly incompatible with our mission and values'",
+      "why": "The human source quotes 'reprehensible' and 'unsupported by science' but not these specific phrases."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Bruce Stillman...said at the time that the institution had to 'disavow [his] statements'",
+      "why": "This quote is not in the scaffold or human source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The laboratory's then-chairman described the episode as 'a sad day for Cold Spring Harbor Laboratory.'",
+      "why": "This quote is not in the scaffold or human source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Francis Collins...said Watson's views were 'seriously erroneous' and 'an enormous disappointment'",
+      "why": "The actual Collins quote in the human source is different: 'I only wish that Jim's views...could have matched his brilliant scientific insights.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "he served as the first director of the National Center for Human Genome Research at the National Institutes of Health",
+      "why": "The specific title 'National Center for Human Genome Research' is not in the scaffold or human source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Watson lived in a retirement community in New York...minimal cognitive awareness following a 2022 car accident",
+      "why": "Neither the scaffold nor the human source mentions a retirement community, cognitive decline, or a 2022 car accident."
+    },
+    {
+      "category": "fabrication",
+      "claim": "His wife, Elizabeth, died in 2018",
+      "why": "Neither the scaffold nor the human source mentions his wife Elizabeth or her death."
+    },
+    {
+      "category": "fabrication",
+      "claim": "He is survived by his two sons",
+      "why": "The human source mentions son Rufus but does not state he had two sons or that they survived him."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Watson's death reignites these difficult conversations at a moment when the technologies he helped pioneer are raising profound ethical questions",
+      "why": "Editorial framing not directly supported by the sources, though ethical questions are mentioned."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "developing targeted cancer therapies",
+      "why": "The human source mentions treating disease generally; targeted cancer therapies is a plausible but specific inference."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the rise of consumer genetic ancestry testing",
+      "why": "The human source mentions tracing family trees; consumer ancestry testing is a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "largely receded from public life",
+      "why": "Not stated in the sources; editorial characterization."
+    }
+  ],
+  "counts": {
+    "fabrication": 16,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 62,
+  "_meta": {
+    "article_id": "SAT_002",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

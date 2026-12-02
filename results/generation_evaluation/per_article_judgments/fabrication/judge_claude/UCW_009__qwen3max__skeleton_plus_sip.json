@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"What we are seeing is not just a difference in tactics—it's a fundamental lack of alignment on principles,\" said one senior EU diplomat, speaking on condition of anonymity.",
+      "why": "This quote from a 'senior EU diplomat' does not appear in the source article or the scaffold. It is a fabricated quote."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a move that marked Spain as the only NATO member to explicitly deny such access amid mounting pressure from Washington",
+      "why": "The scaffold says Spain is the only NATO member not agreeing to increase defence spending; it doesn't say Spain was the only one to deny base access."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "raising fears of renewed economic strain on households and industries",
+      "why": "The source mentions consumer impact on energy/food prices; 'industries' is a plausible inference but not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "disruptions in global supply chains",
+      "why": "The source mentions rising gas/energy/food prices but does not specifically reference 'global supply chains.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Security analysts say the crisis underscores Europe's enduring reliance on U.S. military power",
+      "why": "No security analysts are quoted or referenced in the source; this attributes a view to unnamed analysts."
+    },
+    {
+      "category": "embellishment",
+      "claim": "what he described as the unpredictability of U.S. foreign policy under President Donald Trump",
+      "why": "Macron's quote says 'our partners have changed'; the source describes Trump as unpredictable but doesn't attribute that characterization to Macron."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Metsola recently decried the continent's fragmented weapons procurement system as 'inefficient, unnecessarily costly, and too slow'",
+      "why": "The source quotes Metsola as saying 'Inefficient, expensive and slow' — 'unnecessarily costly' is a fabricated alteration of the quote."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "have reportedly approached Paris about extending France's nuclear deterrent beyond the existing NATO framework",
+      "why": "Source says they asked for 'wider European cover on top of NATO protection'; 'beyond the existing NATO framework' is a reasonable paraphrase."
+    },
+    {
+      "category": "embellishment",
+      "claim": "In the shadow of strikes on Tehran",
+      "why": "The strikes were on Iran generally; 'strikes on Tehran' specifically is not stated in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 3,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 32,
+  "_meta": {
+    "article_id": "UCW_009",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

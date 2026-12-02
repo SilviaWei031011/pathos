@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "In a quiet neighborhood in this historic city, Palwasha Hamzad prepares for another day of work",
+      "why": "The specific details about her neighborhood being quiet and her preparing for work are narrative flavor not found in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Her journey here began decades ago",
+      "why": "The source says she fled as a child and is now a working adult and municipal representative, making 'decades ago' a plausible inference."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“But the debate is not about how we build a better society for everyone. It is about fear.”",
+      "why": "This is a fabricated quote. The source does not contain this statement from Hamzad."
+    },
+    {
+      "category": "embellishment",
+      "claim": "one of Europe’s most densely populated countries",
+      "why": "While factually true in the real world, this detail is not provided in the source material and serves as narrative flavor."
+    },
+    {
+      "category": "fabrication",
+      "claim": "nearly three out of every four votes went to Wilders’ party in the 2023 provincial elections.",
+      "why": "The source refers to the 2023 election that led to a national coalition government, not provincial elections."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Conditions abroad are getting worse, so more people are coming here,” says Daniëlle Vergauwen... “I worry that our own children won’t be able to get a house.”",
+      "why": "The generated text alters Vergauwen's actual quotes from the source, presenting a paraphrase as a direct quotation."
+    },
+    {
+      "category": "fabrication",
+      "claim": "He [Wilders] points to families waiting years for social housing and people forced to sleep in cars as evidence",
+      "why": "The source attributes the point about people being forced to sleep in cars to Hamzad, not Wilders."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The core problem is insufficient homebuilding,” a spokesperson said.",
+      "why": "This is a fabricated direct quote and invents a 'spokesperson' not mentioned in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "including the European Convention on Human Rights and the UN Refugee Convention.",
+      "why": "The source only mentions 'international treaties' generally; it does not name these specific conventions."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We have people sleeping in cars. We have waiting lists for subsidized apartments that are years long,” she says. “This is a policy problem, not a refugee problem.”",
+      "why": "This is a fabricated direct quote attributed to Hamzad."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“This country was once known for its openness,” she says",
+      "why": "This is another fabricated direct quote attributed to Hamzad."
+    },
+    {
+      "category": "embellishment",
+      "claim": "looking out over Haarlem’s cobbled streets.",
+      "why": "Narrative flavor added without support from the source text."
+    }
+  ],
+  "counts": {
+    "fabrication": 8,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "SOC_006",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

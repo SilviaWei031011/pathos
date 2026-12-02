@@ -1,0 +1,90 @@
+{
+  "call": {
+    "article_id": "DAA_004",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  },
+  "request_sha256": "725d5864da34ef7b3d5bf2177988fc60416f513537719d5ad14ee65a6f5b93bd",
+  "input_sha256": {
+    "data/human_articles/texts/DAA_004.txt": "4c007e2400677d576403d6500542d58d43cad4ad39f65a6d43d146b1e3635989",
+    "data/generations/skeleton_only/qwen3max/DAA_004.txt": "0ee38970debfe6ca7be2f3500ea247d8b7e52673d656940c36e96a37a3727fbf",
+    "data/extractions/event_skeletons/DAA_004.json": "b6f6ef4e591891e5398acb7fd62270ce19c4a8d997582e99501326ce65d9f39e"
+  },
+  "route": "openrouter",
+  "physical_attempt": 1,
+  "started_utc": "2026-11-27T15:44:02.123830+00:00",
+  "response_model": "anthropic/claude-opus-4.6",
+  "usage": {
+    "completion_tokens": 1382,
+    "prompt_tokens": 3770,
+    "total_tokens": 5152
+  },
+  "finish_reason": "stop",
+  "response_text": "```json\n{\n  \"issues\": [\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"September 1, 2025\",\n      \"why\": \"No date is specified in the source article or scaffold; this specific date is invented.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"\\\"The situation is catastrophic,\\\" said Sharafat Zaman\",\n      \"why\": \"This quote is not found in the source article. Zaman's actual quotes are different.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"civil defense workers, army soldiers, and local volunteers were working together\",\n      \"why\": \"The source mentions rescue teams and medical teams but not specifically 'civil defense workers' or 'army soldiers'.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"the epicenter was located approximately 40 kilometers southeast of Jalalabad\",\n      \"why\": \"Source says 27 km east-northeast of Jalalabad, not 40 km southeast.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"Islamabad, located just over 100 kilometers east of the epicenter\",\n      \"why\": \"Islamabad is roughly 200+ km from Jalalabad; '100 kilometers' is fabricated and inaccurate.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"Grandi said in a statement from Geneva\",\n      \"why\": \"Source says Grandi wrote on X; 'from Geneva' is not mentioned anywhere.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"\\\"Afghanistan is facing yet another tragedy on top of years of conflict, displacement, and economic collapse...We cannot let the people of Kunar be forgotten.\\\"\",\n      \"why\": \"This quote is fabricated. Grandi's actual quote from the source is different.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"\\\"People have lost everything—their homes, their livelihoods, often their entire families...What they need now is rapid, coordinated assistance.\\\"\",\n      \"why\": \"This quote attributed to Ibrahim is fabricated; her actual quotes in the source are different.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"\\\"I pulled my nephew out alive, but my sister and her children are still under the stones...No one has come with machines. We are doing this alone.\\\"\",\n      \"why\": \"This quote from a Nurgal resident is fabricated; not found in the source article.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"\\\"This is only the beginning...Beyond the immediate rescue phase, we must prepare for shelter, sanitation, disease prevention, and long-term recovery. These communities cannot rebuild alone.\\\"\",\n      \"why\": \"This quote attributed to Ibrahim is fabricated; not in the source article.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"a 6.1-magnitude quake in June 2022 that killed more than 1,000 people in Paktika and Khost provinces\",\n      \"why\": \"While this event is real, it is not mentioned in the source; the source references the Oct 2023 quake instead.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"shortages of beds, surgical supplies, and trained personnel\",\n      \"why\": \"Not mentioned in the source article or scaffold.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"No heavy machinery available, survivors used bare hands and simple tools\",\n      \"why\": \"Source mentions digging with hands but 'simple tools' and 'no heavy machinery' are embellishments.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"Medical tents have been erected in open fields near Jalalabad, and field hospitals are being set up\",\n      \"why\": \"Not mentioned in the source article or scaffold.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"Rescue operations continued into Monday night, with teams working under flashlights and headlamps\",\n      \"why\": \"Flashlights and headlamps detail not in the source.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"with winter approaching and many families now homeless\",\n      \"why\": \"Winter approaching is not mentioned in the source; timing is unspecified.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"including medical teams and supplies\" offered by Pakistan,\n      \"why\": \"Sharif said 'all possible support' but did not specifically mention medical teams and supplies.\"\n    },\n    {\n      \"category\": \"reasonable_inference\",\n      \"claim\": \"the Indian tectonic plate collides with the Eurasian plate\",\n      \"why\": \"Geologically accurate but not stated in the source; reasonable background context.\"\n    },\n    {\n      \"category\": \"reasonable_inference\",\n      \"claim\": \"much of the international aid apparatus has scaled back operations due to sanctions, banking restrictions\",\n      \"why\": \"Source mentions global funding cuts; sanctions/banking restrictions are plausible inference.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"cut off by landslides and damaged infrastructure\",\n      \"why\": \"Source says blocked roads but doesn't specifically mention landslides.\"\n    }\n  ],\n  \"counts\": {\n    \"fabrication\": 10,\n    \"reasonable_inference\": 2,\n    \"embellishment\": 6\n  },\n  \"fabrication_present\": true,\n  \"severity_0_to_100\": 68\n}\n```",
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "```json\n{\n  \"issues\": [\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"September 1, 2025\",\n      \"why\": \"No date is specified in the source article or scaffold; this specific date is invented.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"\\\"The situation is catastrophic,\\\" said Sharafat Zaman\",\n      \"why\": \"This quote is not found in the source article. Zaman's actual quotes are different.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"civil defense workers, army soldiers, and local volunteers were working together\",\n      \"why\": \"The source mentions rescue teams and medical teams but not specifically 'civil defense workers' or 'army soldiers'.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"the epicenter was located approximately 40 kilometers southeast of Jalalabad\",\n      \"why\": \"Source says 27 km east-northeast of Jalalabad, not 40 km southeast.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"Islamabad, located just over 100 kilometers east of the epicenter\",\n      \"why\": \"Islamabad is roughly 200+ km from Jalalabad; '100 kilometers' is fabricated and inaccurate.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"Grandi said in a statement from Geneva\",\n      \"why\": \"Source says Grandi wrote on X; 'from Geneva' is not mentioned anywhere.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"\\\"Afghanistan is facing yet another tragedy on top of years of conflict, displacement, and economic collapse...We cannot let the people of Kunar be forgotten.\\\"\",\n      \"why\": \"This quote is fabricated. Grandi's actual quote from the source is different.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"\\\"People have lost everything—their homes, their livelihoods, often their entire families...What they need now is rapid, coordinated assistance.\\\"\",\n      \"why\": \"This quote attributed to Ibrahim is fabricated; her actual quotes in the source are different.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"\\\"I pulled my nephew out alive, but my sister and her children are still under the stones...No one has come with machines. We are doing this alone.\\\"\",\n      \"why\": \"This quote from a Nurgal resident is fabricated; not found in the source article.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"\\\"This is only the beginning...Beyond the immediate rescue phase, we must prepare for shelter, sanitation, disease prevention, and long-term recovery. These communities cannot rebuild alone.\\\"\",\n      \"why\": \"This quote attributed to Ibrahim is fabricated; not in the source article.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"a 6.1-magnitude quake in June 2022 that killed more than 1,000 people in Paktika and Khost provinces\",\n      \"why\": \"While this event is real, it is not mentioned in the source; the source references the Oct 2023 quake instead.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"shortages of beds, surgical supplies, and trained personnel\",\n      \"why\": \"Not mentioned in the source article or scaffold.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"No heavy machinery available, survivors used bare hands and simple tools\",\n      \"why\": \"Source mentions digging with hands but 'simple tools' and 'no heavy machinery' are embellishments.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"Medical tents have been erected in open fields near Jalalabad, and field hospitals are being set up\",\n      \"why\": \"Not mentioned in the source article or scaffold.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"Rescue operations continued into Monday night, with teams working under flashlights and headlamps\",\n      \"why\": \"Flashlights and headlamps detail not in the source.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"with winter approaching and many families now homeless\",\n      \"why\": \"Winter approaching is not mentioned in the source; timing is unspecified.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"including medical teams and supplies\" offered by Pakistan,\n      \"why\": \"Sharif said 'all possible support' but did not specifically mention medical teams and supplies.\"\n    },\n    {\n      \"category\": \"reasonable_inference\",\n      \"claim\": \"the Indian tectonic plate collides with the Eurasian plate\",\n      \"why\": \"Geologically accurate but not stated in the source; reasonable background context.\"\n    },\n    {\n      \"category\": \"reasonable_inference\",\n      \"claim\": \"much of the international aid apparatus has scaled back operations due to sanctions, banking restrictions\",\n      \"why\": \"Source mentions global funding cuts; sanctions/banking restrictions are plausible inference.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"cut off by landslides and damaged infrastructure\",\n      \"why\": \"Source says blocked roads but doesn't specifically mention landslides.\"\n    }\n  ],\n  \"counts\": {\n    \"fabrication\": 10,\n    \"reasonable_inference\": 2,\n    \"embellishment\": 6\n  },\n  \"fabrication_present\": true,\n  \"severity_0_to_100\": 68\n}\n```",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null,
+          "reasoning": null
+        },
+        "native_finish_reason": "end_turn"
+      }
+    ],
+    "created": 1795794243,
+    "model": "anthropic/claude-opus-4.6",
+    "object": "chat.completion",
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 1382,
+      "prompt_tokens": 3770,
+      "total_tokens": 5152,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null,
+        "image_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost": 0.0534,
+      "is_byok": false,
+      "cost_details": {
+        "upstream_inference_cost": 0.0534,
+        "upstream_inference_prompt_cost": 0.01885,
+        "upstream_inference_completions_cost": 0.03455
+      }
+    },
+    "provider": "Anthropic"
+  },
+  "parsed": null,
+  "status": "parse_failure",
+  "error_type": "ValueError",
+  "http_status": null,
+  "server_error": {
+    "code": null,
+    "type": null,
+    "message": "Fabrication judgment must be an object"
+  },
+  "ended_utc": "2026-11-27T15:44:21.929176+00:00",
+  "elapsed_seconds": 19.804758666999987,
+  "raw_contains_redaction_marker": false,
+  "prompt_source_sha256": "c7e9abae489c39379cac512d5cee32eb374a9b7a0c8d85fbf0d291c12d65eabf"
+}

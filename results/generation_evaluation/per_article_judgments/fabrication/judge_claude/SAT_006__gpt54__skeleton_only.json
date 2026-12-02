@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The shift comes as generative AI has made it easier and cheaper to produce large volumes of images, short videos and songs, creating new moderation and recommendation challenges for platforms built to maximize engagement.",
+      "why": "The scaffold mentions the trigger but doesn't specifically discuss platforms being 'built to maximize engagement' or cost dynamics."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Users asking to avoid such content are now pushing companies to offer more direct controls over what appears in their feeds.",
+      "why": "General framing/narration not directly stated in sources, though consistent with the overall theme."
+    },
+    {
+      "category": "embellishment",
+      "claim": "AI-generated works can crowd feeds, search results and recommendation systems, making it harder for human creators to stand out",
+      "why": "Search results are not mentioned in the source; the rest is a reasonable but unsupported editorial expansion."
+    },
+    {
+      "category": "embellishment",
+      "claim": "That marks a shift from the early period of generative AI, when companies focused largely on enabling creation tools or experimenting with labels.",
+      "why": "This historical framing about an 'early period' is not discussed in the source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "In music, mislabeled or fraudulent uploads can also affect listening environments and platform payouts.",
+      "why": "Platform payouts are not explicitly mentioned; the source mentions fraudulent streams and revenue, so payouts are a plausible inference."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "allowing bad actors as well as ordinary users to upload at scale",
+      "why": "Source mentions fraudulent uploaders but doesn't use the term 'bad actors' or discuss ordinary users uploading at scale."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "SAT_006",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

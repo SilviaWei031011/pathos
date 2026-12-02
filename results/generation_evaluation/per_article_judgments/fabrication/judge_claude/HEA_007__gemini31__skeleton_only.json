@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "the annual surge of New Year's resolutions has once again been met with a chaotic and overwhelming chorus of health advice",
+      "why": "Dramatic framing not directly stated in source, though consistent with its tone."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Consumers are currently navigating a landscape saturated with conflicting wellness claims",
+      "why": "Embellished narration; source mentions conflicting info but not 'saturated landscape' language."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the premium grocery aisles",
+      "why": "Source doesn't mention 'premium grocery aisles'; this is added color."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The health and wellness industry frequently capitalizes on the new year to market hyper-specific diets and supplemented products",
+      "why": "General narrative embellishment not explicitly stated in source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "including primary care doctors",
+      "why": "Source says 'doctors' generically; 'primary care doctors' is a reasonable inference but not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "particularly during the January rush to get in shape",
+      "why": "Source doesn't mention a 'January rush'; this is added narrative flavor."
+    },
+    {
+      "category": "embellishment",
+      "claim": "despite their rising popularity among fitness enthusiasts seeking real-time metabolic data",
+      "why": "Source doesn't mention fitness enthusiasts or real-time metabolic data specifically."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "These products often promise total bodily optimization but lack the medical necessity or proven benefit for the average person",
+      "why": "Reasonable paraphrase/inference from source's skepticism about these products."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The wellness industry frequently conflates health with consumption, leading people down confusing and expensive paths",
+      "why": "Editorial conclusion not explicitly stated in source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "This approach fosters a collaborative relationship with healthcare providers and ensures that medical decisions are grounded in actual science rather than internet algorithms",
+      "why": "Source doesn't mention 'collaborative relationship' or 'internet algorithms'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The confusion sowed by media, advertisers, and public figures has not only fueled the rise of unnecessary wellness fads but has also bred skepticism toward standard, proven healthcare",
+      "why": "Causal claim linking confusion to skepticism is editorial embellishment beyond source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Instead of chasing extreme dietary trends or relying on heavily processed supplements",
+      "why": "Source mentions 'fiber-maxxing' trend but doesn't say 'heavily processed supplements' explicitly."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 8
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "HEA_007",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

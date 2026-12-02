@@ -1,0 +1,69 @@
+{
+  "source_quotes": [
+    {
+      "quote": "If the two sides could move ahead with a reasonable trading relationship, that is already an achievement",
+      "handling": "converted_indirect",
+      "note": "Paraphrased into indirect speech rather than preserved as a direct quote"
+    },
+    {
+      "quote": "Beijing will be realistic… rather than think they can pivot the UK away from the US.",
+      "handling": "converted_indirect",
+      "note": "Converted to indirect speech: 'Beijing is likely to be realistic and does not expect to pull the UK away'"
+    },
+    {
+      "quote": "point of rupture",
+      "handling": "altered",
+      "note": "Changed to 'breaking point' in quotes in the generated article"
+    },
+    {
+      "quote": "new strategic partnership with China",
+      "handling": "converted_indirect",
+      "note": "Rendered without quotes: 'announced a new strategic partnership with Beijing'"
+    },
+    {
+      "quote": "The beer is everything for me",
+      "handling": "preserved_direct",
+      "note": "Exact wording preserved in double quotes and attributed to Wang"
+    },
+    {
+      "quote": "Fifteen years ago, when I was studying in Scotland, I said, 'Wow, British beer is so good, I want to bring it back to China in the future'",
+      "handling": "preserved_direct",
+      "note": "Exact wording preserved in double quotes and attributed to Wang"
+    },
+    {
+      "quote": "ice age",
+      "handling": "converted_indirect",
+      "note": "Used without direct quote marks as Starmer's description: 'what Starmer himself has described as an ice age'"
+    },
+    {
+      "quote": "golden era",
+      "handling": "converted_indirect",
+      "note": "Referenced as a concept ('golden era') but not as a direct quote from any speaker"
+    },
+    {
+      "quote": "wishful thinking",
+      "handling": "omitted",
+      "note": "Dr Yu Jie's characterization 'wishful thinking' does not appear in the generated article"
+    }
+  ],
+  "invented_quotes": [
+    {
+      "quote": "breaking point",
+      "why_flagged": "Source says 'point of rupture'; 'breaking point' is an invented rewording presented in quotes"
+    }
+  ],
+  "counts": {
+    "preserved_direct": 2,
+    "converted_indirect": 5,
+    "omitted": 1,
+    "altered": 1,
+    "invented": 1
+  },
+  "_meta": {
+    "article_id": "POL_010",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "quotation"
+  }
+}

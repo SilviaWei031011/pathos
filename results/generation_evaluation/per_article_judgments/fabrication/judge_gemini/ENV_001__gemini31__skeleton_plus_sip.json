@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Restored bog and marshlands can serve as physical obstacles",
+      "why": "The source mentions 'wetlands,' and the generation specifies 'bog and marshlands,' which adds narrative flavor but is a standard definition of wetlands."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Beyond border walls made of flora and mud",
+      "why": "Adds narrative flavor ('flora and mud') to describe the natural borders and wetlands mentioned in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "using natural landscapes to absorb, hold, and manage water",
+      "why": "The source mentions 'sponge cities,' and the generation provides a brief, accurate definition of the concept."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "have only recently come to be fully understood by the public and regulators.",
+      "why": "The source says the risks have 'only recently been understood,' and specifying the public and regulators is a logical deduction."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "ENV_001",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

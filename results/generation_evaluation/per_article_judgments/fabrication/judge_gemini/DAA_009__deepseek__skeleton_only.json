@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“We wanted to give the families the opportunity to have their loved ones’ names heard,” Sheriff Davis told reporters.",
+      "why": "This is a fabricated quote attributed to Sheriff Davis that does not appear in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The force of the explosion was felt miles away, rattling windows and shaking homes in nearby towns including Bucksnort, McEwen, and Waverly.",
+      "why": "Added dramatic narrative details about the physical effects of the blast that are not mentioned in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Our focus right now is on the methodical process of processing the scene and supporting the ongoing victim identification,” an ATF spokesperson said.",
+      "why": "This is a fabricated quote attributed to an unnamed ATF spokesperson."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The agency’s National Response Team, which specializes in post-blast investigations, is involved.",
+      "why": "Invented detail about the specific ATF National Response Team being involved."
+    },
+    {
+      "category": "fabrication",
+      "claim": "One victim, a father of three from Waverly, was remembered by his church as a devoted member.",
+      "why": "The source states the victim from Waverly (Donald Yowell) lived with his wife and son, not three children."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Another, a woman from Nashville who had worked at the plant for over a decade, was described by friends as the bedrock of her family.",
+      "why": "Invented victim details; the source mentions no woman from Nashville with over a decade of tenure at the plant."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“This isn’t just a number. These are our neighbors, our friends, the people we see at the grocery store or at high school football games,” said a local pastor...",
+      "why": "This is a fabricated quote attributed to an invented local pastor."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The company... manufactured a range of products including detonating cords and boosters used in mining, quarrying, and defense.",
+      "why": "Invented specific product lines and applications not mentioned in the source text."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "governed by a strict framework of federal safety regulations overseen by the ATF and the Occupational Safety and Health Administration (OSHA).",
+      "why": "A plausible inference that OSHA would oversee workplace safety at an industrial plant, though not explicitly stated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Our hearts are broken for these families,” he said. “We ask that you keep them in your prayers as we work to find answers and begin the process of healing.”",
+      "why": "This is a fabricated quote attributed to Sheriff Jason Craft."
+    }
+  ],
+  "counts": {
+    "fabrication": 8,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "DAA_009",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

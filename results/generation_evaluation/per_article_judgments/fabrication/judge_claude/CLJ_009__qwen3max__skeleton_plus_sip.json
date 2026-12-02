@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"Officers are exhausted, not ready for yet another top-down reorganisation,\" a Federation spokesperson said.",
+      "why": "This specific quote is fabricated. The actual Police Federation quote was about officers being 'on their knees, not match fit.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Comparisons to doctors and lawyers are misleading—those professions have industrial rights and pay scales that policing simply doesn't.\"",
+      "why": "This is a fabricated quote. The real quote was: doctors and lawyers 'have industrial rights that police officers don't have and are also far higher paid.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"There's no guarantee that bigger forces mean better policing,\" the statement added",
+      "why": "Fabricated quote. The actual Federation quote was: 'Fewer forces doesn't guarantee more or better policing for communities.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Where is the proof that fewer forces lead to lower crime?\" asked a senior Conservative spokesperson.",
+      "why": "This is a fabricated direct quote attributed to a 'senior Conservative spokesperson.' The source only says Conservatives questioned the evidence."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"This looks more like centralisation for its own sake than a response grounded in data.\"",
+      "why": "Fabricated quote attributed to a Conservative spokesperson; no such quote exists in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "delayed emergency responses and bureaucratic complexity",
+      "why": "The source says Scotland's merger had 'a string of high-profile problems' but doesn't specify delayed emergency responses or bureaucratic complexity."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "in the 2010s, the SNP-led government merged eight regional forces",
+      "why": "The source says 'years ago' without specifying the 2010s, though this is factually accurate (Police Scotland formed 2013)."
+    },
+    {
+      "category": "fabrication",
+      "claim": "As one voter recently told a BBC reporter: \"I just want to know if someone will come when I call—if my phone gets snatched or my house gets broken into.\"",
+      "why": "Fabricated quote attributed to a voter/BBC reporter. The source has a former Home Office minister paraphrasing voter concerns, not a direct voter quote."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "which itself replaced the earlier Serious and Organised Crime Agency (SOCA) after SOCA was judged ineffective by the Coalition government in the 2010s",
+      "why": "The source says SOCA 'didn't live up to the expectation' without specifying 'the 2010s,' though the NCA was created in 2013."
+    },
+    {
+      "category": "embellishment",
+      "claim": "hampers intelligence-sharing and resource allocation",
+      "why": "The source doesn't specifically mention intelligence-sharing or resource allocation as Rowley's arguments; it just says he 'argued for these changes.'"
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 52,
+  "_meta": {
+    "article_id": "CLJ_009",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

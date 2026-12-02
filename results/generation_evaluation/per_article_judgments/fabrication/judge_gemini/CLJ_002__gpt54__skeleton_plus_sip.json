@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "who spent four months in a safe house after the letter’s publication.",
+      "why": "The source materials state the judge spent four months in a safe house, but do not specify that this occurred specifically after the letter's publication."
+    },
+    {
+      "category": "embellishment",
+      "claim": "is the latest and most direct sign of alarm from the Belgian judiciary over the impact of cocaine trafficking",
+      "why": "Adds narrative flavor characterizing the warning as the 'latest and most direct sign of alarm,' which is not explicitly stated but fits the context."
+    },
+    {
+      "category": "embellishment",
+      "claim": "they no longer see the cocaine trade as a problem at the edge of the state. In their account, it has become a test of whether Belgian institutions can resist infiltration",
+      "why": "A rhetorical flourish summarizing the officials' stance, not directly found in the source text but consistent with the overall narrative."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "CLJ_002",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "February 18, 2026",
+      "why": "The specific date is invented; the source only mentions 'recent years'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Tampa’s Seminole Heights neighborhood",
+      "why": "The specific neighborhood of Seminole Heights is an invented named entity not found in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“That’s the point.”",
+      "why": "This is a fabricated quote attributed to Kelly Hawaii."
+    },
+    {
+      "category": "fabrication",
+      "claim": "sourcing bulk liquids from regional suppliers and offering dry goods like pasta and spices in gravity bins",
+      "why": "These specific store operations and product offerings are invented facts not supported by the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“I keep my containers in the car so I don’t forget them... It feels rewarding—like I’m actually doing something tangible.”",
+      "why": "This is a fabricated quote attributed to Julie Hughes."
+    },
+    {
+      "category": "fabrication",
+      "claim": "She estimates she’s avoided purchasing hundreds of plastic bottles over the past four years.",
+      "why": "Invented numbers and timeline; the source states she discovered the store two years ago."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The upfront environmental cost of making a durable container is higher... So if you buy a fancy stainless steel bottle...”",
+      "why": "This is a fabricated quote attributed to Shelie Miller."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Most curbside recycling isn’t equipped to handle small, multi-layered beauty packaging... Without dedicated streams...”",
+      "why": "This is a fabricated quote attributed to Carly Snider."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Loop, a service developed by TerraCycle",
+      "why": "TerraCycle is an invented named entity not mentioned in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "fewer than 200 dedicated refill stores operate nationwide",
+      "why": "Invented number that contradicts the source, which states there are 'hundreds' of stores."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Refill stores tend to cluster in affluent urban neighborhoods",
+      "why": "This demographic claim is an invented fact not present in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“It’s not just about reducing waste... It’s about changing our relationship with consumption...”",
+      "why": "This is a fabricated quote attributed to Kelly Hawaii."
+    },
+    {
+      "category": "fabrication",
+      "claim": "states enact extended producer responsibility laws",
+      "why": "This specific legislative development is an invented fact not mentioned in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The best reusable container is the one you actually reuse... Everything else is just packaging with good intentions.”",
+      "why": "This is a fabricated quote attributed to Shelie Miller."
+    },
+    {
+      "category": "embellishment",
+      "claim": "stainless steel dispensers into jars, tins, and bottles",
+      "why": "Flavorful narration of the store's dispensers and containers not explicitly detailed in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "products ranging from castile soap to all-purpose cleaner",
+      "why": "Specific product types added for flavor, though the source broadly mentions soap and cleaning supplies."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "hard-to-recycle items like mascara tubes, lipstick cases, and sample sachets",
+      "why": "Plausible examples of small beauty packaging that fit the source's description of items under 2 inches."
+    }
+  ],
+  "counts": {
+    "fabrication": 14,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 90,
+  "_meta": {
+    "article_id": "ENV_004",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

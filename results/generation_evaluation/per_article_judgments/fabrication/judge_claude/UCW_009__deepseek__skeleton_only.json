@@ -1,0 +1,98 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "EU foreign ministers following emergency talks",
+      "why": "Neither the scaffold nor the source article mentions 'emergency talks' specifically."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a US-Israeli strike undertaken without prior consultation with European NATO allies",
+      "why": "Neither the scaffold nor the source article states there was no prior consultation with European NATO allies."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The shadow of the 2003 Iraq invasion, launched amid disputed legal justifications and divisive intelligence, still looms large",
+      "why": "No mention of the 2003 Iraq invasion in either the scaffold or the source article."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "threatening to reignite inflation and cost-of-living crises that had only recently begun to abate",
+      "why": "The source mentions rising gas prices but does not discuss inflation abating or cost-of-living crises reigniting."
+    },
+    {
+      "category": "embellishment",
+      "claim": "aware that prolonged instability could tip fragile economies into recession",
+      "why": "No mention of recession risk in either the scaffold or the source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Many European publics and politicians remain deeply skeptical of US-led military adventures in the Middle East, a sentiment that has only hardened",
+      "why": "This general characterization is not supported by the source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "France maintains significant military assets and diplomatic interests across the Middle East and Africa, making stability a paramount concern",
+      "why": "Plausible inference from France's regional military presence but Africa is not mentioned in sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Germany's focus remains heavily economic, with an acute sensitivity to energy security",
+      "why": "Plausible but the source emphasizes Germany's post-war conflict-shyness, not economic focus per se."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Southern European states like Spain are often more vocal in emphasizing international law and UN-centric diplomacy",
+      "why": "Generalization about Southern European states not supported by sources; only Spain is discussed."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "continuing a long tradition of close Anglo-American security cooperation",
+      "why": "Plausible inference but not stated in the source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "This response, while significant, was framed as a reactive and defensive measure to protect its assets and personnel, rather than an endorsement of an open-ended offensive",
+      "why": "The 'open-ended offensive' framing is editorial embellishment not in the sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "reflects Germany's deeply ingrained post-war strategic culture, which places heavy emphasis on parliamentary mandate and a high threshold for combat deployment",
+      "why": "Source discusses German conflict-shyness but does not mention parliamentary mandate specifically."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Kaja Kallas, faces the formidable task of bridging these gaps",
+      "why": "Source does not describe Kallas as bridging gaps; it notes she avoided questioning US legality in her tweets."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "whose administration's unilateralist tendencies have frequently strained ties with Europe",
+      "why": "Plausible inference from context but not explicitly stated in the source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "potentially influencing post-Brexit security dynamics",
+      "why": "Brexit is not mentioned in either source; this is speculative inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a colossal logistical and security challenge",
+      "why": "Editorializing not present in the sources."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 6,
+    "embellishment": 8
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 28,
+  "_meta": {
+    "article_id": "UCW_009",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

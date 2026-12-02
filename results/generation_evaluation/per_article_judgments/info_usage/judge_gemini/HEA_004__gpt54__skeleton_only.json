@@ -1,0 +1,118 @@
+{
+  "elements": [
+    {
+      "field": "headline_event",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "date_or_period",
+      "classification": "used_modified",
+      "note": "Mentions January but omits the year 2025."
+    },
+    {
+      "field": "primary_location",
+      "classification": "omitted",
+      "note": "Washington D.C. and US are not mentioned."
+    },
+    {
+      "field": "secondary_locations",
+      "classification": "used_modified",
+      "note": "Mentions universities but omits city/state/country."
+    },
+    {
+      "field": "core_actors[0]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "core_actors[1]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "core_actors[2]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "core_actors[3]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "core_actors[4]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "trigger",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "key_developments[0]",
+      "classification": "used_modified",
+      "note": "Omits the waiting list detail."
+    },
+    {
+      "field": "key_developments[1]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "key_developments[2]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "key_developments[3]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "key_developments[4]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "key_developments[5]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "key_developments[6]",
+      "classification": "used_modified",
+      "note": "Omits the specific 95% accuracy statistic."
+    },
+    {
+      "field": "key_developments[7]",
+      "classification": "used_modified",
+      "note": "Omits recommendation to consult multiple chatbots."
+    },
+    {
+      "field": "institutional_responses[0]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "institutional_responses[1]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "institutional_responses[2]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "human_impact",
+      "classification": "used_modified",
+      "note": "Omits 'hundreds of millions of people' detail."
+    },
+    {
+      "field": "unresolved",
+      "classification": "used_modified",
+      "note": "Omits that Oxford study didn't use latest versions."
+    }
+  ],
+  "counts": {
+    "used_faithfully": 15,
+    "used_modified": 7,
+    "omitted": 1,
+    "not_applicable": 0
+  },
+  "overall_faithfulness_0_to_100": 80,
+  "_meta": {
+    "article_id": "HEA_004",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "info_usage"
+  }
+}

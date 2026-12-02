@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "seeking access to China’s vast market for financial, professional, and consumer services.",
+      "why": "The specific sectors (financial, professional, and consumer services) are not mentioned in the provided text, which only notes 'commercial agreements'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "growing bipartisan concern over China’s domestic policies, its actions in Hong Kong",
+      "why": "Bipartisan concern, domestic policies, and Hong Kong are not mentioned in the source texts, which focus on espionage and threats to dissidents."
+    },
+    {
+      "category": "fabrication",
+      "claim": "test of his “progressive realism” foreign policy",
+      "why": "The phrase 'progressive realism' and its application to Starmer's foreign policy are entirely absent from the source materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "meeting at the Plough Pub near Chequers",
+      "why": "The location 'near Chequers' is external knowledge not provided in the source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "which were described as more formal and less convivial",
+      "why": "The source notes Xi is more confident now than when he met May, but does not describe their past meetings as formal or less convivial."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "expected in the coming weeks",
+      "why": "The scaffold states the visit is 'Upcoming', making 'in the coming weeks' a plausible temporal inference."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "UK’s enhanced scrutiny of Chinese investment on security grounds",
+      "why": "A plausible inference derived from the text's mention of balancing commercial engagement with national security concerns."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "POL_010",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

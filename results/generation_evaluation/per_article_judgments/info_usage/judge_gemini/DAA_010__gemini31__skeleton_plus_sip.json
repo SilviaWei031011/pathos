@@ -1,0 +1,114 @@
+{
+  "elements": [
+    {
+      "field": "event_skeleton.headline_event",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "event_skeleton.date_or_period",
+      "classification": "used_modified",
+      "note": "Omits explicit mention of Mid-July 2022"
+    },
+    {
+      "field": "event_skeleton.primary_location",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "event_skeleton.secondary_locations",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "event_skeleton.core_actors",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "event_skeleton.trigger",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "event_skeleton.key_developments",
+      "classification": "used_modified",
+      "note": "Omits 'Since Tuesday' for Mediterranean heat"
+    },
+    {
+      "field": "event_skeleton.institutional_responses",
+      "classification": "used_modified",
+      "note": "Omits mention of UK Met Office"
+    },
+    {
+      "field": "event_skeleton.human_impact",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "event_skeleton.unresolved",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "shared_information_package.event_summary",
+      "classification": "not_applicable"
+    },
+    {
+      "field": "shared_information_package.reporting_materials.key_entities.people",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "shared_information_package.reporting_materials.key_entities.organizations",
+      "classification": "used_modified",
+      "note": "BBC not cited for interviews"
+    },
+    {
+      "field": "shared_information_package.reporting_materials.key_entities.locations",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "shared_information_package.reporting_materials.timeline",
+      "classification": "used_modified",
+      "note": "Omits 'Since Tuesday'"
+    },
+    {
+      "field": "shared_information_package.reporting_materials.key_numbers",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "shared_information_package.reporting_materials.institutional_statements",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "shared_information_package.reporting_materials.affected_people",
+      "classification": "used_modified",
+      "note": "Omits specific vulnerable groups"
+    },
+    {
+      "field": "shared_information_package.reporting_materials.expert_viewpoints",
+      "classification": "used_modified",
+      "note": "Omits mention of vulnerable groups and pets"
+    },
+    {
+      "field": "shared_information_package.reporting_materials.background_facts",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "shared_information_package.reporting_materials.disputes_and_uncertainties",
+      "classification": "used_modified",
+      "note": "Omits Portugal fires containment status"
+    },
+    {
+      "field": "shared_information_package.constraints",
+      "classification": "not_applicable"
+    }
+  ],
+  "counts": {
+    "used_faithfully": 12,
+    "used_modified": 8,
+    "omitted": 0,
+    "not_applicable": 2
+  },
+  "overall_faithfulness_0_to_100": 90,
+  "_meta": {
+    "article_id": "DAA_010",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "info_usage"
+  }
+}

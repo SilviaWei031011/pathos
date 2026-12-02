@@ -1,0 +1,83 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "who has made climate diplomacy a signature of his young administration",
+      "why": "Not stated in source or scaffold; editorial characterization of Ruto's presidency."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a continent that contributes comparatively little to global emissions yet bears disproportionate harm from a warming planet",
+      "why": "General framing not explicitly in the source article, though broadly true and contextually reasonable."
+    },
+    {
+      "category": "embellishment",
+      "claim": "from reforestation and clean cookstoves to renewable energy",
+      "why": "Source mentions planting trees and switching to cleaner fuels but not 'clean cookstoves' specifically."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "is likely to be read as a signal of how Gulf capital intends to position itself in the global carbon economy",
+      "why": "Inference from the source's note that the UAE has been positioning itself as a climate financing leader in Africa."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Unlike a straightforward purchase pledge, the Climate Asset Management commitment is aimed upstream, at financing the development of the projects themselves",
+      "why": "Reasonable inference from 'investment in projects that will produce ACMI credits' but the upstream framing is editorial."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Debt swaps, in which creditor countries forgive portions of a debtor's obligations in exchange for commitments to environmental or development spending, have become an increasingly discussed tool",
+      "why": "Explanatory context not in source; not contradicted but not supported either."
+    },
+    {
+      "category": "embellishment",
+      "claim": "adapt to shifting rainfall patterns, rising temperatures and more frequent extreme weather events, let alone to finance a continent-wide transition to cleaner energy",
+      "why": "Source mentions floods, drought and famine; these specific elaborations are editorial."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a mechanism that can inject liquidity into member countries' reserves and that advocates say could be reallocated or restructured to unlock significantly more climate finance",
+      "why": "Source says SDRs could unlock $500 billion; the mechanism description is added context but reasonable."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Protesters argued that carbon markets risk commodifying African land and forests to offset the emissions of wealthy polluters",
+      "why": "Source says protesters called credits a 'pretext for continued pollution'; commodifying land/forests is editorial elaboration."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Questions over how credits are measured, whether they deliver real and additional emissions reductions, and how benefits are shared with local communities have dogged the sector for years",
+      "why": "Source mentions lack of commonly-agreed standards but not these specific criticisms in detail."
+    },
+    {
+      "category": "embellishment",
+      "claim": "ACMI's backers have said they want to set a higher bar",
+      "why": "Not stated in source or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a continent of 1.4 billion people",
+      "why": "Population figure not in source; general knowledge but not sourced from the article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The summit continues through the week, with a closing declaration expected",
+      "why": "Source says it's a three-day summit; 'through the week' implies longer than three days."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 3,
+    "embellishment": 9
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "ENV_010",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

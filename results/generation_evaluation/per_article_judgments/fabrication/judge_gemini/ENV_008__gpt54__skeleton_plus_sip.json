@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "the Shahran depot... and the Tehran oil refinery... were both still on fire on Monday",
+      "why": "The source says images on 9 March showed them on fire and images on Monday showed smoke plumes; inferring they were still on fire Monday is reasonable."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Unlike many urban fires, damaged refinery and storage sites contain a wide range of chemicals.",
+      "why": "The source notes refineries contain a huge variety of chemicals, but the contrast with 'many urban fires' is added narrative flavor."
+    },
+    {
+      "category": "embellishment",
+      "claim": "while larger fires may also emit sulphur oxides",
+      "why": "The source states that 'oil fires' can release these substances; specifying 'larger fires' is a minor narrative addition."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Refineries and storage depots are not only strategic targets; they are also concentrated sources of hazardous materials.",
+      "why": "Framing the facilities explicitly as 'strategic targets' and 'concentrated sources' is a stylistic synthesis of the provided facts."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "ENV_008",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

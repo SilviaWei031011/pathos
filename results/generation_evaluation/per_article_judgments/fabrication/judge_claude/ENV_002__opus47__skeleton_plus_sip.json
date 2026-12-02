@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The Lost Forest has, in effect, been quietly severed from the brand that built its image around it.",
+      "why": "Narrative editorializing not directly stated in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a mechanism that has attracted growing criticism from land reform campaigners",
+      "why": "The source mentions the loophole is 'controversial' but doesn't specifically say it has attracted 'growing criticism from land reform campaigners'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the state helped pay for ecological works whose monetised outputs have now moved from one private balance sheet to another",
+      "why": "Reasonable inference from the facts that public grants funded the projects and carbon credits were transferred in the sale."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the credibility of a model that has been reshaping Highland land ownership for half a decade",
+      "why": "Narrative framing not explicitly stated in source materials, though consistent with the general thrust."
+    },
+    {
+      "category": "embellishment",
+      "claim": "whether carbon-credit expectations are still capable of underwriting the valuations that drove the buying spree of the early 2020s",
+      "why": "Characterizing the period as a 'buying spree' is editorial embellishment not directly in the sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "its bet at Kinrara rests on the expectation that PIUs will convert into full credits and that credit prices will keep rising",
+      "why": "Reasonable inference from Stockdale's stated belief that PIUs will rise in value after conversion."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "ENV_002",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

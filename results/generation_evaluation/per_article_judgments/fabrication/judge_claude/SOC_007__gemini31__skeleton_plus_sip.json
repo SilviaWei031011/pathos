@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "a major methodological overhaul",
+      "why": "The source describes it as a revision/change to methodology, not a 'major overhaul' — this is editorializing."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "By 2023, this discrepancy had grown to tens of billions of pounds",
+      "why": "The £44bn gap is stated for 2023, but the claim it 'had grown' implies a trend of increasing gap not supported by the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The data revision arrives at a critical juncture for Prime Minister Sir Keir Starmer",
+      "why": "Characterizing it as a 'critical juncture' is editorial framing not found in the source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "By substituting survey-reported amounts with exact benefit-record data",
+      "why": "The sources say records will be incorporated/linked, not necessarily that they fully 'substitute' survey amounts."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the day-to-day financial reality for the UK's lowest-income families will remain unchanged by the stroke of a statistician's pen",
+      "why": "Colorful editorial conclusion not directly stated in sources, though consistent with the facts provided."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the statistical overhaul is poised to rewrite the recent historical record of UK child poverty",
+      "why": "Dramatic framing ('rewrite the historical record') not used in source materials."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "SOC_007",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

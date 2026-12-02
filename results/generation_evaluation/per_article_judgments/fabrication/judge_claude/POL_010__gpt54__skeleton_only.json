@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "opening a new phase in a relationship",
+      "why": "The scaffold/source describe a thaw or reopening, not explicitly a 'new phase'—minor narrative embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "weeks of behind-the-scenes bargaining over a politically sensitive issue",
+      "why": "Source says China warned counterparts, but 'weeks of behind-the-scenes bargaining' is not stated anywhere."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The diplomatic choreography around the trip underlines the extent to which even symbolic steps in UK-China relations remain entangled with questions of leverage, domestic politics and wider geopolitical competition",
+      "why": "Analytical framing/narration not directly supported by source, though not contradicted."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Beijing's willingness to use the prospect of high-level access as a means of pressing for outcomes it considers important",
+      "why": "Reasonable inference from China linking visit announcement to embassy approval, but not explicitly stated in source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the pressure facing middle powers and US allies as competition between the world's two largest powers increasingly shapes trade, diplomacy and security choices",
+      "why": "Analytical narration not directly stated in source or scaffold, though broadly consistent with context."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Britain's room for maneuver may be narrower than that of some others",
+      "why": "Plausible inference from context but not explicitly stated in source or scaffold."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "POL_010",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

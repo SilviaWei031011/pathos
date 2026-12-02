@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "sharply narrowing escape routes as floodwaters intensified",
+      "why": "Dramatic phrasing not directly stated in sources, though bridge closures are supported."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "One of the incidents involved a car near Bargara",
+      "why": "Source says a child was rescued 'from Bargara near Bundaberg' but doesn't specify it was a separate incident from the car rescues."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Across northern Australia, repeated heavy falls have saturated catchments and increased the risk that rivers will stay high for days after rain stops",
+      "why": "Reasonable synthesis but the specific claim about 'saturated catchments' is not explicitly stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The emergency message from local authorities was unusually direct",
+      "why": "Characterizing the message as 'unusually direct' is editorial judgment not supported by sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "That dynamic was central to Tuesday's warnings in Queensland, where the immediate concern was no longer only how much more rain might fall, but how much water was already moving through river systems",
+      "why": "Analytical framing not explicitly stated in sources, though consistent with the facts."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the vulnerability of critical infrastructure when floodwaters reach major supply assets",
+      "why": "Editorial commentary/analysis not directly from sources."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 5
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "DAA_001",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

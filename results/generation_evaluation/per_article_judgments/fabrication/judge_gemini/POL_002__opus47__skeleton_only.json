@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "a party that has for years served as the third force in Welsh politics",
+      "why": "The source does not state Plaid Cymru's historical position as the third force in Welsh politics."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a Conservative party still rebuilding after heavy losses at last year's general election",
+      "why": "The source does not mention the Conservative party or their recent election losses."
+    },
+    {
+      "category": "embellishment",
+      "claim": "expanding the size of the Senedd and altering how seats are distributed",
+      "why": "The source mentions a new electoral system but does not specify that it expands the Senedd's size or alters seat distribution."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "seek cooperation from other parties on an issue-by-issue basis, rather than enter a formal coalition",
+      "why": "Plausible inference from the source stating ap Iorwerth's preference for a minority government seeking common ground."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a party that has held power in Edinburgh for nearly two decades",
+      "why": "The source does not mention how long the SNP has held power in Edinburgh."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the recent Caerphilly byelection, a result the party has pointed to as evidence of its growing appeal in south Wales seats",
+      "why": "The source says Whittle is a star of 'recent Plaid history' but does not say the byelection was recent or used as evidence of appeal."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Labour can arrest a decline that has accelerated under the pressures of incumbency in both Cardiff and Westminster",
+      "why": "The source notes Labour is third in polls but does not discuss a decline accelerated by incumbency pressures."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "POL_002",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

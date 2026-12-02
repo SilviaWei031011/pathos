@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "In October 2021, Jade Ward was stabbed and strangled",
+      "why": "The source materials state the killing occurred in 2021, but they do not specify the month of October."
+    },
+    {
+      "category": "fabrication",
+      "claim": "voluntary manslaughter — the category under which her father was convicted",
+      "why": "The source materials state he was convicted of \"manslaughter\" but do not specify that it was \"voluntary manslaughter\"."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The charity Children Heard and Seen, which supports children with an imprisoned parent",
+      "why": "The sources do not explicitly state the charity's mission, but it is a plausible inference from the CEO's quotes and the charity's name."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "no mechanism existed to sever his legal relationship with the daughter",
+      "why": "A plausible inference based on the fact that he retained full parental responsibility and new legislation (Jade's Law) was required to change this."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Every month the law sits dormant is a month in which a convicted killer could, in theory, continue to exercise legal rights",
+      "why": "Adds narrative flavor and synthesis to the provided facts about the delay and the rights retained by killers."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Ahern's account, and the parallel campaign... make the case that the gap... is not merely procedural. It is experienced, in real time",
+      "why": "Narrative synthesis of the article's themes that is not explicitly in the source but is supported by the overall tone."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The Ministry of Justice has set its deadline. Campaigners are watching the clock.",
+      "why": "Stylistic concluding remark adding narrative flavor without introducing new unsupported facts."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "CLJ_008",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "February 18, 2026",
+      "why": "Adds a specific future date not supported by the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "On a quiet Wednesday morning",
+      "why": "Adds narrative flavor about the day and time not present in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "glass bottle of hand soap",
+      "why": "The source mentions liquid hand soap but does not specify the bottle was made of glass."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "making this trip every few weeks",
+      "why": "Plausible inference from the source stating she 'has returned regularly'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "plastic-free skincare",
+      "why": "The source mentions she was looking for skincare products, but does not specify 'plastic-free'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "tucked into a neighborhood strip mall",
+      "why": "Adds specific location details about the store's setting that are not in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Like I’m actually doing something tangible instead of just feeling guilty about waste.”",
+      "why": "Fabricated quote attributed to Julie Hughes."
+    },
+    {
+      "category": "embellishment",
+      "claim": "essential oils",
+      "why": "Adds a specific product not mentioned in the source list of soap, shampoo, and cleaning supplies."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“It’s not just about swapping one container for another,” Hawaii explained. “It’s about breaking the cycle of disposability...”",
+      "why": "Fabricated quote attributed to Kelly Hawaii."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Reusable items typically require more energy and material to produce,” Miller said. “So they need to be used enough times to offset that initial impact.”",
+      "why": "Paraphrased source text presented as a direct fabricated quote by Shelie Miller."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Convenience matters,” Miller said. “These systems work best when they’re part of your regular errands—not an extra burden.”",
+      "why": "Fabricated quote attributed to Shelie Miller."
+    },
+    {
+      "category": "fabrication",
+      "claim": "launched by TerraCycle",
+      "why": "Invented fact; TerraCycle is not mentioned in the provided source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "lipstick tubes... and compacts",
+      "why": "Plausible examples of small beauty packaging under two inches."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“These pieces fall through sorting machinery or contaminate other streams,” she said.",
+      "why": "Fabricated quote attributed to Carly Snider."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The infrastructure for reuse eroded over decades,” Miller said. “Rebuilding it requires more than goodwill...”",
+      "why": "Fabricated quote attributed to Shelie Miller."
+    },
+    {
+      "category": "fabrication",
+      "claim": "customer Aaralyn Holt refilled containers of laundry detergent and lavender oil, her third visit this month.",
+      "why": "Fabricated named entity (Aaralyn Holt) and invented details about her visit."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“It’s manageable,” she said. “I’m not saving the planet alone, but if millions of people do small things consistently, it adds up.”",
+      "why": "Fabricated quote attributed to the invented customer Aaralyn Holt."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Waste prevention follows a hierarchy,” Miller said. “Reduce first, then reuse, then recycle...”",
+      "why": "Fabricated quote attributed to Shelie Miller."
+    }
+  ],
+  "counts": {
+    "fabrication": 10,
+    "reasonable_inference": 2,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "ENV_004",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

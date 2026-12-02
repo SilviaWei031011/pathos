@@ -1,0 +1,88 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "the deadliest U.S. wildfire in over a century",
+      "why": "Neither the scaffold nor the source article describe the Maui fires as 'the deadliest U.S. wildfire in over a century.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We're all just waiting,\" said Kukui Keahi... \"The uncertainty is its own kind of trauma.\"",
+      "why": "This quote is not found in the source article. Keahi's actual quotes are different."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The housing inventory simply isn't there,\" said James Barros... \"People cannot return home because their homes do not yet exist.\"",
+      "why": "This quote is fabricated. Barros's actual quotes in the source are about shipping and milestones."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The fear is that we will see a spike in homelessness and that more local families will be pushed to leave the island entirely,\" said Nicole Huguenin",
+      "why": "This exact quote is fabricated. Her actual quote in the source is about the rental market impact."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"FEMA is working closely with the state and county to determine the best path forward to support survivors while promoting resilience and recovery,\" said Daniel Llargues",
+      "why": "This quote is fabricated. The source only says the request is 'currently under review.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We are working collaboratively with the state and our federal partners and remain hopeful for a positive decision,\" said Laksmi Abraham",
+      "why": "Fabricated quote. Actual quote: 'working with the state and FEMA toward an extension and is optimistic.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Our role is to bridge the gap, but the gap is a chasm if this federal support disappears,\" said Kimo Carvalho",
+      "why": "This quote is fabricated. Carvalho's actual quotes in the source are about a Kilohana resident calling."
+    },
+    {
+      "category": "fabrication",
+      "claim": "which manages 88 modular homes at Ka La'i Ola",
+      "why": "The source says Ka La'i Ola has 450 modular units, not 88."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"This isn't just about aid; it's about time,\" she said. \"Time to heal, time to plan, time to rebuild a life. If this ends too soon, it's not just a program stopping. It's another disaster.\"",
+      "why": "This quote attributed to Keahi is entirely fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "She lives in one of the modular units",
+      "why": "The source says Keahi 'rents an apartment through FEMA,' not that she lives in a modular unit."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Local officials publicly express optimism while privately preparing for all outcomes",
+      "why": "The contrast of 'publicly' vs 'privately' is not supported; contingency planning was openly discussed."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "approximately 940 households remain in FEMA-supported housing",
+      "why": "The scaffold says 'nearly 1,000'; 940 is a specific number derived by adding 190+470+280 = 940, a reasonable calculation."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the labyrinth of recovery",
+      "why": "Narrative embellishment not found in source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "former President Donald Trump",
+      "why": "Trump is the current president per the source article, not 'former President.'"
+    }
+  ],
+  "counts": {
+    "fabrication": 10,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 72,
+  "_meta": {
+    "article_id": "SOC_003",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

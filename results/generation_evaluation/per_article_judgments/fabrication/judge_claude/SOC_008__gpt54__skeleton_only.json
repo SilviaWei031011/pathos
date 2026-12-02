@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "The findings, reported on 20 May 2021",
+      "why": "No specific publication date of 20 May 2021 is mentioned in either the scaffold or the human source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the figures reflected conditions before the pressures of lockdowns, job losses and rising hardship were fully felt",
+      "why": "The source notes pre-pandemic data but does not specifically mention 'lockdowns, job losses' in this framing."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "That shift points to a pattern that has become increasingly central to debates about poverty: employment alone is not necessarily protecting families from hardship.",
+      "why": "Reasonable editorial inference from the data about working households in poverty, echoed by Ellie Harwood's quotes in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Ellie Harwood...reinforced the need for governments to focus on family incomes and the costs facing households, rather than assuming that work alone would be enough",
+      "why": "Paraphrases her views loosely; her actual quote focused on public bodies reducing cost pressures, not this exact framing."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Ministers have argued that while some welfare powers remain reserved to Westminster, the Welsh government has used devolved tools to support children and families.",
+      "why": "Reasonable inference from the Welsh government's response and Harwood's mention of Westminster powers, but not directly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Councils deal with the local consequences of hardship, from school meals to housing pressures and emergency support.",
+      "why": "Housing pressures and emergency support are not specifically mentioned in the source; this is added narrative color."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the challenge is not confined to unemployment, but is also tied to pay, insecure work and the gap between earnings and living costs",
+      "why": "Source mentions stagnating incomes and working poverty but does not specifically mention 'insecure work' or 'gap between earnings and living costs'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Those competing responses reflect a familiar divide in how child poverty is framed.",
+      "why": "Editorial commentary/narration not present in the source material."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 3,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "SOC_008",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The murder trial became a 'referendum on Murdaugh's character as a thief.'",
+      "why": "Stylistic phrasing used to describe the defense's supported argument that the financial evidence unfairly biased the jury against his character."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The digital evidence was 'inadvertently preserved' by Murdaugh's own family.",
+      "why": "A narrative flourish describing the fact that the crucial video was found on his murdered son's phone."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Attorney General Alan Wilson filed the court papers arguing against setting aside the verdicts.",
+      "why": "The source attributes the filings to 'prosecutors'; attributing them specifically to the Attorney General who leads the prosecution is a plausible inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "CLJ_005",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

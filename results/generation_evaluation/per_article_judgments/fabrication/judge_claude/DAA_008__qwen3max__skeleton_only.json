@@ -1,0 +1,123 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "the quake hit at 11:56 a.m. local time",
+      "why": "Specific time '11:56 a.m.' is not mentioned in the scaffold or source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "entire villages flattened in remote mountainous regions",
+      "why": "Not stated in source or scaffold; plausible but unsupported embellishment."
+    },
+    {
+      "category": "fabrication",
+      "claim": "taking shelter in their tent at Camp One, located at approximately 6,065 meters (19,900 feet)",
+      "why": "The source says they sheltered behind tents using axes, not 'in their tent'. Altitude figure not in source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We heard this huge roar and then everything went white,\" Schneider told reporters via satellite phone",
+      "why": "This quote is fabricated. The actual quote references 'avalanche coming straight at us' and wind knocking them down."
+    },
+    {
+      "category": "fabrication",
+      "claim": "stranded for over 24 hours before limited helicopter evacuations began",
+      "why": "The '24 hours' timeframe is not stated in the source or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Mazur, a veteran mountaineer known for his role in rescuing climber Lincoln Hall on Everest in 2006",
+      "why": "Lincoln Hall rescue detail not in source or scaffold; may be true but is introduced without support."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We had no idea what was happening below. The whole mountain felt like it was coming apart,\" he reported.",
+      "why": "Fabricated quote attributed to Mazur; his actual tweet is different."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Dan was passionate about the mountains and about using technology for good,\" said Simon Lowe",
+      "why": "Fabricated quote not found in source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "attempting Everest for the second time after surviving a previous avalanche in 2014",
+      "why": "Not mentioned in source or scaffold; potentially true but unsupported detail."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"It was like the mountain was screaming,\" he said. \"I've never felt anything like it.\"",
+      "why": "Fabricated quote attributed to Alex Staniforth; source says he was 'scared for his life'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Gareth Douglas described scenes of panic and confusion at Base Camp, where tents were buried and medical tents overwhelmed",
+      "why": "Source says Douglas was at north base camp and described rockfalls, not Base Camp chaos. Quote is fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"People were bleeding, crying, trying to find their gear—it was total chaos,\" he said.",
+      "why": "Fabricated quote attributed to Gareth Douglas; not in source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Barry Torrens described \"buildings crumbling\" in the town of Tansen",
+      "why": "Source says Torrens was crossing a river outside Kathmandu, not in Tansen. Quote is fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We stand ready to do everything we can to help the people of Nepal and our own citizens affected by this terrible disaster.\"",
+      "why": "Fabricated quote attributed to David Cameron; source only says he said UK would do all it could."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"These communities rely on footpaths and seasonal bridges—many of which may now be gone,\" he said.",
+      "why": "Fabricated quote attributed to Charles Malcolm-Brown; not in source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "climbers still awaiting rescue at Camps One and Two",
+      "why": "Camp Two is not mentioned in source or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The earthquake—the strongest to hit Nepal since 1934",
+      "why": "Not stated in source or scaffold; may be factually true but is unsupported by given materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We're all looking out for each other... But we know the real tragedy is down below—in the villages where people have lost everything.\"",
+      "why": "Fabricated quote attributed to Sean James; his actual quotes are different."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "thousands more injured",
+      "why": "Not explicitly stated in source but reasonable given 2,000+ deaths."
+    },
+    {
+      "category": "embellishment",
+      "claim": "communication lines cut to higher camps",
+      "why": "Source mentions difficulty contacting groups but doesn't specifically say communication lines were cut."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "dealt a severe blow to the country's vital tourism industry",
+      "why": "Not in source but a reasonable inference from the described events."
+    }
+  ],
+  "counts": {
+    "fabrication": 15,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 82,
+  "_meta": {
+    "article_id": "DAA_008",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

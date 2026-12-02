@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Watson's passing prompts a renewed assessment of a figure whose life encompassed both unparalleled scientific achievement and profound public disgrace.",
+      "why": "Editorializing language ('profound public disgrace', 'unparalleled') not directly supported by sources, though not contradicted."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The broadcast prompted a final, severe wave of condemnation from the scientific establishment.",
+      "why": "Characterizing it as 'a final, severe wave of condemnation from the scientific establishment' is narrative embellishment beyond sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The institutional response was swift and definitive.",
+      "why": "Characterization of speed/definitiveness is editorial narration not explicitly stated in sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "an initiative that grew into the Human Genome Project",
+      "why": "Sources say Watson directed the federal effort to map human DNA; calling it 'the Human Genome Project' is a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "abruptly ending his nearly four-decade tenure of leadership",
+      "why": "'Abruptly' is editorial characterization not in the sources, though the timeline (a week) supports it loosely."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Cold Spring Harbor Laboratory in New York...announced his death on Friday",
+      "why": "Sources say the lab said Watson died Thursday and Stillman spoke Friday; 'announced his death on Friday' is a reasonable inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "SAT_002",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

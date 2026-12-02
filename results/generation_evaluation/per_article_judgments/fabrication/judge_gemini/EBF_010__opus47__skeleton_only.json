@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "President Biden's industrial policy is backed by hundreds of billions of dollars in federal incentives.",
+      "why": "The source texts do not mention the specific financial scale of U.S. federal incentives for domestic clean-energy manufacturing."
+    },
+    {
+      "category": "embellishment",
+      "claim": "European policymakers have voiced similar concerns.",
+      "why": "The source mentions threats to competitors 'all over the world' but does not specifically name European policymakers."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Tariffs risk Chinese retaliation and raising prices, while a WTO complaint would move slowly with limited leverage.",
+      "why": "This is standard economic analysis of the specific trade options mentioned in the text, though the drawbacks are not explicitly detailed in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Chinese officials portrayed the overcapacity framing as a pretext for protectionism.",
+      "why": "A plausible analytical summary of the Chinese response, which called the U.S. claims 'baseless' and 'outrageous'."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "EBF_010",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

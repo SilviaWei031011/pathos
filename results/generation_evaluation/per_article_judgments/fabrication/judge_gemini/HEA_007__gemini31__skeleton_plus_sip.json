@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "eating more slowly, a basic practice that can contribute to better overall digestion",
+      "why": "The source advises eating slower but doesn't explicitly mention digestion, though it is a widely known benefit and a logical inference."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Failing to do so [manage high blood pressure] can leave individuals at risk for a range of future health problems, including an increased risk of dementia.",
+      "why": "The source groups managing blood pressure with other lifestyle habits that collectively lower dementia risk, making this a plausible connection."
+    },
+    {
+      "category": "embellishment",
+      "claim": "aggressive advertisers, social media influencers, well-meaning friends, and vocal politicians",
+      "why": "Adds descriptive adjectives (aggressive, well-meaning, vocal) to the list of sources that are not present in the original text."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "HEA_007",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

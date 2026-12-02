@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "By The Associated Press",
+      "why": "Invented news organization not present in the provided source material or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“It’s better than having no guidance and better than guessing,”",
+      "why": "Fake quote attributed to Dr. Robert Wachter; it is a paraphrase of his actual quote presented as a direct quotation."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "incorporate data from connected medical records, prescription lists, doctors’ notes",
+      "why": "Plausible inference of what specific documents constitute the 'medical records' mentioned in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“not intended to replace professional care or diagnose conditions.”",
+      "why": "Paraphrased statement from the companies presented as a direct quote."
+    },
+    {
+      "category": "embellishment",
+      "claim": "helping users understand a cholesterol report or identify patterns in sleep data",
+      "why": "Invented specific examples of lab results and wearable data added for narrative flavor."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The central weakness… was not the models’ ability to identify conditions from complete written cases, but the failure of real user-chatbot interactions to produce better decisions,”",
+      "why": "Fake quote attributed to Adam Mahdi; it heavily paraphrases his actual statements while using quotation marks."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“I will often ask the same question to ChatGPT and Gemini... and if they come back with the same answer, it gives me more confidence.”",
+      "why": "Fake quote attributed to Dr. Wachter; paraphrased from his original quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Patients and doctors should maintain healthy skepticism,”",
+      "why": "Fake quote attributed to Dr. Lloyd Minor; paraphrased from the original text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Giving records to a large language model is not equivalent to giving them to a new doctor because different privacy standards apply.”",
+      "why": "Fake quote attributed to Dr. Minor; paraphrased from his actual quote."
+    }
+  ],
+  "counts": {
+    "fabrication": 8,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 75,
+  "_meta": {
+    "article_id": "HEA_004",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Saar asserted, “The world’s attention tomorrow will be on the Board of Peace meeting in Washington, not on this meeting”",
+      "why": "The article turns a paraphrase from the scaffold into a fabricated direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Saar accused the council of maintaining an “excessive bias against Israel” and stated “no nation has a stronger historical and documented claim...”",
+      "why": "The article turns paraphrased statements from the scaffold into fabricated direct quotes."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Cooper warned that “Gaza must not remain trapped between war and peace.”",
+      "why": "The source provides the actual quote as 'Gaza must not get stuck in a no man's land between peace and war.' The generated quote is fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Waltz said, “Criticism of its unconventional design ignores that prior approaches have failed”",
+      "why": "The article turns a paraphrase from the scaffold into a fabricated direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "DiCarlo cautioned that the Middle East is at a “decisive moment,” with a “real but fragile opening for a new direction.”",
+      "why": "The article turns a paraphrase from the scaffold into a fabricated direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Tamir asserted that “Israelis and Palestinians have interconnected futures.”",
+      "why": "The article turns a paraphrase from the scaffold into a fabricated direct quote."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The meeting was described as Trump's 'inaugural' Board of Peace gathering.",
+      "why": "The word 'inaugural' adds flavor not strictly in the source, though it is a reasonable description of the first meeting."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The specter of President Trump’s new initiative loomed over the entire proceeding.",
+      "why": "Narrative flavor added to describe the atmosphere of the meeting."
+    }
+  ],
+  "counts": {
+    "fabrication": 6,
+    "reasonable_inference": 0,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "UCW_004",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

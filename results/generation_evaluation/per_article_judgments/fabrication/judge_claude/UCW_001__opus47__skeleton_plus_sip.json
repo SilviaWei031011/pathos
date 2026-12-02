@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Hegseth told reporters last week that the United States 'did not start' the war with Iran but was 'finishing it'",
+      "why": "The source says Hegseth said 'didn't start this war, but under President Trump, we are finishing it' — 'finishing' not 'finishing it' as a standalone quote, and the scaffold doesn't say 'told reporters'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the Kremlin dispatched elite airborne forces to seize Hostomel, a key airport near Kyiv",
+      "why": "The name 'Hostomel' is not mentioned in either the scaffold or the human source article. The source says only 'a key airport near Kyiv'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "what was intended as a swift decapitation strike",
+      "why": "Neither the source nor scaffold describes the airport operation as a 'decapitation strike'. This is added narrative framing."
+    },
+    {
+      "category": "embellishment",
+      "claim": "became an emblem of Moscow's catastrophic misreading of the war it had begun",
+      "why": "The source says the operation 'ended in heavy losses' but does not call it an 'emblem' or describe 'catastrophic misreading'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "as Russian tanks rolled across Ukraine's borders",
+      "why": "The source says 'Putin sent a massive army across Ukraine's borders' — 'tanks rolled' is added imagery."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a grinding three-year war of attrition",
+      "why": "The source says 'four years into its invasion' — calling it 'three-year' is inaccurate or at least inconsistent with the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "When that project collapsed against Ukrainian resistance, the stated goals quietly shifted",
+      "why": "The source says goals shifted 'as the war dragged on' but doesn't say the initial project 'collapsed against Ukrainian resistance'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "grand aims, loosely defined, tend to metastasize",
+      "why": "Frolov's response in the source was simply 'Sounds familiar.' The elaboration about 'grand aims metastasizing' is editorial embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a foreign policy establishment's after-the-fact realization",
+      "why": "This characterization of Frolov's reaction is not supported by the source; he simply said 'Sounds familiar.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "only days into its own campaign",
+      "why": "The source does not specify how long the US-Iran campaign has been underway; 'only days' is an assumption."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the distinction between supporting soldiers in the field and endorsing the strategic choices that put them there",
+      "why": "This framing is editorial interpretation not present in the source article."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 7
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 28,
+  "_meta": {
+    "article_id": "UCW_001",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "source_quotes": [
+    {
+      "quote": "building a robust domestic market",
+      "handling": "omitted",
+      "note": "This specific quoted phrase does not appear in the generated article."
+    },
+    {
+      "quote": "seizing the strategic high ground of science and technology",
+      "handling": "omitted",
+      "note": "Xi's quoted phrase is omitted; article paraphrases his remarks without this quote."
+    },
+    {
+      "quote": "target the frontiers of science and technology",
+      "handling": "omitted",
+      "note": "Five-year plan quote not used in the generated article."
+    },
+    {
+      "quote": "fight the battle for key core technologies",
+      "handling": "omitted",
+      "note": "Five-year plan quote not present in the generated article."
+    },
+    {
+      "quote": "Facing a complex and challenging international environment, we must remain committed to the strategy of expanding domestic demand",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as China should expand domestic demand due to tariffs and trade frictions."
+    },
+    {
+      "quote": "Technological development and self-sufficiency remain central priorities, and industrial policy will continue to be deployed as an essential tool to achieve them",
+      "handling": "omitted",
+      "note": "Capital Economics quote omitted; firm is mentioned but quote is not used."
+    }
+  ],
+  "invented_quotes": [
+    {
+      "quote": "new breakthroughs",
+      "why_flagged": "Placed in quotes in generated article; source uses the phrase but not as a standalone direct quote."
+    },
+    {
+      "quote": "original innovation",
+      "why_flagged": "Placed in quotes in generated article; source uses phrase in a longer Xi quote, not isolated this way."
+    }
+  ],
+  "counts": {
+    "preserved_direct": 0,
+    "converted_indirect": 1,
+    "omitted": 5,
+    "altered": 0,
+    "invented": 2
+  },
+  "_meta": {
+    "article_id": "EBF_007",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "quotation"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "approximately 940 households still reliant on federal support",
+      "why": "The specific number 940 is not stated in the scaffold or source article. The source says 'nearly 1,000' without specifying 940."
+    },
+    {
+      "category": "embellishment",
+      "claim": "displaced thousands of residents overnight",
+      "why": "The word 'overnight' is not in the source or scaffold; the fires occurred on a single day but 'overnight' is added color."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Huguenin cautioned that the loss of housing support would likely push even more residents to leave the island entirely, exacerbating a post-disaster exodus that threatens the cultural and social fabric of Lahaina",
+      "why": "The scaffold/source mention advocates warning of departures, but 'cultural and social fabric' and 'post-disaster exodus' are inferred embellishments."
+    },
+    {
+      "category": "embellishment",
+      "claim": "compounds the trauma of the disaster",
+      "why": "Narrative embellishment not directly stated in the source article."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "this ban does not take effect until 2029. While the legislation is designed to eventually return thousands of units to the local residential market",
+      "why": "'Thousands of units' is not stated in the source; it's an inference about the scale of short-term rentals."
+    },
+    {
+      "category": "embellishment",
+      "claim": "agonizing limbo",
+      "why": "Dramatic language not found in source; editorial embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "housing market that was already deeply strained before the fires and has only grown more hostile since",
+      "why": "The source discusses housing shortage predating fires and post-fire rent increases, but 'hostile' is editorial color."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "to prevent the eviction of its residents",
+      "why": "Reasonable inference from the contingency plan discussion, but not explicitly stated as the motivation."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 3,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "SOC_003",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

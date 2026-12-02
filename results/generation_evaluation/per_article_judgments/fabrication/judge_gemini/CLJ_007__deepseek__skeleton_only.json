@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Colin Gray... is charged with four counts of second-degree murder, four counts of involuntary manslaughter... and reckless conduct.",
+      "why": "The source states he faces two counts of second-degree murder and two of involuntary manslaughter, not four, and does not mention reckless conduct."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Colt Gray, then 15",
+      "why": "The human source explicitly states Colt Gray was 14 at the time of the shooting."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Quote from an anonymous 'legal expert familiar with Georgia statute' starting with 'The law imposes a duty...'",
+      "why": "This expert and the associated quote are completely invented and not found in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Quote from 'Sarah Connors, a professor of criminal law at the University of Georgia'",
+      "why": "The named entity Sarah Connors and her quote are entirely fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Colt Gray’s case remains pending in juvenile court... a shielded process for a juvenile",
+      "why": "The source notes Colt was indicted on 55 counts including murder, indicating he is being tried as an adult, not in juvenile court."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Apalachee High School has implemented enhanced security measures and counseling support",
+      "why": "Plausible post-shooting actions, but not mentioned in the provided text."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Potential jurors will be questioned on their exposure to media coverage... and their views on parental responsibility",
+      "why": "Standard voir dire topics for such a high-profile case, making it a reasonable inference."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The defense is expected to argue that... Colin Gray was a parent trying... to address his son’s problems",
+      "why": "A logical deduction based on the provided fact that he sought counseling for his son."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Their investigation quickly turned to the boy’s father.",
+      "why": "Adds narrative flavor to the transition between investigating the son and the father."
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "CLJ_007",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "Water can seep into cracks, and repeated traffic and cold weather can make the damage worse.",
+      "why": "This explains the mechanics of pothole formation during winter; while not explicitly in the source, it is common knowledge and a plausible inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Williams’ account has become one of the clearest examples of how the problem is affecting not only motorists but also people on foot.",
+      "why": "This is narrative framing added by the AI to transition between paragraphs, not a stated fact from the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The different local responses reveal a familiar tension in the politics of road maintenance...",
+      "why": "This is analytical flavor and narrative framing added by the AI to summarize the situation, not directly supported by the source text."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "SOC_009",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

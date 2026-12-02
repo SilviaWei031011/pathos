@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "left a small community grappling with grief and questions about how it could have been prevented",
+      "why": "Adds narrative flavor about the community's emotional state and questions that is not explicitly detailed in the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The case against Colin Gray represents one of the most closely watched legal proceedings",
+      "why": "Adds characterization about the trial's public profile and media attention not stated in the sources."
+    },
+    {
+      "category": "fabrication",
+      "claim": "roughly 30 miles to the northwest",
+      "why": "The source states the distance is about 25 miles and does not specify the direction as northwest."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Apalachee High School is not a large institution",
+      "why": "Contradicts the source, which notes the school is attended by 1,900 students (a relatively large size for a high school)."
+    },
+    {
+      "category": "fabrication",
+      "claim": "in a county of roughly 80,000 people",
+      "why": "The population of Barrow County is not mentioned anywhere in the provided sources."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Second-degree murder under Georgia law does not require intent to kill; it can be charged when a death results from conduct showing a depraved indifference",
+      "why": "Contradicts the source, which explicitly defines GA second-degree murder as causing the death of a child by committing cruelty to children."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Involuntary manslaughter, by contrast, involves causing death through criminal negligence.",
+      "why": "Provides a legal definition for involuntary manslaughter that, while generally accurate, is external knowledge not found in the sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The 29-count indictment against Colin Gray suggests prosecutors are pursuing multiple legal theories simultaneously.",
+      "why": "A plausible deduction based on the variety of distinct charges (murder, manslaughter, cruelty to children) listed in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Richard Aspinwall and Cristina Irimie were educators who died in a classroom where they had gone to work. Mason Schermerhorn and Christian Angulo were students who did not come home.",
+      "why": "Adds dramatic, emotional narrative phrasing about the victims' final moments that is not in the source text."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 1,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 45,
+  "_meta": {
+    "article_id": "CLJ_007",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

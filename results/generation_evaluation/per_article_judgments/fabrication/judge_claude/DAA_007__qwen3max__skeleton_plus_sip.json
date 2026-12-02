@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "dozens of citizens remained unaccounted for",
+      "why": "Neither the scaffold nor the source article quantifies the unaccounted-for Britons as 'dozens'; officials said only 'some cases'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Friday's 9.0-magnitude quake",
+      "why": "Neither the scaffold nor the human source article mentions the magnitude of the earthquake as 9.0."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Hague said in a statement... 'We are working intensively with Japanese authorities to establish how many British people may be affected.'",
+      "why": "This specific quote is not found in the source article or scaffold; it appears to be a fabricated direct quote attributed to Hague."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the largest city in the devastated Tohoku region",
+      "why": "Sendai being described as 'the largest city in the devastated Tohoku region' is not stated in the scaffold or source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The family had lost communication following Friday's... quake and subsequent tsunami, prompting initial fears for their safety.",
+      "why": "The source says he was 'previously reported as missing' but does not describe lost communication or 'initial fears' in this way."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Caffyn said she spent three days trying to alert British authorities... before receiving any acknowledgment",
+      "why": "Source says she tried for three days to alert them; 'before receiving any acknowledgment' is a slight inference from her complaint."
+    },
+    {
+      "category": "embellishment",
+      "claim": "mobilising resources to address anticipated needs for shelter, clean water, and medical care, particularly in isolated coastal communities",
+      "why": "The source only says appeals were launched; specific needs like shelter, clean water, medical care are not mentioned."
+    },
+    {
+      "category": "embellishment",
+      "claim": "ensuring that no British national is left behind in the chaos",
+      "why": "This dramatic phrasing is not supported by any statement in the source or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "entire towns reduced to rubble",
+      "why": "The source describes devastation but does not use the phrase 'reduced to rubble'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Fukushima Daiichi nuclear plant",
+      "why": "The source and scaffold refer only to 'Fukushima nuclear plant'; 'Daiichi' is accurate but not stated in the provided materials."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 2,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "DAA_007",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

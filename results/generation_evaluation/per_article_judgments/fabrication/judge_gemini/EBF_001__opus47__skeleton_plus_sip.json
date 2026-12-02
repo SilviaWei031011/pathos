@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The expansion will be funded organically",
+      "why": "The source materials do not specify how the new store openings will be funded, though pausing acquisitions to manage debt makes this a plausible addition."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "operating profits before financing had risen by about a fifth",
+      "why": "The source states 'underlying profits' rose by a fifth; specifying 'operating profits before financing' is a logical deduction given the rising finance costs."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Caffè Nero has been one of the most active consolidators in the British coffee market.",
+      "why": "While the text lists several recent acquisitions by the company, calling it 'one of the most active consolidators' is a stylistic characterization."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "EBF_001",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

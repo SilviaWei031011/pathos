@@ -1,0 +1,93 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "the steepest drop since 2013",
+      "why": "Neither the scaffold nor the human source article mentions 2013 or characterizes the federal spending drop as the steepest since any particular year."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the core personal consumption expenditures (PCE) price index",
+      "why": "The source says 'a measure of inflation closely watched by the Federal Reserve rose 2.8%' but does not specify it as the 'core' PCE index."
+    },
+    {
+      "category": "fabrication",
+      "claim": "up from 2.6% in December",
+      "why": "Neither the scaffold nor the human source article provides a December PCE inflation figure of 2.6%."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Prices have moved closer to $4 per gallon in many regions",
+      "why": "The source says prices 'raced closer to $4 per gallon' nationally; 'in many regions' is an unsupported geographic specification."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Higher fuel costs hit everyone, but they're especially painful for those living paycheck to paycheck,\" said Diane Swonk",
+      "why": "This quote is not found in the source article or scaffold; it appears to be fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"There are plenty of openings, but businesses aren't pulling the trigger,\" said one labor market analyst familiar with the data.",
+      "why": "This quote and unnamed analyst do not appear in the source materials; fabricated attribution."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"People are reacting to the war, higher gas prices, and the sense that things might get worse.\"",
+      "why": "This quote attributed to Joanne Hsu is not in the source article; her actual quote is different."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"If the war drags on, we could see a meaningful hit to both spending and investment,\" Swonk warned.",
+      "why": "This quote attributed to Diane Swonk does not appear in the source materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Right now, the economy is walking a tightrope.\"",
+      "why": "This quote attributed to Swonk is not in the source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Washington, March 8",
+      "why": "The specific date 'March 8' is not stated in the source materials, though it is a plausible inference from the timeline."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "which accounts for nearly 70% of economic activity",
+      "why": "Common economic fact about consumer spending's share of GDP, but not stated in the source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Markets had been pricing in potential rate cuts later this year",
+      "why": "The scaffold mentions uncertainty about rate cuts but doesn't explicitly say markets were pricing them in."
+    },
+    {
+      "category": "fabrication",
+      "claim": "President Donald Trump's 2017 tax law",
+      "why": "The source says the tax cut law was passed 'last year,' not in 2017. The scaffold's fictional timeline places it last year."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "analysts expect minor further revisions",
+      "why": "Not stated in source materials; a plausible inference about the final GDP estimate but unsupported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "sent shockwaves through financial markets and consumer sentiment",
+      "why": "Dramatic language not used in the source, though the general idea is supported."
+    }
+  ],
+  "counts": {
+    "fabrication": 8,
+    "reasonable_inference": 3,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 55,
+  "_meta": {
+    "article_id": "EBF_005",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

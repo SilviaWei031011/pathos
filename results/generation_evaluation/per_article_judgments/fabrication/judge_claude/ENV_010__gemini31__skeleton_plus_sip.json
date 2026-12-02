@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The cascade of financial pledges set the stage for a broader debate over how to fund climate action in the developing world, exposing a rift between policymakers who view carbon markets as a vital tool for unlocking capital and critics who argue the mechanisms allow wealthy nations to avoid paying direct compensation.",
+      "why": "Editorializing language ('cascade', 'rift', 'exposing') not present in sources, though the underlying tension is supported."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Germany's 60 million euro debt swap with Kenya was explicitly designed to mitigate on a smaller scale",
+      "why": "The source says it frees up money for green projects; calling it an explicit mitigation of the debt-climate dynamic is an editorial inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "This massive debt burden severely constrains the fiscal room African governments have to invest in green infrastructure or disaster resilience",
+      "why": "The source says debt servicing costs are nearly equal to climate finance needs; 'green infrastructure or disaster resilience' is added color."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "rather than reducing their own emissions and paying their historical climate debt directly",
+      "why": "Source says protesters want direct compensation and debt relief; 'reducing their own emissions' is a plausible inference but not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "ahead of its hosting duties for the upcoming United Nations climate meetings",
+      "why": "The source mentions UAE positioning as climate finance leader and COP28 in Dubai, but doesn't explicitly link the carbon credit commitment to hosting duties."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "ENV_010",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

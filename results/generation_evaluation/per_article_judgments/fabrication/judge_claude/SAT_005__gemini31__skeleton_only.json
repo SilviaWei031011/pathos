@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "thwarted one of the nation's premier digital forensics units",
+      "why": "Characterizing CART as 'one of the nation's premier digital forensics units' is editorializing not supported by sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Because journalists, human rights defenders, and dissidents are frequently targeted by advanced spyware",
+      "why": "The source mentions it's for 'very few individuals' targeted due to who they are; specific mention of journalists/dissidents is not in sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the standard forensic tools used to extract data through wired connections or software vulnerabilities were rendered ineffective",
+      "why": "Sources say CART 'could not extract' data; the specific mention of wired connections/software vulnerabilities as methods is inferred."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The standoff over Natanson's iPhone is the latest chapter in a long-running technological arms race between federal law enforcement and Silicon Valley",
+      "why": "Narrative framing not present in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the FBI and the Department of Justice have argued that impenetrable consumer encryption creates a 'going dark' problem",
+      "why": "The 'going dark' framing and DOJ involvement are not mentioned in either source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "creating a tool to bypass encryption for law enforcement would inevitably be exploited by malicious actors",
+      "why": "Source says Apple called it 'wrong to intentionally weaken products'; exploitation by malicious actors is a reasonable inference."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the FBI sought a court order to compel Apple to write new software that would disable passcode protections on an iPhone used by one of the attackers",
+      "why": "Source says authorities asked Apple to help bypass lockscreen security and add electronic passcode input; 'write new software' is not stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Apple fiercely resisted the order, arguing it would set a dangerous precedent",
+      "why": "Source quotes Apple saying it would be 'wrong to weaken products'; 'dangerous precedent' language is not in sources."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The legal battle ended only when the FBI announced it had purchased a tool from a third-party vendor to unlock the San Bernardino device, rendering the court fight moot",
+      "why": "Neither source mentions the FBI purchasing a third-party tool or the resolution of the 2016 legal battle."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "despite advancements in forensic extraction tools since the 2016 San Bernardino case, Apple's defensive engineering continues to outpace or match the capabilities of federal investigators",
+      "why": "Inference from the two events; not explicitly stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the iPhone essentially transforms into a digital fortress, prioritizing data security over usability",
+      "why": "Metaphorical language not in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a commercially available security setting can effectively halt a digital search in a high-stakes national security probe",
+      "why": "Characterizing the investigation as a 'national security probe' is not explicitly stated in sources."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 3,
+    "embellishment": 7
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "SAT_005",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

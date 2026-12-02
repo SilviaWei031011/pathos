@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Soon after, his heart began to race.",
+      "why": "The source says it felt like 'a bunny rabbit trying to jump out of my chest,' not specifically that his heart 'began to race.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "These devices are catching the disorder in people who might otherwise remain undiagnosed until a major cardiac event occurs.",
+      "why": "The source says devices help increase diagnoses but doesn't specifically mention preventing major cardiac events."
+    },
+    {
+      "category": "embellishment",
+      "claim": "whether a sudden pounding in the chest, unexplained breathlessness, or sudden fatigue",
+      "why": "Stahley's actual quote is 'If you're feeling a little off, get it checked out'—the specific symptom list is added by the article."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a more serious and potentially fatal rhythm disorder",
+      "why": "Source says ventricular fibrillation is 'a more serious condition' but does not explicitly say 'potentially fatal.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "The rising prevalence of A-fib is uniquely intertwined with modern consumer technology.",
+      "why": "Source mentions smartwatches as one reason for rising diagnoses but doesn't characterize the relationship as 'uniquely intertwined.'"
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "HEA_006",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

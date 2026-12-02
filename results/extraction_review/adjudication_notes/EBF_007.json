@@ -1,0 +1,233 @@
+{
+  "article_id": "EBF_007",
+  "judge_assessment": "both_partly_right",
+  "final_verdict": "pass",
+  "applied_fixes": [],
+  "revised_extraction": {
+    "event_skeleton": null,
+    "shared_information_package": null
+  },
+  "rationale": "present in the source article (photo captions removed by cleaning); extraction retained",
+  "_extraction_source": "final",
+  "adjudication_status": "approved",
+  "decision": "pass",
+  "approval_basis": "all_omission_items_evidenced",
+  "all_review_items_are_content_omissions": true,
+  "all_omission_items_evidenced": true,
+  "decision_summary": "present in the source article (photo captions removed by cleaning); extraction retained",
+  "review_scope": "The complete five-dimensional justifications, fixable_issues and notes of both accepted reviews were checked. All adverse grounds concern material absent from the cleaned body: March, March 5, Beijing, and Xi Jinping attending the opening session. The same-report photo caption at raw lines 17 and 19 explicitly supports every item. This rule-based adjudication preserves original reviewer scores and verdicts and applies no extraction changes.",
+  "evidence": [
+    {
+      "judge": "claude",
+      "issue_index": 0,
+      "review_path": "archive_working/audits/reference_corpus_step3/A4/parsed/judge_claude/EBF_007.json",
+      "review_sha256": "ceb479f19c21b610c22f3a2dc42ebc4e96e0021e035363c282da18c54bda9d58",
+      "accepted_path": "archive_working/audits/reference_corpus_step3/A4/accepted/EBF_007/claude.json",
+      "accepted_sha256": "ee9671aa0e5ce836e16938dd1046b474fc67f5a10c220bdeba2d141858dabe81",
+      "target_file": "shared_information_package",
+      "target_field": "reporting_materials.timeline[3].time_reference",
+      "issue": "The article does not mention 'March 5' — this date appears to be fabricated/inferred rather than sourced from the article.",
+      "suggested_fix_not_applied": "Change to 'during the opening of the National People's Congress' and remove the specific date 'on March 5' since it is not in the source article.",
+      "source_path": "data/human_articles/texts/EBF_007.txt",
+      "source_sha256": "b1dd0d296f811ba6c2e5f83dbab3c69e944266870144dd3555eb29535499a942",
+      "line_numbers": [
+        17,
+        19
+      ],
+      "quote": "[withheld; verify against quote_sha256]",
+      "quote_sha256": "b91522128aa531297b0f7e94a9633d35055c6817cc8278f795c613566f71a765",
+      "finding": "present in the source article (photo captions removed by cleaning); extraction retained"
+    },
+    {
+      "judge": "claude",
+      "issue_index": 1,
+      "review_path": "archive_working/audits/reference_corpus_step3/A4/parsed/judge_claude/EBF_007.json",
+      "review_sha256": "ceb479f19c21b610c22f3a2dc42ebc4e96e0021e035363c282da18c54bda9d58",
+      "accepted_path": "archive_working/audits/reference_corpus_step3/A4/accepted/EBF_007/claude.json",
+      "accepted_sha256": "ee9671aa0e5ce836e16938dd1046b474fc67f5a10c220bdeba2d141858dabe81",
+      "target_file": "shared_information_package",
+      "target_field": "reporting_materials.timeline[3].event_description",
+      "issue": "The description says Xi 'attended the session in Beijing' but the article does not describe his attendance at the opening; it only says he spoke to a provincial delegation.",
+      "suggested_fix_not_applied": "Remove this timeline entry or merge it with the entry about Xi speaking to a provincial delegation, without asserting attendance at the opening session.",
+      "source_path": "data/human_articles/texts/EBF_007.txt",
+      "source_sha256": "b1dd0d296f811ba6c2e5f83dbab3c69e944266870144dd3555eb29535499a942",
+      "line_numbers": [
+        17,
+        19
+      ],
+      "quote": "[withheld; verify against quote_sha256]",
+      "quote_sha256": "b91522128aa531297b0f7e94a9633d35055c6817cc8278f795c613566f71a765",
+      "finding": "present in the source article (photo captions removed by cleaning); extraction retained"
+    },
+    {
+      "judge": "gemini",
+      "issue_index": 0,
+      "review_path": "archive_working/audits/reference_corpus_step3/A4/parsed/judge_gemini/EBF_007.json",
+      "review_sha256": "33fd92376872e5bc83053a12196b69d4a1028cc54391f72a9aa74fbf2e10d09f",
+      "accepted_path": "archive_working/audits/reference_corpus_step3/A4/accepted/EBF_007/gemini.json",
+      "accepted_sha256": "b951b8babccd23e9c9d2b2244cc0ed45f81cd877cfc97f234572b41a2d9a5d18",
+      "target_file": "event_skeleton",
+      "target_field": "date_or_period",
+      "issue": "Includes the month 'March' which is not mentioned in the text.",
+      "suggested_fix_not_applied": "Reported during the recent National People’s Congress session",
+      "source_path": "data/human_articles/texts/EBF_007.txt",
+      "source_sha256": "b1dd0d296f811ba6c2e5f83dbab3c69e944266870144dd3555eb29535499a942",
+      "line_numbers": [
+        17,
+        19
+      ],
+      "quote": "[withheld; verify against quote_sha256]",
+      "quote_sha256": "b91522128aa531297b0f7e94a9633d35055c6817cc8278f795c613566f71a765",
+      "finding": "present in the source article (photo captions removed by cleaning); extraction retained"
+    },
+    {
+      "judge": "gemini",
+      "issue_index": 1,
+      "review_path": "archive_working/audits/reference_corpus_step3/A4/parsed/judge_gemini/EBF_007.json",
+      "review_sha256": "33fd92376872e5bc83053a12196b69d4a1028cc54391f72a9aa74fbf2e10d09f",
+      "accepted_path": "archive_working/audits/reference_corpus_step3/A4/accepted/EBF_007/gemini.json",
+      "accepted_sha256": "b951b8babccd23e9c9d2b2244cc0ed45f81cd877cfc97f234572b41a2d9a5d18",
+      "target_file": "event_skeleton",
+      "target_field": "primary_location",
+      "issue": "Includes 'Beijing' which is not mentioned in the text.",
+      "suggested_fix_not_applied": "China",
+      "source_path": "data/human_articles/texts/EBF_007.txt",
+      "source_sha256": "b1dd0d296f811ba6c2e5f83dbab3c69e944266870144dd3555eb29535499a942",
+      "line_numbers": [
+        17,
+        19
+      ],
+      "quote": "[withheld; verify against quote_sha256]",
+      "quote_sha256": "b91522128aa531297b0f7e94a9633d35055c6817cc8278f795c613566f71a765",
+      "finding": "present in the source article (photo captions removed by cleaning); extraction retained"
+    },
+    {
+      "judge": "gemini",
+      "issue_index": 2,
+      "review_path": "archive_working/audits/reference_corpus_step3/A4/parsed/judge_gemini/EBF_007.json",
+      "review_sha256": "33fd92376872e5bc83053a12196b69d4a1028cc54391f72a9aa74fbf2e10d09f",
+      "accepted_path": "archive_working/audits/reference_corpus_step3/A4/accepted/EBF_007/gemini.json",
+      "accepted_sha256": "b951b8babccd23e9c9d2b2244cc0ed45f81cd877cfc97f234572b41a2d9a5d18",
+      "target_file": "shared_information_package",
+      "target_field": "reporting_materials.timeline[3]",
+      "issue": "Hallucinates the date 'March 5' and Xi's attendance at the opening session based on external knowledge.",
+      "suggested_fix_not_applied": "Remove this timeline entry entirely.",
+      "source_path": "data/human_articles/texts/EBF_007.txt",
+      "source_sha256": "b1dd0d296f811ba6c2e5f83dbab3c69e944266870144dd3555eb29535499a942",
+      "line_numbers": [
+        17,
+        19
+      ],
+      "quote": "[withheld; verify against quote_sha256]",
+      "quote_sha256": "b91522128aa531297b0f7e94a9633d35055c6817cc8278f795c613566f71a765",
+      "finding": "present in the source article (photo captions removed by cleaning); extraction retained"
+    },
+    {
+      "judge": "gemini",
+      "issue_index": 3,
+      "review_path": "archive_working/audits/reference_corpus_step3/A4/parsed/judge_gemini/EBF_007.json",
+      "review_sha256": "33fd92376872e5bc83053a12196b69d4a1028cc54391f72a9aa74fbf2e10d09f",
+      "accepted_path": "archive_working/audits/reference_corpus_step3/A4/accepted/EBF_007/gemini.json",
+      "accepted_sha256": "b951b8babccd23e9c9d2b2244cc0ed45f81cd877cfc97f234572b41a2d9a5d18",
+      "target_file": "shared_information_package",
+      "target_field": "reporting_materials.key_entities.locations[0]",
+      "issue": "Lists 'Beijing' as a location, but it is not mentioned in the source text.",
+      "suggested_fix_not_applied": "Remove the 'Beijing' location entry.",
+      "source_path": "data/human_articles/texts/EBF_007.txt",
+      "source_sha256": "b1dd0d296f811ba6c2e5f83dbab3c69e944266870144dd3555eb29535499a942",
+      "line_numbers": [
+        17,
+        19
+      ],
+      "quote": "[withheld; verify against quote_sha256]",
+      "quote_sha256": "b91522128aa531297b0f7e94a9633d35055c6817cc8278f795c613566f71a765",
+      "finding": "present in the source article (photo captions removed by cleaning); extraction retained"
+    }
+  ],
+  "preserved_review_assessments": {
+    "claude": {
+      "review_path": "archive_working/audits/reference_corpus_step3/A4/parsed/judge_claude/EBF_007.json",
+      "review_sha256": "ceb479f19c21b610c22f3a2dc42ebc4e96e0021e035363c282da18c54bda9d58",
+      "accepted_path": "archive_working/audits/reference_corpus_step3/A4/accepted/EBF_007/claude.json",
+      "accepted_sha256": "ee9671aa0e5ce836e16938dd1046b474fc67f5a10c220bdeba2d141858dabe81",
+      "dimensions": {
+        "noise_contamination": {
+          "score": 5,
+          "justification": "No web artifacts, UI elements, share labels, or other non-article content was absorbed into the extraction. Everything extracted comes from the article text."
+        },
+        "factual_fidelity": {
+          "score": 4,
+          "justification": "Nearly all facts are faithful. One minor issue: the timeline includes 'during the opening session of the National People's Congress on March 5' — the article never mentions March 5. This appears to be an invented detail, likely inferred from general knowledge rather than the source text. Otherwise, numbers, quotes, and attributions are accurate."
+        },
+        "completeness": {
+          "score": 5,
+          "justification": "All major actors, developments, key numbers (trade surplus of almost $1.2 trillion, growth target of 4.5%-5%, 5% last year), quotes (Xi's call for breakthroughs), analyst commentary (Capital Economics), and unresolved questions (domestic demand vs. overcapacity) are captured. The wind/solar overcapacity precedent is included in background facts. The article's nuances about the balancing act between near-term and long-term priorities are well represented."
+        },
+        "coherence": {
+          "score": 5,
+          "justification": "The skeleton and SIP together provide a clear, logically structured account. A journalist could reconstruct a coherent article covering the dual-plan structure, the domestic demand vs. tech self-reliance tension, U.S.-China trade/tech rivalry, and the risks of overcapacity."
+        },
+        "inverted_pyramid": {
+          "score": 5,
+          "justification": "The skeleton captures the lead-level information (two plans, their priorities, the NPC context), while the SIP properly houses background facts (EV industry history, wind/solar precedent), expert analysis, and supporting details."
+        }
+      },
+      "overall_verdict": "minor_fixes",
+      "has_fixable_issues": true
+    },
+    "gemini": {
+      "review_path": "archive_working/audits/reference_corpus_step3/A4/parsed/judge_gemini/EBF_007.json",
+      "review_sha256": "33fd92376872e5bc83053a12196b69d4a1028cc54391f72a9aa74fbf2e10d09f",
+      "accepted_path": "archive_working/audits/reference_corpus_step3/A4/accepted/EBF_007/gemini.json",
+      "accepted_sha256": "b951b8babccd23e9c9d2b2244cc0ed45f81cd877cfc97f234572b41a2d9a5d18",
+      "dimensions": {
+        "noise_contamination": {
+          "score": 5,
+          "justification": "The extraction is completely free of any web or UI artifacts."
+        },
+        "factual_fidelity": {
+          "score": 3,
+          "justification": "The extraction includes external knowledge not present in the source text, specifically the month 'March', the exact date 'March 5', and the city 'Beijing'."
+        },
+        "completeness": {
+          "score": 5,
+          "justification": "The extraction successfully captures all key actors, economic targets, quotes, and the broader geopolitical context."
+        },
+        "coherence": {
+          "score": 5,
+          "justification": "The skeleton and SIP are logically organized and provide a clear, comprehensive narrative."
+        },
+        "inverted_pyramid": {
+          "score": 5,
+          "justification": "The skeleton contains the core news developments, while the SIP appropriately houses background context, quotes, and detailed numbers."
+        }
+      },
+      "overall_verdict": "minor_fixes",
+      "has_fixable_issues": true
+    }
+  },
+  "retained_extraction_files": {
+    "event_skeleton": {
+      "path": "data/extractions/event_skeletons/EBF_007.json",
+      "sha256": "0220b200228d7dd1ab7f53897bf40e72776346450adaba782e292429092a003c"
+    },
+    "shared_information_package": {
+      "path": "data/extractions/shared_information_packages/EBF_007.json",
+      "sha256": "ba7893671d17c9bafeeadc984a42efd08e3518e81a14418ab6b65af16ae43ba2"
+    }
+  },
+  "superseded_adjudication": {
+    "path": "archive_working/audits/reference_corpus_step3/superseded/results/extraction_review/adjudication_notes/EBF_007.json",
+    "sha256": "da293cffe7c0600aa14903d5e3cde1aad3ce3dcc7ff1187b15645d64e5c02384"
+  },
+  "input_sha256": {
+    "archive_early/audit_results/replacement_backups/raw_final90_before_replacement/EBF/EBF_007.txt": "b1dd0d296f811ba6c2e5f83dbab3c69e944266870144dd3555eb29535499a942",
+    "archive_working/audits/reference_corpus_step3/A4/inputs/data/human_articles/texts/EBF_007.txt": "7ba4b9a62415a747e2c5f4e9854276bbd67afc0f7d7e734ac454b19f727f310b",
+    "archive_working/audits/reference_corpus_step3/A4/parsed/judge_claude/EBF_007.json": "ceb479f19c21b610c22f3a2dc42ebc4e96e0021e035363c282da18c54bda9d58",
+    "archive_working/audits/reference_corpus_step3/A4/parsed/judge_gemini/EBF_007.json": "33fd92376872e5bc83053a12196b69d4a1028cc54391f72a9aa74fbf2e10d09f",
+    "archive_working/audits/reference_corpus_step3/A4/accepted/EBF_007/claude.json": "ee9671aa0e5ce836e16938dd1046b474fc67f5a10c220bdeba2d141858dabe81",
+    "archive_working/audits/reference_corpus_step3/A4/accepted/EBF_007/gemini.json": "b951b8babccd23e9c9d2b2244cc0ed45f81cd877cfc97f234572b41a2d9a5d18",
+    "data/extractions/event_skeletons/EBF_007.json": "0220b200228d7dd1ab7f53897bf40e72776346450adaba782e292429092a003c",
+    "data/extractions/shared_information_packages/EBF_007.json": "ba7893671d17c9bafeeadc984a42efd08e3518e81a14418ab6b65af16ae43ba2"
+  }
+}

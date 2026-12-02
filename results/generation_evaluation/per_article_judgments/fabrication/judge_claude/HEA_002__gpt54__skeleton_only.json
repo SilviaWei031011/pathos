@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "a lawyer who has become a prominent figure in vaccine litigation",
+      "why": "The source says Siri represented RFK Jr and ICAN but does not call him a 'prominent figure in vaccine litigation'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "revisited pandemic-era grievances",
+      "why": "The source mentions Covid-19 vaccine skepticism and a Fauci claim but does not characterize them as 'pandemic-era grievances'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "public health officials and mainstream medical organizations have continued to warn that falling confidence in routine childhood immunization can have immediate consequences",
+      "why": "The source does not mention warnings from public health officials or medical organizations beyond Henry Ford Health and CDC data."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Johnson, who has repeatedly questioned aspects of vaccine policy",
+      "why": "The source does not describe Johnson's broader history of questioning vaccine policy."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a point long central to anti-vaccine activism despite repeated research findings to the contrary",
+      "why": "The source notes both sides agreed no autism link was found but doesn't explicitly state this is central to anti-vaccine activism."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Those outbreaks have coincided with declining vaccination rates in some areas, giving the hearing a sharper real-world backdrop",
+      "why": "The scaffold mentions declining vaccination rates but the source article does not explicitly frame it as a 'backdrop' to the hearing."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the hearing repeatedly treated the unreleased report as a touchstone in a larger argument that vaccine science has been corrupted by institutional pressure",
+      "why": "Reasonable summary of the hearing's framing but uses interpretive language not directly in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 5
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "HEA_002",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

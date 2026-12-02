@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"When you remove this care, you are increasing stress, you are increasing mental illness, and in some cases, that is fatal\"",
+      "why": "This is presented as a direct quote from McCreight but is a paraphrase/rewrite of their actual words, which were different in structure and phrasing."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"This is part of a broader attack on science, expertise, and bodily autonomy.\"",
+      "why": "Presented as a direct quote but is a condensed paraphrase. The actual quotes were separate statements with different wording."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"A fertilized egg is a single cell. It doesn't have reproductive cells,\" explained Jess McLaughlin",
+      "why": "The source article attributes the single-cell argument to the article's narrative, not as a direct quote from McLaughlin specifically."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Development depends on a whole host of regulatory processes that go well beyond the initial genetic instructions.\"",
+      "why": "McLaughlin's actual quote used an actors/script analogy with different wording; this is fabricated as a direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"In the research I reviewed, I could not find a single example of a patient under the age of 18 receiving a phalloplasty,\" they said",
+      "why": "Presented as a direct quote from McCreight but the source doesn't give this as a verbatim quote in first person."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"When providers misunderstand sex and gender, trans patients can receive care that is less effective or even harmful,\" McLaughlin said",
+      "why": "The actual McLaughlin quote was \"You can get care that either is not as effective as it could be or even harmful\" - different wording presented as direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Even non-trans people should be concerned about what science-based misunderstanding by politicians could mean for their healthcare\"",
+      "why": "The actual quote was \"Even cis people should be afraid – what does this mean for their healthcare...\" - different wording fabricated as direct quote."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "making such programs financially untenable for many providers",
+      "why": "Reasonable inference from the rule blocking Medicaid/Medicare payments, though not explicitly stated in source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Advocates say this will exacerbate the profound vulnerabilities transgender people already face in custody",
+      "why": "No specific advocate statement about vulnerabilities in custody appears in the source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a definition of sex that leading scientists say does not exist in biology textbooks",
+      "why": "The 'biology textbooks' framing is not found in the source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the reasoning applied to transgender healthcare could extend to other contested forms of care",
+      "why": "Reasonable inference from McCreight's warnings about abortion and vaccines, though phrased more definitively."
+    }
+  ],
+  "counts": {
+    "fabrication": 7,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 42,
+  "_meta": {
+    "article_id": "HEA_001",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

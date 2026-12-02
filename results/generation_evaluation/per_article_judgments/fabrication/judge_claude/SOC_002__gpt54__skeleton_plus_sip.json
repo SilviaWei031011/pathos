@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "daily life narrowed into a pattern of fear",
+      "why": "Narrative embellishment not directly stated in source materials, though consistent with reported impacts."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Those allegations have become a central point of pressure on Somali childcare businesses, even as the evidence described publicly has been limited and uneven.",
+      "why": "The characterization of evidence as 'limited and uneven' is an editorial inference, though supported by the 12/5200 ratio and passed inspections."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The measure marked a direct local response to the fear spreading through immigrant communities in the city",
+      "why": "The source doesn't explicitly state the council measure was a 'direct response' to fear, though it's a plausible characterization."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The article does not establish the identities of all the people who appeared outside Somali institutions.",
+      "why": "Meta-commentary about the article itself is unusual for a reported piece; it mirrors scaffold language about disputes/uncertainties."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the accusations were amplified enough to draw attention to Somali childcare providers and, according to community members, to bring hostile people to their doors",
+      "why": "Reasonable inference connecting influencer allegations to harassment, consistent with source but not explicitly stated this way."
+    },
+    {
+      "category": "embellishment",
+      "claim": "exposed on two fronts at once",
+      "why": "Narrative framing/embellishment not directly from source materials."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "SOC_002",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

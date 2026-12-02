@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"Extreme volatility is uncomfortable, but when it reaches these levels it is usually short-lived,\"",
+      "why": "The article puts quotation marks around a paraphrase from the scaffold, creating a fake direct quote that does not match the human source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "cutting rates to cushion growth could worsen inflation, while raising rates to contain prices could deepen any slowdown.",
+      "why": "The source notes the Fed has no good tools for stagflation; explaining the interest rate dilemma is a standard, accurate economic inference."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "for those under the qualifying age",
+      "why": "The source mentions a \"possible 10% early-withdrawal penalty\"; specifying it applies to those under the qualifying age is standard financial knowledge."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "uncommon in the private sector",
+      "why": "The source says few U.S. workers have defined-benefit pensions; specifying this is true in the private sector is a plausible, accurate inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 3,
+    "embellishment": 0
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "EBF_004",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

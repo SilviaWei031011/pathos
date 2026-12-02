@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Watson died in Cold Spring Harbor",
+      "why": "The source says Watson died Thursday per his former lab, but does not state he died *in* Cold Spring Harbor specifically."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Francis Collins, who later became director of the National Institutes of Health",
+      "why": "The source says Collins was 'then-director' of NIH in 2019; saying he 'later became' director is a reasonable restatement but slightly vague."
+    },
+    {
+      "category": "embellishment",
+      "claim": "His death, reported Friday, has renewed attention to a career that helped reshape biology and medicine while ending under the shadow of public disgrace",
+      "why": "The scaffold notes 'renewed attention' but 'shadow of public disgrace' is editorial embellishment not directly stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Few researchers can claim a discovery as consequential as the double helix... few scientific reputations have been so publicly damaged",
+      "why": "Rhetorical framing not directly supported by source material, though not contradicted."
+    },
+    {
+      "category": "embellishment",
+      "claim": "broader anxieties about how scientific authority can be invoked in discussions of race and heredity",
+      "why": "Editorial commentary not present in source article or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the place most associated with the final chapter of that complicated legacy",
+      "why": "Narrative embellishment not directly stated in sources."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "SAT_002",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

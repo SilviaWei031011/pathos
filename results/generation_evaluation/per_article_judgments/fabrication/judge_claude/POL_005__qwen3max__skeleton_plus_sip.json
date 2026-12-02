@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Mark Kirk lost to Tammy Duckworth in 2014",
+      "why": "The source says 'a decade ago' but Kirk lost to Duckworth in 2016, not 2014. The article fabricates the specific year."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Tonight is about reclaiming our democracy",
+      "why": "The actual quote was 'We are ready to take our democracy back into our own hands.' This is a paraphrased/altered quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "I don't want my tax dollars funding bombs in Gaza, and I don't want candidates taking AIPAC money",
+      "why": "The actual quotes were about 'no AIPAC money' and 'U.S. tax dollars shouldn't be used to support Israel.' 'Bombs in Gaza' is fabricated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "framing the coming general election as a defense of democratic norms against what she described as rising authoritarianism",
+      "why": "No source mentions Stratton describing 'rising authoritarianism.' This characterization is not supported."
+    },
+    {
+      "category": "fabrication",
+      "claim": "progressive values are not optional—they're essential",
+      "why": "Biss's actual quotes were about doubling down on progressive values and fighting. This specific quote is fabricated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "in a race that has already drawn national attention",
+      "why": "No source mentions national attention being drawn to this race."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "where Democrats hold a significant registration advantage",
+      "why": "Not stated in sources but reasonably inferred from Illinois being described as a 'Democratic stronghold.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "the 19% turnout figure applied to this election",
+      "why": "The 19% turnout was from the 2024 primary, not Tuesday's election. The article conflates the two."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Biss, who received a late endorsement from retiring Rep. Jan Schakowsky after she rescinded earlier support for Miller over AIPAC ties",
+      "why": "Schakowsky endorsed Biss and withdrew Miller endorsement, but 'late endorsement' timing is not specified in sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "at the Dr. Martin Luther King Community Service Center on Chicago's South Side",
+      "why": "The source doesn't specify 'South Side' location for this polling place, though it's a reasonable inference."
+    },
+    {
+      "category": "fabrication",
+      "claim": "My story—from India to Central Illinois—is proof of America's promise",
+      "why": "This is a fabricated quote. The actual quote was about 'a kid like me' serving in Congress."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Her sentiment reflected a broader progressive push that influenced several races, particularly in the 9th District, where Schakowsky's withdrawal of support for Miller highlighted tensions over foreign policy",
+      "why": "The connection between Brockenborough's sentiment and a 'broader progressive push' is editorial interpretation not in sources."
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 52,
+  "_meta": {
+    "article_id": "POL_005",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

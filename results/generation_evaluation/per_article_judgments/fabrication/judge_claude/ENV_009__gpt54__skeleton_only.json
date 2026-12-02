@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "a developing El Niño later in 2026 would be closely monitored for signs of shifting rainfall across South Asia and other monsoon-sensitive regions",
+      "why": "South Asia is mentioned in the source only re: wildfires/CO2; monitoring monsoon-sensitive regions is a plausible inference but not stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a central concern for scientists and policymakers trying to assess future risks",
+      "why": "The source does not mention policymakers or describe this as a 'central concern'; this is editorial narration."
+    },
+    {
+      "category": "embellishment",
+      "claim": "It can affect agriculture, fisheries, energy demand, water supplies and disaster preparedness across multiple continents",
+      "why": "Water supplies and disaster preparedness are not specifically mentioned in the source; plausible but unsupported embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "That episode became one of the clearest modern examples of how a warming event in the Pacific can cascade into drought, crop stress, disrupted livelihoods and humanitarian strain in vulnerable regions",
+      "why": "Source mentions droughts/flooding and food security impact but 'crop stress', 'disrupted livelihoods', 'humanitarian strain' are editorial additions."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The event did not create long-term global warming, but it added to it, helping push temperatures to unprecedented levels",
+      "why": "Source says 2024 was 'boosted by El Niño conditions on top of long-term human-caused climate change'; the phrasing is editorial elaboration."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "each new ENSO forecast is now read not only as a seasonal weather signal but also as a factor that can temporarily intensify or mute the effects of climate change at the global scale",
+      "why": "This interpretive framing is not stated in the source but is a reasonable inference from the information given."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "impacts on Pacific fisheries and coastal economies in South America",
+      "why": "Source mentions reduced stocks for South American fishing communities; 'coastal economies' is a reasonable but unsupported extension."
+    },
+    {
+      "category": "embellishment",
+      "claim": "with potential implications for weather patterns, food security and economic resilience from the Americas to Africa, Asia and Europe",
+      "why": "Europe is not mentioned in the source as affected (only UK winter patterns); 'economic resilience' is editorial language."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "changing conditions in Australia and Indonesia",
+      "why": "Source describes typical effects on Australia and Indonesia during ENSO phases; applying this to the 2026 forecast is inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 4,
+    "embellishment": 5
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "ENV_009",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

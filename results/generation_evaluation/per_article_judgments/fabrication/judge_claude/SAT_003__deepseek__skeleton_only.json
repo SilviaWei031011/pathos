@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"We're at an inflection point,\" Jawando said in an interview, outlining a vision that moves beyond grant-making to active coalition-building and policy advocacy. \"The question is whether these technologies will entrench existing inequalities or foster a more equitable future. Philanthropy has a unique role to play in ensuring it's the latter.\"",
+      "why": "This quote is fabricated. The \"inflection point\" phrase was said by Shannon Farley, not Jawando. The rest of the quote is invented."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"This is exactly the type of issue we need to be focused on,\" Jawando said. \"It's about protecting the dignity and economic rights of individuals whose livelihoods are on the front lines of technological disruption.\"",
+      "why": "This quote attributed to Jawando does not appear in the source article and appears to be fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"When a major player like Omidyar makes this kind of deliberate turn and puts a leader like Michele at the helm, it validates the entire field of public-interest technology,\" Farley said. \"It tells other foundations that this is a serious, critical area for investment.\"",
+      "why": "This quote attributed to Farley is fabricated; her actual quotes in the source are different."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The goal is agency,\" said Jawando. \"It's not just about understanding AI, but about having the power to shape it, to say 'this use is acceptable and this one is not,' and to see the technology applied to our most pressing challenges.\"",
+      "why": "This quote is fabricated. Jawando said \"I just want people to feel agency and power\" but the rest is invented."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The legislation, signed last year, requires a worker's consent",
+      "why": "The source says \"recently implemented\" but does not say \"signed last year.\" This specific timing detail is fabricated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "who is stepping down",
+      "why": "The source does not say Kubzansky is \"stepping down\"; it only says Jawando succeeds him. The nature of his departure is unspecified."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "framing them as potential barriers to innovation and national competitiveness",
+      "why": "The source doesn't describe Trump's framing of the executive order this way; this is an inference about typical rationale."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the tens of billions invested annually by tech giants in AI research, development, and acquisition",
+      "why": "The source mentions \"hundreds of billions of dollars\" in valuations but doesn't specify \"tens of billions invested annually.\""
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "which promotes AI literacy and critique within Black communities",
+      "why": "Source says Wilson works with HBCUs and African American churches on AI literacy; \"critique\" is an added inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 62,
+  "_meta": {
+    "article_id": "SAT_003",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

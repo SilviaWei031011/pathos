@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "former U.S. President Donald Trump",
+      "why": "The scaffold explicitly lists Donald Trump's role as 'President of the United States', making the word 'former' a contradiction of the provided facts."
+    },
+    {
+      "category": "fabrication",
+      "claim": "roughly 500 kilometers northeast of Moscow",
+      "why": "The source texts do not provide the distance or direction of the Kostroma region relative to Moscow, making this an invented specific figure."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "told news agencies",
+      "why": "The source notes the information came from an anonymous official, making it a plausible inference that they spoke to the press or news agencies."
+    },
+    {
+      "category": "embellishment",
+      "claim": "decades-long commitment",
+      "why": "The source mentions 'long-term military assistance', but 'decades-long' adds a specific, exaggerated timeframe not supported by the text."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "UCW_007",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "That formulation reflects the balance ministers are trying to strike: backing the immediate work of health protection officials while leaving open the possibility...",
+      "why": "Adds political analysis and narrative flavor about the 'balance ministers are trying to strike' which is not explicitly in the source text."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The review Streeting promised is likely to focus on the same points now driving criticism...",
+      "why": "A logical deduction that the upcoming review will examine the main points of contention raised during the outbreak, though not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The outbreak has also exposed the difficulty of responding to a fast-moving infectious disease event in which early cases may not look obviously connected...",
+      "why": "A concluding thematic summary that adds narrative framing about the general difficulties of infectious disease response."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 5,
+  "_meta": {
+    "article_id": "HEA_010",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

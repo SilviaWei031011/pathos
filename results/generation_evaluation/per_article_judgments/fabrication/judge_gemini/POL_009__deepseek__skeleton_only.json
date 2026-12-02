@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "his two prior removals from government under Tony Blair",
+      "why": "The provided texts mention previous sackings but do not specify that there were two or that they occurred under Tony Blair."
+    },
+    {
+      "category": "fabrication",
+      "claim": "which was noted as potentially problematic for dealings with the US Congress",
+      "why": "The texts do not state that the advisory note mentioned his UK-China stance would be problematic specifically for dealings with the US Congress."
+    },
+    {
+      "category": "fabrication",
+      "claim": "particularly his understanding of the Clinton era, would be a vital asset",
+      "why": "The texts do not state officials argued his understanding of the Clinton era was an asset; they only mention his experience helping relations with Trump."
+    },
+    {
+      "category": "embellishment",
+      "claim": "revealing a tense process of disengagement and financial negotiation",
+      "why": "The texts mention the severance request and settlement, but describing the process as 'tense' is added narrative flavor."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "underscores the government’s desire to contain the financial and political cost of a decision that had soured rapidly",
+      "why": "A plausible analytical deduction based on the government negotiating the severance down from £500,000 to £75,000."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 45,
+  "_meta": {
+    "article_id": "POL_009",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "some of the sharpest weekly swings since the early days of the Covid pandemic six years ago",
+      "why": "The source says 'highest weekly gains since the Covid pandemic six years ago' referring to oil, not stock market swings in Asia."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Saudi, Emirati and Kuwaiti tanks are filling up",
+      "why": "Source says storage facilities are 'nearing capacity' — 'tanks are filling up' is a slightly dramatized paraphrase but not contradicted."
+    },
+    {
+      "category": "embellishment",
+      "claim": "as one regional resident put it, conditions on the ground feel 'apocalyptic'",
+      "why": "Source attributes 'apocalyptic' to accounts from Tehran specifically, not a generic 'regional resident'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The prospect of an intervention of the kind deployed in past supply shocks",
+      "why": "The reference to 'past supply shocks' is not in the source material but is a reasonable contextual inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "EBF_002",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

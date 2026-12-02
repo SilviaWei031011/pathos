@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "lacks clear authorization under international law or a UN Security Council mandate",
+      "why": "The source states the legal justification is 'nonexistent'; specifying a UN Security Council mandate is a plausible real-world example of this."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a narrative widely dismissed by historians and legal scholars",
+      "why": "Adds specific groups (historians and legal scholars) dismissing Putin's narrative, which is plausible flavor but not mentioned in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "perhaps titled War and Limited Operations",
+      "why": "The source explicitly states The New Yorker replaced 'War' with 'Limited Combat Operation' (implying 'Limited Combat Operation and Peace'), not this phrase."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "seize Hostomel Airport near Kyiv",
+      "why": "The source mentions a 'key airport near Kyiv'; naming it as Hostomel is an accurate real-world fact that a careful editor would allow."
+    },
+    {
+      "category": "embellishment",
+      "claim": "shattered by fierce resistance, logistical failures, and international support for Kyiv",
+      "why": "Adds specific reasons for Russia's failures in Ukraine that are historically accurate but not detailed in the provided source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Though details of that operation remain classified",
+      "why": "The source does not state that the details of the U.S. operation to capture Venezuelan President Nicolás Maduro are classified."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "UCW_001",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

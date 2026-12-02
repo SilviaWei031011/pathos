@@ -1,0 +1,44 @@
+{
+  "source_quotes": [
+    {
+      "quote": "Underlying inflation pressures were already rising ahead of the war in the Middle East and are set to intensify,",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as observing that inflation pressures were already building and likely to intensify."
+    },
+    {
+      "quote": "Following two consecutive strong readings... It's now increasingly clear that the economy not only slowed but stumbled...",
+      "handling": "altered",
+      "note": "Significantly condensed and altered into a new direct quote: 'The economy didn’t just slow; it stumbled at year-end,'"
+    },
+    {
+      "quote": "The government shutdown was certainly a major factor in the loss of momentum, but a sharp decline in consumption...",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as pointing to the shutdown and weaker consumption as the primary culprits."
+    },
+    {
+      "quote": "Interviews completed prior to the military action in Iran showed an improvement in sentiment from last month...",
+      "handling": "converted_indirect",
+      "note": "Paraphrased into indirect speech about sentiment improving before military action and dropping after."
+    }
+  ],
+  "invented_quotes": [
+    {
+      "quote": "The economy didn’t just slow; it stumbled at year-end,",
+      "why_flagged": "This is an altered, condensed version of Baird's original quote; the exact wording is not in the source."
+    }
+  ],
+  "counts": {
+    "preserved_direct": 0,
+    "converted_indirect": 3,
+    "omitted": 0,
+    "altered": 1,
+    "invented": 1
+  },
+  "_meta": {
+    "article_id": "EBF_005",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "quotation"
+  }
+}

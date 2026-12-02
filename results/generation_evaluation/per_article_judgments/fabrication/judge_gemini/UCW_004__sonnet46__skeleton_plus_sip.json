@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "she did not sugarcoat the obstacles",
+      "why": "Adds narrative flavor to DiCarlo's warning without contradicting the source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "suggesting the two tracks need not be mutually exclusive",
+      "why": "A plausible interpretation of DiCarlo calling the Board of Peace meeting an 'important next step' while speaking at the U.N."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a charge Israeli officials have leveled at the U.N. repeatedly over the course of the conflict",
+      "why": "While historically accurate, the provided text does not mention that Israeli officials have repeatedly leveled this charge during this specific conflict."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "framing Israel's position in terms of ancient right rather than contemporary international law",
+      "why": "A fair analytical contrast drawn from Saar's invocation of the Bible versus the Palestinians' invocation of international law."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "UCW_004",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

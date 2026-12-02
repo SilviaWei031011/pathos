@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "prosecutors described as a measure of accountability for women who had come forward",
+      "why": "Clayton's statement praised the verdict as 'vindication for victims' but the article paraphrases loosely as 'measure of accountability.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "The prosecution was led in court by lawyers including Elizabeth Espinosa",
+      "why": "Espinosa is identified as a prosecutor who addressed jurors, but calling her a leader of the prosecution team is not explicitly stated."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "praised the outcome, saying it reflected the strength of the case brought by federal prosecutors",
+      "why": "Clayton's actual statement focused on vindication for victims and sex trafficking being underaddressed, not 'strength of the case.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "one of the highest-profile federal sex trafficking prosecutions in New York in recent years",
+      "why": "Neither the scaffold nor the source article makes this comparative claim about the case's profile among prosecutions."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The defense maintained that the prosecution had built its case on unreliable recollections and retrospective regret",
+      "why": "'Retrospective regret' is not mentioned in the source; defense argued faulty memories and financial motives."
+    },
+    {
+      "category": "embellishment",
+      "claim": "isolated them, and then assaulted them when they were vulnerable or unable to consent",
+      "why": "The 'isolated them' framing is editorial narration not directly stated in the source or scaffold."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "With sentencing still months away",
+      "why": "Sentencing is Aug. 6; depending on when 'Monday' falls, this may or may not be 'months away' — minor inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "CLJ_003",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

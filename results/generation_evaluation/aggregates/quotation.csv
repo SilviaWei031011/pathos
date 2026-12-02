@@ -1,0 +1,9 @@
+task,judge,model,condition,n,n_with_source_quotes,mean_preservation_rate,mean_indirect_rate,mean_omitted_rate,mean_altered_rate,mean_n_invented,mean_n_source_quotes
+quotation,claude,gpt54,skeleton_only,90,90,0.0089,0.2369,0.7517,0.0025,0.156,12.52
+quotation,gemini,gpt54,skeleton_only,90,90,0.0084,0.3971,0.5919,0.0026,0.111,13.27
+quotation,claude,gpt54,skeleton_plus_sip,90,90,0.045,0.7234,0.1922,0.0394,0.511,12.57
+quotation,gemini,gpt54,skeleton_plus_sip,90,90,0.0384,0.7655,0.1471,0.049,0.289,13.59
+quotation,claude,gemini31,skeleton_only,90,90,0.008,0.2371,0.75,0.0049,0.122,12.41
+quotation,gemini,gemini31,skeleton_only,90,89,0.0119,0.384,0.5984,0.0057,0.133,13.23
+quotation,claude,gemini31,skeleton_plus_sip,90,90,0.0788,0.7247,0.1766,0.0199,0.267,12.64
+quotation,gemini,gemini31,skeleton_plus_sip,90,90,0.0627,0.7853,0.1257,0.0264,0.189,13.43

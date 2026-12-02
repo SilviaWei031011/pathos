@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "McLaughlin said that framing is scientifically untenable. A fertilized egg is a single-celled organism, she explained",
+      "why": "The source article does not specify McLaughlin's pronouns as she/her; it states McLaughlin uses they/them pronouns."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Transgender youth already face elevated rates of depression and suicidality, and access to affirming care has been associated in research with improved mental health outcomes.",
+      "why": "The source article does not mention elevated rates of depression/suicidality or research associating affirming care with improved outcomes."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the invocation of phalloplasty appeared to be designed to alarm rather than to accurately describe what care is actually being provided to minors",
+      "why": "This characterization of Oz's intent is not stated by McCreight or anyone in the source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The closures represent a significant contraction of access for transgender children, whose advocates and treating clinicians say rely on these services for their health and wellbeing.",
+      "why": "Reasonable inference from the source's discussion of care access reduction, though 'treating clinicians' are not specifically cited."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The public comment period has closed, and the administration has given no indication it intends to alter its course.",
+      "why": "The claim that the administration gave 'no indication it intends to alter its course' is not stated in the source materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Attempts to identify sex simply by appearance fail,\" McLaughlin said",
+      "why": "This is presented as a direct quote but the source article's actual quote is different; this is a paraphrase from the scaffold presented as a quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"This is part of a broader attack on science, expertise, and bodily autonomy,\" McCreight said",
+      "why": "The actual quote from the source is 'These attacks are fundamentally coming from a broader attempt to dismantle science and expertise and truth.'"
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "HEA_001",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

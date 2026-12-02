@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "The article does not suggest that all new tools or trends are inherently worthless, nor does it dismiss the reality that some people have specific medical needs.",
+      "why": "This is an editorial inference not explicitly stated in the source, though it is a reasonable reading of the article's tone."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The tension between expert advice and commercial or social-media messaging is central to the roundup.",
+      "why": "Analytical framing not explicitly stated in the source, though consistent with its content."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Better health, the article argued, is more often built through repetition than novelty",
+      "why": "This phrasing is an editorial flourish not directly from the source, though it captures the spirit of the advice."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "AP's reporting suggests that for most healthy people, the latter may create more confusion than benefit.",
+      "why": "Reasonable inference from the source material but not explicitly stated in those terms."
+    },
+    {
+      "category": "embellishment",
+      "claim": "public trust in established medical guidance has shown strains",
+      "why": "The source says doubts were raised but doesn't characterize it as 'public trust showing strains' specifically."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "its broad conclusion is that many heavily marketed wellness practices do not improve health in ways that justify their cost or complexity for most consumers",
+      "why": "Reasonable summary/inference but stated more definitively than the source article does."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "HEA_007",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

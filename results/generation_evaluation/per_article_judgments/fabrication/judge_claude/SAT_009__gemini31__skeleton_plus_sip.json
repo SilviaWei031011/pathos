@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "The mission is designed to test the Orion spacecraft's life support and operational systems in deep space.",
+      "why": "The source mentions science and operations but doesn't explicitly frame the mission as a test of life support and operational systems."
+    },
+    {
+      "category": "embellishment",
+      "claim": "standing fully upright at the Florida launch complex",
+      "why": "The source says it was transported vertically but doesn't specifically describe it 'standing fully upright' upon arrival."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the spacecraft will reach an altitude of approximately 40,000 miles",
+      "why": "Koch said '40,000 miles out' referring to orbital distance, not specifically altitude; minor recharacterization."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "allowing the crew to test systems relatively close to home before committing to the deep-space transit",
+      "why": "Plausible inference about the purpose of the Earth-orbit phase, but not explicitly stated in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Hansen, representing the Canadian Space Agency",
+      "why": "The source identifies Hansen as a 'Canadian astronaut' but never mentions the 'Canadian Space Agency' by name."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "it provides Orion with its primary propulsion and electrical power",
+      "why": "Cleaver said it provides 'the propulsion' and power; calling it 'primary' propulsion is a minor inference."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The service module for Artemis II was manufactured in Bremen, Germany",
+      "why": "Source says 'a key part of the Orion spacecraft... was made in Bremen'; calling it specifically the Artemis II service module is a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Because of the strict reliability requirements for human spaceflight, the design and construction process is highly demanding",
+      "why": "Source says 'everything on board has to work perfectly' but doesn't use the phrase 'strict reliability requirements for human spaceflight'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "independent experts cited in recent reports",
+      "why": "Source says 'experts believe' without characterizing them as 'independent' or referencing 'recent reports'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "highlighting the ongoing tension between ambitious timelines and the realities of deep-space engineering",
+      "why": "Editorial characterization not explicitly stated in the source material."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 5,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "SAT_009",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

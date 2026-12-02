@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The analysis arrives amid continued debate in the United States over the balance between individual action and systemic change.",
+      "why": "The source article does not discuss this broader policy debate context."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Critics of consumer-focused climate messaging have long argued that personal choices alone cannot solve a problem shaped by infrastructure, regulation and industry.",
+      "why": "No mention of critics or this debate in the source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Supporters of household-level action counter that consumer demand, social norms and cumulative behavior shifts can still play an important role.",
+      "why": "No mention of supporters or this counter-argument in the source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Heat pumps have become an increasingly prominent technology in climate policy debates because they can replace fossil-fuel heating systems in homes while also offering cooling in many cases.",
+      "why": "The source article does not discuss heat pumps' prominence in policy debates or their cooling capability."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The food estimate reflects a growing body of research showing that shifts within diets, not only wholesale dietary changes, can lower emissions.",
+      "why": "Plausible inference from the article's framing but not explicitly stated in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "in a country where driving is deeply embedded in daily life",
+      "why": "Not stated in the source article, though not contradicted."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 5
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "ENV_005",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

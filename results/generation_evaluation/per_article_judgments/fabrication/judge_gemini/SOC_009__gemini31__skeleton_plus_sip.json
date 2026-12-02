@@ -1,0 +1,23 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "local businesses inundated with damaged vehicles",
+      "why": "The source only mentions one specific tyre-fitting business getting 'busier and busier', which the generation generalizes to plural businesses being 'inundated'."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 0,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 5,
+  "_meta": {
+    "article_id": "SOC_009",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

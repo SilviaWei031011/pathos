@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The morning of October 10 began as a standard shift for the personnel at the Accurate Energetic Systems munitions plant",
+      "why": "Adds narrative flavor about how the day began, which is not detailed in the source text but does not contradict it."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "ATF investigators are now tasked with sifting through the sprawling debris field, analyzing blast patterns, and reviewing the facility's operational protocols",
+      "why": "Plausible details of what an ATF explosion investigation entails, though these specific methods are not explicitly stated in the sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "When a catastrophic failure occurs in such an environment, the resulting blast can obliterate the physical evidence necessary to determine the initial point of ignition.",
+      "why": "A logical deduction explaining why investigating an explosion at a munitions plant presents unique challenges."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Facilities that handle energetic materials and explosives operate under the constant shadow of potential disaster.",
+      "why": "Dramatic narrative commentary on the inherent risks of munitions manufacturing, added for flavor."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "DAA_009",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

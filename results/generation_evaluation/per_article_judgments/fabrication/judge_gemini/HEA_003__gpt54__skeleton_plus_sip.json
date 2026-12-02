@@ -1,0 +1,23 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "experts said a more robust national role would normally be expected in an outbreak of this scale",
+      "why": "The source notes the CDC previously took a more active role with reports and alerts, making it a reasonable inference that experts expect a robust national role."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 0
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "HEA_003",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

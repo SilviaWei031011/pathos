@@ -1,0 +1,83 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "James D. Watson",
+      "why": "The middle initial 'D.' is not provided in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "achieved with Francis Crick in Cambridge, England",
+      "why": "The location 'Cambridge, England' is not mentioned in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "then a postdoctoral researcher",
+      "why": "The source text describes him as a 24-year-old man but does not specify his academic title at the time."
+    },
+    {
+      "category": "fabrication",
+      "claim": "published in the journal Nature",
+      "why": "The journal 'Nature' is not mentioned in the source text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "CRISPR-based genome editing... and ancestry tracing through consumer genomics",
+      "why": "The source mentions tinkering with genetic makeup and tracing family trees, but the generation uses highly specific modern terminology not in the text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The Nobel Prize in Physiology or Medicine followed in 1962",
+      "why": "The specific prize category and the year 1962 are not provided in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "died of ovarian cancer... at age 37",
+      "why": "The cause of Rosalind Franklin's death and her exact age are not mentioned in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "never nominated for the prize, as Nobels are not awarded posthumously",
+      "why": "The rules regarding posthumous Nobel prizes and Franklin's nomination status are not in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "sequence all 3 billion base pairs of human DNA",
+      "why": "The specific figure of '3 billion base pairs' is not in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "ethical, legal, and social implications (ELSI)",
+      "why": "The specific acronym 'ELSI' and its full expansion are not provided in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "ideas long discredited by population genetics, which shows that genetic variation within racial groups far exceeds differences between them",
+      "why": "This specific scientific rebuttal from population genetics is not included in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Genetic screening for hereditary cancers, mRNA vaccines",
+      "why": "These specific medical applications are not mentioned in the source text."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "survived by his children",
+      "why": "The source mentions his son Rufus, making it a reasonable inference that he had children, though plural 'children' is an assumption."
+    }
+  ],
+  "counts": {
+    "fabrication": 11,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "SAT_002",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "ordinary strains can become existential threats",
+      "why": "Editorializing language not directly stated in source, though the general idea is supported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The experience of feeling unable to let go of someone, often taken in popular culture as evidence of profound romantic significance",
+      "why": "The 'popular culture' framing is added narration not explicitly in the source article."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a cycle of abuse and intermittent reinforcement rather than exceptional compatibility",
+      "why": "The term 'intermittent reinforcement' is not used in the source but is a reasonable psychological inference from the described pattern."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For all the commercial and cultural power of Valentine's Day, that conclusion may be less disheartening than it sounds",
+      "why": "Editorial commentary not present in the source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "not simply something they discover fully formed in one miraculous encounter",
+      "why": "Narrative flourish not directly stated in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "SOC_010",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

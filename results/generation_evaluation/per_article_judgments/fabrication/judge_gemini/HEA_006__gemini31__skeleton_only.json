@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Both recently experienced the abrupt onset of rapid heartbeats that demanded immediate medical attention",
+      "why": "The source states Daniel Moore first experienced this when he was about 30 and is now 60, meaning it was not a recent event for him."
+    },
+    {
+      "category": "embellishment",
+      "claim": "receiving digital alerts prompting them to seek medical care",
+      "why": "The sources mention smartwatches detecting erratic heartbeats but do not specifically describe digital alerts prompting users to seek care."
+    },
+    {
+      "category": "embellishment",
+      "claim": "low-energy electrical shocks",
+      "why": "The source mentions delivering an electric shock via a defibrillator but does not specify that the shocks are 'low-energy'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The Watchman is permanently implanted... for patients who may not be able to take long-term blood thinners.",
+      "why": "The source notes the Watchman closes off a clot-prone area; the permanence and blood-thinner details are accurate external medical knowledge."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "HEA_006",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

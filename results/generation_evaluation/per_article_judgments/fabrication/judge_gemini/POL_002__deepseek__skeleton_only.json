@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“This is about showing that we are ready,” ap Iorwerth told delegates... “I am prepared to lead the next Welsh government.”",
+      "why": "Invents direct quotes for Rhun ap Iorwerth that do not appear in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Everything we want to do comes back to that fundamental question of who is best placed to make decisions for Wales,” he said.",
+      "why": "Invents another direct quote for Rhun ap Iorwerth not found in the provided text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We can achieve more for the people of Wales and Scotland when our governments work together,” Swinney said",
+      "why": "Invents a direct quote for John Swinney; the source only paraphrases his video message."
+    },
+    {
+      "category": "fabrication",
+      "claim": "former Caerphilly MS who famously won a byelection against the odds in 2003",
+      "why": "The source mentions Whittle won the Caerphilly byelection but does not state he was an MS, that it was against the odds, or that it occurred in 2003."
+    },
+    {
+      "category": "fabrication",
+      "claim": "expanded 96 members elected through a fully proportional system",
+      "why": "The source mentions a new electoral system but does not specify 96 members or a fully proportional system."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "responding to growing concerns over classroom disruption and online safety",
+      "why": "Plausible inference for the motivation behind the policy to restrict smartphone use in schools."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "potentially from Welsh Labour or the Welsh Conservatives",
+      "why": "Plausible inference regarding which major parties Plaid Cymru might seek cooperation from in a minority government."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "seek cooperation from other parties on a case-by-case basis",
+      "why": "Plausible inference of how a minority government would operate to pass legislation."
+    },
+    {
+      "category": "embellishment",
+      "claim": "shifting from broad manifesto pledges to a specific, timed programme",
+      "why": "Adds narrative flavor about the nature of the roadmap compared to past manifestos."
+    },
+    {
+      "category": "embellishment",
+      "claim": "addressing a perennial grievance over internal connectivity",
+      "why": "Adds flavor about the coach link addressing a long-standing grievance, which is not in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "presenting a day-by-day plan",
+      "why": "Characterizes the 100-day roadmap as a 'day-by-day plan', adding unsupported narrative flavor."
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 3,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "POL_002",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

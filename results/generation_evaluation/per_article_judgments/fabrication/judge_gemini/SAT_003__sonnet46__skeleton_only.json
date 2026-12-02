@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"The pace of change has outrun a lot of traditional philanthropic thinking,\" Kubzansky said, describing the rationale for the organization's refocused strategy.",
+      "why": "Neither the input scaffold nor the human source article contains this quote from Mike Kubzansky."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Fallon Wilson... said the appointment reflects a growing recognition within philanthropy that the communities most vulnerable to AI's disruptive effects have largely been absent...",
+      "why": "The source mentions Wilson as a leader supported by the firm, but she is not quoted or paraphrased making any statements about the appointment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The #BlackTechFutures Research Institute has worked to build AI literacy in Black communities, arguing that informed civic participation requires people to understand the tools...",
+      "why": "The source mentions the institute works on AI literacy, but the specific argument about informed civic participation is added narrative flavor."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Under his leadership, the organization moved away from a broader portfolio of issues to concentrate more tightly on technology and its social implications...",
+      "why": "This is a plausible inference based on the source stating that Omidyar Network recently refined its focus to fill gaps in philanthropy's engagement with AI."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "SAT_003",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

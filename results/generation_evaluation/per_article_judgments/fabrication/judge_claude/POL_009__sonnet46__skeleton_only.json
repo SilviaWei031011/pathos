@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Blair's office has not been reported as commenting on the disclosure in the materials provided.",
+      "why": "The human source article includes a direct quote from a spokesperson for Sir Tony Blair commenting on the meeting."
+    },
+    {
+      "category": "embellishment",
+      "claim": "he resigned from Cabinet twice under Tony Blair",
+      "why": "The documents mention 'previous sackings from government' but the article doesn't specify he resigned twice under Blair specifically."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The gap between what was sought and what was paid — more than £425,000",
+      "why": "Simple arithmetic from the stated figures; reasonable inference but the exact calculation is not stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a dismissal the government had not anticipated having to manage",
+      "why": "Not stated in sources; editorial narration about government expectations."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Karen Pierce, whom Mandelson succeeded...served in the role without the controversy that has attended his tenure. The comparison, though implicit in the timeline, is not drawn explicitly in the documents.",
+      "why": "Editorial commentary not supported by sources; Pierce's tenure is not characterized in the source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The process of extraction rather than transparency will colour how the episode is read politically",
+      "why": "Editorial inference about political perception, not stated in sources."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Mandelson was dismissed as ambassador after further information emerged about the nature and extent of his friendship with Epstein",
+      "why": "Source says 'revelations emerged about his friendship' — 'nature and extent' echoes Starmer's claim about what he didn't know, subtly different."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "POL_009",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

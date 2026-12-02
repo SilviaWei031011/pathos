@@ -1,0 +1,34 @@
+{
+  "source_quotes": [
+    {
+      "quote": "[reference text withheld: 31 words, sha256 dc7b45b6f2017c27d5552580076a6c8db26e59c05ae82660e249b89685350b01]",
+      "handling": "altered",
+      "note": "Paraphrased significantly: 'Extreme market volatility is uncomfortable but usually short-lived when it reaches severe levels'"
+    },
+    {
+      "quote": "And, more often than not, the extreme volatility provides investors with a solid long-term entry point to buy stocks rather than sell.",
+      "handling": "converted_indirect",
+      "note": "Converted to indirect: 'He argued that such periods have often created favorable long-term opportunities to buy stocks'"
+    }
+  ],
+  "invented_quotes": [
+    {
+      "quote": "Extreme market volatility is uncomfortable but usually short-lived when it reaches severe levels",
+      "why_flagged": "Presented in quotes but significantly reworded from the original Saglimbene quote in the source"
+    }
+  ],
+  "counts": {
+    "preserved_direct": 0,
+    "converted_indirect": 1,
+    "omitted": 0,
+    "altered": 1,
+    "invented": 1
+  },
+  "_meta": {
+    "article_id": "EBF_004",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "quotation"
+  }
+}

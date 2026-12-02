@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "stepping into the crosshairs of a monthlong funding lapse",
+      "why": "Metaphorical language ('crosshairs') not in source material, but not factually wrong."
+    },
+    {
+      "category": "embellishment",
+      "claim": "at a moment of acute crisis",
+      "why": "Characterization not explicitly stated in sources, though implied by the described challenges."
+    },
+    {
+      "category": "embellishment",
+      "claim": "pervasive fear in immigrant communities",
+      "why": "Source says 'fear in communities'; 'pervasive' is an unsupported intensifier."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Critics say this policy has severely slowed disaster recovery funding for states hit by recent catastrophes",
+      "why": "'Severely' and 'recent catastrophes' are embellishments; source says 'delayed billions in disaster recovery dollars.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "the steep administrative climb ahead for the department",
+      "why": "Narrative flavor not directly from sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "His silence on reforms has alienated some key lawmakers",
+      "why": "Blumenthal leaning against is stated, but 'alienated' is an inference about the cause being silence specifically."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a sprawling department beset by overlapping crises",
+      "why": "Narrative characterization; source says 'sprawling Washington, D.C., campus' but 'overlapping crises' is editorial."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 6
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "POL_007",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

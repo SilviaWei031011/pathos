@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "complaints from road users continue to grow",
+      "why": "The source describes complaints but does not explicitly state they are 'growing' or increasing over time."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Her account has become one of the starkest personal examples of the hazards",
+      "why": "Editorializing not present in source material; characterizing her account as 'starkest' is unsupported narration."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the incident had left her shaken",
+      "why": "The source does not use the word 'shaken'; Williams describes concern and recovery but this specific emotional descriptor is added."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "That leaves many motorists facing repair costs themselves even when they believe poor road maintenance is to blame",
+      "why": "Reasonable inference from the data about councils rejecting compensation claims, though not explicitly stated in source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "businesses such as DJ Tyres say they are seeing the consequences arrive daily in the form of damaged wheels and tyres",
+      "why": "Source says 'busier and busier' but does not specify 'daily' arrival of consequences or mention 'wheels' specifically."
+    },
+    {
+      "category": "embellishment",
+      "claim": "As the wet conditions continue to shape road surfaces and defects remain hidden under standing water",
+      "why": "Narrative flourish about ongoing conditions not directly stated in source; source describes past conditions."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 5
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "SOC_009",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

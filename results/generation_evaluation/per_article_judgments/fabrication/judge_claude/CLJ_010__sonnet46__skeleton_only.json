@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "with the plenary calendar already crowded, the window for passage before the election is now considerably narrower",
+      "why": "The crowded plenary calendar is not mentioned in the source; the delay is noted but not attributed to calendar crowding."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a concern shared by a number of legal scholars and advocacy groups",
+      "why": "The source does not mention legal scholars or other advocacy groups sharing this concern; only Laura Redondo/Alliance is cited."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The proposed national law, if passed, would eliminate those requirements entirely",
+      "why": "Implied by the bill removing medical assessments, but the source doesn't explicitly say it would override Madrid's regional rules."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Silvia Claveria...has pointed to the coalition divisions as a significant factor in the bill's troubled progress",
+      "why": "Claveria commented on the delay from plenary move and a separate sentencing law issue, not specifically coalition divisions."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The Scottish experience has demonstrated how politically volatile the issue can become, even within broadly progressive political environments",
+      "why": "The source only mentions Scotland has a similar bill; no details about Scottish political volatility are provided."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Given the current polling landscape and the People's Party's evident determination to obstruct the legislation's passage",
+      "why": "No polling data or landscape is mentioned in the source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "what had been a slow-moving but relatively predictable legislative process",
+      "why": "The source describes it as a fast-track process, not slow-moving; characterization is editorializing."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Advocates have argued for years that requiring medical assessments...is both invasive and harmful",
+      "why": "The source mentions global medical bodies seeking to change such laws but doesn't use 'invasive' or attribute years of advocacy."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the uncertainty is a source of considerable anxiety",
+      "why": "The source says activists are 'concerned time is running out' but doesn't characterize it as 'considerable anxiety.'"
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "CLJ_010",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

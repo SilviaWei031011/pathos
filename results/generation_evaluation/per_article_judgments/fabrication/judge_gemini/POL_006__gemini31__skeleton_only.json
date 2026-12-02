@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "a central litmus test for the Republican base in the March 2026 political landscape",
+      "why": "The source and scaffold explicitly state the pressure is ahead of the November midterm elections, making March 2026 a fabricated date."
+    },
+    {
+      "category": "fabrication",
+      "claim": "comes after the former and current president launched an aggressive pressure campaign",
+      "why": "The source identifies Donald Trump as the current President; referring to the pressure campaign as coming from the 'former and current president' is inaccurate."
+    },
+    {
+      "category": "embellishment",
+      "claim": "places an undue burden on marginalized populations, the elderly, and rural Americans",
+      "why": "The source mentions people who cannot travel to present documents, but specifically naming marginalized populations, the elderly, and rural Americans is added flavor."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "legislation would inherently rely on the department's data and documentation standards to enforce the new electoral requirements",
+      "why": "The source notes states would hand voter data to DHS to screen for illegal voters, making it a plausible inference that the bill relies on DHS standards."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "POL_006",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

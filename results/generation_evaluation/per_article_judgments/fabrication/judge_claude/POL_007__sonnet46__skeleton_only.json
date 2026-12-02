@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Labowitz has noted that the department faces structural questions... including how DHS coordinates among its component agencies, how it handles oversight and accountability, and how it manages the legal and logistical complexity of mass deportation operations.",
+      "why": "Labowitz's quotes in the source are about predictability and trust regarding FEMA/disaster aid, not about immigration enforcement or DHS coordination."
+    },
+    {
+      "category": "embellishment",
+      "claim": "one of the most turbulent periods in the department's two-decade history",
+      "why": "Neither the scaffold nor the source article characterize this as one of the most turbulent periods in DHS history."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "For federal workers living paycheck to paycheck, the lapse has added financial strain to an already difficult period.",
+      "why": "The source mentions screeners struggling with fuel costs, taking side jobs, or leaving, making this a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "civil liberties advocates",
+      "why": "The source does not mention civil liberties advocates calling for changes; it mentions lawmakers and reform calls."
+    },
+    {
+      "category": "fabrication",
+      "claim": "He has no prior experience running a large federal agency and has not previously overseen immigration or disaster response operations at any level.",
+      "why": "Neither the source nor scaffold states he has no prior experience with these areas. This is an invented specific claim."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "has represented Oklahoma in the Senate since 2023",
+      "why": "The source says 13 years in Congress; his Senate tenure starting in 2023 is public knowledge and a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "what forecasters expect to be another active natural disaster season",
+      "why": "No mention of disaster season forecasts in the source or scaffold."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Kennedy has signaled support for Mullin's nomination",
+      "why": "Kennedy's quote supports the idea of needing someone to steer the ship, making support a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "businessman",
+      "why": "The source does not describe Mullin as a businessman, though it is publicly known."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "including how DHS coordinates among its component agencies",
+      "why": "This is attributed to Labowitz but she did not discuss this topic in the source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The nomination comes after weeks of escalating pressure on the department from multiple directions.",
+      "why": "The source doesn't specify 'weeks' of escalating pressure; this is narrative embellishment."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 3,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "POL_007",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

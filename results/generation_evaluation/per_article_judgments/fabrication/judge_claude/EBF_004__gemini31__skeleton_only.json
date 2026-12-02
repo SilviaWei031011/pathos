@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "sending crude oil prices to their highest levels in nearly two years",
+      "why": "The source says highest since summer 2022, which is closer to ~3 years, not 'nearly two years'. Minor temporal embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "raising deep concerns across global capitals and financial centers",
+      "why": "The source does not mention concerns across 'global capitals'; this is narrative embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a market suddenly starved of its standard daily supply",
+      "why": "Dramatic characterization not directly stated in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "local storage facilities have rapidly begun filling to capacity",
+      "why": "Source says 'filling up' but does not say 'to capacity'; slight embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "capping wells because the physical commodity simply has nowhere to go",
+      "why": "Source says producers are cutting output; 'capping wells' is an embellished detail not in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Traders and automated systems alike struggled to price in the cascading risks",
+      "why": "No mention of traders or automated systems in the source; narrative embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "waiting for the next headline out of the Middle East to dictate the market's direction",
+      "why": "Narrative color not supported by the source article."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Sustained high oil prices act as a heavy tax on both consumers and businesses, driving up the cost of manufacturing, transportation, and everyday goods while simultaneously depressing consumer spending.",
+      "why": "Source mentions stagflation but does not elaborate on these specific economic transmission mechanisms."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The Fed is tasked with a dual mandate of controlling inflation and maintaining maximum employment",
+      "why": "True fact about the Fed but not stated in the source; reasonable background knowledge."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "raising interest rates can cool domestic demand but cannot clear a geopolitical blockade or produce more oil",
+      "why": "Source says Fed has 'no good tools to fix' stagflation; this elaboration is a reasonable inference."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Liquidating these tax-advantaged accounts prematurely can trigger heavy tax liabilities",
+      "why": "Source says 'you may have to pay tax' — characterizing it as 'heavy tax liabilities' is an unsupported intensification."
+    },
+    {
+      "category": "embellishment",
+      "claim": "oil tankers remain stalled",
+      "why": "Source says traffic halted but does not describe tankers as 'stalled'; minor embellishment."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 3,
+    "embellishment": 8
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "EBF_004",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

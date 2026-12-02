@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The article's reporting noted that lower-income Americans had already been pulling back",
+      "why": "Self-referential phrasing ('The article's reporting noted') is unusual but the underlying claim is supported by source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "confidence can shape spending behavior, particularly at a moment when households are confronting rising fuel costs and a softer job market",
+      "why": "This is an editorial inference connecting sentiment to spending behavior; plausible but not directly stated in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The uncertainty over whether rates will move at all this year has become more pronounced since the conflict began",
+      "why": "The source mentions uncertainty about rate cuts but doesn't explicitly say it became 'more pronounced' since the conflict."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a trend that can reduce household wealth and damp spending among higher-income consumers",
+      "why": "The source says the Dow decline could impact wealthier households but doesn't use the phrase 'reduce household wealth' explicitly."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "If more of those refund dollars are diverted to filling up cars or paying higher household bills, the impact on broader consumption could be limited",
+      "why": "Plausible inference from the source's mention that higher gas costs could 'soak up' refund gains, but this specific framing is editorial."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "likely because investors expect inflation will remain high",
+      "why": "This explanation for rising mortgage rates is in the human source but presented as the generated article's own reasoning without attribution."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 4,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 5,
+  "_meta": {
+    "article_id": "EBF_005",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

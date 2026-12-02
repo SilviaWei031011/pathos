@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "ended without agreement in Istanbul late Friday",
+      "why": "The source states the talks stalled on the night of Nov. 7, not late Friday (which is when the overnight clashes were reported)."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "stalled on November 7 after Pakistan accused the Taliban-led government... of failing to rein in the... TTP",
+      "why": "The source links this accusation to the second round's collapse, but it's a reasonable inference that it also caused the third round to stall."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "twin explosions in the Afghan capital, Kabul, and Paktika province",
+      "why": "Describing two explosions occurring on the same day as 'twin explosions' is a plausible journalistic phrasing."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The Afghan interim government should hand over TTP members... or prevent them from carrying out attacks in Pakistan,” Sharif said",
+      "why": "This exact quote is fabricated and misattributed to Sharif; the source attributes this demand to Pakistan generally or Defense Minister Asif."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We will not hand over anyone,” Mujahid stated",
+      "why": "The source notes Afghan officials said they would not hand over TTP leaders, but does not provide this direct quote from Mujahid."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Pakistan has long sought “strategic depth” in Afghanistan... viewing it as a counter to Indian influence.",
+      "why": "The concepts of 'strategic depth' and countering 'Indian influence' are external facts not present in the provided source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "ending a previous ceasefire and carrying out near-daily attacks",
+      "why": "The source mentions an increase in attacks but does not state the TTP ended a previous ceasefire or carries out near-daily attacks."
+    },
+    {
+      "category": "embellishment",
+      "claim": "violating their interpretation of Islamic hospitality for fellow fighters",
+      "why": "Adds cultural and religious flavor to explain the Taliban's reluctance, which is not supported by the source text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "mirrors their own successful strategy against the United States",
+      "why": "Adds analytical flavor comparing the TTP negotiation suggestion to the Taliban's history with the US, which is not in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Islamic State-Khorasan (IS-K), which claimed the October 9 attacks in Kabul.",
+      "why": "The source explicitly states responsibility for the Oct. 9 attacks was unconfirmed and blamed on Pakistan, not claimed by IS-K."
+    },
+    {
+      "category": "embellishment",
+      "claim": "consolidating power amid economic crisis",
+      "why": "The mention of an economic crisis adds background flavor not found in the source text."
+    }
+  ],
+  "counts": {
+    "fabrication": 6,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 75,
+  "_meta": {
+    "article_id": "UCW_003",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

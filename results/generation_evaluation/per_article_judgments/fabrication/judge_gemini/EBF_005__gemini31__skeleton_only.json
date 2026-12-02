@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Analysts like Diane Swonk... are closely monitoring the fallout from the stalled hiring and the revised growth figures.",
+      "why": "The source quotes Swonk discussing inflation and interest rates, rather than specifically monitoring stalled hiring and revised growth figures."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "This sharp increase in energy costs acts as a regressive tax on the economy...",
+      "why": "The source notes gas prices squeeze household budgets, but characterizing it specifically as a 'regressive tax' relies on external economic knowledge."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Consumer spending, which traditionally accounts for the vast majority of U.S. economic activity and serves as its primary engine...",
+      "why": "The source discusses consumer spending but does not explicitly state that it accounts for the vast majority of U.S. economic activity."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a historic 43-day shutdown of the federal government",
+      "why": "The source mentions the 43-day government shutdown but does not explicitly describe it as 'historic'."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 5,
+  "_meta": {
+    "article_id": "EBF_005",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

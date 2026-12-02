@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "expected to take place later this year",
+      "why": "The source material explicitly states that the timing of the postponed county council elections remains uncertain and is waiting on a revised timetable."
+    },
+    {
+      "category": "embellishment",
+      "claim": "citing shared ideological ground and dissatisfaction with Reform’s current direction",
+      "why": "The source attributes dissatisfaction with Reform to Ben Habib's separate remarks, not explicitly to Advance UK's statement about considering a merger."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Activists Lucy White... and Steve Laws... were also present",
+      "why": "The source states Steve Laws backed Lowe on social media, but does not say he attended the event in person."
+    },
+    {
+      "category": "embellishment",
+      "claim": "That effort, co-led with Conservative MPs Nick Timothy, Esther McVey, and Gavin Williamson",
+      "why": "The source says Lowe set up the inquiry and it 'attracted the involvement' of the MPs, not that they co-led it."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 0,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "POL_004",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

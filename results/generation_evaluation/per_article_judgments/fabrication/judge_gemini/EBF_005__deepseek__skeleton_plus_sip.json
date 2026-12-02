@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "cooling markedly from its mid-2023 strength",
+      "why": "The source states the economy had strong growth in the second and third quarters of 'last year' (2025), not mid-2023."
+    },
+    {
+      "category": "fabrication",
+      "claim": "households were choosing to save or pay down debt rather than spend",
+      "why": "This directly contradicts the source, which states Americans have 'saved less' and lower-income families have 'run up more debts.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "initial estimate of 1.4% released last month",
+      "why": "The source mentions the initial estimate but not its release date; assuming it was released the previous month is a plausible inference for Q4 GDP."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "still above its 2% target",
+      "why": "The 2% inflation target is a well-known fact about the Federal Reserve, though not explicitly stated in the source text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "near-record number of job openings",
+      "why": "The source notes nearly 7 million job openings but does not characterize this figure as 'near-record.'"
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "EBF_005",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

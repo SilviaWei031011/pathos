@@ -1,0 +1,108 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "March 2024",
+      "why": "The article's dateline says 'March 2024' but no specific date or year is given in the source materials beyond the timeline ending around late February."
+    },
+    {
+      "category": "fabrication",
+      "claim": "during a campaign event",
+      "why": "Neither the scaffold nor the human source says Trump's remarks were made during a campaign event."
+    },
+    {
+      "category": "fabrication",
+      "claim": "repeated long-standing claims that Somali immigrants were responsible for rising crime and fraud",
+      "why": "The source quotes Trump saying 'the Somalis are ripping off the country'; no mention of 'rising crime' claims in his remarks."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Though nothing was stolen, the message was clear",
+      "why": "The source does not state whether anything was or was not stolen during the break-in."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We felt targeted just for being Somali.\"",
+      "why": "This quote does not appear in the source article or scaffold; it appears to be fabricated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Customer numbers have dropped sharply",
+      "why": "Source says he lost customers/had a shortage, but 'sharply' is an unsupported intensifier."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"as if I haven't lived here for 25 years.\"",
+      "why": "This quote is not in the source. Omar came to Columbus in 1998, but this specific quote is fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "While DeWine did not specify which centers were affected or whether any were Somali-owned",
+      "why": "The source does not say whether DeWine specified or didn't specify which centers were affected."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a measure critics say singles out immigrant providers",
+      "why": "No critics are quoted making this claim in the source materials; it's a plausible inference but unsupported."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"When public figures use dehumanizing language, it gives permission for others to act on it\"",
+      "why": "This quote is not in the source article. Musa's actual quotes are different."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a decision upheld by subsequent administrations",
+      "why": "The source does not mention subsequent administrations upholding the TPS termination decision."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Sending them back isn't just cruel—it's dangerous.\"",
+      "why": "This quote does not appear in the source article or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"This isn't just about immigration policy,\" said Omar. \"It's about whether we're seen as belonging here.\"",
+      "why": "This quote is fabricated; it does not appear in the source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a country many barely remember",
+      "why": "The source does not state that community members barely remember Somalia."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Advocates are pushing for congressional action to extend TPS or provide alternative protections",
+      "why": "No mention of advocates pushing for congressional action in the source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "reveals how national rhetoric, federal enforcement, and online activism can converge to destabilize local communities",
+      "why": "Editorial analysis not attributed to any source in the materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "amplified by conservative media and influencers",
+      "why": "Source mentions rightwing influencers but not 'conservative media' specifically amplifying Trump's remarks."
+    },
+    {
+      "category": "embellishment",
+      "claim": "his life changed overnight",
+      "why": "Dramatic characterization not stated in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 10,
+    "reasonable_inference": 2,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 55,
+  "_meta": {
+    "article_id": "SOC_002",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

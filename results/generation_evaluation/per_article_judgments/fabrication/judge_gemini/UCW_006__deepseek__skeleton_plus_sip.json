@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“They’re not willing to go far enough,” he said in Texas",
+      "why": "Converts a paraphrase from the scaffold into a direct quote. The actual quote in the source is \"don't want to quite go far enough.\""
+    },
+    {
+      "category": "fabrication",
+      "claim": "Trump acknowledged, “There is always risk when war occurs,”",
+      "why": "Converts a paraphrase from the scaffold into a direct quote. The actual quote is \"when there's war, there's a risk of anything\"."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We have had some important breakthroughs,” al-Busaidi said",
+      "why": "Converts a paraphrase from the scaffold into a direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "warning that flight options “might not remain available”",
+      "why": "Converts a paraphrase from the scaffold into a direct quote. The actual quote is \"there may not be\"."
+    },
+    {
+      "category": "fabrication",
+      "claim": "noting “encouraging signals” from negotiations but also “alarming” military movements.",
+      "why": "Converts paraphrased terms from the scaffold into direct quotes. The source uses \"positive messages\" and \"very worrying\"."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Secretary of State Rubio designated Iran a “state sponsor of wrongful detention” on Friday",
+      "why": "The source says the designation happened \"before his trip.\" Since the trip was announced on Friday, inferring the designation was Friday is plausible."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a goal that has eluded successive administrations",
+      "why": "Adds historical context not provided in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "stark, practical preparations for war visible in emptied embassy apartments",
+      "why": "Adds dramatic narrative detail (emptied apartments) that is a plausible extension of the authorized departure but not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "In a blunt email to staff",
+      "why": "Adds descriptive flavor (\"blunt\") to the email that is not explicitly in the source, though supported by the urgent tone."
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "UCW_006",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "They say the arrangement allowed the party to shift staffing costs away from itself and onto the European Parliament.",
+      "why": "Not explicitly stated in sources, but a reasonable inference from the prosecution's argument about 'substantial savings made at the expense of the European Parliament.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "the appeal has focused less on political rhetoric than on the mechanics of the European Parliament contracts",
+      "why": "Editorial characterization not directly supported by source material, though not contradicted."
+    },
+    {
+      "category": "embellishment",
+      "claim": "That possibility has given the case significance beyond the courtroom",
+      "why": "Narrative framing/editorializing not directly from sources, though a reasonable observation."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For Le Pen, the waiting period leaves in place a cloud over her political future",
+      "why": "Narrative embellishment not directly stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "She remains one of the best-known figures in French politics and has spent years trying to bring her party closer to power",
+      "why": "General characterization not explicitly in sources, though broadly consistent with background."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "CLJ_004",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

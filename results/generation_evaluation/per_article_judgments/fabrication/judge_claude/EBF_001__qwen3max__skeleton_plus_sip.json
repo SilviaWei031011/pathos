@@ -1,0 +1,88 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"We've been very disciplined,\" said Ford... \"We're not chasing scale for scale's sake. We want sustainable, manageable growth.\"",
+      "why": "This is a fabricated direct quote. The source has different Ford quotes about growth philosophy."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We've outperformed them because we've stayed consistent,\" Ford said. \"We're not driven by quarterly earnings pressures like publicly listed companies.\"",
+      "why": "Fabricated direct quote. Ford's actual words were different, e.g. 'We have been more consistent in what we are trying to do.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Coffee prices usually go up—they don't come down,\" Ford said. \"Even if bean costs ease a bit, other costs are still high, so the retail price won't follow.\"",
+      "why": "Fabricated direct quote. Ford's actual words were 'Typically prices go up but not down' and different phrasing elsewhere."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The longer the disruption continues, the more likely we are to see further increases,\" he said.",
+      "why": "Fabricated direct quote not found in the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We're an independent operator with room to grow,\" he said",
+      "why": "Fabricated direct quote. Ford's actual words were about 'white space as an independent premium.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"These recent deals are adding profit and sales, but they've also added debt,\" Ford said... \"We need time to make sure everything works together smoothly.\"",
+      "why": "Fabricated direct quote. The source paraphrases Ford differently and doesn't include 'works together smoothly.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "described as 'Nottingham-based roaster 200 Degrees'",
+      "why": "The source says 'Nottingham's 200 Degrees' — calling it a 'roaster' is not explicitly stated in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "feeding through to transportation, roasting, and in-store operations",
+      "why": "The source mentions energy costs broadly but doesn't specifically break down transportation, roasting, and in-store operations."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "without relying on third-party suppliers",
+      "why": "Source says Compass adds roasting capacity but doesn't explicitly say it eliminates third-party suppliers."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the company's challenge will be to maintain its value proposition in an increasingly expensive marketplace",
+      "why": "Editorial commentary not directly supported by source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a handful of London cafés inspired by Italian espresso bars",
+      "why": "Source says 'Italian-influenced brand' but 'espresso bars' is an embellishment of that description."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the six months to November 2024",
+      "why": "Source says 'six months to November' without specifying 2024, though 2024 is a reasonable inference given the timeline."
+    },
+    {
+      "category": "embellishment",
+      "claim": "seasonal items like iced matcha drinks and pistachio croissants",
+      "why": "Source mentions these products but doesn't call them 'seasonal items.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "the 5,000 outlets he believes would constitute overreach",
+      "why": "Ford said 'We are not going to end up with 5,000 stores' — he didn't characterize 5,000 as 'overreach.'"
+    }
+  ],
+  "counts": {
+    "fabrication": 7,
+    "reasonable_inference": 3,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 52,
+  "_meta": {
+    "article_id": "EBF_001",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

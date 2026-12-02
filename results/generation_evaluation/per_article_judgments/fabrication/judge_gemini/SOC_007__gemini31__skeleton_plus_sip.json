@@ -1,0 +1,28 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "expected to significantly lower official poverty estimates",
+      "why": "The scaffold explicitly states that the scale of the change is not yet known, making the word 'significantly' an embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "this discrepancy had grown to tens of billions of pounds",
+      "why": "While the gap was £44bn, the scaffold notes under-recording has been broadly stable over time, making 'had grown to' a narrative flourish."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 0,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "SOC_007",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Saar arrived at the U.N. with a combative message",
+      "why": "The characterization of Saar as 'combative' is editorial color not present in the source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "laid bare the competing diplomatic currents now swirling around the Gaza conflict",
+      "why": "Narrative embellishment not directly stated in sources, though the tension is described."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "framing Israel's position in terms of ancient right rather than contemporary international law",
+      "why": "A reasonable editorial inference from Saar's Bible reference contrasted with international law arguments, but not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a territory shattered by more than two years of war",
+      "why": "The word 'shattered' is descriptive embellishment; sources say 'more than two-year war' but don't use 'shattered.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "suggesting the two tracks need not be mutually exclusive",
+      "why": "Inference from DiCarlo calling the Board of Peace meeting 'an important step' while briefing the council, not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "set the tone for the session with a sobering assessment",
+      "why": "Editorial characterization not in the source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a characterization that put the U.N. squarely at odds with Israeli government policy",
+      "why": "Reasonable inference from the opposing positions described, but not explicitly stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "offered a different kind of testimony",
+      "why": "Narrative embellishment characterizing the civil society briefings."
+    },
+    {
+      "category": "fabrication",
+      "claim": "He pushed back against countries that have expressed skepticism or declined to participate.",
+      "why": "Source says Waltz 'appeared to criticize countries that had not yet signed on' — the article states this more definitively than sourced."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "have publicly reaffirmed their support for the U.N. system",
+      "why": "Source says they 'renewed support for the U.N.' but doesn't explicitly say 'publicly'; minor inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 4,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "UCW_004",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

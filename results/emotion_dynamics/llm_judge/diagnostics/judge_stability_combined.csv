@@ -1,0 +1,29 @@
+scope,judge_id,dimension,threshold,n_segments,mean_rho,min_rho,max_rho,notes
+pooled_n50,gpt54,surprise,0.0,50,0.8464,0.7927,0.8673,OK
+pooled_n50,gpt54,surprise,0.05,48,0.8262,0.7654,0.8498,OK
+pooled_n50,gpt54,surprise,0.1,33,0.7263,0.6674,0.8087,OK
+pooled_n50,gpt54,surprise,0.15,17,0.7348,0.6319,0.9156,OK
+pooled_n50,gpt54,surprise,0.2,8,0.6291,0.3133,0.8434,OK
+pooled_n50,gpt54,disgust,0.0,50,0.9286,0.909,0.9453,OK
+pooled_n50,gpt54,disgust,0.05,13,0.8641,0.7694,0.9545,OK
+pooled_n50,gpt54,disgust,0.1,9,0.8262,0.6752,0.9705,OK
+pooled_n50,gpt54,disgust,0.15,4,1.0,1.0,1.0,low power (n<5)
+pooled_n50,gpt54,disgust,0.2,3,1.0,1.0,1.0,low power (n<5)
+pooled_n50,sonnet46,surprise,0.0,50,0.9695,0.9515,0.9821,OK
+pooled_n50,sonnet46,surprise,0.05,50,0.9695,0.9515,0.9821,OK
+pooled_n50,sonnet46,surprise,0.1,45,0.9606,0.935,0.9779,OK
+pooled_n50,sonnet46,surprise,0.15,32,0.9667,0.9382,0.9878,OK
+pooled_n50,sonnet46,surprise,0.2,19,0.9401,0.9008,0.9932,OK
+pooled_n50,sonnet46,disgust,0.0,50,0.9731,0.9555,0.9898,OK
+pooled_n50,sonnet46,disgust,0.05,42,0.9623,0.936,0.9893,OK
+pooled_n50,sonnet46,disgust,0.1,24,0.9905,0.9756,1.0,OK
+pooled_n50,sonnet46,disgust,0.15,19,0.9804,0.9499,1.0,OK
+pooled_n50,sonnet46,disgust,0.2,15,0.9769,0.9437,1.0,OK
+orig_n=20,gpt54,surprise,0.0,20,0.7988,0.6596,0.9127,baseline
+ext_n=30,gpt54,surprise,0.0,30,0.8675,0.8231,0.9244,baseline
+orig_n=20,gpt54,disgust,0.0,20,0.8768,0.805,0.9242,baseline
+ext_n=30,gpt54,disgust,0.0,30,0.9578,0.9381,0.977,baseline
+orig_n=20,sonnet46,surprise,0.0,20,0.9522,0.9002,0.9821,baseline
+ext_n=30,sonnet46,surprise,0.0,30,0.9666,0.9427,0.9831,baseline
+orig_n=20,sonnet46,disgust,0.0,20,0.9679,0.9491,0.9889,baseline
+ext_n=30,sonnet46,disgust,0.0,30,0.9761,0.9591,0.9925,baseline

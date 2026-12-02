@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "warned months before appointing Peter Mandelson",
+      "why": "The source states Starmer was warned on 11 December 2024, just nine days before Mandelson was confirmed, not months before."
+    },
+    {
+      "category": "fabrication",
+      "claim": "prior removals from government roles during the Blair and Brown administrations",
+      "why": "The provided texts mention previous sackings but do not mention the Brown administration."
+    },
+    {
+      "category": "fabrication",
+      "claim": "A briefing memo... noting Epstein’s connections to figures including Bill Clinton, Ghislaine Maxwell, and the Duke of York.",
+      "why": "The 2002 memo mentions Clinton and the Duke of York; Maxwell was referenced in later vetting questions, not the 2002 memo."
+    },
+    {
+      "category": "fabrication",
+      "claim": "former Labour cabinet minister and EU trade commissioner",
+      "why": "The source texts do not mention Mandelson serving as an EU trade commissioner."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"I was given advice, but not the complete picture,\" he told reporters last month.",
+      "why": "This is a fabricated quote. The source only states Starmer maintained he did not know the \"extent and depth\" of the relationship."
+    },
+    {
+      "category": "embellishment",
+      "claim": "made public in early October 2025",
+      "why": "The exact month of publication is not provided, though October 2025 plausibly follows the September 2025 events."
+    },
+    {
+      "category": "embellishment",
+      "claim": "expected to return to power in the U.S. later that year",
+      "why": "The source mentions relations with Trump's White House but does not explicitly state expectations of his return to power."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "revelations about his friendship with Epstein resurfaced in the media",
+      "why": "The source says 'revelations emerged'; inferring they surfaced in the media is highly plausible for a public figure."
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 75,
+  "_meta": {
+    "article_id": "POL_009",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

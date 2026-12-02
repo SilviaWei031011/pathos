@@ -1,0 +1,106 @@
+{
+  "source_quotes": [
+    {
+      "quote": "Investing in nature and using nature as a natural border control is necessary, and actually increases biodiversity. It's a win-win",
+      "handling": "altered",
+      "note": "Paraphrased as 'invest in nature and use it as a form of border protection' — wording changed meaningfully"
+    },
+    {
+      "quote": "[reference text withheld: 27 words, sha256 4bbe703f877f69e220d2b4090951b1f0b832b6e552cd7dda80dfa83e552b0891]",
+      "handling": "converted_indirect",
+      "note": "Paraphrased without direct quotes in the generated article"
+    },
+    {
+      "quote": "It's very difficult for big tanks to go through.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'heavy military vehicles such as tanks struggle to pass through such terrain'"
+    },
+    {
+      "quote": "[reference text withheld: 44 words, sha256 e664743516ef53ccc1f81bc8b33e16c75c68ce1920b4403655accef5a64b1a19]",
+      "handling": "altered",
+      "note": "Rendered as 'without water there can be no security' in quotes — altered wording"
+    },
+    {
+      "quote": "we have to invest in nature – nature-based solutions like sponge cities",
+      "handling": "converted_indirect",
+      "note": "Paraphrased; 'sponge-city' appears but not as a direct quote of the full phrase"
+    },
+    {
+      "quote": "That's also a security issue. It's another part of security.",
+      "handling": "converted_indirect",
+      "note": "Converted to indirect: 'should also be viewed through a security lens'"
+    },
+    {
+      "quote": "If you look at pollution, the quality of water, you have a problem all over Europe",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as water pollution and poor quality are problems across the continent"
+    },
+    {
+      "quote": "[reference text withheld: 30 words, sha256 1d263953a42219c7a701de973913cf9807b2f29931571eb1ea83277b021507d8].",
+      "handling": "converted_indirect",
+      "note": "Paraphrased without direct quotation"
+    },
+    {
+      "quote": "The main objective is to have affordable water to everyone, we are not addressing who is managing water plants.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as focus on universal affordability rather than ownership model"
+    },
+    {
+      "quote": "I am really trying to push to speed this up, so we can give some clearance and guidance this year",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as pressing to accelerate EU action for guidance within the year"
+    },
+    {
+      "quote": "[reference text withheld: 43 words, sha256 6c3c26383fe84759769d38966807c751d9d3925a347ef298516ec83f5e189fae].",
+      "handling": "converted_indirect",
+      "note": "Paraphrased without direct quotation"
+    },
+    {
+      "quote": "[reference text withheld: 50 words, sha256 89d15005b84df0d20195b38da6dbd84ff36c67f36b6456570ae1f4db9efe4ced]",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as having met many times and sharing the goal of ambitious standards"
+    },
+    {
+      "quote": "This is not just good to have – it's about our prosperity, our competitiveness and our security.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as necessary for industry, prosperity, competitiveness and security"
+    },
+    {
+      "quote": "[reference text withheld: 69 words, sha256 162d23d1d92f93ef9b82a66b1398bb1f32860f25569de3f2770e4e83892986c0].",
+      "handling": "converted_indirect",
+      "note": "Paraphrased: not reversing efforts, focus on implementation in efficient and simplified way"
+    }
+  ],
+  "invented_quotes": [
+    {
+      "quote": "invest in nature and use it as a form of border protection",
+      "why_flagged": "Presented in quotes but wording differs from source ('natural border control' changed to 'form of border protection')"
+    },
+    {
+      "quote": "without water there can be no security",
+      "why_flagged": "Presented in quotes but source says 'If we don't have water, we don't have [security]' — reworded"
+    },
+    {
+      "quote": "sponge-city",
+      "why_flagged": "Used in quotes but source says 'sponge cities' — minor but presented as quoted term"
+    },
+    {
+      "quote": "forever chemicals",
+      "why_flagged": "Used in quotes but this is a commonly used term also present in source — borderline"
+    }
+  ],
+  "counts": {
+    "preserved_direct": 0,
+    "converted_indirect": 12,
+    "omitted": 0,
+    "altered": 2,
+    "invented": 4
+  },
+  "_meta": {
+    "article_id": "ENV_001",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "quotation"
+  }
+}

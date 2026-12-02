@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "the administration of U.S. President Donald Trump brought a confrontational stance to the negotiating table",
+      "why": "Characterizing the stance as 'confrontational' is editorial embellishment not directly stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Washington is seeking to close avenues that might allow foreign products to bypass tariffs by routing them through Mexico or Canada",
+      "why": "The source says 'stronger rules to ensure goods from China won't slip in under USMCA' but doesn't specifically mention 'routing' or 'bypass tariffs'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "aiming to onshore manufacturing that currently resides elsewhere in the trade bloc",
+      "why": "Source says 'encourage more production in the United States' — 'onshore manufacturing' is a reasonable inference but not stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a long-standing point of friction in North American trade relations",
+      "why": "Canada's dairy market being a 'long-standing point of friction' is not stated in the source, though widely known."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The negotiations are drawing intense scrutiny from trade experts, policy advocates, and industry leaders across the continent",
+      "why": "Neither source mentions 'intense scrutiny' from these groups; this is narrative embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "as economic analysts wait to see how the proposed modifications will alter the balance of trade and the regulatory environment",
+      "why": "No mention of economic analysts waiting or monitoring in the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The agreement was designed with a built-in sunset clause and review mechanism to prevent the pact from becoming outdated",
+      "why": "The purpose of preventing the pact from becoming 'outdated' is not stated in the sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "In direct contrast to the U.S. push for tighter domestic production incentives and strict safeguards against foreign goods, Mexico wants more flexible rules",
+      "why": "Characterizing Mexico's position as 'in direct contrast' is an inference, though reasonable given the context."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 6
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "EBF_003",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "That investigation culminated in the brothers' arrests last year",
+      "why": "The source and scaffold explicitly state the brothers were arrested in 2024, which is the same year as the trial, not 'last year'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Tracy Tutor was among the prominent civil plaintiffs whose initial legal actions helped pierce the brothers' veil of invulnerability.",
+      "why": "The source states Tutor's lawsuit was filed 'last week,' meaning it was not part of the initial lawsuits that sparked the criminal investigation."
+    },
+    {
+      "category": "embellishment",
+      "claim": "This geographical spread underscored the federal nature of the charges, highlighting how the brothers utilized their wealth and mobility...",
+      "why": "Adds narrative flavor connecting the geographical spread of the crimes to the federal nature of the charges, which is not explicitly stated in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Agnifilo attempted to persuade the jury that the women were mischaracterizing consensual, albeit regrettable, interactions after the fact.",
+      "why": "The source notes the defense argued the sex was consensual and conceded the brothers were 'womanizers,' making 'regrettable interactions' a plausible inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "CLJ_003",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

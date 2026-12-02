@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Mahmood has made clear she sees the credibility of policing — and the confidence of the public — as being at stake.",
+      "why": "The source notes that public faith in policing has been battered, but does not explicitly state that Mahmood herself has made this specific point clear."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Mahmood's allies point to Scotland",
+      "why": "The source mentions the Scottish merger as a precedent that saved money but had problems, but does not attribute this specific talking point to Mahmood's allies."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Senior Tories argue that restructuring risks becoming a distraction from frontline delivery.",
+      "why": "The source says Conservatives question the evidence that cutting forces reduces crime, but does not mention them arguing it would be a distraction from the frontline."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 0,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "CLJ_009",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "On a Wednesday morning in mid-February",
+      "why": "Invented specific day and month not present in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "wall of gleaming stainless-steel dispensers",
+      "why": "Adds descriptive flavor about the store's interior that is not supported but not contradictory."
+    },
+    {
+      "category": "fabrication",
+      "claim": "carefully refilling a glass bottle with lavender-scented hand soap",
+      "why": "Invented specific details about the bottle material and soap scent; the source only mentions liquid hand soap."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Aaralyn Holt topped up her containers with laundry detergent and essential oils.",
+      "why": "Fabricated named entity (Aaralyn Holt) and invented actions not found in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“It feels rewarding,” she said. “It gives me a sense that I have some control, that I’m making a positive choice.”",
+      "why": "Fake quote. The source provides different direct quotes for Julie Hughes."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We should think of waste strategies as a hierarchy: reduce first, then reuse, then recycle,” said Shelie Miller. “But a reusable container isn’t inherently better...\"",
+      "why": "Fake quote. Paraphrases Miller's viewpoints from the source into an invented direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“That’s six years of bottles, pumps, and caps that didn’t get made, used once, and thrown away.”",
+      "why": "Fake quote. Hawaii's actual quote in the source is different."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a dishwasher using heated water changes the equation versus a quick hand rinse.",
+      "why": "Plausible inference expanding on the source's mention of water and electricity used at home to clean reusables."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The break-even point is very sensitive to consumer behavior,” Miller explained.",
+      "why": "Fake quote attributed to Miller."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“It works best when it’s incorporated into your normal errands,” she said.",
+      "why": "Fake quote attributed to Miller."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Items can be multi-layered or have pumps and springs, and pieces smaller than two inches often just fall through the sorting machinery,” said Carly Snider",
+      "why": "Fake quote. Paraphrases Snider's statements into an invented direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“If millions of people are doing these small actions, it adds up to meaningful change,” she said.",
+      "why": "Fake quote. Alters Miller's actual direct quote from the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 10,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "ENV_004",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

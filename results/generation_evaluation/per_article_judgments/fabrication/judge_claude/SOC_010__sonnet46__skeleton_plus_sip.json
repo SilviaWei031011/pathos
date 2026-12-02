@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "an idea that has sold billions of greeting cards",
+      "why": "No mention of greeting cards or their sales in the source material; this is added color."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Some people misread intense chemistry and inconsistency as destiny,\" Pavitt has said, \"when it may reflect unhealthy emotional patterns and anxiety.\"",
+      "why": "This is presented as a direct quote from Pavitt but is actually paraphrased scaffold language, not her actual words from the source article."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "though it is worth noting that Plato recorded it as a playful speech at a dinner party, not a cosmological fact",
+      "why": "Reference to the Symposium's dinner-party setting is accurate general knowledge but not stated in the source materials provided."
+    },
+    {
+      "category": "embellishment",
+      "claim": "powered countless films",
+      "why": "Not mentioned in source materials; added narrative embellishment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The intermittent reward, researchers concluded, was what made the bond so difficult to break",
+      "why": "The source says alternation created strongest bonds; framing it as 'intermittent reward' is a plausible inference but not the exact language used."
+    },
+    {
+      "category": "embellishment",
+      "claim": "perhaps not the message the greeting card industry would choose",
+      "why": "Greeting card industry framing is not in the source; added for rhetorical effect."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "His model found that individuals typically had not one uniquely compatible match, but multiple stable compatible partners",
+      "why": "The word 'typically' adds a degree of generality not explicitly stated in the source, though the overall claim is supported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Earlier European conceptions of love were less tied to exclusivity and sexuality,\" Swami has noted",
+      "why": "Presented as a direct quote from Swami but is a paraphrase; actual quote in source is different wording."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 3,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 22,
+  "_meta": {
+    "article_id": "SOC_010",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

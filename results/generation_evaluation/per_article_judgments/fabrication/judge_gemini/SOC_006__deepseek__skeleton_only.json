@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“We need to close our borders,” he declared",
+      "why": "This is a fabricated quote attributed to Geert Wilders; it does not appear in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a dispute over measures to limit family reunification for refugees",
+      "why": "The source mentions a dispute over migration policy, but does not specify that it was about limiting family reunification."
+    },
+    {
+      "category": "fabrication",
+      "claim": "including the European Convention on Human Rights and the United Nations Refugee Convention",
+      "why": "The source mentions a breach of international treaties but does not name these specific conventions."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Daniëlle Vergauwen voiced a widespread anxiety: “I’m worried my children won’t be able to find a home.”",
+      "why": "This is a fake quote. The source contains a different quote from Vergauwen with a similar sentiment, but not these exact words."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We need to look at the human beings behind the term ‘asylum-seeker,’” she argues. “These are people fleeing war and persecution. The discussion is so dehumanizing.”",
+      "why": "These are completely fabricated quotes attributed to Palwasha Hamzad."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Wilders has successfully “bundled” the issues... “By connecting these two crises, he speaks directly to the everyday concerns of voters...\"",
+      "why": "These are completely fabricated quotes attributed to Professor Léonie de Jonge."
+    },
+    {
+      "category": "fabrication",
+      "claim": "including the center-right VVD",
+      "why": "The VVD party is a fabricated named entity not mentioned in the provided text or scaffold."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "citing his party’s anti-Islam stance and policies they view as unconstitutional",
+      "why": "A plausible inference for why mainstream parties rule out working with Wilders, given his anti-Islam stance is noted in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "This raises the specter of a fragmented parliament and protracted negotiations, potentially leaving the country in a political limbo",
+      "why": "A plausible inference based on the source's note that Wilders is unlikely to piece together a coalition."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The outgoing government’s stance suggests a path focused on management rather than moratoriums.",
+      "why": "Narrative flavor summarizing the government's position without contradicting the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 7,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "SOC_006",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

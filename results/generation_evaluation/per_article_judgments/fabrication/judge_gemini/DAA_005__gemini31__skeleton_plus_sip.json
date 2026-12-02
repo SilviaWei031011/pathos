@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "tearing through residential neighborhoods and commercial districts alike",
+      "why": "Adds narrative flavor about the specific types of districts affected, which is not explicitly detailed but plausible given the widespread damage."
+    },
+    {
+      "category": "embellishment",
+      "claim": "As daylight broke on Thursday, the human toll of the disaster became painfully clear",
+      "why": "Adds dramatic timing and narrative framing (daylight breaking) not specified in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "residents gathered around communal stations to charge their mobile phones, seeking connection and information",
+      "why": "The source mentions survivors charged phones, but 'communal stations' and 'seeking connection and information' adds unverified narrative flavor."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 0,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "DAA_005",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

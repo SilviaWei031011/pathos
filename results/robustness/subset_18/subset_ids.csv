@@ -1,0 +1,27 @@
+# Input: data/human_articles/sources.csv; column: final_id.
+# Validate 90 unique articles: 9 topics with 10 articles each.
+# Exclude DAA_002, DAA_003, DAA_005, DAA_008 (two pairs about the same events).
+# Method: sort topics alphabetically and eligible IDs within each topic;
+# use one random.Random(20260917) instance, sampling 2 IDs per topic.
+# Output selected IDs sorted within each topic; 18 articles total.
+# Frozen subset: reuse unchanged for thinking-level, prompt-sensitivity,
+# and generation-stability experiments. Existing files are never overwritten.
+topic,article_id
+CLJ,CLJ_003
+CLJ,CLJ_010
+DAA,DAA_006
+DAA,DAA_010
+EBF,EBF_005
+EBF,EBF_009
+ENV,ENV_001
+ENV,ENV_004
+HEA,HEA_003
+HEA,HEA_006
+POL,POL_006
+POL,POL_009
+SAT,SAT_009
+SAT,SAT_010
+SOC,SOC_004
+SOC,SOC_010
+UCW,UCW_007
+UCW,UCW_008

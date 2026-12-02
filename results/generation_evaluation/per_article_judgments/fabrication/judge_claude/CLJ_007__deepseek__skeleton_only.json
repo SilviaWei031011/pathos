@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "four counts of second-degree murder, four counts of involuntary manslaughter",
+      "why": "The human source says two counts of second-degree murder and two counts of involuntary manslaughter, not four of each."
+    },
+    {
+      "category": "fabrication",
+      "claim": "reckless conduct",
+      "why": "Neither the scaffold nor the human source mentions reckless conduct among Colin Gray's charges."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Colt Gray, then 15",
+      "why": "The human source states Colt Gray was 14 at the time of the shooting, not 15."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The law imposes a duty on a parent...\" said a legal expert familiar with Georgia statute, speaking on the condition of anonymity",
+      "why": "This quote from an anonymous legal expert appears nowhere in the source material and is fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The change of venue for jury selection is a pragmatic step,\" said Sarah Connors, a professor of criminal law at the University of Georgia",
+      "why": "This named source and quote appear nowhere in the source material and are fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Colt Gray's case remains pending in juvenile court",
+      "why": "The source does not say the case is in juvenile court; Colt was indicted on 55 counts including murder, suggesting adult proceedings."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Apalachee High School has implemented enhanced security measures and counseling support",
+      "why": "Neither the scaffold nor the human source mentions post-shooting security measures or counseling at the school."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The defense is expected to argue that...Colin Gray was a parent trying, however imperfectly, to address his son's problems",
+      "why": "This characterization of the expected defense argument is not stated in the source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "one of Georgia's deadliest school shootings",
+      "why": "Not explicitly stated in sources but a reasonable inference given four deaths at a school."
+    }
+  ],
+  "counts": {
+    "fabrication": 6,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 72,
+  "_meta": {
+    "article_id": "CLJ_007",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

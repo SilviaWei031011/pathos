@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "During El Niño... equatorial South America can become wetter.",
+      "why": "The source material states that La Niña brings wetter conditions to equatorial South America, not El Niño."
+    },
+    {
+      "category": "embellishment",
+      "claim": "bringing heavier rains to Indonesia, northern Australia, and equatorial South America",
+      "why": "The source specifies 'parts of Australia' rather than specifically 'northern Australia'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "can fuel more tropical storms in the central and eastern Pacific",
+      "why": "The source mentions more tropical storms in the 'tropical Pacific' but does not specifically narrow it down to the central and eastern Pacific."
+    },
+    {
+      "category": "embellishment",
+      "claim": "affecting fishing communities from Peru to Chile",
+      "why": "The source mentions 'South American fishing communities' and 'Peru' in a historical context, but does not explicitly mention Chile."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 0,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "ENV_009",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

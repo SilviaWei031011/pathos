@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "the era of cheap coffee is firmly in the past",
+      "why": "A stylistic, narrative conclusion that adds flavor but is not explicitly stated in the source material, though it aligns with the overall message."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a battered global coffee supply chain",
+      "why": "A dramatic phrasing to describe the climate-related crop disruptions mentioned in the source text."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "multimillion-pound acquisitions",
+      "why": "The source notes the £9m purchase of 200 Degrees and other acquisitions; it is a safe inference that the combined deals cost multiple millions."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "EBF_001",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

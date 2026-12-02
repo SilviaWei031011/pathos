@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "expected to take place later this year",
+      "why": "The scaffold says elections are postponed with no confirmed date; 'later this year' is not supported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "In a statement issued after Lowe's speech, Advance UK said it was 'considering a merger'",
+      "why": "The scaffold says Advance UK said it would consider a merger, but does not specify it was a formal 'statement issued after Lowe's speech.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "BBC Radio 4's Woman's Hour",
+      "why": "Neither the scaffold nor the source article identifies Woman's Hour as being on BBC Radio 4; only 'Woman's Hour' is mentioned."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "potentially benefiting Labour or the Conservatives depending on local dynamics",
+      "why": "The source discusses impact on Reform and Labour MPs but doesn't explicitly say Conservatives could benefit; it's a plausible inference."
+    },
+    {
+      "category": "fabrication",
+      "claim": "co-led with Conservative MPs Nick Timothy, Esther McVey, and Gavin Williamson",
+      "why": "The source says the inquiry 'attracted the involvement' of those MPs, not that they co-led it with Lowe."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Lowe declared, reiterating his hardline stance",
+      "why": "'Reiterating' implies prior occasions of the same statement; not supported by the source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "though neither elaborated on their positions",
+      "why": "The source says they gave 'approving signals' but doesn't say they declined to elaborate; this is added narration."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a moment she said exposed Reform's lack of institutional backing for its representatives",
+      "why": "Bowtell said she 'was hung out to dry' and 'wasn't supported'; 'institutional backing' is editorial embellishment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "highlighting the diverse, if ideologically aligned, coalition forming around Restore Britain",
+      "why": "Editorial characterization not directly stated in source but reasonably inferred from the attendee descriptions."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 22,
+  "_meta": {
+    "article_id": "POL_004",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

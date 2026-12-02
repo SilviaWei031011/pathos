@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "at the family's Islandton hunting lodge",
+      "why": "The source texts only state the murders occurred \"outside their home,\" without naming or identifying it as an \"Islandton hunting lodge.\""
+    },
+    {
+      "category": "fabrication",
+      "claim": "sentenced to life in prison without the possibility of parole",
+      "why": "The provided text mentions a \"life sentence\" but does not specify that it is \"without the possibility of parole.\""
+    },
+    {
+      "category": "fabrication",
+      "claim": "killed his wife and son to distract from the imminent exposure of his years-long theft scheme",
+      "why": "The source notes prosecutors used his crumbling finances to establish motive, but does not specify the theory that the murders were a distraction from imminent exposure."
+    },
+    {
+      "category": "embellishment",
+      "claim": "reading too much into appellate court questioning is a notoriously unreliable exercise",
+      "why": "This is added journalistic commentary and flavor not found in the source text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "potentially in a different county",
+      "why": "The source does not discuss the potential venue of a retrial; this is added speculative narration."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Murdaugh's legal options at the state level would be largely exhausted",
+      "why": "It is a plausible legal deduction that losing an appeal at the state's highest court exhausts most state-level options, though not explicitly stated."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "CLJ_005",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

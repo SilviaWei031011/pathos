@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": false,
+    "where": true,
+    "why": true,
+    "how": false
+  },
+  "matches_human_lead_type": true,
+  "differences_vs_human": "Generated lead adds specific details (SLS name, Pad 39B, Artemis II) but omits the '50 years' context. Both cover the same core event. Generated is more technical, human is more accessible.",
+  "quality_0_to_100": 78,
+  "notes": "Accurate and detailed but slightly long and technical. Missing temporal context ('more than 50 years') that gives the story emotional weight.",
+  "_meta": {
+    "article_id": "SAT_009",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

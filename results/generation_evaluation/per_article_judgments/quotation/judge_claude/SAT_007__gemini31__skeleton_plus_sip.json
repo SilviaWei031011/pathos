@@ -1,0 +1,113 @@
+{
+  "source_quotes": [
+    {
+      "quote": "I hope this recognition of fundamental science will help raise awareness of the value of blue-sky research.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as Higgs expressing hope the award would raise awareness of fundamental blue-sky research"
+    },
+    {
+      "quote": "If the research is removed from the country, then I have a strong belief that the industry will be removed from the country",
+      "handling": "converted_indirect",
+      "note": "Paraphrased: 'if foundational research is allowed to wither or move out of the country, UK businesses...will likely follow'"
+    },
+    {
+      "quote": "You're killing the tree by removing the roots",
+      "handling": "altered",
+      "note": "Changed to 'removing the roots of a tree' — wording altered meaningfully (killing the tree omitted)"
+    },
+    {
+      "quote": "an overabundance of ambition",
+      "handling": "omitted",
+      "note": "Not quoted or paraphrased with this specific phrase in the generated article"
+    },
+    {
+      "quote": "We always had the money for these projects",
+      "handling": "omitted",
+      "note": "Not directly quoted; the senior scientist's denial is paraphrased instead"
+    },
+    {
+      "quote": "[reference text withheld: 36 words, sha256 6c818052e1b347384bdd8b2e28f231f2172a8b8dc982cd5cb9d8445a9720baa4].",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as arguing a 30% reduction could only be explained as a deliberate policy decision"
+    },
+    {
+      "quote": "a major shift of funding from curiosity-driven research to priority areas and targeted programmes",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'a major transfer of funding from curiosity-led research to priority programmes'"
+    },
+    {
+      "quote": "No, that is not a UKRI position",
+      "handling": "omitted",
+      "note": "Chapman's denial is paraphrased but this specific quote is not used"
+    },
+    {
+      "quote": "Across the piece, we are protecting curiosity driven research",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'maintaining that basic science is being protected across the system'"
+    },
+    {
+      "quote": "mis-statement",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as Chapman saying the internal description 'was simply incorrect'"
+    },
+    {
+      "quote": "The committee was very disappointed to learn that we couldn't actually track how that funding was changing.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'Onwurah said the committee was disappointed by the response'"
+    },
+    {
+      "quote": "([reference text withheld: 33 words, sha256 005fcc9f820c046340d1c1c393ba6f7e2f0d364ae389fc4616e77b9c1d45c0da].",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'the available information lacked the detail required to determine whether...'"
+    },
+    {
+      "quote": "mistake",
+      "handling": "preserved_direct",
+      "note": "Vallance's word 'mistake' is preserved in quotes and attributed"
+    },
+    {
+      "quote": "It is not right to portray this as a massive cut to things. It's not",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'He argued it was wrong to describe the situation as a large overall cut'"
+    },
+    {
+      "quote": "It's about managing a budget responsibly",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'framing the government's actions instead as responsible budget management'"
+    },
+    {
+      "quote": "genuinely catastrophic and will be devastating for the UK",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'catastrophic and highly damaging to the field'"
+    },
+    {
+      "quote": "existentially threatening",
+      "handling": "altered",
+      "note": "Changed to 'existential threat' — similar meaning but different wording presented in quotes"
+    }
+  ],
+  "invented_quotes": [
+    {
+      "quote": "existential threat",
+      "why_flagged": "Source says 'existentially threatening'; generated article uses 'existential threat' in quotes — altered wording"
+    },
+    {
+      "quote": "removing the roots of a tree",
+      "why_flagged": "Source says 'killing the tree by removing the roots'; generated article alters and reframes the quote"
+    }
+  ],
+  "counts": {
+    "preserved_direct": 1,
+    "converted_indirect": 12,
+    "omitted": 2,
+    "altered": 2,
+    "invented": 2
+  },
+  "_meta": {
+    "article_id": "SAT_007",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "quotation"
+  }
+}

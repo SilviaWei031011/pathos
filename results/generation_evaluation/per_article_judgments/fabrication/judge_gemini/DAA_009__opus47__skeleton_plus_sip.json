@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "an early-morning explosion last Friday",
+      "why": "The source texts state the explosion happened on 10 October but do not specify that it occurred on a Friday."
+    },
+    {
+      "category": "embellishment",
+      "claim": "one of the deadliest industrial disasters in the state's recent memory",
+      "why": "This historical comparison is not present in the source texts and adds unsupported dramatic flavor."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The ages span more than four decades",
+      "why": "The victims' ages range from 21 to 60, which is a span of 39 years, not 'more than four decades'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Some had spent most of their working lives at the plant.",
+      "why": "Victim Jeremy Moore was 37 and had worked at the plant for 17 years, making this a plausible deduction."
+    },
+    {
+      "category": "embellishment",
+      "claim": "In communities where many residents know one another by name... has touched almost every corner.",
+      "why": "Expands on the 'close-knit' community detail with unsupported narrative flavor."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The work of sifting the site is complicated both by the scale of the destruction and by the nature of the facility itself",
+      "why": "The text does not mention the complications of sifting the site, though it is a logical narrative addition."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "DAA_009",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

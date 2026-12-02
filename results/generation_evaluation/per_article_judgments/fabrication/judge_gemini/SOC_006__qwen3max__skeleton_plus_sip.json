@@ -1,0 +1,93 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Wilders launched his campaign with a stark promise: “No more asylum-seekers.”",
+      "why": "The exact quote is invented; the source materials only state that he pledged a \"total halt\" to asylum-seekers."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Vergauwen said: “We need to take care of our own first,” and “With so many people coming from abroad, I worry my children won’t be able to find a home.”",
+      "why": "These direct quotes are fabricated. They paraphrase her actual quotes from the source text but are presented as exact spoken words."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Years of insufficient housing construction have left tens of thousands waiting years for social housing...",
+      "why": "The specific number \"tens of thousands\" is invented; the source only mentions that \"families\" are waiting for years."
+    },
+    {
+      "category": "fabrication",
+      "claim": "A Dutch refugee council spokesperson said: “The problem is not who is moving in—it’s that we haven’t built enough homes.”",
+      "why": "The quote is entirely fabricated. The source paraphrases the council's position but provides no such direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Municipalities have alternatives to social housing when accommodating refugees, such as repurposed hotels or private rentals.",
+      "why": "The specific examples of \"repurposed hotels or private rentals\" are invented and not found in the source text."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Asylum-seekers represent only a fraction of total migration flows.",
+      "why": "A plausible deduction based on the provided statistics showing diverse origins for the 316,000 total migrants."
+    },
+    {
+      "category": "fabrication",
+      "claim": "De Jonge said: “He’s been extremely effective at framing immigration as a cultural threat to Dutch identity,” and “Even when the numbers don’t support the alarmism...”",
+      "why": "Both quotes are fabricated. The first alters her actual quote from the source, and the second is completely invented."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "While Wilders has publicly stated he opposes violence, critics argue his rhetoric inflames hostility.",
+      "why": "A plausible inference given the context of violent protests against asylum centers and Wilders' anti-asylum platform."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Wilders' proposed ban would violate international treaties, including the 1951 Refugee Convention, to which the Netherlands is a signatory.",
+      "why": "The specific mention of the \"1951 Refugee Convention\" is fabricated; the source only refers generally to \"international treaties.\""
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "That stance leaves open the possibility of another fragmented parliament and prolonged negotiations...",
+      "why": "A logical inference given that mainstream parties refuse to work with Wilders despite his polling strength."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Hamzad said: “My life, my future, my commitment—they’re all here,” and “We should be talking about how to build more homes... not scapegoating people...”",
+      "why": "The first quote alters her actual words, and the second quote is completely fabricated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "urban centers like Haarlem—just west of Amsterdam—emphasize inclusion and systemic solutions to housing shortages.",
+      "why": "Adds narrative flavor contrasting Haarlem with rural Sint Willebrord; not strictly supported but not contradictory."
+    },
+    {
+      "category": "embellishment",
+      "claim": "His move triggered the current snap election, reinforcing his image as a kingmaker—or spoiler—depending on one’s viewpoint.",
+      "why": "Journalistic flavor describing Wilders' political role and the consequences of his actions."
+    },
+    {
+      "category": "fabrication",
+      "claim": "De Jonge said: “There’s a risk that supporters will say, ‘You had your chance, and nothing changed.’”",
+      "why": "The quote is fabricated; the source only paraphrases her warning that voters could punish Wilders at the ballot box."
+    },
+    {
+      "category": "embellishment",
+      "claim": "In living rooms, town halls, and protest sites alike, Dutch citizens are grappling with fundamental questions about identity...",
+      "why": "Narrative flavor used to conclude the article, adding dramatic effect without making specific factual claims."
+    }
+  ],
+  "counts": {
+    "fabrication": 9,
+    "reasonable_inference": 3,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "SOC_006",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

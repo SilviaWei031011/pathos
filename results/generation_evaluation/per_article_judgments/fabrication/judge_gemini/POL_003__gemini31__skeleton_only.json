@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Strong turnout metrics were also recorded further north in San Antonio, signaling an energized Democratic electorate.",
+      "why": "The sources mention San Antonio only as a location where Talarico campaigned, not as a place with recorded strong turnout metrics."
+    },
+    {
+      "category": "embellishment",
+      "claim": "...the prolonged back-and-forth over the incident overshadowed her closing message to voters and generated a negative news cycle...",
+      "why": "The source notes the incident was an \"unforced error\" but does not state it overshadowed her closing message or created a negative news cycle."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The decision sparked a highly publicized dispute that referenced the Federal Communications Commission (FCC) and broader broadcast regulations.",
+      "why": "The source mentions the FCC but does not explicitly mention a dispute over \"broader broadcast regulations.\""
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The ensuing weeks are expected to feature an intense and highly expensive campaign between Cornyn and Paxton...",
+      "why": "The source does not mention the cost of the upcoming runoff, but it is a plausible inference for a high-stakes Senate race."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "POL_003",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

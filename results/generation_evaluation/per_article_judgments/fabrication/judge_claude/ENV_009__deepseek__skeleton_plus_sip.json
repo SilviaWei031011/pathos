@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "equatorial South America can become wetter during El Niño",
+      "why": "Source says equatorial South America is typically wetter during La Niña, not El Niño. The article conflates the two phases."
+    },
+    {
+      "category": "embellishment",
+      "claim": "affecting fishing communities from Peru to Chile",
+      "why": "Source mentions 'South American fishing communities' but does not specifically name Chile."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the primary influence of climate change on ENSO impacts may be through the background warming that exacerbates the heat and weather extremes",
+      "why": "This interpretive framing is not stated in the source but is a plausible inference from the facts provided."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a multi-year period dominated by La Niña and neutral conditions",
+      "why": "Source does not describe the period before the projected 2026 El Niño as 'multi-year' or 'dominated by La Niña and neutral conditions.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Scientists have also found that El Niño episodes can reduce global economic growth",
+      "why": "This claim is in the human source article but not in the scaffold; it is supported by the ground truth."
+    },
+    {
+      "category": "embellishment",
+      "claim": "communities worldwide, from farmers in central Africa to meteorologists at the Met Office, will be watching the Pacific",
+      "why": "Narrative color not directly supported by any source statement."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"NOAA reported that La Niña conditions are currently in place and that El Niño is forecast to emerge later in 2026,\" the agency stated",
+      "why": "Presented as a direct quote from NOAA; the source does not contain this as a direct agency quote—it is paraphrased reporting."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "ENV_009",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

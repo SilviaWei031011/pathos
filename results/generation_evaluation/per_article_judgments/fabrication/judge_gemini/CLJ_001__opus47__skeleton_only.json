@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"This case remains in its preliminary stages,\" investigators said in the filing",
+      "why": "Invents a direct quote and falsely attributes it to the court filing; the scaffold only provided a paraphrase from investigators."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a process that investigators said could take time but may shed light on how the teenagers obtained or assembled the bombs",
+      "why": "Falsely attributes a statement to investigators about the testing taking time and shedding light on bomb assembly, which is not in the sources."
+    },
+    {
+      "category": "fabrication",
+      "claim": "officials say the most urgent questions — who built the devices, how the defendants became radicalized... remain open.",
+      "why": "Falsely attributes these specific \"urgent questions\" to officials; the sources do not contain this statement."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a weapon-of-mass-destruction charge that carries a potential maximum penalty of life imprisonment.",
+      "why": "The source texts do not mention the potential maximum penalty for the charges."
+    },
+    {
+      "category": "embellishment",
+      "claim": "His residence at Gracie Mansion... has drawn periodic protests since the start of his tenure.",
+      "why": "The source texts do not mention periodic protests at Gracie Mansion since the start of the mayor's tenure."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Lang, whose rallies have previously drawn counter-protests.",
+      "why": "The source texts do not mention whether Lang's previous rallies have drawn counter-protests."
+    },
+    {
+      "category": "embellishment",
+      "claim": "TATP, a peroxide-based explosive frequently associated with militant plots abroad.",
+      "why": "The source texts do not describe TATP as peroxide-based or frequently associated with militant plots abroad."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The weapon-of-mass-destruction statute covers a broad range of destructive devices... Prosecutors invoke it in cases where explosives are deployed",
+      "why": "The source texts do not provide this legal background on the weapon-of-mass-destruction statute."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The Joint Terrorism Task Force, which combines federal and city investigative resources...",
+      "why": "The source texts do not explain that the task force combines federal and city investigative resources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "those matters are being handled through state and local channels.",
+      "why": "Plausible inference that the other six arrests at the protest are being handled locally, separate from the federal terrorism case."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Prosecutors are expected to seek detention pending trial",
+      "why": "Plausible inference that prosecutors would seek detention for defendants facing federal terrorism and WMD charges."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "It was unclear from the filings whether the defendants had any direct organizational ties to Lang or the rally's organizers",
+      "why": "Plausible observation by the writer based on the absence of such ties in the provided source material."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 3,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "CLJ_001",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

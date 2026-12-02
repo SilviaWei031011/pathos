@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "The strain on hospitals, roads and communications meant that rescue operations...",
+      "why": "The source mentions 2,000+ dead and damaged roads, making strained hospitals a highly plausible inference, though not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "What had begun as the country’s worst earthquake in years...",
+      "why": "The text does not explicitly state it was the worst earthquake in years, though the high death toll makes this a natural narrative addition."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Everest has become the most visible symbol of the quake’s impact on Nepal’s tourism and mountaineering industry.",
+      "why": "This is a narrative framing device not found in the source text, adding flavor and context to the article."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "DAA_008",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

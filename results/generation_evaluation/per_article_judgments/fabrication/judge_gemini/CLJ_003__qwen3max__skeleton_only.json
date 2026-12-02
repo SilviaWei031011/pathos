@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Tracy Tutor... also appeared in court—not as a witness in the criminal trial, but as a civil plaintiff in earlier litigation that helped catalyze the federal investigation.",
+      "why": "The source states Tutor filed a lawsuit 'last week,' not earlier litigation that catalyzed the probe, and does not mention her appearing in court."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Today’s convictions send a clear message: no one is above the law... We are grateful to the courageous victims who came forward to tell their stories.”",
+      "why": "This quote attributed to U.S. Attorney Jay Clayton is completely invented. The source provides a different quote from him."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The Trafficking Victims Protection Act enables such prosecutions when victims are moved across state lines or when commercial sex acts involve minors...",
+      "why": "Adds specific legal context about the Trafficking Victims Protection Act that is not found in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Legal experts note that the Alexander case reflects a broader shift since the #MeToo movement...",
+      "why": "Adds broader societal context and commentary from unnamed 'legal experts' not present in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Judge Caproni, known for her rigorous courtroom management and experience in both civil rights and criminal matters...",
+      "why": "Adds background details about the judge's reputation and experience not found in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The defense has already signaled its intent to appeal, citing evidentiary rulings and jury instructions they believe were prejudicial.",
+      "why": "The source notes the defense will appeal, but the specific grounds of 'evidentiary rulings and jury instructions' are invented."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Many of the women who testified did so under pseudonyms or with courtroom protections to shield their identities...",
+      "why": "The source does not state that the women testified under pseudonyms or with special courtroom protections."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The bravery of these women cannot be overstated,” said a spokesperson for a New York-based survivor support organization...",
+      "why": "The quote and the unnamed spokesperson for a survivor support organization are entirely fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "sex trafficking of a minor can result in a mandatory minimum of 10 years and up to life.",
+      "why": "The specific statutory penalties (mandatory minimum of 10 years) are not mentioned in the source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "In closing arguments, he urged jurors to consider whether the women had simply regretted consensual encounters and later recharacterized them as assaults",
+      "why": "Plausible expansion of the defense's argument that the encounters were consensual and accusers had faulty memories or ulterior motives."
+    }
+  ],
+  "counts": {
+    "fabrication": 6,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 100,
+  "_meta": {
+    "article_id": "CLJ_003",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

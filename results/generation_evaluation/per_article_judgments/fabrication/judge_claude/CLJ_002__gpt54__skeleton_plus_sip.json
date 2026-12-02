@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "the most direct sign of alarm from the Belgian judiciary",
+      "why": "The scaffold and source do not characterize this as 'the most direct' sign of alarm; this is editorial characterization."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "after the letter's publication",
+      "why": "The source says the judge spent four months in a safe house but doesn't explicitly state it was after the letter's publication."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The attempted raid on a state facility illustrated the boldness of the criminal groups involved and the extent to which the state's own custodial systems can become targets.",
+      "why": "Editorial interpretation/narration not directly stated in the source or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "they no longer see the cocaine trade as a problem at the edge of the state",
+      "why": "Interpretive framing not directly stated in source materials, though consistent with their warnings."
+    },
+    {
+      "category": "embellishment",
+      "claim": "whether Belgian institutions can resist infiltration, protect their own personnel and prevent organized crime from translating drug money into lasting power",
+      "why": "Editorial summary/narration going beyond direct quotes or stated facts."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "tied to the expanding drug economy",
+      "why": "Willocx described it as 'an evolution' and 'a pressure'; 'expanding drug economy' is a reasonable paraphrase but not his exact framing."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "CLJ_002",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

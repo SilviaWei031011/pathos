@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“This is about showing voters we take the responsibility of government seriously... We’ll hit the ground running.”",
+      "why": "This is a fabricated quote. The source material contains similar sentiments but different exact wording."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We believe Wales can thrive on its own terms... but this isn’t about drawing lines on a map. It’s about empowering communities...”",
+      "why": "This is an invented quote attributed to Rhun ap Iorwerth. It does not appear in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We don’t assume power... But if given the chance to lead, even without a majority, we will govern with openness...”",
+      "why": "This is a fabricated quote. The original quote about minority government uses entirely different phrasing."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Where once we were dismissed as a regional curiosity, Westminster now sees us as a serious political force,”",
+      "why": "This is a fabricated quote attributed to Liz Saville Roberts, rewriting her actual quote about being seen as 'country mice'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Only Plaid Cymru has the scale, the vision, and the roots to become the leading alternative to Reform.”",
+      "why": "This is a fabricated quote. The source text does not include the phrase 'the scale, the vision, and the roots'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“They want to hear about the future—not just the mines we lost, but the opportunities we can build,”",
+      "why": "This is a fabricated quote attributed to Lindsay Whittle, altering his actual quote about the mines."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Our nations share a common cause in seeking fairer, more democratic arrangements within these islands,”",
+      "why": "This is a fabricated quote attributed to John Swinney. The source only states he made the case for greater powers."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“But with preparation, purpose, and partnership, we can turn this moment into real change for people’s lives.”",
+      "why": "This is a fabricated quote attributed to Rhun ap Iorwerth, not found in the source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Labour, historically dominant in Welsh politics, could play kingmaker, though tensions over policy direction may complicate any alliance.",
+      "why": "A plausible inference given that Labour is polling third and no party is expected to win an outright majority."
+    }
+  ],
+  "counts": {
+    "fabrication": 8,
+    "reasonable_inference": 1,
+    "embellishment": 0
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "POL_002",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

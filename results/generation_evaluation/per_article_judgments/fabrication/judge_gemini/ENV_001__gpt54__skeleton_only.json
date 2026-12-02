@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Drought can undermine agriculture and energy systems. Flooding can damage transport links and military-relevant infrastructure. Polluted water can raise treatment costs...",
+      "why": "The source mentions risks to infrastructure and health, but the specific examples of energy systems, transport links, military infrastructure, and treatment costs are added."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "since Russia’s full-scale invasion of Ukraine transformed the continent’s threat perceptions.",
+      "why": "The source mentions Ukraine and borders with Russia, making the reference to the invasion transforming threat perceptions a plausible contextual addition."
+    },
+    {
+      "category": "embellishment",
+      "claim": "water systems, chemical contamination and ecological degradation do not stop at national frontiers.",
+      "why": "Added rhetorical flavor to explain the cross-border nature of the issues, which is not explicitly stated but fits the context of EU-UK cooperation."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "ENV_001",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

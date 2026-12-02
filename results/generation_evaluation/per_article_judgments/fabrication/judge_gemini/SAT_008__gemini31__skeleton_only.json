@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "Itelliflicks... is now producing films entirely made by artificial intelligence",
+      "why": "The sources state the studio produces 'AI-made films' or films 'with AI', but 'entirely made' is a slight exaggeration inferred from the text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the newly released novel Helm",
+      "why": "The sources mention the novel Helm but do not specify that it is 'newly released'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Heretic made headlines by including a specific statement",
+      "why": "The sources note the disclaimer in the film's credits but do not state that it 'made headlines'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "As 2024 draws to a close",
+      "why": "A narrative flourish inferred from the 2024 timeframe and the mention of a November release."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "SAT_008",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

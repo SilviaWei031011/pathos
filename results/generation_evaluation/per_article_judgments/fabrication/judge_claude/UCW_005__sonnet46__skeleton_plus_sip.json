@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Hungarian President Viktor Orbán",
+      "why": "The human source article identifies Orbán as Hungarian President, but his actual title is Prime Minister. The scaffold correctly says PM."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "what analysts say will ultimately be needed",
+      "why": "The $70B figure is from the source material but attributed to 'analysts' in the generated article; the source doesn't specify who made the estimate."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Trump Unveils $17 Billion in Gaza Pledges",
+      "why": "The $17B total is arithmetic from $7B + $10B, but neither source nor scaffold combines them this way. It's a reasonable calculation but editorializes."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Critics remained unconvinced",
+      "why": "The sources don't explicitly state critics were unconvinced after Trump's rebuttal; this is editorial narration not directly supported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "less a turning point than a beginning, and a tentative one at that",
+      "why": "Editorial characterization not found in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Beneath the ceremony of the day's announcements",
+      "why": "Narrative framing/flavor not directly from source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "U.S. officials privately acknowledged that the path to demilitarization is deeply uncertain",
+      "why": "Source says a U.S. official spoke on condition of anonymity about challenges; 'deeply uncertain' is a slight amplification."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "no legislative pathway was outlined",
+      "why": "The sources say congressional authorization is needed and details weren't specified; this is a reasonable inference but not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the meeting closed with the most consequential questions still open",
+      "why": "Editorial summary language not directly from source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a ceasefire took effect in October",
+      "why": "The scaffold says 'since the October ceasefire' — the article's phrasing is consistent but 'took effect' is a slight inference about timing."
+    },
+    {
+      "category": "embellishment",
+      "claim": "under what rules of engagement",
+      "why": "Rules of engagement are not mentioned in source materials; this is speculative editorial framing."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 4,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "UCW_005",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

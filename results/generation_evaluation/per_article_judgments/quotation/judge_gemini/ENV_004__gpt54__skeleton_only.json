@@ -1,0 +1,44 @@
+{
+  "source_quotes": [
+    {
+      "quote": "When you do something positive, you get a little bit of like a dopamine hit and you feel good... [reference text withheld: 27 words, sha256 684f337e8c2bb664530beec07abc6c058b12d68b3160cbc0e91b5e827db536ef].",
+      "handling": "omitted",
+      "note": "The generation mentions Hughes finds it rewarding (from surrounding text) but omits the quote."
+    },
+    {
+      "quote": "Just imagine how much waste they've personally stopped consuming because they have that one container for that one product,",
+      "handling": "omitted",
+      "note": "The generation includes the surrounding detail about six years of reuse but omits the direct quote."
+    },
+    {
+      "quote": "[reference text withheld: 26 words, sha256 c050dac3c3d8c4dccba04c1fd8a2ffc69c5f75a0a8ec7626ebf6b1a995a819ad],",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'If refilling requires a separate drive across town... the environmental gains can shrink or disappear.'"
+    },
+    {
+      "quote": "There's specific things with beauty packaging that makes it really difficult,",
+      "handling": "omitted",
+      "note": "The quote is not included in the generated article."
+    },
+    {
+      "quote": "Small things do add up, And so when you have millions of people who are all doing small things, that really can make a difference, make a change.",
+      "handling": "omitted",
+      "note": "The quote and its specific sentiment are omitted from the generated article."
+    }
+  ],
+  "invented_quotes": [],
+  "counts": {
+    "preserved_direct": 0,
+    "converted_indirect": 1,
+    "omitted": 4,
+    "altered": 0,
+    "invented": 0
+  },
+  "_meta": {
+    "article_id": "ENV_004",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "quotation"
+  }
+}

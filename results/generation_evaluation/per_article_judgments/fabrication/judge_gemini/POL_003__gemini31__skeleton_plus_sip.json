@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "As the dust settles on the opening phase of the 2026 midterms, early turnout metrics offer a glimpse into the evolving Texas electorate.",
+      "why": "Adds narrative flavor about the 'dust settling' and 'glimpse into the evolving electorate' not explicitly stated in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "which may have capped his support among primary voters and prevented an outright victory",
+      "why": "Infers that Paxton's allegations of corruption and infidelity were the reason his support was capped, which is a plausible editorial connection."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Crockett's campaign faced late turbulence",
+      "why": "Adds narrative flavor ('late turbulence') to describe the controversy over the Atlantic journalist."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "POL_003",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

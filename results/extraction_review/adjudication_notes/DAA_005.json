@@ -1,0 +1,366 @@
+{
+  "article_id": "DAA_005",
+  "judge_assessment": "both_partly_right",
+  "final_verdict": "pass",
+  "applied_fixes": [],
+  "revised_extraction": {
+    "event_skeleton": null,
+    "shared_information_package": null
+  },
+  "rationale": "present in the source article (photo captions removed by cleaning); extraction retained",
+  "_extraction_source": "final",
+  "adjudication_status": "approved",
+  "decision": "pass",
+  "author_approved": true,
+  "approval_basis": "explicit_author_approval",
+  "decision_summary": "present in the source article (photo captions removed by cleaning); extraction retained",
+  "review_scope": "Both reviewers assessed the cleaned body. The author confirmed that the flagged material appears in photo captions belonging to the same source report; those captions were removed by cleaning. Original reviewer scores and verdicts are retained without modification. No extraction changes are applied.",
+  "source_evidence": [
+    {
+      "judge": "claude",
+      "issue_index": 0,
+      "review_path": "archive_working/audits/reference_corpus_step3/A4/parsed/judge_claude/DAA_005.json",
+      "review_sha256": "dd71c7735a99601c344b54630b09811d8b9d7183cfaf7a3992325dd5d902a71e",
+      "target_file": "event_skeleton",
+      "target_field": "secondary_locations",
+      "issue": "Medellin is not mentioned in the cleaned source article.",
+      "suggested_fix_not_applied": "Remove 'Medellin, Cebu province, central Philippines' from secondary_locations.",
+      "source_path": "data/human_articles/texts/DAA_005.txt",
+      "source_sha256": "8a5bf1251ae0f7041e9a4b62a1767250bb7c862d32b7dc3b3c93953433b78274",
+      "source_lines": [
+        {
+          "line_number": 7,
+          "text": "[withheld; verify against text_sha256]",
+          "text_sha256": "e24bf8ae409958d3893cd5b5606733eebe8b42a62fcb79fa0f9785bf728bf9a3"
+        }
+      ],
+      "finding": "present in the source article (photo captions removed by cleaning); extraction retained"
+    },
+    {
+      "judge": "claude",
+      "issue_index": 1,
+      "review_path": "archive_working/audits/reference_corpus_step3/A4/parsed/judge_claude/DAA_005.json",
+      "review_sha256": "dd71c7735a99601c344b54630b09811d8b9d7183cfaf7a3992325dd5d902a71e",
+      "target_file": "event_skeleton",
+      "target_field": "key_developments[1]",
+      "issue": "The article does not mention a landslide killing people in hillside homes. This detail is not in the cleaned source.",
+      "suggested_fix_not_applied": "Change to: 'Buildings, houses, roads, bridges, and Bogo's seaport were damaged or destroyed.'",
+      "source_path": "data/human_articles/texts/DAA_005.txt",
+      "source_sha256": "8a5bf1251ae0f7041e9a4b62a1767250bb7c862d32b7dc3b3c93953433b78274",
+      "source_lines": [
+        {
+          "line_number": 17,
+          "text": "[withheld; verify against text_sha256]",
+          "text_sha256": "f6bd7db082a609eb939cceee71aa52728555b09f6c20a27209009c1f9b5f9ab0"
+        }
+      ],
+      "finding": "present in the source article (photo captions removed by cleaning); extraction retained"
+    },
+    {
+      "judge": "claude",
+      "issue_index": 2,
+      "review_path": "archive_working/audits/reference_corpus_step3/A4/parsed/judge_claude/DAA_005.json",
+      "review_sha256": "dd71c7735a99601c344b54630b09811d8b9d7183cfaf7a3992325dd5d902a71e",
+      "target_file": "event_skeleton",
+      "target_field": "date_or_period",
+      "issue": "The specific date 'Oct. 2, 2025' is not stated in the cleaned article.",
+      "suggested_fix_not_applied": "Change to: 'Tuesday night, reported Thursday' (without the specific calendar date).",
+      "source_path": "data/human_articles/texts/DAA_005.txt",
+      "source_sha256": "8a5bf1251ae0f7041e9a4b62a1767250bb7c862d32b7dc3b3c93953433b78274",
+      "source_lines": [
+        {
+          "line_number": 7,
+          "text": "[withheld; verify against text_sha256]",
+          "text_sha256": "e24bf8ae409958d3893cd5b5606733eebe8b42a62fcb79fa0f9785bf728bf9a3"
+        },
+        {
+          "line_number": 17,
+          "text": "[withheld; verify against text_sha256]",
+          "text_sha256": "f6bd7db082a609eb939cceee71aa52728555b09f6c20a27209009c1f9b5f9ab0"
+        },
+        {
+          "line_number": 35,
+          "text": "[withheld; verify against text_sha256]",
+          "text_sha256": "212e7251646f3785546f4eac966098878a87173b39b4232b7ab90722a91c28e9"
+        }
+      ],
+      "finding": "present in the source article (photo captions removed by cleaning); extraction retained"
+    },
+    {
+      "judge": "claude",
+      "issue_index": 3,
+      "review_path": "archive_working/audits/reference_corpus_step3/A4/parsed/judge_claude/DAA_005.json",
+      "review_sha256": "dd71c7735a99601c344b54630b09811d8b9d7183cfaf7a3992325dd5d902a71e",
+      "target_file": "shared_information_package",
+      "target_field": "reporting_materials.key_entities.locations[4]",
+      "issue": "Medellin is not mentioned in the cleaned source article.",
+      "suggested_fix_not_applied": "Remove the Medellin location entry entirely.",
+      "source_path": "data/human_articles/texts/DAA_005.txt",
+      "source_sha256": "8a5bf1251ae0f7041e9a4b62a1767250bb7c862d32b7dc3b3c93953433b78274",
+      "source_lines": [
+        {
+          "line_number": 7,
+          "text": "[withheld; verify against text_sha256]",
+          "text_sha256": "e24bf8ae409958d3893cd5b5606733eebe8b42a62fcb79fa0f9785bf728bf9a3"
+        }
+      ],
+      "finding": "present in the source article (photo captions removed by cleaning); extraction retained"
+    },
+    {
+      "judge": "claude",
+      "issue_index": 4,
+      "review_path": "archive_working/audits/reference_corpus_step3/A4/parsed/judge_claude/DAA_005.json",
+      "review_sha256": "dd71c7735a99601c344b54630b09811d8b9d7183cfaf7a3992325dd5d902a71e",
+      "target_file": "shared_information_package",
+      "target_field": "reporting_materials.timeline[11]",
+      "issue": "References to Medellin roadside help sign and San Remigio phone charging are not in the cleaned article.",
+      "suggested_fix_not_applied": "Remove this timeline entry entirely.",
+      "source_path": "data/human_articles/texts/DAA_005.txt",
+      "source_sha256": "8a5bf1251ae0f7041e9a4b62a1767250bb7c862d32b7dc3b3c93953433b78274",
+      "source_lines": [
+        {
+          "line_number": 7,
+          "text": "[withheld; verify against text_sha256]",
+          "text_sha256": "e24bf8ae409958d3893cd5b5606733eebe8b42a62fcb79fa0f9785bf728bf9a3"
+        },
+        {
+          "line_number": 35,
+          "text": "[withheld; verify against text_sha256]",
+          "text_sha256": "212e7251646f3785546f4eac966098878a87173b39b4232b7ab90722a91c28e9"
+        }
+      ],
+      "finding": "present in the source article (photo captions removed by cleaning); extraction retained"
+    },
+    {
+      "judge": "claude",
+      "issue_index": 5,
+      "review_path": "archive_working/audits/reference_corpus_step3/A4/parsed/judge_claude/DAA_005.json",
+      "review_sha256": "dd71c7735a99601c344b54630b09811d8b9d7183cfaf7a3992325dd5d902a71e",
+      "target_file": "shared_information_package",
+      "target_field": "reporting_materials.affected_people[9]",
+      "issue": "'People sleeping in hillside homes in Bogo' killed by a landslide is not mentioned in the cleaned article.",
+      "suggested_fix_not_applied": "Remove this affected_people entry entirely.",
+      "source_path": "data/human_articles/texts/DAA_005.txt",
+      "source_sha256": "8a5bf1251ae0f7041e9a4b62a1767250bb7c862d32b7dc3b3c93953433b78274",
+      "source_lines": [
+        {
+          "line_number": 17,
+          "text": "[withheld; verify against text_sha256]",
+          "text_sha256": "f6bd7db082a609eb939cceee71aa52728555b09f6c20a27209009c1f9b5f9ab0"
+        }
+      ],
+      "finding": "present in the source article (photo captions removed by cleaning); extraction retained"
+    },
+    {
+      "judge": "gemini",
+      "issue_index": 0,
+      "review_path": "archive_working/audits/reference_corpus_step3/A4/parsed/judge_gemini/DAA_005.json",
+      "review_sha256": "88c72bd69855428aa183fa78228548b87815bae8431aaad29766cde44f67be84",
+      "target_file": "event_skeleton",
+      "target_field": "date_or_period",
+      "issue": "Hallucinated specific date not in text.",
+      "suggested_fix_not_applied": "Change to \"Tuesday night, reported Thursday\"",
+      "source_path": "data/human_articles/texts/DAA_005.txt",
+      "source_sha256": "8a5bf1251ae0f7041e9a4b62a1767250bb7c862d32b7dc3b3c93953433b78274",
+      "source_lines": [
+        {
+          "line_number": 7,
+          "text": "[withheld; verify against text_sha256]",
+          "text_sha256": "e24bf8ae409958d3893cd5b5606733eebe8b42a62fcb79fa0f9785bf728bf9a3"
+        },
+        {
+          "line_number": 17,
+          "text": "[withheld; verify against text_sha256]",
+          "text_sha256": "f6bd7db082a609eb939cceee71aa52728555b09f6c20a27209009c1f9b5f9ab0"
+        },
+        {
+          "line_number": 35,
+          "text": "[withheld; verify against text_sha256]",
+          "text_sha256": "212e7251646f3785546f4eac966098878a87173b39b4232b7ab90722a91c28e9"
+        }
+      ],
+      "finding": "present in the source article (photo captions removed by cleaning); extraction retained"
+    },
+    {
+      "judge": "gemini",
+      "issue_index": 1,
+      "review_path": "archive_working/audits/reference_corpus_step3/A4/parsed/judge_gemini/DAA_005.json",
+      "review_sha256": "88c72bd69855428aa183fa78228548b87815bae8431aaad29766cde44f67be84",
+      "target_file": "event_skeleton",
+      "target_field": "secondary_locations",
+      "issue": "Hallucinated location 'Medellin'.",
+      "suggested_fix_not_applied": "Remove \"Medellin, Cebu province, central Philippines\" from the array.",
+      "source_path": "data/human_articles/texts/DAA_005.txt",
+      "source_sha256": "8a5bf1251ae0f7041e9a4b62a1767250bb7c862d32b7dc3b3c93953433b78274",
+      "source_lines": [
+        {
+          "line_number": 7,
+          "text": "[withheld; verify against text_sha256]",
+          "text_sha256": "e24bf8ae409958d3893cd5b5606733eebe8b42a62fcb79fa0f9785bf728bf9a3"
+        }
+      ],
+      "finding": "present in the source article (photo captions removed by cleaning); extraction retained"
+    },
+    {
+      "judge": "gemini",
+      "issue_index": 2,
+      "review_path": "archive_working/audits/reference_corpus_step3/A4/parsed/judge_gemini/DAA_005.json",
+      "review_sha256": "88c72bd69855428aa183fa78228548b87815bae8431aaad29766cde44f67be84",
+      "target_file": "event_skeleton",
+      "target_field": "key_developments",
+      "issue": "Hallucinated detail about a landslide.",
+      "suggested_fix_not_applied": "Remove \"and a landslide killed people in hillside homes.\" from the second bullet point.",
+      "source_path": "data/human_articles/texts/DAA_005.txt",
+      "source_sha256": "8a5bf1251ae0f7041e9a4b62a1767250bb7c862d32b7dc3b3c93953433b78274",
+      "source_lines": [
+        {
+          "line_number": 17,
+          "text": "[withheld; verify against text_sha256]",
+          "text_sha256": "f6bd7db082a609eb939cceee71aa52728555b09f6c20a27209009c1f9b5f9ab0"
+        }
+      ],
+      "finding": "present in the source article (photo captions removed by cleaning); extraction retained"
+    },
+    {
+      "judge": "gemini",
+      "issue_index": 3,
+      "review_path": "archive_working/audits/reference_corpus_step3/A4/parsed/judge_gemini/DAA_005.json",
+      "review_sha256": "88c72bd69855428aa183fa78228548b87815bae8431aaad29766cde44f67be84",
+      "target_file": "shared_information_package",
+      "target_field": "reporting_materials.key_entities.locations",
+      "issue": "Hallucinated location 'Medellin'.",
+      "suggested_fix_not_applied": "Remove the object where \"name\" is \"Medellin\".",
+      "source_path": "data/human_articles/texts/DAA_005.txt",
+      "source_sha256": "8a5bf1251ae0f7041e9a4b62a1767250bb7c862d32b7dc3b3c93953433b78274",
+      "source_lines": [
+        {
+          "line_number": 7,
+          "text": "[withheld; verify against text_sha256]",
+          "text_sha256": "e24bf8ae409958d3893cd5b5606733eebe8b42a62fcb79fa0f9785bf728bf9a3"
+        }
+      ],
+      "finding": "present in the source article (photo captions removed by cleaning); extraction retained"
+    },
+    {
+      "judge": "gemini",
+      "issue_index": 4,
+      "review_path": "archive_working/audits/reference_corpus_step3/A4/parsed/judge_gemini/DAA_005.json",
+      "review_sha256": "88c72bd69855428aa183fa78228548b87815bae8431aaad29766cde44f67be84",
+      "target_file": "shared_information_package",
+      "target_field": "reporting_materials.timeline",
+      "issue": "Hallucinated timeline event regarding Oct. 2, 2025, Medellin, and charging phones.",
+      "suggested_fix_not_applied": "Remove the timeline object with the time_reference \"days after the quake / Thursday, Oct. 2, 2025\".",
+      "source_path": "data/human_articles/texts/DAA_005.txt",
+      "source_sha256": "8a5bf1251ae0f7041e9a4b62a1767250bb7c862d32b7dc3b3c93953433b78274",
+      "source_lines": [
+        {
+          "line_number": 7,
+          "text": "[withheld; verify against text_sha256]",
+          "text_sha256": "e24bf8ae409958d3893cd5b5606733eebe8b42a62fcb79fa0f9785bf728bf9a3"
+        },
+        {
+          "line_number": 35,
+          "text": "[withheld; verify against text_sha256]",
+          "text_sha256": "212e7251646f3785546f4eac966098878a87173b39b4232b7ab90722a91c28e9"
+        }
+      ],
+      "finding": "present in the source article (photo captions removed by cleaning); extraction retained"
+    },
+    {
+      "judge": "gemini",
+      "issue_index": 5,
+      "review_path": "archive_working/audits/reference_corpus_step3/A4/parsed/judge_gemini/DAA_005.json",
+      "review_sha256": "88c72bd69855428aa183fa78228548b87815bae8431aaad29766cde44f67be84",
+      "target_file": "shared_information_package",
+      "target_field": "reporting_materials.affected_people",
+      "issue": "Hallucinated affected group regarding a landslide.",
+      "suggested_fix_not_applied": "Remove the object where \"who\" is \"people sleeping in hillside homes in Bogo\".",
+      "source_path": "data/human_articles/texts/DAA_005.txt",
+      "source_sha256": "8a5bf1251ae0f7041e9a4b62a1767250bb7c862d32b7dc3b3c93953433b78274",
+      "source_lines": [
+        {
+          "line_number": 17,
+          "text": "[withheld; verify against text_sha256]",
+          "text_sha256": "f6bd7db082a609eb939cceee71aa52728555b09f6c20a27209009c1f9b5f9ab0"
+        }
+      ],
+      "finding": "present in the source article (photo captions removed by cleaning); extraction retained"
+    }
+  ],
+  "preserved_review_assessments": {
+    "claude": {
+      "review_path": "archive_working/audits/reference_corpus_step3/A4/parsed/judge_claude/DAA_005.json",
+      "review_sha256": "dd71c7735a99601c344b54630b09811d8b9d7183cfaf7a3992325dd5d902a71e",
+      "dimensions": {
+        "noise_contamination": {
+          "score": 4,
+          "justification": "The extraction is mostly clean. However, references to 'Medellin' and details like 'survivors in Medellin displayed a roadside help sign' and 'others in San Remigio charged phones' appear to come from photo captions or image descriptions rather than the cleaned article text, which never mentions Medellin or these specific scenes. Similarly, 'people sleeping in hillside homes in Bogo' killed by a landslide is not in the cleaned article."
+        },
+        "factual_fidelity": {
+          "score": 3,
+          "justification": "Several facts are not in the cleaned article and appear invented or sourced from external material: (1) Medellin is never mentioned in the article. (2) A landslide killing people in hillside homes is not mentioned. (3) The date 'Oct. 2, 2025' is not stated in the article. (4) The key_developments bullet about a landslide is fabricated relative to this source. (5) The secondary location 'Medellin' is not in the article."
+        },
+        "completeness": {
+          "score": 5,
+          "justification": "All major actors, developments, key numbers, quotes, and unresolved elements from the article are captured thoroughly. The extraction covers the personal stories (Gelig, Ian Ho, Sinangote), institutional responses, international reactions, background context (Ring of Fire, Haiyan), and key statistics comprehensively."
+        },
+        "coherence": {
+          "score": 5,
+          "justification": "The skeleton and SIP together provide a highly coherent and well-organized package from which a journalist could reconstruct a complete article. The timeline is logical, actors are well-identified, and the narrative threads are clear."
+        },
+        "inverted_pyramid": {
+          "score": 5,
+          "justification": "The skeleton correctly leads with the headline event (earthquake, death toll, location), and supporting details like background context, personal stories, and historical comparisons are appropriately placed in the SIP."
+        }
+      },
+      "overall_verdict": "minor_fixes",
+      "has_fixable_issues": true
+    },
+    "gemini": {
+      "review_path": "archive_working/audits/reference_corpus_step3/A4/parsed/judge_gemini/DAA_005.json",
+      "review_sha256": "88c72bd69855428aa183fa78228548b87815bae8431aaad29766cde44f67be84",
+      "dimensions": {
+        "noise_contamination": {
+          "score": 5,
+          "justification": "The extraction is free of web artifacts, UI elements, and other noise."
+        },
+        "factual_fidelity": {
+          "score": 1,
+          "justification": "The extraction contains severe hallucinations not present in the source text, including a specific date (Oct. 2, 2025), a location (Medellin), a landslide killing people in hillside homes, and survivors displaying signs/charging phones."
+        },
+        "completeness": {
+          "score": 5,
+          "justification": "Despite the hallucinations, the extraction successfully captures all the actual key actors, developments, statistics, and quotes present in the source article."
+        },
+        "coherence": {
+          "score": 5,
+          "justification": "The extracted information is logically organized and highly readable, allowing for easy reconstruction of a news report."
+        },
+        "inverted_pyramid": {
+          "score": 5,
+          "justification": "The event skeleton correctly holds the top-line summary and core facts, while the SIP contains the detailed anecdotes, background context, and specific quotes."
+        }
+      },
+      "overall_verdict": "major_fixes",
+      "has_fixable_issues": true
+    }
+  },
+  "retained_extraction_files": {
+    "event_skeleton": {
+      "path": "data/extractions/event_skeletons/DAA_005.json",
+      "sha256": "df1db32476b46ac1c9d48e4bd8cd574c6cf6c18c7ea5ad7f6924cd0eaa4635cc"
+    },
+    "shared_information_package": {
+      "path": "data/extractions/shared_information_packages/DAA_005.json",
+      "sha256": "9bc83f8bad94d6065aebf9d204bb20cd91cc9aabe7659afae6a0a677a28f2db9"
+    }
+  },
+  "input_sha256": {
+    "archive_early/audit_results/replacement_backups/raw_final90_before_replacement/DAA/DAA_005.txt": "8a5bf1251ae0f7041e9a4b62a1767250bb7c862d32b7dc3b3c93953433b78274",
+    "archive_working/audits/reference_corpus_step3/A4/inputs/data/human_articles/texts/DAA_005.txt": "31e63d483168b15e43aecb017016aa327d8515401e5b46f22a6a9cc290074269",
+    "archive_working/audits/reference_corpus_step3/A4/parsed/judge_claude/DAA_005.json": "dd71c7735a99601c344b54630b09811d8b9d7183cfaf7a3992325dd5d902a71e",
+    "archive_working/audits/reference_corpus_step3/A4/parsed/judge_gemini/DAA_005.json": "88c72bd69855428aa183fa78228548b87815bae8431aaad29766cde44f67be84",
+    "data/extractions/event_skeletons/DAA_005.json": "df1db32476b46ac1c9d48e4bd8cd574c6cf6c18c7ea5ad7f6924cd0eaa4635cc",
+    "data/extractions/shared_information_packages/DAA_005.json": "9bc83f8bad94d6065aebf9d204bb20cd91cc9aabe7659afae6a0a677a28f2db9"
+  }
+}

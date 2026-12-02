@@ -1,0 +1,23 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "a demand for transparency that critics noted was absent regarding the unpublished 2020 study",
+      "why": "The source notes the irony of demanding data while the 2020 study's data is also unavailable, but does not state that 'critics noted' this at the hearing."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 0,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "HEA_002",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

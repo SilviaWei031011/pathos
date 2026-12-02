@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "often hard to distinguish from human-made work",
+      "why": "The source article doesn't explicitly claim AI content is hard to distinguish from human-made work in general terms."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "These services are not simply adding a setting buried in a menu",
+      "why": "Editorial characterization not directly stated in sources but reasonably inferred from the contrast between major and alternative platforms."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the internet's AI-content problem is no longer hypothetical. It is being treated as a product issue, a moderation issue, a fraud issue",
+      "why": "Analytical framing not stated in source materials but not contradicted; editorial narration."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 5,
+  "_meta": {
+    "article_id": "SAT_006",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

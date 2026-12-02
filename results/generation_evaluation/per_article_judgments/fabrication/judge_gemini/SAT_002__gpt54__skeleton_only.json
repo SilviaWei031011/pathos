@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The ability to read and analyze genetic information has become central to research on inherited disorders, cancer and other diseases.",
+      "why": "The sources mention treating disease and schizophrenia, but do not specifically mention cancer."
+    },
+    {
+      "category": "embellishment",
+      "claim": "It has also become deeply embedded in criminal investigations, disaster victim identification and consumer genealogy.",
+      "why": "The sources mention identifying human remains and genealogy, but do not specifically specify disaster victims or consumer genealogy."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The double helix became the conceptual foundation for understanding mutation...",
+      "why": "The sources mention inheritance and cellular replication, but do not explicitly mention mutation."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Watson died in Cold Spring Harbor...",
+      "why": "The scaffold lists Cold Spring Harbor as the primary location of the event, making it a reasonable inference that he died there."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "SAT_002",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "consumers have been quietly consulting about symptoms and prescriptions for the past two years",
+      "why": "The source mentions growing use of chatbots but does not specify the 'past two years' timeframe."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Patients and doctors alike should maintain a healthy skepticism,\" said Dr. Lloyd Minor",
+      "why": "The quote is altered. The source only quotes \"a degree of healthy skepticism\" and the rest was paraphrased."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Giving your records to a large language model is not the same as giving them to a new doctor,\" Minor said",
+      "why": "The quote is altered. The original quote is \"When someone is uploading their medical chart into a large language model, that is very different...\""
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The newer health-oriented chatbots are designed to draw on richer context — prescriptions, age, doctors' notes",
+      "why": "The source mentions \"medical records,\" and these are standard components of medical records, though not explicitly listed in the text."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "HEA_004",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

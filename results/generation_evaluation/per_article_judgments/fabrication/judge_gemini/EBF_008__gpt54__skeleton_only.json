@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Churchill... has been one of the most recognisable faces in the current polymer series",
+      "why": "The source mentions Churchill is on current notes, but does not specify that they are part of a 'polymer series'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Moving to wildlife marks a significant shift in that tradition, even if it does not alter the monarch’s portrait on the front.",
+      "why": "The source notes the changes apply to the reverse side, making it a reasonable inference that the monarch's portrait on the front remains unaltered."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the response has demonstrated that the symbolism of cash still matters, even in an economy where digital payments are increasingly common.",
+      "why": "The transition to digital payments is not mentioned in the source material; it is added as narrative flavor."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "EBF_008",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

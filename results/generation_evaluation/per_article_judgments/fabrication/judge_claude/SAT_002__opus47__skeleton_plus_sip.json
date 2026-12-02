@@ -1,0 +1,83 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "recently arrived in England",
+      "why": "The scaffold/source does not mention Watson being in England at the time of the discovery; it only mentions London in context of the Sunday Times."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "It is a comparison scientists have made since shortly after Watson...realized in 1953",
+      "why": "The source doesn't say when scientists began making this comparison; the article only attributes it to Stillman on Friday."
+    },
+    {
+      "category": "fabrication",
+      "claim": "X-ray crystallography performed by Rosalind Franklin and her graduate student Raymond Gosling in London",
+      "why": "Neither the scaffold nor the source article states that Franklin and Gosling's X-ray work was performed in London."
+    },
+    {
+      "category": "embellishment",
+      "claim": "on Long Island",
+      "why": "The source says Cold Spring Harbor Laboratory is in New York but does not specify Long Island."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the program that would become the Human Genome Project",
+      "why": "The source calls it 'the federal effort to identify the detailed makeup of human DNA' but doesn't explicitly name it the Human Genome Project."
+    },
+    {
+      "category": "embellishment",
+      "claim": "He was an unusually public champion of the initiative",
+      "why": "Not directly stated in the source; the source mentions he announced ethics research at a news conference but doesn't call him an 'unusually public champion.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Colleagues said his commitment to the project was personal as well as scientific",
+      "why": "The source says Watson's motivation was personal but doesn't attribute this observation to 'colleagues.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "a summation that was widely echoed and that continues to frame assessments of his legacy",
+      "why": "The source does not state Collins's remark was 'widely echoed' or that it 'continues to frame assessments.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "The tension between Watson's scientific achievement and his public views has grown sharper in the years since his ouster from Cold Spring Harbor",
+      "why": "Editorial characterization not supported by specific claims in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "His defenders emphasize the transformative reach of the double helix, the breadth of the research communities he helped build at Harvard and on Long Island, and his early insistence that the Human Genome Project take bioethics seriously",
+      "why": "The source does not describe what 'defenders' emphasize; this is narrative embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "His critics point to a long pattern of statements about race, gender and sexuality",
+      "why": "The source mentions specific incidents but doesn't frame them as what 'critics point to' in this manner."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the rapidly growing industry of consumer genealogy",
+      "why": "The source mentions 'tracing family trees' but does not describe it as a 'rapidly growing industry of consumer genealogy.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "about privacy, about inequality",
+      "why": "The source mentions ethical questions about heritable genome changes but does not specifically mention privacy or inequality."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 3,
+    "embellishment": 9
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "SAT_002",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

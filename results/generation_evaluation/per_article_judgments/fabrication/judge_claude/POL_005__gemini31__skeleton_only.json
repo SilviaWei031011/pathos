@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "have fundamentally reshaped the state's political landscape",
+      "why": "Editorializing not supported by sources; 'fundamentally reshaped' is unsupported characterization."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a rare vacancy for a statewide federal office in Illinois",
+      "why": "The characterization of the vacancy as 'rare' is not stated in the source or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "one of the most closely watched races of the primary cycle",
+      "why": "Not stated in sources; editorial characterization."
+    },
+    {
+      "category": "embellishment",
+      "claim": "blanketed the state's airwaves",
+      "why": "Sources mention super PAC spending but not specifically blanketing airwaves."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Stratton enjoyed a significant structural advantage: the unwavering support of her political partner",
+      "why": "Source says Stratton 'lagged in fundraising'; calling Pritzker's backing a 'significant structural advantage' mischaracterizes the dynamic."
+    },
+    {
+      "category": "embellishment",
+      "claim": "seeking to capitalize on the influential name in the campaign's closing hours",
+      "why": "Motive attribution not explicitly stated in sources."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Tracy, leveraging his experience as the former chair of the Illinois Republican Party, emerged victorious from a field of six candidates",
+      "why": "Source says Tracy 'bested five other candidates,' meaning 6 total; 'field of six' implies 6 opponents. Minor but inaccurate."
+    },
+    {
+      "category": "embellishment",
+      "claim": "While comprehensive statewide turnout figures are still being finalized",
+      "why": "Not stated in sources; speculative addition."
+    },
+    {
+      "category": "embellishment",
+      "claim": "amplifying the impact of dedicated partisan bases",
+      "why": "Analytical claim not supported by sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "what promises to be another closely watched congressional race",
+      "why": "Not supported by sources; editorial speculation."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 0,
+    "embellishment": 8
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "POL_005",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

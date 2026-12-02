@@ -1,0 +1,88 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Mullin, a conservative two-term senator and former business owner",
+      "why": "The source texts state he was in Congress for 13 years and a former MMA fighter, but do not mention him being a two-term senator or former business owner."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The president has listened to concerns and nominated a respected senator... Holding the department’s budget hostage over policy demands is untenable.” a Republican aide said.",
+      "why": "This quote and the anonymous Republican aide are completely fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“His entire pitch is going to be, ‘I can work with these people. Confirm me so we can get the department funded and functioning,’” said a person familiar with the nomination strategy.",
+      "why": "This quote and the anonymous source are completely fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "during an operation last month",
+      "why": "The source texts mention the shooting deaths in Minneapolis but do not specify that the operation occurred \"last month.\""
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The tragedy in Minneapolis was a wake-up call,” said Sen. Blumenthal. “We cannot continue with business as usual. Accountability and changes to operational guidelines are non-negotiable.”",
+      "why": "This is a fabricated quote. The source provides a completely different quote from Blumenthal."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The department is caught between a White House demanding aggressive enforcement and a Congress... Mullin will have to navigate that from day one,” Sandweg said.",
+      "why": "This is a fabricated quote. The source provides a different quote from Sandweg."
+    },
+    {
+      "category": "fabrication",
+      "claim": "reports from the department’s internal watchdog",
+      "why": "The source texts do not mention any reports from the department's internal watchdog."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“States are waiting on funds they’ve been promised... Every delay compounds the suffering for communities trying to recover.” said Karen Langdon",
+      "why": "This is a fabricated quote. The source provides a different statement from Langdon."
+    },
+    {
+      "category": "fabrication",
+      "claim": "FEMA has been without a confirmed administrator for over a year",
+      "why": "The source texts state FEMA lacks a permanent administrator but do not specify that the vacancy has lasted \"for over a year.\""
+    },
+    {
+      "category": "fabrication",
+      "claim": "“FEMA needs steady, experienced leadership and efficient processes... The new secretary will have to quickly decide whether to undo recent policies...” said Sarah Labowitz",
+      "why": "This is a fabricated quote. The source provides a different quote from Labowitz."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Sen. John Kennedy (R-La.), a member of the committee overseeing the hearing... “He’s qualified, he knows the issues... The politics are toxic, but the necessity is clear.”",
+      "why": "The quote is fabricated, and the source texts do not state that Kennedy is on the committee overseeing the hearing."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Transportation Security Administration officers",
+      "why": "The source mentions \"airport security screeners,\" making TSA officers a highly plausible and accurate inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "precisely when climate change is driving more frequent and intense disasters.",
+      "why": "The source texts do not mention climate change, though it is a common contextual addition for disaster reporting."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Republicans, who hold a narrow majority",
+      "why": "The source texts do not specify the size of the Republican majority in the Senate."
+    }
+  ],
+  "counts": {
+    "fabrication": 11,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "POL_007",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

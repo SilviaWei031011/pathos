@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Kemi Badenoch, leader of the Conservative Party, called the decision \"ridiculous\"",
+      "why": "Badenoch called it \"a silly thing to do\", not \"ridiculous\". The quote is fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Farage stated, \"They are taking Churchill off and they're putting a beaver on.\"",
+      "why": "Farage's actual quote was \"They propose we replace people like him with a picture of a beaver.\" This is a fabricated quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Sir Ed Davey questioned the timing \"when there is a war on in Europe and democracy is under threat.\"",
+      "why": "Davey said \"I can't think of a worse time to do this with a war waging in Europe.\" \"Democracy is under threat\" is fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"I don't think any of us expected him to be on the banknote forever and ever,\" she said",
+      "why": "Soames said she \"never thought the image of her grandfather on the fiver was going to go on forever\" — this is a fabricated quote."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the Bank also noted that the portraits...would have needed updating for new series regardless of theme",
+      "why": "The Bank said Churchill would \"eventually have to be replaced\" for anti-counterfeiting reasons, but didn't explicitly say all figures needed updating regardless."
+    },
+    {
+      "category": "embellishment",
+      "claim": "adding with a smile",
+      "why": "No source mentions Soames smiling; this is an invented descriptive detail."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the new notes will depict British animals and plants",
+      "why": "Sources say \"native British wildlife\" — plants are not explicitly mentioned in any source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the nation's wallets and pockets remain unchanged...prompting a broader conversation about national identity, heritage",
+      "why": "Editorializing/narration not directly supported by sources but not contradicted either."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Cleland observed: \"People always have opinions about what is on banknotes, which is why we think it is important to consult the public on this occasion.\"",
+      "why": "Actual quote: \"People will have views on whatever goes on banknotes...That's why we think it is really important to consult with the public.\" Altered quote."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a gap later filled by author Jane Austen",
+      "why": "The source mentions the 2013 criticism and Austen is on current notes, but doesn't explicitly say she was added in response to that criticism."
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 3,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 42,
+  "_meta": {
+    "article_id": "EBF_008",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

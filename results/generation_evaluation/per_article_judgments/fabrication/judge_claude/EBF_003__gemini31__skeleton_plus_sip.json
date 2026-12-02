@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "fundamentally fracture the North American economy",
+      "why": "Editorializing language not supported by sources; sources describe uncertainty but don't characterize withdrawal as 'fundamentally fracturing' the economy."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "A key flashpoint in the negotiations will be the 'rules of origin'",
+      "why": "Characterizing rules of origin as a 'key flashpoint' is a reasonable inference from the competing positions described, but not explicitly stated."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Like Mexico, Canada is highly vulnerable to a potential U.S. withdrawal or a shift toward bilateral agreements",
+      "why": "The scaffold says Canada and Mexico 'fear' Trump might withdraw; calling Canada 'highly vulnerable' is a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "initiating a high-stakes review process clouded by U.S. demands for modifications and the looming threat of an American withdrawal",
+      "why": "Dramatic framing ('looming threat', 'clouded') is embellishment not directly from sources, though not contradicted."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The U.S. merchandise trade deficit with Canada in 2024 was higher than in the following year.",
+      "why": "Source says $46.4B was 'a decrease from 2024', so this parenthetical is a supported inference, just awkwardly phrased."
+    },
+    {
+      "category": "embellishment",
+      "claim": "could bleed into broader economic and bilateral matters",
+      "why": "Sources say security issues 'could affect economic matters'; 'bleed into' is colorful embellishment."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "EBF_003",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

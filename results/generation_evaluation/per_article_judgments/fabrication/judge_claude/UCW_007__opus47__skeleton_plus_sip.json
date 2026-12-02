@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The incident was a reminder of the broader friction between Washington and its European partners even as they work on a joint plan for Ukraine.",
+      "why": "Editorial commentary not directly stated in sources, though consistent with the general tone."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The strikes, occurring on the eve of Orthodox Christmas, underscored the gap between the post-ceasefire architecture being discussed in Paris and the current reality on the battlefield.",
+      "why": "Interpretive narration not found in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a proposal whose feasibility is tied to the wider transatlantic relationship",
+      "why": "Plausible inference about U.S.-led ceasefire monitoring, but not explicitly stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the entire edifice depends on a ceasefire that does not yet exist",
+      "why": "Dramatic phrasing; the underlying fact is supported but the editorial framing is added."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the day had been a milestone, but it did not, on its own, make peace any likelier",
+      "why": "Kushner said progress doesn't mean peace will happen; 'any likelier' is a slight reinterpretation."
+    },
+    {
+      "category": "embellishment",
+      "claim": "an admission that underscored how much of Tuesday's agreement remains aspirational",
+      "why": "Editorial characterization not in source materials, though consistent with the facts."
+    },
+    {
+      "category": "embellishment",
+      "claim": "formed an awkward diplomatic backdrop to the Paris talks",
+      "why": "Characterizing the backdrop as 'awkward' is editorial color not directly stated in sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The allies have spent Tuesday detailing what they would do if Russia agreed to stop fighting. Whether Moscow will is another question entirely",
+      "why": "Reasonable editorial conclusion but not a direct quote or stated fact from sources."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 5
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "UCW_007",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

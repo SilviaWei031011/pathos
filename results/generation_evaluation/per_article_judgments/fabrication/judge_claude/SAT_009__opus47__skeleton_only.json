@@ -1,0 +1,98 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "322-foot rocket",
+      "why": "The source article says the rocket is 98m tall, which is ~321.5 feet. Close but the source says 98m; 322 feet is a reasonable conversion. Actually this is acceptable."
+    },
+    {
+      "category": "fabrication",
+      "claim": "4.2-mile route",
+      "why": "The source article says the journey was 4 miles (6.5km). The article changes this to 4.2 miles, which is not supported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "seaside launch complex",
+      "why": "Not stated in source or scaffold, though Kennedy Space Center is coastal. Minor embellishment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the critical step between Artemis I — the uncrewed test flight that sent an empty Orion around the Moon in 2022 — and Artemis III",
+      "why": "Artemis I in 2022 is factually correct and a reasonable inference from context, though not in the source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "A decade in the making",
+      "why": "Section heading not supported by source material, though SLS development has indeed spanned over a decade."
+    },
+    {
+      "category": "fabrication",
+      "claim": "firing the European Service Module's engine to send the capsule on a free-return trajectory around the Moon",
+      "why": "\"Free-return trajectory\" is not mentioned in the source or scaffold. This is a specific technical claim not supported."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the same complex that once supported Apollo and later the Space Shuttle",
+      "why": "Pad 39B's history with Apollo and Shuttle is factually true but not mentioned in source or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a cylindrical unit bolted to its base that supplies propulsion, electrical power, water, oxygen and temperature control",
+      "why": "\"Temperature control\" is not mentioned in the source. Source mentions propulsion, power, oxygen, nitrogen, water but not temperature control."
+    },
+    {
+      "category": "embellishment",
+      "claim": "manoeuvres with no margin for failure once the crew is in deep space",
+      "why": "Dramatic characterization not stated in source or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The European contribution has also secured seats for European astronauts on later Artemis missions",
+      "why": "Not mentioned in source or scaffold. While true in reality, this is not supported by provided materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "making the programme one of the most extensive examples of international cooperation in human spaceflight since the International Space Station",
+      "why": "Not stated in source or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the vehicle's core stage and upper stage will be loaded with super-cooled liquid hydrogen and liquid oxygen",
+      "why": "Specific propellant types (liquid hydrogen and liquid oxygen) not mentioned in source or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Engineers will walk the countdown clock down toward the moment of ignition before stopping",
+      "why": "Source says \"countdown procedures\" but doesn't specify stopping before ignition in this detail."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the geometry of a trans-lunar trajectory is dictated by the relative positions of the Earth and the Moon, the agency can only launch during specific windows each month",
+      "why": "Reasonable inference from the mention of specific launch windows, though not explicitly stated in source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "lay the groundwork for sustained lunar exploration and, eventually, crewed missions to Mars",
+      "why": "Mars missions not mentioned in source or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "early in 2026",
+      "why": "Source does not specify 2026. The February date is given without a year."
+    }
+  ],
+  "counts": {
+    "fabrication": 8,
+    "reasonable_inference": 3,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "SAT_009",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

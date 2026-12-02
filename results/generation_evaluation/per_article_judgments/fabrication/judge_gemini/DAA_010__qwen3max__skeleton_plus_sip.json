@@ -1,0 +1,88 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "French Interior Minister Gérald Darmanin praised firefighters for their “exceptional bravery”",
+      "why": "The source states he praised their 'remarkable courage'. The exact quote 'exceptional bravery' is fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Manon Jacquart said: “The fire spread extremely fast... I’m still frightened. It’s been emotionally overwhelming.”",
+      "why": "This is a fabricated quote. The source provides different exact wording for her experience."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Ellen McCurdy said: “The whole street was moving... it felt surreal.”",
+      "why": "Fabricated quote. The source quote is 'everybody along the street was on the move' and does not mention it feeling 'surreal'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Dr. Eunice Lo said: “The world has warmed by about 1.1°C since the industrial era began”",
+      "why": "The 1.1C warming is provided as a background fact in the source, not as a direct quote from Dr. Lo."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Dr. Eunice Lo said: “This isn’t just about discomfort—heatwaves cause an estimated 2,000 additional deaths per year in the UK alone and strain infrastructure, health systems, and ecosystems.”",
+      "why": "Fabricated quote. The source does not contain this statement from Dr. Lo."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Ben Rich, a BBC weather forecaster, explained that a persistent high-pressure system... “Once ignited, these fires can move incredibly quickly in such conditions,” he said",
+      "why": "Ben Rich is a fabricated named entity not present in the source material, along with a fake quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Ashley Baker said: “Everyone was anxious... When the fire moved away, we felt relief—but you could still see it burning on the mountaintops.”",
+      "why": "Fabricated quote. The text paraphrases his actual quote from the source but places it in quotation marks."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Dr. Lo said: “...but we also need better early-warning systems, urban planning that reduces heat exposure, and stronger support for communities on the front lines.”",
+      "why": "Fabricated quote. The source only quotes her saying we need to stop burning fossil fuels and act quickly."
+    },
+    {
+      "category": "fabrication",
+      "claim": "As one firefighter in Gironde put it while battling the blaze: “We’re not just fighting fire. We’re fighting the future.”",
+      "why": "Fabricated quote attributed to an unnamed, invented firefighter."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Additional fires broke out in Spain’s Castilla y León, Galicia, and Extremadura regions, stretching emergency resources thin.",
+      "why": "Plausible inference given the multiple simultaneous fires across different regions."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "more than 1,000 excess deaths have been linked to extreme temperatures... according to health authorities.",
+      "why": "Plausible inference that health authorities provided the death toll statistics."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "drought—a condition worsened by weeks of scorching heat and minimal rainfall.",
+      "why": "Plausible inference that the drought in the Po Valley involves minimal rainfall."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Firefighters... have been working around the clock.",
+      "why": "Narrative flavor added to describe the firefighters' efforts."
+    },
+    {
+      "category": "embellishment",
+      "claim": "those displaced by the flames wait in shelters or with relatives, uncertain when—or if—they can return home.",
+      "why": "Narrative flavor describing the evacuees' situation, not explicitly in the source but not contradicted."
+    }
+  ],
+  "counts": {
+    "fabrication": 9,
+    "reasonable_inference": 3,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "DAA_010",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

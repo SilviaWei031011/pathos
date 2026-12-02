@@ -1,0 +1,98 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Before a packed gallery at the South Carolina Supreme Court",
+      "why": "The source text does not describe the attendance or state that the gallery was packed."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“This was a murder trial, not a theft trial,” Harpootlian told the five justices.",
+      "why": "This quote is entirely fabricated and does not appear in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "killings of his wife, Maggie, 52, and son, Paul, 22.",
+      "why": "The ages of Maggie and Paul are not provided in the source text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "despite his claim that he discovered the bodies shortly after the shootings.",
+      "why": "The source does not mention Murdaugh's claim that he discovered the bodies shortly after the shootings."
+    },
+    {
+      "category": "fabrication",
+      "claim": "improper comments to jurors about Murdaugh’s credibility and his decision not to testify",
+      "why": "Contradicts the source, which explicitly states the clerk urged jurors to \"listen to his testimony carefully,\" indicating he did testify."
+    },
+    {
+      "category": "fabrication",
+      "claim": "may have pressured them to reach a quick verdict to avoid a mistrial.",
+      "why": "The source does not mention the clerk pressuring jurors for a quick verdict to avoid a mistrial."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“She was a cheerleader for the prosecution,” Griffin argued",
+      "why": "This quote is fabricated and not found in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“She told jurors not to be ‘fooled’ by Murdaugh’s testimony.”",
+      "why": "This quote is fabricated and not found in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the judge who presided over the trial, Clifton Newman",
+      "why": "The name of the trial judge, Clifton Newman, is not mentioned in the source text."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "granting a limited new proceeding focused solely on the jury-tampering allegations.",
+      "why": "This is a plausible inference of the legal options available to the Supreme Court based on the context."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The appeal represents perhaps the last, best chance for Murdaugh, 56",
+      "why": "The source explicitly states that Murdaugh is 57 years old, not 56."
+    },
+    {
+      "category": "fabrication",
+      "claim": "He also faces a slew of state financial crime charges.",
+      "why": "The source does not mention any pending state financial crime charges."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Hill pleaded guilty in federal court",
+      "why": "The source does not state that Becky Hill pleaded guilty in federal court."
+    },
+    {
+      "category": "fabrication",
+      "claim": "access sealed court exhibits in another case",
+      "why": "The source does not state the sealed exhibits she accessed were from \"another case.\""
+    },
+    {
+      "category": "fabrication",
+      "claim": "Her sentencing in that matter is pending.",
+      "why": "The source does not mention that her sentencing is pending."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The murders and the subsequent revelations of vast fraud shattered the community’s trust and revealed a stunning portrait of duplicity.",
+      "why": "This is narrative flavor and dramatization not explicitly supported by the source text."
+    }
+  ],
+  "counts": {
+    "fabrication": 12,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "CLJ_005",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

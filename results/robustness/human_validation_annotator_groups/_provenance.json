@@ -1,0 +1,66 @@
+{
+  "inputs": [
+    {
+      "path": "results/human_validation/release/responses_P01-P07.csv",
+      "sha256": "0fb0a5b30fbc7f2e864cd53094ee4ce43de0909686acec5fa9bcab4e3813e928"
+    },
+    {
+      "path": "results/human_validation/release/task_mapping.csv",
+      "sha256": "e0f8f917ed84abcd6f9ae40a0df82e03bf98ebcd2c4182e8c5892583b33babc5"
+    },
+    {
+      "path": "results/human_validation/analysis/summary_by_study.csv",
+      "sha256": "5e1f006d06bab89ef20710673cbfe29456fd60e2c0506c0023f44bb6a6157675"
+    }
+  ],
+  "script": {
+    "path": "scripts/robustness/human_validation_annotator_groups.py",
+    "sha256": "3d7ab90b82e5b07e6ae5278d00736b21b567dff58082dae4a385ececfdf805d4"
+  },
+  "started_at_utc": "2026-11-27T21:52:43.960738+00:00",
+  "completed_at_utc": "2026-11-27T21:52:46.559590+00:00",
+  "directional_judgments": 1236,
+  "scopes_verified_against_saved_counts": 10,
+  "groups": {
+    "all_annotators": [
+      "P01",
+      "P02",
+      "P03",
+      "P04",
+      "P05",
+      "P06",
+      "P07"
+    ],
+    "external_annotators": [
+      "P03",
+      "P04",
+      "P05",
+      "P06",
+      "P07"
+    ],
+    "author_annotators": [
+      "P01",
+      "P02"
+    ]
+  },
+  "tasks_per_annotator": {
+    "P01": 112,
+    "P02": 112,
+    "P03": 45,
+    "P04": 44,
+    "P05": 45,
+    "P06": 45,
+    "P07": 45
+  },
+  "task_level": "one agreement share per task over the group's directional judgments; exact two-sided sign test on tasks away from one half (scipy.stats.binomtest); exact two-sided Wilcoxon signed-rank test of task shares against one half (tasks at one half dropped, mid-ranks for ties, all sign assignments)",
+  "bootstrap": "two-way cluster bootstrap: the group's tasks and annotators resampled with replacement and crossed; judgment-level share recomputed; percentile 95% interval with linear 2.5th/97.5th percentiles; resamples without any judgment are left out",
+  "seed": 20261128,
+  "n_resamples": 10000,
+  "random_generator": "numpy.random.RandomState (MT19937)",
+  "environment": {
+    "python": "3.9.6",
+    "numpy": "2.0.2",
+    "scipy": "1.13.1",
+    "platform": "macOS-26.5.1-arm64-arm-64bit"
+  }
+}

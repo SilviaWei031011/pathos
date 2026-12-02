@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "prompted several major U.S. health systems to abruptly terminate their pediatric programs",
+      "why": "The source material states that the health systems ended their programs, but does not characterize the terminations as 'abrupt'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The rapid succession of federal actions has triggered immediate fallout in the healthcare industry.",
+      "why": "This is a narrative transition summarizing the impact of the policies, adding flavor not explicitly stated in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Beyond the immediate impact on transgender patients, the policies are already causing unintended disruptions in the broader healthcare system.",
+      "why": "This is a narrative transition used to introduce the impact on cisgender men in the VA system, adding flavor not explicitly in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 0,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "HEA_001",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

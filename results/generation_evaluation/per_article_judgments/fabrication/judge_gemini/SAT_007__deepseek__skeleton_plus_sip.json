@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"The scale of the cuts is an existential threat to UK particle physics,\"",
+      "why": "The generation invents a direct quote by altering the source text ('existentially threatening') and scaffold paraphrase."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Many of them are among the brightest in their fields,\"",
+      "why": "The generation turns a third-person paraphrase from the scaffold into a direct quote attributed to Simon Williams."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"major transfer\", \"priority programmes\", and \"targeted strategic programmes\"",
+      "why": "The generation invents direct quotes for the leaked STFC minutes, altering the source text and quoting scaffold paraphrases."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"has not redirected money away from curiosity-driven science toward applied research\" and \"protected across the system.\"",
+      "why": "The generation turns paraphrased statements from the scaffold into direct quotes attributed to Ian Chapman."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"responsible budget management and prioritisation,\"",
+      "why": "The generation turns a paraphrase from the scaffold into a direct quote attributed to Lord Vallance."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The committee was disappointed that available information did not allow it to track changes in funding well enough...\"",
+      "why": "The generation turns a paraphrase from the scaffold into a direct quote attributed to Chi Onwurah."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Cutting basic research was like removing the roots of a tree,\"",
+      "why": "The generation turns a paraphrase from the scaffold into a direct quote attributed to Simon Williams."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"If the research leaves the country,\" he warned, \"industry is likely to follow.\"",
+      "why": "The generation turns a paraphrase from the scaffold into a direct quote attributed to Simon Williams."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "A decade ago, British physicist Peter Higgs won the Nobel Prize...",
+      "why": "Approximates the 2013 Nobel Prize announcement as a decade ago, which is a plausible editorial rounding."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For researchers, the timing felt like a one-two punch.",
+      "why": "Adds narrative flavor not explicitly stated in the source material but fits the context of the dual announcements."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The symbolism is potent.",
+      "why": "Adds narrative flavor regarding the timing of the cuts relative to the anniversary of the Higgs boson discovery."
+    }
+  ],
+  "counts": {
+    "fabrication": 8,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 75,
+  "_meta": {
+    "article_id": "SAT_007",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

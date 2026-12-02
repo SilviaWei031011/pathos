@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "According to a March 11 report by the semi-official Fars News Agency...",
+      "why": "Fars News Agency is explicitly described as a 'hardline news agency' in the provided text, whereas Mehr is the 'semi-official' agency."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Accounts gathered by the US-based monitoring group Human Rights Activists News Agency (Hrana), alongside reports from semi-official state media like Mehr News Agency and Fars News Agency... Residents have reported a pervasive fear... consciously altered their clothing...",
+      "why": "The source does not state that Hrana, Mehr, or Fars gathered these resident accounts. Hrana reported on January deaths, and the accounts were given to the BBC."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "...would not be treated as a civilian protester, but rather as an enemy combatant.",
+      "why": "The source states they would be treated as an 'enemy'; adding 'combatant' is a plausible inference in the context of the ongoing war."
+    },
+    {
+      "category": "embellishment",
+      "claim": "...share unverified footage of the war and the internal crackdown with the outside world.",
+      "why": "The source mentions restricting communication and the ability to mobilize, but does not specifically mention sharing 'unverified footage'."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 45,
+  "_meta": {
+    "article_id": "UCW_008",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

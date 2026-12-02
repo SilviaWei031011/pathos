@@ -1,0 +1,22 @@
+{
+  "lead_type": "soft",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": true,
+    "where": true,
+    "why": true,
+    "how": false
+  },
+  "matches_human_lead_type": false,
+  "differences_vs_human": "Generated lead focuses only on the 2020 purchase and original vision, completely missing the core news: BrewDog sold the estate at a knockdown price, the carbon credits handover, and the financial losses. It reads as background, not a news lead.",
+  "quality_0_to_100": 15,
+  "notes": "Buries the lede entirely. The actual news—the sale at a loss, carbon credits transfer, and BrewDog's collapse—is absent from the opening.",
+  "_meta": {
+    "article_id": "ENV_002",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

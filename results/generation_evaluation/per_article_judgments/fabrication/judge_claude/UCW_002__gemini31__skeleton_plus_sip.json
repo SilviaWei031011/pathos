@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The Lebanese Red Cross strongly condemned the attack",
+      "why": "The word 'strongly' is not present in the source material; the source says the Red Cross 'condemned' the strike."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "poses severe respiratory risks",
+      "why": "The source says it 'could cause respiratory problems'; 'severe' is an editorial intensification not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the region braces for continued devastation",
+      "why": "Narrative color not directly stated in the source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The conflict in the Levant has taken a heavy toll",
+      "why": "Characterization/framing language not directly from source, though consistent with facts."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The human toll of the US-Israeli air campaign...has been devastating",
+      "why": "Editorializing adjective 'devastating' not used in source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "As the violence reverberates from the Mediterranean to the Strait of Hormuz",
+      "why": "Narrative framing not present in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "warned on Tuesday that pollutant fallout described as 'black rain' poses severe respiratory risks",
+      "why": "The timing 'on Tuesday' for Lindmeier's statement is not specified in the source; it says he spoke 'in Geneva' without a day."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 5
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "UCW_002",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

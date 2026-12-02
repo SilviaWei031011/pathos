@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "the most ambitious restructuring of policing in England and Wales in a generation",
+      "why": "The source says 'biggest set of changes since the police was founded two centuries ago', not just 'in a generation'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "for the first time in decades",
+      "why": "The source doesn't specify 'decades' for reshaping law enforcement architecture; this is added framing."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Senior Tories argue that restructuring risks becoming a distraction from frontline delivery",
+      "why": "The source says Conservatives question evidence on crime reduction; 'distraction from frontline delivery' is an inference not directly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "simply rearrange the problems of British policing under new badges",
+      "why": "Colorful editorial phrasing not found in source material, though not contradicted."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "CLJ_009",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

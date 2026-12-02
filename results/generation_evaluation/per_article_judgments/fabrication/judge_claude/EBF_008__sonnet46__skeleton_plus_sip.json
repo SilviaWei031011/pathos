@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"People always have opinions about banknote imagery,\" she said",
+      "why": "Cleland's actual quote was \"People will have views on whatever goes on banknotes\" — the generated article alters the wording while presenting it as a direct quote."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "affecting the four main denominations used across England and Wales",
+      "why": "The source doesn't explicitly mention 'England and Wales' scope, though Bank of England notes do circulate primarily there."
+    },
+    {
+      "category": "embellishment",
+      "claim": "One voice conspicuously absent from the chorus of outrage",
+      "why": "Characterizing Soames's voice as 'conspicuously absent from the chorus of outrage' is narrative embellishment not in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a finding that sits awkwardly with Sir Ed Davey's public position",
+      "why": "Editorial commentary not explicitly stated in the source, though the source does juxtapose the poll with Davey's criticism."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The numbers suggest that opposition to the redesign among party members may be less uniform than the statements of their leaders implied",
+      "why": "A reasonable inference from the polling data presented in the source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "She said she accepted the possibility of his replacement with equanimity",
+      "why": "Paraphrasing her tone as 'equanimity' is embellishment; source says she was 'not upset' / relaxed."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a gap that the move to wildlife sidesteps rather than addresses",
+      "why": "Editorial inference not stated in source but logically follows from the facts presented."
+    },
+    {
+      "category": "embellishment",
+      "claim": "questions of national memory, cultural identity, and whose contributions are considered worth commemorating",
+      "why": "Thematic editorializing not present in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The expert panel has yet to convene",
+      "why": "The source does not state whether the panel has convened or not; this is an invented detail."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "intelligence and ecological importance ought to count for more than popular appeal",
+      "why": "Edmond said 'under-appreciated' and 'intelligent' but 'ecological importance' and 'popular appeal' framing is inferred."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 4,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "EBF_008",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "reported on 20 May 2021",
+      "why": "No specific publication date is stated in either the scaffold or the human source article. This date is invented."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The difference in emphasis between the various responses highlights a long-running tension in poverty debates: campaigners often focus on relative poverty and the day-to-day ability of families to afford essentials, while governments may point to different measures, including absolute poverty",
+      "why": "This analytical framing about relative vs absolute poverty measures is not stated in the source materials, though not contradicted."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "social security decisions made in London have had a major effect on living standards in Wales",
+      "why": "Implied by the source materials' discussion of Westminster powers and Universal Credit cuts, but not explicitly stated this way."
+    },
+    {
+      "category": "embellishment",
+      "claim": "That pattern complicates any assumption that employment growth on its own will solve the problem",
+      "why": "Editorial analysis not directly stated in source materials, though consistent with the 75% working-household figure."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "SOC_008",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

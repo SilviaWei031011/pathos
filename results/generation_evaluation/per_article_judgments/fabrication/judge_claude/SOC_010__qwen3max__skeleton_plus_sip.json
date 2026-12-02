@@ -1,0 +1,93 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"The idea that we're meant to find one person who completes us emotionally, sexually, and socially really crystallized in medieval Europe,\" Swami said.",
+      "why": "This is a fabricated direct quote. The source article has different Swami quotes; this specific wording is invented."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Believing your relationship is 'meant to be' sounds romantic,\" Knee noted, \"but it sets up unrealistic expectations. Real relationships require work—and that's okay.\"",
+      "why": "Fabricated direct quote attributed to C. Raymond Knee. No quotes from Knee appear in the source article or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The math doesn't support the idea of a unique, preordained partner,\" Leo said. \"Instead, it suggests there are several people with whom you could build a fulfilling, lasting relationship—if you're willing to invest in it.\"",
+      "why": "Fabricated direct quote attributed to Greg Leo. No quotes from Leo appear in the source article or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"People often confuse anxiety with passion,\" she said.",
+      "why": "Fabricated direct quote attributed to Vicki Pavitt. The source has different Pavitt quotes; this specific wording is invented."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"In a fragmented world, the idea that someone out there perfectly understands and completes you is deeply comforting,\" he said. \"But comfort isn't always truth.\"",
+      "why": "Fabricated direct quote attributed to Swami. Not found in the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"In contrast, those who see relationships as something you build together over time—through communication, compromise, and repair—are far more resilient,\" Carroll said.",
+      "why": "Fabricated direct quote attributed to Carroll. The source has different Carroll quotes; this specific wording is invented."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We've been sold the idea that true love should feel effortless,\" said Carroll. \"But meaningful relationships aren't found—they're made.\"",
+      "why": "Fabricated direct quote attributed to Carroll. Not found in the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Shakespeare's *Romeo and Juliet*",
+      "why": "Romeo and Juliet is not specifically named in the source article or scaffold; Shakespeare is mentioned only generally for 'star-crossed lovers.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Shifts in contraceptive use—such as stopping the pill after marriage—were linked to changes in how partners experienced physical attraction.",
+      "why": "The 'stopping the pill after marriage' example is not in the source; the source only says changes in pill use can change how a partner is experienced."
+    },
+    {
+      "category": "embellishment",
+      "claim": "On a day steeped in roses, chocolates, and declarations of eternal love",
+      "why": "Atmospheric color not present in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a growing chorus of researchers",
+      "why": "Characterization not directly supported; the source presents several experts but doesn't describe a 'growing chorus.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Students in Carroll's courses at Brigham Young University report feeling less pressure to 'find the one' and more empowered to nurture the relationships they already have.",
+      "why": "Source says Carroll tells students to leave the soulmate idea; the specific student reaction is inferred, not stated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Using principles from matching theory—a field used to design everything from school admissions to kidney exchanges",
+      "why": "The school admissions and kidney exchange applications are not mentioned in the source or scaffold; this is added detail."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"It was tied to troubadour poetry and chivalric codes that emphasized devotion to a single, often unattainable, beloved.\"",
+      "why": "Fabricated direct quote attributed to Swami. Not found in the source article."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "compatibility isn't a binary condition but a spectrum shaped by preferences, timing, and mutual adjustment",
+      "why": "Reasonable paraphrase of Leo's model findings but the specific framing ('spectrum', 'timing', 'mutual adjustment') goes beyond source."
+    }
+  ],
+  "counts": {
+    "fabrication": 9,
+    "reasonable_inference": 3,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 62,
+  "_meta": {
+    "article_id": "SOC_010",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

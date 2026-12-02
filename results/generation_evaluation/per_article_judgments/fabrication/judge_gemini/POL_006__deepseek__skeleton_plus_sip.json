@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "former President Donald Trump",
+      "why": "The source text explicitly identifies Trump as the current 'President of the United States' and 'The Republican president' in this context."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We’re going to have a debate that will allow the American people to see where everybody stands,\" Senate Majority Leader John Thune... told reporters",
+      "why": "Fabricated quote. The source says Thune stated the debate will 'put Democrats on the record.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Any Republican that votes against the SAVE America Act will lose my endorsement!\"",
+      "why": "Fabricated quote. The actual source quote is: 'I WILL NEVER (EVER!) ENDORSE ANYONE WHO VOTES AGAINST ‘SAVE AMERICA!!!’'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "Trump said the bill would \"secure\" the midterms and warned of \"serious consequences\"",
+      "why": "Fabricated quotes. The source states Trump said it would 'guarantee the midterms' and warned of 'big trouble.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "Lee suggested Trump's judgment would hinge on whether Republicans made \"the maximum possible effort.\"",
+      "why": "Fabricated quote. The source says Lee stated it depends on whether they 'gave it everything we have.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"This bill is about something very different: using the guise of voter ID to remove large numbers of people from the voter rolls before they can even cast a ballot.\"",
+      "why": "Fabricated quote. The source quote is: 'this is about purging the voter rolls in a massive way, so you never even get the chance to show a voter ID...'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "Trump said Monday he would not sign a bipartisan housing bill",
+      "why": "The source does not state that Trump made this specific threat on Monday."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The senator from Alaska, who has clashed with Trump before, offered no immediate public explanation for her vote",
+      "why": "Murkowski's past clashes with Trump and her lack of public explanation are not mentioned in the source text."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "John Thune (R-S.D.) and Chuck Schumer (N.Y.)",
+      "why": "The senators' home states (South Dakota and New York) are not in the source, though adding them is standard journalistic practice."
+    }
+  ],
+  "counts": {
+    "fabrication": 7,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "POL_006",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

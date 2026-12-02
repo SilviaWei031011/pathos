@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Indonesian Foreign Minister Retno Marsudi attended Wednesday's session",
+      "why": "The source article does not name Indonesia's foreign minister as Retno Marsudi; Retno Marsudi is a former FM, not current."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The emergency meeting—moved up from Thursday",
+      "why": "The source does not call it an 'emergency meeting'; it was the council's monthly Mideast meeting moved up a day."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Eli Cohen acknowledged last week that the policy effectively establishes 'de facto sovereignty'",
+      "why": "The source does not specify 'last week' as the timing of Cohen's statement."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "DiCarlo...said...undermines peace efforts and violates international law",
+      "why": "DiCarlo called it 'gradual de facto annexation' but the source doesn't explicitly quote her saying it 'violates international law.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "rebuilding Gaza's devastated infrastructure",
+      "why": "The word 'devastated' is not in the source materials, though it is a plausible characterization."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Waltz did not address why close U.S. allies like France and Germany have declined to participate in the board, though both reaffirmed their support for U.N.-led processes this week",
+      "why": "Source says France/Germany 'renewed support for the U.N.' but doesn't say Waltz specifically avoided addressing them."
+    },
+    {
+      "category": "embellishment",
+      "claim": "diplomats prepare to shuttle between U.N. headquarters and the White House",
+      "why": "The Board of Peace meeting is in Washington but not specified as at the White House."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"no nation has a stronger documented and biblical connection\"",
+      "why": "Source says 'historical and documented right to the land of the Bible' — the generated quote alters the phrasing to 'biblical connection.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "signaling Jakarta's willingness to contribute to stabilization efforts",
+      "why": "Reasonable inference from Indonesia's troop readiness announcement, but not explicitly stated in source."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 3,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "UCW_004",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

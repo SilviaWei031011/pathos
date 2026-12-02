@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "contest elections across England and beyond",
+      "why": "The source states Restore Britain will become a 'national party'; 'across England and beyond' is a rhetorical flourish."
+    },
+    {
+      "category": "embellishment",
+      "claim": "marked the most significant escalation yet in the fragmentation of the British hard right",
+      "why": "Adds dramatic narrative weight and historical comparison not explicitly stated in the source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "he has cultivated a public profile as a critic of Farage's leadership style and political direction",
+      "why": "The source notes Lowe's 'bitter falling out' with Farage, though the explicit quotes criticizing Farage's leadership style are attributed to Ben Habib."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the party's 2024 general election performance suggested it could absorb or outlast competitors",
+      "why": "Inferred from the source describing Reform's 2024 'breakthrough' and characterizing Lowe's new party as merely a 'pebble in the shoe' of Reform."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "POL_004",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

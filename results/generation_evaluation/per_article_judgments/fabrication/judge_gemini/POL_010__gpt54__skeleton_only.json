@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "comes after weeks of behind-the-scenes bargaining",
+      "why": "The source and scaffold mention the condition regarding the embassy, but do not specify that it involved 'weeks' of bargaining."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The remark suggests the UK government is trying to present its China policy as one of managed engagement rather than bloc politics",
+      "why": "Inferred from Starmer's statement that the UK would not align exclusively with either the US or China."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The episode also demonstrated Beijing’s willingness to use the prospect of high-level access as a means of pressing for outcomes it considers important.",
+      "why": "Inferred from China linking the announcement of the visit to the approval of the embassy project."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "POL_010",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

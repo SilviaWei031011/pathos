@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Both recently experienced the abrupt onset of rapid heartbeats",
+      "why": "Moore's first episode was ~30 years ago (he's now 60); Stahley's was 3 years ago. 'Recently' is not supported for Moore."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a deep professional knowledge of the human body did not render them immune to a sudden, frightening medical emergency",
+      "why": "Narrative framing not stated in source, though loosely implied by their professions."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Wearers who might have previously dismissed a fleeting palpitation or an afternoon of unexplained breathlessness are now receiving digital alerts prompting them to seek medical care",
+      "why": "Specific scenario of digital alerts prompting care is embellished beyond what the source states."
+    },
+    {
+      "category": "embellishment",
+      "claim": "This wave of tech-assisted diagnoses is bringing more patients to the clinic before the condition turns catastrophic",
+      "why": "Source says smartwatches increase diagnoses but doesn't claim they prevent catastrophic outcomes."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The combination of an aging population, the prevalence of contributing health factors, and the lingering cardiovascular effects of viral illnesses points toward a continued rise in cases",
+      "why": "Source says AFib is expected to become more common and mentions aging/viruses, but doesn't explicitly list these as reasons for future rise."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The American Heart Association recently issued updated guidelines",
+      "why": "Source says AHA issued guidelines but does not say they were 'recently issued' or 'updated'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "quick, low-energy electrical shocks",
+      "why": "Source describes cardioversion as 'an electric shock' but does not specify 'quick, low-energy'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The Watchman is permanently implanted to close off a specific part of the heart where blood clots commonly form, thereby reducing the risk of stroke for patients who may not be able to take long-term blood thinners",
+      "why": "Source says Watchman closes off a clot-prone area but doesn't mention 'permanently' or patients unable to take blood thinners."
+    },
+    {
+      "category": "embellishment",
+      "claim": "scarring or destroying the specific areas of heart tissue that are triggering the erratic electrical signals",
+      "why": "Source says ablation creates scars that block faulty signals using heat/cold/electric pulses; 'destroying' is an embellishment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "growing public awareness driven by organizations like the American Heart Association",
+      "why": "Source mentions AHA findings and guidelines but doesn't explicitly claim AHA is driving growing public awareness."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 7
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "HEA_006",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

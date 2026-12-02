@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Beyond border walls made of flora and mud",
+      "why": "Metaphorical flourish not present in source materials; no mention of 'walls' or 'mud' as descriptors."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Roswall's sweeping proposals for nature-based security arrive amid scrutiny",
+      "why": "Characterizing proposals as 'sweeping' and noting 'scrutiny' is editorial embellishment not directly in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Critics have recently questioned whether the bloc is weakening its green policies",
+      "why": "The word 'recently' is added; the source mentions critics but doesn't specify timing as 'recently'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "have only recently come to be fully understood by the public and regulators",
+      "why": "Source says 'only recently been understood' but doesn't specify 'by the public and regulators' explicitly."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Ultimately, Roswall's vision seeks to reframe environmentalism in Europe not merely as a conservation effort, but as an integral pillar of the state's survival and stability",
+      "why": "Editorial summary/narration not directly stated in sources, though consistent with her arguments."
+    },
+    {
+      "category": "embellishment",
+      "claim": "protecting the natural world is synonymous with protecting the nation",
+      "why": "Editorializing conclusion not directly quoted or stated in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Restored bog and marshlands can serve as physical obstacles",
+      "why": "Source mentions 'wetlands' but does not specifically mention 'bog and marshlands'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "directly affecting the security of the people",
+      "why": "Source says water infrastructure is under attack; the direct effect on people's security is a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "where water users are frequently implicated in debates over sewage pollution",
+      "why": "The word 'frequently' adds emphasis not present in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "significant government attention",
+      "why": "Source says 'government attention'; 'significant' is an added embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "highlighted a shared cross-Channel ambition",
+      "why": "'Cross-Channel' is a descriptive flourish not used in the source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "municipalities should adopt",
+      "why": "Source says 'cities' via sponge-city concept; 'municipalities' is a slight embellishment of scope."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 10
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "ENV_001",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

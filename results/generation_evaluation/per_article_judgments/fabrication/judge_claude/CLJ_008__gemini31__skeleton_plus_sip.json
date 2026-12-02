@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "he retained full parental responsibility from behind bars",
+      "why": "The source says he had full parental responsibility after release; retaining it 'from behind bars' is a reasonable inference but not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "she meticulously investigated the details of the 1992 case",
+      "why": "The word 'meticulously' is not supported; the source just says she spent a year and a half finding out what happened."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Ahern's public testimony serves as a stark historical parallel to the Ward family's current struggle",
+      "why": "Editorializing/narration not present in the source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "reflecting on the ongoing burden placed on bereaved relatives who must navigate the family court system to protect children from the influence of imprisoned killers",
+      "why": "This contextual framing is inferred but not directly stated by Robinson in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "leaves children tethered to the individuals who shattered their lives",
+      "why": "Emotive narration not present in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Marsh still held full parental rights",
+      "why": "Source says he 'still had parental rights'; the word 'full' is added but is a reasonable inference given context."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the four children he had left motherless",
+      "why": "Emotive characterization not in the source, though factually accurate."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Their efforts culminated in the drafting of Jade's Law",
+      "why": "Source says they campaigned and were successful; 'culminated in the drafting' is a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The delay has prompted outrage and disbelief among those who fought for the change",
+      "why": "Source says 'shocked' not 'outrage'; slight embellishment of emotional characterization."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "rather than forcing families into protracted legal battles",
+      "why": "Not explicitly stated by Burrows in the source; inferred from the broader context."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the Ministry of Justice has defended its timeline",
+      "why": "The MoJ stated its timeline; characterizing this as 'defending' is editorial inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 6,
+    "embellishment": 5
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "CLJ_008",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

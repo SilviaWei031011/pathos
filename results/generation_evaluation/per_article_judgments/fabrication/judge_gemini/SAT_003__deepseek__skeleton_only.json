@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“We’re at an inflection point,” Jawando said in an interview... “The question is whether these technologies will entrench existing inequalities...\"",
+      "why": "This is a fabricated quote. The source attributes the phrase 'inflection point' to Shannon Farley, not Jawando, and the rest of the quote is invented."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The legislation, signed last year, requires a worker’s consent...",
+      "why": "The source states the law was 'recently implemented', but does not specify that it was 'signed last year'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“This is exactly the type of issue we need to be focused on,” Jawando said. “It’s about protecting the dignity and economic rights of individuals...\"",
+      "why": "This is a completely fabricated quote not found in the source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "...framing them as potential barriers to innovation and national competitiveness.",
+      "why": "While not explicitly in the source, this is a highly plausible and standard political rationale for a federal executive order preempting state regulations."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“When a major player like Omidyar makes this kind of deliberate turn... it validates the entire field of public-interest technology,” Farley said.",
+      "why": "This is a fabricated quote. Farley's actual quotes in the source are completely different."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The goal is agency,” said Jawando. “It’s not just about understanding AI, but about having the power to shape it...\"",
+      "why": "While Jawando mentions wanting people to 'feel agency' in the source, this specific extended quote is fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "...they are dwarfed by the tens of billions invested annually by tech giants in AI research, development, and acquisition.",
+      "why": "The source mentions tech companies are 'valuated at hundreds of billions', but the specific figure of 'tens of billions invested annually' is invented."
+    }
+  ],
+  "counts": {
+    "fabrication": 6,
+    "reasonable_inference": 1,
+    "embellishment": 0
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "SAT_003",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

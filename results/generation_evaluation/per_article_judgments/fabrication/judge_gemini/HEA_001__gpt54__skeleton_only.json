@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The administration has framed its actions as a matter of protecting children and controlling the use of federal funds.",
+      "why": "The source text does not explicitly state the administration's rhetorical framing as 'protecting children,' though it restricts care for minors and funds."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Because Medicaid and CHIP cover large numbers of children, the policy could have especially broad effects on lower-income families.",
+      "why": "The source mentions Medicaid and CHIP; it is a widely known fact that these programs serve lower-income families, making this a plausible deduction."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Opponents of the restrictions say officials have emphasized extreme or rare interventions while using those examples to justify broad federal limits...",
+      "why": "The text notes Dr. Oz cited youth phalloplasty (which McCreight couldn't find examples of) while the rule bans hormones, supporting this synthesis."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "HEA_001",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

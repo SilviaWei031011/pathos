@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Some patients describe a sensation of the heart \"flopping\" in the chest.",
+      "why": "The source quotes a patient describing it as a \"bunny rabbit trying to jump out,\" but does not mention a \"flopping\" sensation."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Cardioversion can also be achieved with medication.",
+      "why": "The source only describes cardioversion as using a defibrillator to deliver an electric shock; it does not mention medication."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The Watchman device is placed in the \"left atrial appendage\".",
+      "why": "The source only says the device closes off a \"clot-prone area of the upper heart,\" without naming the left atrial appendage."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Ablation is performed using a \"catheter threaded into the heart\".",
+      "why": "The source mentions using heat, cold, or electric pulses, but does not mention the use of a catheter."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Weight loss has been shown to have a meaningful impact on the burden of the condition.",
+      "why": "The source lists healthy diet and exercise as lifestyle measures, but does not specifically mention weight loss."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Risk factors such as obesity remain widespread.",
+      "why": "Obesity is not listed among the risk factors in the provided text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The Watchman is for patients who \"face elevated bleeding risks\".",
+      "why": "The source mentions blood thinners have \"problematic side effects\" but does not specifically mention \"elevated bleeding risks\"."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Moore found himself on the receiving end of a diagnosis he hadn't anticipated.",
+      "why": "The source states Moore \"knew what it was\" immediately, though it's plausible he hadn't anticipated developing it at age 30."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "As a healthcare professional herself, Stahley was no stranger to the condition in the abstract.",
+      "why": "Plausible inference based on her being a nurse and dean of a health professions college."
+    }
+  ],
+  "counts": {
+    "fabrication": 7,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 50,
+  "_meta": {
+    "article_id": "HEA_006",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

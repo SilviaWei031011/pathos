@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "At a hearing in Stockholm in March, committee chair Chi Onwurah MP pressed UKRI and government ministers",
+      "why": "No hearing took place in Stockholm. The select committee hearings were in the UK. Stockholm is mentioned only re the Nobel Prize."
+    },
+    {
+      "category": "fabrication",
+      "claim": "particularly with the Swiss franc, which affects contributions to CERN",
+      "why": "The Swiss franc is not mentioned in the source article or scaffold. Currency fluctuations are noted but not specified."
+    },
+    {
+      "category": "fabrication",
+      "claim": "A senior scientist formerly involved with STFC's advisory structures has publicly disputed the account",
+      "why": "The source says the senior scientist spoke privately to the BBC ('he told me'), not publicly."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We are not moving money out of curiosity‑driven research,\" he told MPs",
+      "why": "This is a fabricated quote. The actual quote was 'No, that is not a UKRI position... we are protecting curiosity driven research.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"If we pull back or are forced to take a minor role, we lose our seat at the table... The cost isn't just one year's budget; it's a decade‑long decline in capability and influence.\"",
+      "why": "This quote attributed to Butterworth is fabricated. His actual quote was about cuts being 'existentially threatening.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We're talking about a generation of researchers who may have to leave the country, leave research altogether, or see the UK's role in projects we helped build simply wither\"",
+      "why": "This quote attributed to Dr Simon Williams is fabricated. His actual quotes were different ('killing the tree by removing the roots')."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "such as the High‑Luminosity upgrade of the Large Hadron Collider",
+      "why": "The source mentions 'one of the Large Hadron Collider's next major upgrades' without naming it specifically, but HL-LHC is a reasonable inference."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the European Southern Observatory and the Laser Interferometer Gravitational‑Wave Observatory (LIGO)",
+      "why": "Neither ESO nor LIGO is mentioned in the source article or scaffold. These are specific named entities not supported by the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Research groups are pausing hiring and planning for reduced activity.",
+      "why": "Not stated in the source or scaffold, though plausible given the context."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "which funds particle physics, astronomy, and nuclear physics",
+      "why": "Nuclear physics is mentioned in Onwurah's quote but STFC's funding of it specifically is not explicitly stated as its remit."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The most mobile talent, particularly the early‑career scientists the UK seeks to attract, are looking abroad.",
+      "why": "The source says they 'may be forced to seek research jobs overseas' but doesn't say they are already looking abroad."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Lord Vallance conceded that UKRI's accounting systems were not currently able to track spending",
+      "why": "It was Chapman (UKRI head), not Vallance, who acknowledged the accounting limitations when pressed by Onwurah."
+    }
+  ],
+  "counts": {
+    "fabrication": 8,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 62,
+  "_meta": {
+    "article_id": "SAT_007",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

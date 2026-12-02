@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "Fars News Agency, a semi-official outlet",
+      "why": "The source texts describe Fars as a 'hardline' agency and Mehr as 'semi-official', though calling Fars semi-official is a plausible real-world inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The adjustments underscored the unusual pressures on the authorities: they were trying both to police the capital and to shield their own personnel from attack.",
+      "why": "Adds analytical commentary about the authorities' dual pressures, which is not explicitly stated but logically follows from moving checkpoints."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The show of mobilization served multiple functions: projecting unity during wartime, signaling that the government retained a support base and occupying public space...",
+      "why": "Provides a detailed analytical interpretation of the pro-establishment rallies' strategic functions not found in the source text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The government’s actions also reflected a longstanding concern among Iranian authorities that moments of external confrontation can open space for internal opposition.",
+      "why": "Introduces historical and analytical context about the authorities' 'longstanding concern' that is not explicitly mentioned in the provided text."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Human Rights Activists News Agency... provided outside scrutiny of developments in Iran, including the climate of repression and restrictions.",
+      "why": "Infers the broader role of HRANA based on its description as a US-based monitoring group that reported on civilian deaths during protests."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "UCW_008",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

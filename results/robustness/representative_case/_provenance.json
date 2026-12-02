@@ -1,0 +1,18 @@
+{
+  "script": "scripts/robustness/representative_case_selection.py",
+  "script_sha256": "f300e5fbe192f400b7f9c01e03c2cbbee1ac07185cbf0e1f0aef163a28b30b81",
+  "inputs": {
+    "results/emotion_dynamics/llm_judge/consensus_vad_K8.csv": "49151cd20d2cf179fa07296027cde3bb752a5fdbdbc21fc7b5126aab75e971c8",
+    "results/emotion_dynamics/llm_judge/consensus_ekman7_K8.csv": "d519c62c405c9f0f3407fff39272538ace318d58c9aa56bbad497a92e05459b0",
+    "data/human_articles/sources.csv": "83398fb845d8c22ff3543bafbe9e4ca1afa165a39ccab6b67dfac85d94ee5446"
+  },
+  "run_utc": "2026-11-26T20:29:11.476200+00:00",
+  "python": "3.9.6",
+  "numpy": "2.0.2",
+  "pandas": "2.3.3",
+  "matplotlib": "3.9.4",
+  "cutoff": "2025-01-01",
+  "eligible": 83,
+  "selected": "CLJ_005",
+  "shown_model": "qwen3max"
+}

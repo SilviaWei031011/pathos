@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "tech companies are facing a user revolt",
+      "why": "The source describes user complaints and demand for tools, but 'user revolt' is unsupported dramatic language."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Rather than solely promoting the capabilities of generative AI, platforms are increasingly being forced to build containment mechanisms for it",
+      "why": "Editorializing not directly supported by the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Detection tools are imperfect, and the technology has become so deeply integrated into the content creation pipeline that drawing a definitive line between human and AI-generated media on massive platforms is nearly impossible",
+      "why": "Ajder said it's 'incredibly difficult' to avoid AI slop, but the article adds unsupported claims about detection tools and integration."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Drawing spiritual inspiration from the early days of short-form video—evoking the legacy of Jack Dorsey, the founder of the pioneering app Vine",
+      "why": "The source says Jack Dorsey is the founder of Twitter, not Vine. Vine was founded by Dom Hofmann, Rus Yusupov, and Colin Kroll."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For digital artists, illustrators, and photographers whose livelihoods and online visibility have been threatened by the rapid, low-cost production of synthetic imagery",
+      "why": "The source doesn't specifically mention threats to livelihoods of these groups; this is added narrative."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a parallel ecosystem of alternative platforms is rapidly gaining traction",
+      "why": "The source mentions these platforms exist but doesn't explicitly say they are 'rapidly gaining traction.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "the internet is steadily fracturing into two distinct spaces",
+      "why": "Editorial conclusion not supported by the source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Pixelfed, an open-source social media platform",
+      "why": "Pixelfed is indeed open-source, but the source article describes it as 'an ad-free Instagram rival,' not explicitly as open-source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Cara offers a heavily moderated space free from algorithmic competition",
+      "why": "Source says Cara bans AI-generated work but doesn't describe it as 'heavily moderated' or free from 'algorithmic competition.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "diVine has promised to market itself specifically as a platform that excludes 'AI slop'",
+      "why": "The source says diVine promises 'No AI Slop'; the scaffold says it would 'market itself as excluding AI slop.' Subtle but accurate enough."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 25,
+  "_meta": {
+    "article_id": "SAT_006",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

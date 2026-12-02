@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "cavernous Vehicle Assembly Building",
+      "why": "Adds descriptive flavor ('cavernous') not present in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "upright under Florida skies",
+      "why": "Adds narrative flavor ('under Florida skies') not explicitly stated in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "designed to test the SLS rocket, the Orion crew capsule and their supporting systems in deep space with astronauts on board for the first time",
+      "why": "Plausible inference of the mission's technical objectives based on it being the first crewed flight of these systems."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "without starting the preparation cycle again from scratch",
+      "why": "Logical deduction of why backup launch windows are useful and how they function."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "While the SLS and Orion crew module are American-built",
+      "why": "Plausible inference since NASA is a US agency, contrasting with the explicitly European contribution."
+    },
+    {
+      "category": "fabrication",
+      "claim": "even a successful flyby next year",
+      "why": "The source states the launch is 'in just a few weeks' on 6 February, but does not state it will happen 'next year'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "stands vertical against the Florida sky",
+      "why": "Adds narrative flavor not found in the source text."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 3,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 25,
+  "_meta": {
+    "article_id": "SAT_009",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

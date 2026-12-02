@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "the debate it ignited continues to echo through the canyons of the Blue Mountains",
+      "why": "Poetic embellishment not supported by source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "famed for its dramatic sandstone pagodas and slot canyons",
+      "why": "The source mentions pagoda landforms but never mentions 'slot canyons'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Just two years later, the NPWS put forward a vision",
+      "why": "The source does not specify the timeline as 'two years later'; this is an invented detail."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the entire facility would occupy 'less than one hectare' of the 28,000-hectare reserve",
+      "why": "The 28,000-hectare figure is not mentioned in the source or scaffold; this appears fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the Bay of Fires Lodge Walk are operated by the Tasmanian Walking Company",
+      "why": "The Bay of Fires Lodge Walk is not mentioned in the source article or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the multi-day Three Capes Lodge Walk in Tasman National Park",
+      "why": "Source refers to 'Three Capes' but calls it the Tasman peninsula track, not 'Three Capes Lodge Walk' by name."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The NPWS will now review the submissions before deciding whether to proceed, modify, or abandon the plan.",
+      "why": "Reasonable inference about standard consultation process, but not explicitly stated in source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "transforming them into curated tourism products",
+      "why": "Editorial characterization not directly supported by source quotes."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the price tag ensures it is access only for a certain demographic",
+      "why": "Implied by source cost data but this specific framing is editorial embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "In the rugged terrain of the Gardens of Stone, a path forward is still being carved.",
+      "why": "Metaphorical closing not supported by source material."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 1,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "ENV_003",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

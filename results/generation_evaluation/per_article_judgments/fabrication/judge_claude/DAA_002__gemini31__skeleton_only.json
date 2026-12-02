@@ -1,0 +1,108 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "the Scottish Fire and Rescue Service (SFRS) descended on the area",
+      "why": "Dramatic phrasing not directly supported; source says emergency vehicles responded but doesn't use 'descended'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "no casualties or evacuations were reported in the wake of the incident",
+      "why": "Scaffold says no casualties or evacuations reported; article states this as fact, which is a fair restatement."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the conversation had quickly shifted from the immediate emergency response to the compounding risks facing the city's pre-1900 buildings",
+      "why": "Narrative framing not explicitly stated in source, though consistent with the tone of the original."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a challenge that may be directly linked to the inventory typical of a modern vape retailer",
+      "why": "Speculative framing; source mentions batteries but doesn't use phrase 'inventory typical of a modern vape retailer'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "When these batteries fail or catch fire, they can burn with intense heat and are notoriously difficult to extinguish using traditional methods",
+      "why": "Source says batteries are 'designed to be protected from water' — article changes this to 'traditional methods', subtly altering the expert's point."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The juxtaposition of 21st-century retail hazards housed within aging structures has struck a nerve among conservationists and politicians alike",
+      "why": "Editorializing language not present in source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Glasgow is celebrated globally for its rich streetscapes",
+      "why": "Not stated in source; general embellishment about Glasgow's reputation."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Older structures often feature materials and construction methods that lack modern compartmentalization, making them uniquely susceptible to rapid fire spread",
+      "why": "Source mentions lack of compartmentalisation in pre-1919 buildings; 'rapid fire spread' is a reasonable inference."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "When modern commercial uses—such as shops storing highly combustible electronics—are introduced into these historic envelopes without adequate safety upgrades, the risk profile of the building changes dramatically",
+      "why": "Reasonable inference from the source's discussion of vape shops and historic buildings, though not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Sweeney's intervention underscores a growing political appetite to reassess how building regulations are applied to the city's aging commercial stock",
+      "why": "Editorial interpretation not directly supported by source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "areas that represent the depth and diversity of Glasgow's architectural wealth",
+      "why": "Embellished description of Pollokshields and Carlton Place not in source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "its pursuit of compulsory purchase action against a developer to force the renovation of the Egyptian Halls",
+      "why": "Source says council sought to use compulsory purchase powers 'in tandem with a developer', not 'against' a developer."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Designed by the legendary Scottish architect Alexander 'Greek' Thomson, the Egyptian Halls is considered a masterpiece of commercial architecture",
+      "why": "'Masterpiece of commercial architecture' is not stated in the source; 'legendary' is also added."
+    },
+    {
+      "category": "embellishment",
+      "claim": "but has languished in a state of disrepair",
+      "why": "Source says it's been empty for 15 years and shrouded in scaffolding, but 'languished in disrepair' is embellished."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "it is not only the derelict and abandoned buildings that are at risk. Occupied, commercially active buildings are equally vulnerable",
+      "why": "Reasonable inference from the source's discussion but not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The heavy smoke that blanketed the city centre has dissipated",
+      "why": "Source doesn't explicitly say smoke dissipated; it mentions Monday drizzle dampening the smell."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the event will stand as a potent reminder of the fragility of the city's historic skyline",
+      "why": "Editorial conclusion not directly from source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the listed tenements in the city's west end",
+      "why": "Source specifies 'west end' location for the tenements; scaffold says just 'long-abandoned listed tenements'. Actually source does say west end — this is supported."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 4,
+    "embellishment": 9
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 28,
+  "_meta": {
+    "article_id": "DAA_002",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

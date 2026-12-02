@@ -1,0 +1,88 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "creating a widening gap between reported and actual income",
+      "why": "Contradicts the source, which explicitly states that the under-accounting of benefits income has been 'broadly stable over the years'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "After years of testing",
+      "why": "The source does not mention that the department conducted 'years of testing' before implementing the change."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the department confirmed this week",
+      "why": "The timeframe 'this week' is not provided in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The change improves the accuracy of our statistics without altering the amount of support families receive or our commitment to tackling poverty,” a DWP spokesperson said.",
+      "why": "This is a fabricated direct quote. The source paraphrases this sentiment but does not provide it as a direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "after housing costs",
+      "why": "The source defines relative poverty as income below 60% of the median, but does not specify 'after housing costs'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "called it “a major improvement in the quality of official income and poverty data.”",
+      "why": "Misquote. The source quote is 'a big improvement to the quality of the data underpinning the UK's official income and poverty statistics'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The Resolution Foundation, a center-left think tank",
+      "why": "The political leaning 'center-left' is not mentioned in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Better data is welcome, but families with children are facing worsening hardship regardless of how we count them,” said Lucy Schonegevel",
+      "why": "Fabricated quote. The source quote is 'But whichever way it is measured, hardship among families with children has been getting worse in recent years'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "She pointed to soaring living costs, stagnant benefit levels, and systemic gaps in support as drivers of deepening need.",
+      "why": "These specific drivers of hardship are not mentioned in the source or attributed to Schonegevel."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The Centre for Social Justice (CSJ), a right-leaning think tank",
+      "why": "The political leaning 'right-leaning' is not mentioned in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "such as inability to afford essentials like heating or adequate food",
+      "why": "A plausible and accurate explanation of what 'material deprivation' entails, even if not explicitly listed in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "underscores the need to address employment and family stability rather than focusing narrowly on income redistribution.",
+      "why": "A reasonable extrapolation of Gregg's argument to tackle 'root causes' like workless households rather than 'relative income measures'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "are subject to “substantial uncertainty”",
+      "why": "Misquote. The source quotes the IFS as saying there is 'considerable uncertainty'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "As Schonegevel put it: “Numbers can go down on a spreadsheet while children still go to bed hungry.”",
+      "why": "This is a completely fabricated quote not found in the source material."
+    }
+  ],
+  "counts": {
+    "fabrication": 9,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "SOC_007",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

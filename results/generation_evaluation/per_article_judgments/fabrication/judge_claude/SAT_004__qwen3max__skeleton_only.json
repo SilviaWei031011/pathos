@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"Before you hit send, ask yourself: Is this message necessary? Is it appropriate for this group? And have I checked whether the answer is already in the chat history?\" Wesson advised.",
+      "why": "This is a fabricated direct quote. Wesson's actual advice was paraphrased in the source, not quoted in this form."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Group chats are meant to facilitate communication, not create noise,\" said a representative, who asked not to be named.",
+      "why": "The source says the club did not respond to a request for comment. This quote from an unnamed representative is fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"A group chat isn't the place for a five-paragraph memo,\" the post stated. \"If your message requires more than two or three sentences, consider another medium.\"",
+      "why": "Fabricated quote from the Emily Post Institute. The actual quote was about a '7-inch-long unformatted message.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Don't share cat memes in your project team Slack channel,\" he said. \"And don't discuss office politics in your friends' holiday-planning WhatsApp group.\"",
+      "why": "Fabricated direct quote attributed to Wesson. The source contains no such specific wording."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Lurk first,\" he suggested.",
+      "why": "Fabricated direct quote. The source says 'It doesn't hurt to lurk first' as article narration, not as a Wesson quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Staying in a group out of politeness when you're no longer involved serves no one,\" he said.",
+      "why": "Fabricated direct quote attributed to Wesson. No such quote exists in the source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the Emily Post Institute—founded by the famed early 20th-century etiquette writer",
+      "why": "The source does not mention the founding or history of the Emily Post Institute."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "messages can be screenshotted, forwarded, or archived without the sender's knowledge",
+      "why": "Source says 'Assume anything messaged can be forwarded'; screenshotting/archiving is a reasonable extension."
+    },
+    {
+      "category": "embellishment",
+      "claim": "particularly when messages arrive at odd hours or include unsolicited opinions",
+      "why": "The source mentions notification fatigue and discomfort from comments but not specifically 'odd hours' or 'unsolicited opinions.'"
+    }
+  ],
+  "counts": {
+    "fabrication": 6,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 62,
+  "_meta": {
+    "article_id": "SAT_004",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

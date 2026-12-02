@@ -1,0 +1,83 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Tuesday, January 9, 2024",
+      "why": "The date is fabricated; Orthodox Christmas Eve is January 6, not January 9, and the year 2024 is not provided in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The goal is not just to stop the war, but to ensure it never restarts,” Zelenskyy told reporters after the summit.",
+      "why": "This is a fabricated quote not found in the source text."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "without requiring foreign combat troops on the ground—a red line both Kyiv and its allies have consistently upheld.",
+      "why": "A plausible inference based on Putin ruling out NATO troops and the general context of Western support without direct combat involvement."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Ukraine’s pre-invasion force structure, which numbered around 250,000 active-duty personnel.",
+      "why": "The specific number of 250,000 pre-invasion troops is not mentioned in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Analysts note that such a force would require years of training, infrastructure investment, and sustained foreign aid",
+      "why": "Adds narrative flavor and logical analysis not explicitly stated in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "an international verification regime involving satellite surveillance, on-the-ground observers, and intelligence sharing",
+      "why": "The specific mechanisms of satellite surveillance, on-the-ground observers, and intelligence sharing are invented."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Ukrainian officials have increasingly targeted Russian logistics and energy infrastructure in recent months, aiming to degrade Moscow’s capacity",
+      "why": "Provides broader context about Ukraine's strategy that is not in the source text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "reflected growing European concerns about external threats to Arctic stability and territorial integrity.",
+      "why": "Adds interpretive context to the Greenland statement not found in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "insisting that any settlement must include legally binding guarantees of Ukrainian neutrality and the demilitarization of its western regions",
+      "why": "These specific Russian demands are not mentioned in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "such as which nations might oversee air defense or naval patrols in the Black Sea",
+      "why": "The specific detail of naval patrols in the Black Sea is fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“If Putin believes that even after a ceasefire, Ukraine will be left exposed... that changes the equation,” said one European official",
+      "why": "This is a completely fabricated quote from an unnamed official."
+    },
+    {
+      "category": "embellishment",
+      "claim": "With winter conditions slowing major offensives but not halting daily artillery duels and drone warfare, both sides appear entrenched.",
+      "why": "Adds atmospheric details about winter conditions and battlefield entrenchment not in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a holiday celebrated on January 7 in the Julian calendar",
+      "why": "Adds external factual knowledge about Orthodox Christmas not provided in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 7,
+    "reasonable_inference": 1,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 75,
+  "_meta": {
+    "article_id": "UCW_007",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

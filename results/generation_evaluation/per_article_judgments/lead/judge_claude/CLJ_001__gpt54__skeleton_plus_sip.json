@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": false,
+    "where": true,
+    "why": true,
+    "how": true
+  },
+  "matches_human_lead_type": true,
+  "differences_vs_human": "Omits specific timing (Monday charges, Saturday incident), names of defendants, ages, and specific charges like WMD. More concise single-sentence summary vs. human's multi-paragraph detailed lead.",
+  "quality_0_to_100": 72,
+  "notes": "Solid summary but lacks key specifics: names, ages, dates, specific charges. Missing 'when' is a notable gap for a hard news lead.",
+  "_meta": {
+    "article_id": "CLJ_001",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "In October 2021, Jade Ward was stabbed and strangled",
+      "why": "The month 'October' is not stated in either the scaffold or the human source article. The year 2021 is confirmed but not the specific month."
+    },
+    {
+      "category": "embellishment",
+      "claim": "which was passed in the final days before the general election in May 2024",
+      "why": "The source says 'one of the last to be passed before the general election'; 'final days' is an embellishment of 'shortly before'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Every month the law sits dormant is a month in which a convicted killer could, in theory, continue to exercise legal rights over the children",
+      "why": "This is a reasonable inference from the reported facts about existing parental rights and the law not yet being in force."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Whether Jade's Law, had it existed then, would have changed the course of Ahern's childhood cannot be known with certainty",
+      "why": "Analytical inference not directly stated in sources but logically sound."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Campaigners are watching the clock.",
+      "why": "Narrative flourish not directly supported by any source statement."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "no mechanism existed to sever his legal relationship with the daughter who had watched him kill her mother",
+      "why": "Reasonable inference from the absence of Jade's Law at the time, though not explicitly stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The charity Children Heard and Seen, which supports children with an imprisoned parent",
+      "why": "The charity's specific mission of supporting 'children with an imprisoned parent' is not stated in the sources; only its name and CEO's comments are given."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the current delay in bringing Jade's Law into effect leaves vulnerable children without the protections Parliament has already decided they deserve",
+      "why": "Paraphrased inference from Burrows' call for urgent implementation, slightly editorialized but reasonable."
+    },
+    {
+      "category": "embellishment",
+      "claim": "More than three decades later, she is still waiting for the law to catch up",
+      "why": "Narrative framing not directly stated in sources."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 4,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "CLJ_008",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": true,
+    "where": true,
+    "why": true,
+    "how": false
+  },
+  "matches_human_lead_type": true,
+  "differences_vs_human": "Generated lead adds NYC dateline and 'Tuesday' timing but omits 'Last October' and 'California' gathering details. Adds descriptive scope of challenges. Slightly different framing as announcement vs. gathering.",
+  "quality_0_to_100": 78,
+  "notes": "Solid hard lead with key facts. NYC dateline and 'Tuesday' may be inaccurate—human lead says October in California. Otherwise well-structured.",
+  "_meta": {
+    "article_id": "SOC_004",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

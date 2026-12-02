@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "The MenB vaccine, known as Bexsero",
+      "why": "The specific brand name 'Bexsero' is not mentioned in the source text or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "offered to infants at 8 weeks, 16 weeks, and 1 year of age",
+      "why": "The specific vaccination schedule for infants is not provided in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Our immediate priority is to ensure that anyone who has been offered antibiotics takes them as soon as possible,\" said Dr Gayatri Amirthalingam.",
+      "why": "This is a fabricated direct quote attributed to Dr Gayatri Amirthalingam; the source attributes a similar statement generally to the UKHSA."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"I have asked the JCVI to look again at the eligibility for meningitis vaccines to see if there is more we can do to protect young people,\" Streeting said.",
+      "why": "This is a fabricated direct quote that alters Wes Streeting's actual words provided in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The agency is conducting extensive contact tracing and genomic sequencing",
+      "why": "The source does not mention contact tracing or genomic sequencing being conducted by the agency."
+    },
+    {
+      "category": "fabrication",
+      "claim": "A private course of the MenB vaccine can cost upwards of £300",
+      "why": "The source explicitly states the cost is \"around £220\", making £300 a fabricated and incorrect number."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Outbreaks in close-knit communities like universities are always a concern with meningococcal disease,\" he has noted in past commentary",
+      "why": "This is a fabricated direct quote attributed to Professor Sir Andrew Pollard."
+    },
+    {
+      "category": "embellishment",
+      "claim": "classic symptoms—such as a rash, stiff neck, and photophobia",
+      "why": "Stiff neck and photophobia are not listed in the provided source text, though they are real symptoms of meningitis."
+    },
+    {
+      "category": "embellishment",
+      "claim": "spread through prolonged close contact, such as coughing, sneezing, or sharing utensils",
+      "why": "The specific methods of transmission (coughing, sneezing, sharing utensils) are not detailed in the source text."
+    }
+  ],
+  "counts": {
+    "fabrication": 7,
+    "reasonable_inference": 0,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "HEA_009",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

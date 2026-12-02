@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Just over 60% of the \"bucket one\" blue-sky stream, she noted, is distributed directly to universities",
+      "why": "The source material presents the 60% figure as a background fact, not as a statement made or noted by Chi Onwurah."
+    },
+    {
+      "category": "embellishment",
+      "claim": "It was, in her telling, a matter of arithmetic forced on her organisation.",
+      "why": "Adds narrative flavor to Dougherty's explanation of inflation and currency fluctuations without contradicting the provided facts."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Williams told MPs that around 30 early-career physicists, himself included, had been unable to secure the grants",
+      "why": "The source notes Williams stated this fact and also testified to MPs; it is a plausible inference that he shared this detail during his testimony."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "SAT_007",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

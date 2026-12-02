@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "finance costs nearly doubled to almost £78 million",
+      "why": "The source states finance costs rose from £69m to £78m, which is roughly a 13% increase, not a doubling."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the other ten countries where it operates, which include Turkey, Poland, Brazil, and Colombia",
+      "why": "The source specifies that Brazil and Colombia are coffee growing regions, not countries where the chain operates stores."
+    },
+    {
+      "category": "embellishment",
+      "claim": "reflects a sustained post-pandemic recovery in footfall",
+      "why": "Neither the scaffold nor the source attributes the sales growth to a post-pandemic recovery in footfall."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Consumers, already grappling with a prolonged cost-of-living crisis",
+      "why": "The cost-of-living crisis is not mentioned in the source or scaffold, though it is a plausible contextual addition."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 0,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 45,
+  "_meta": {
+    "article_id": "EBF_001",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

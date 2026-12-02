@@ -1,0 +1,28 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "the speed of the rising water left little time to react",
+      "why": "The source notes residents woke up to inundated homes and had to abandon belongings, making it a reasonable inference that the water rose quickly."
+    },
+    {
+      "category": "embellishment",
+      "claim": "farm the fertile but risky areas along the Inkomati River",
+      "why": "The source mentions returning to the risky areas for farming purposes, but does not explicitly describe the land as 'fertile'."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "DAA_006",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

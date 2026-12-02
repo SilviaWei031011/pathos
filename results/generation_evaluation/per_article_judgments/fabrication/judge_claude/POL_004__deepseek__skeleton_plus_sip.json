@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Crowborough, East Sussex",
+      "why": "The source article and scaffold mention Crowborough but do not specify it is in East Sussex, though this is geographically accurate."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Restore Britain will become a national party,\" Lowe declared",
+      "why": "This is presented as a direct quote from Lowe, but no such exact quote appears in the source article or scaffold."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a pointed act of political trespass",
+      "why": "Characterization not in source but reasonably inferred from the context of launching a rival party in Reform's heartland."
+    },
+    {
+      "category": "embellishment",
+      "claim": "telling reporters",
+      "why": "The source says 'Reform sources said' but doesn't specify they told reporters directly."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We won Great Yarmouth previously and expect to retain it at the next general election.\"",
+      "why": "Source quote is \"We won it last time and we will win again\" — the generated version alters the wording while presenting it as a direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We now represent that position.\"",
+      "why": "Presented as a direct quote from Habib but this exact phrasing does not appear in the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"accepted money from an Iranian billionaire to attend Davos.\"",
+      "why": "Presented as a direct quote from Habib but the source wording is 'taking an Iranian billionaire's money to go to Davos'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"I appeared on Woman's Hour and I personally was not supported afterwards by Reform\"",
+      "why": "Presented as a direct quote from Bowtell but the source says 'I went on Woman's Hour and was hung out to dry' — different wording."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Many Labour MPs are sitting on majorities of around 1,000 votes...even a small challenger on the right pulling a few percentage points can be the difference\"",
+      "why": "Presented as a direct quote from the Tory strategist but the actual source quote is different in wording."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a self-styled parliamentary inquiry into the grooming gangs scandal",
+      "why": "Source says 'self-styled inquiry' — adding 'parliamentary' is a minor inference since Lowe is an MP, but not stated in source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "signalling the national network Lowe hopes to mobilise",
+      "why": "Interpretive framing not explicitly stated in source but not contradicted."
+    }
+  ],
+  "counts": {
+    "fabrication": 6,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 32,
+  "_meta": {
+    "article_id": "POL_004",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

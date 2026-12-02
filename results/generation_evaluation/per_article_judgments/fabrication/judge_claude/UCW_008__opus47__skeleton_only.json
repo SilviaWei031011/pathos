@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Fars News Agency described as 'semi-official'",
+      "why": "Fars News Agency is described as 'hardline' in both the scaffold and human source, not 'semi-official'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "keeping phones clear of content that might provoke suspicion",
+      "why": "Not stated in source. The internet seller feared having his laptop/phone, but no general claim about clearing phone content."
+    },
+    {
+      "category": "embellishment",
+      "claim": "limiting movement around parts of the city where security deployments are heaviest",
+      "why": "Not explicitly stated in source material; residents described fear and altered clothing but not limiting movement."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Under Iranian law, designation as an enemy combatant can expose defendants to far harsher penalties than those applied to demonstrators",
+      "why": "Not stated in source; a plausible inference from the police chief's distinction between 'protester' and 'enemy'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The IRGC's direct communication with individual phone users — even during a period of restricted connectivity — underscores the state's ability to reach citizens selectively",
+      "why": "Editorial commentary not in source, though the text message fact is supported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the possibility of being caught in a drone strike on the other",
+      "why": "Reasonable implication from the facts but framed as a daily risk for residents, which is editorial embellishment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a tiered approach, with connectivity calibrated to serve state messaging rather than general public use",
+      "why": "Inference from Mohajerani's statement and white SIM cards; not explicitly stated in source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Mehr News Agency described as semi-official outlet giving prominent coverage to pro-establishment gatherings",
+      "why": "Source mentions Mehr only re: Starlink arrest. No mention of Mehr covering rallies."
+    },
+    {
+      "category": "embellishment",
+      "claim": "warning messages blinking onto phones during brief windows of connectivity",
+      "why": "Source says IRGC sent text messages but doesn't describe 'brief windows of connectivity' for receiving them."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Abbas Araghchi has represented the country's position abroad",
+      "why": "Supported by the CBS/Zoom interview in source, but article frames it more broadly than source states."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 3,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 22,
+  "_meta": {
+    "article_id": "UCW_008",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

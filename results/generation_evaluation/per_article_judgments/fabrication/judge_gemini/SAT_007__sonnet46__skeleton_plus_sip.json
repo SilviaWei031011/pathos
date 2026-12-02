@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "UKRI and ministers say the structure is designed to make spending clearer and more accountable.",
+      "why": "Neither the scaffold nor the source article state that UKRI and ministers claimed the new structure was designed to improve transparency or accountability."
+    },
+    {
+      "category": "fabrication",
+      "claim": "He told MPs he could not explain a cut of that magnitude",
+      "why": "The source article explicitly states the senior scientist spoke to the journalist ('told me'), not to MPs."
+    },
+    {
+      "category": "embellishment",
+      "claim": "They represent decades of investment and internationally negotiated commitments.",
+      "why": "Adds narrative flavor about the history and bureaucratic nature of the projects that is not explicitly detailed in the source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "If the UK reduces its contributions, it risks losing access, influence, and the ability to place its scientists at the centre of future discoveries",
+      "why": "A plausible deduction from the source's warning that UK scientists could be 'largely locked out' of future international experiments."
+    },
+    {
+      "category": "fabrication",
+      "claim": "UKRI's new three-bucket funding system was intended to bring greater transparency to how research money is allocated",
+      "why": "The source states the bucket system was intended to drive economic growth by separating applied research, not to bring greater transparency."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "SAT_007",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

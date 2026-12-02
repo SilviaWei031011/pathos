@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Images released by the Nangarhar Media Center showed preparations at Nangarhar Airport to receive the wounded, while the Ministry of Public Health circulated photos of blood donations at Nangarhar Regional Hospital.",
+      "why": "The sources do not mention the Nangarhar Media Center, the Ministry of Public Health circulating photos, or any blood donations."
+    },
+    {
+      "category": "embellishment",
+      "claim": "...civil defense workers, army soldiers and local residents worked alongside medical teams to evacuate survivors.",
+      "why": "The sources mention rescue and medical teams, but do not specifically identify civil defense workers or army soldiers."
+    },
+    {
+      "category": "embellishment",
+      "claim": "...when a magnitude 6.3 earthquake and strong aftershocks devastated the country's west.",
+      "why": "The sources mention the October 2023 earthquake but do not specify that it occurred in the country's west."
+    },
+    {
+      "category": "embellishment",
+      "claim": "...others on hillsides above ruined villages, listening for voices beneath the stones.",
+      "why": "This is a narrative flourish not explicitly detailed in the source material."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 0,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "DAA_004",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

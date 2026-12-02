@@ -1,0 +1,77 @@
+{
+  "source_quotes": [
+    {
+      "quote": "could not extract",
+      "handling": "converted_indirect",
+      "note": "Used without direct quote marks in the generated article's paraphrase of the court filing."
+    },
+    {
+      "quote": "optional, extreme",
+      "handling": "altered",
+      "note": "Article uses 'optional, extreme security setting' but not as a direct attributed quote from Apple."
+    },
+    {
+      "quote": "extremely rare and highly sophisticated cyberattacks",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'highly sophisticated, targeted cyberattacks' without direct quoting."
+    },
+    {
+      "quote": "very few individuals",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'a small subset of users' without direct quoting."
+    },
+    {
+      "quote": "Most people will never be targeted by attacks of this nature",
+      "handling": "omitted",
+      "note": "Not present in the generated article."
+    },
+    {
+      "quote": "It would be wrong to intentionally weaken our products with a government-ordered backdoor",
+      "handling": "converted_indirect",
+      "note": "Paraphrased broadly; Apple's stance described but exact quote not used."
+    },
+    {
+      "quote": "could not compel her to provide her passcodes",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'could not legally force her to provide the passcodes.'"
+    },
+    {
+      "quote": "to use Natanson's biometrics, such as facial recognition or fingerprints, to open her devices",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as warrant authorized use of biometrics to open seized electronics."
+    },
+    {
+      "quote": "certain complex web technologies",
+      "handling": "omitted",
+      "note": "Not present in the generated article."
+    }
+  ],
+  "invented_quotes": [
+    {
+      "quote": "going dark",
+      "why_flagged": "The phrase 'going dark' in quotes is not from the human source article."
+    },
+    {
+      "quote": "backdoors",
+      "why_flagged": "Used in quotes but the source only uses 'backdoor access' and 'backdoor' differently."
+    },
+    {
+      "quote": "Lockdown Mode",
+      "why_flagged": "Used in quotes in the second paragraph; source uses it without quotes in that context. Borderline."
+    }
+  ],
+  "counts": {
+    "preserved_direct": 0,
+    "converted_indirect": 6,
+    "omitted": 2,
+    "altered": 1,
+    "invented": 3
+  },
+  "_meta": {
+    "article_id": "SAT_005",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "quotation"
+  }
+}

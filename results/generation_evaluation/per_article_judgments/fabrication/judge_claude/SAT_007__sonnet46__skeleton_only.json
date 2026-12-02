@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The stated rationale was to make funding flows more transparent and better aligned with national goals.",
+      "why": "Neither the scaffold nor the source article states transparency as a rationale for the three-bucket system."
+    },
+    {
+      "category": "embellishment",
+      "claim": "suggesting that the reorganisation may have achieved, by administrative means, what would have been politically contentious if announced directly",
+      "why": "This editorial interpretation is not stated in the source or scaffold; it is added narrative framing."
+    },
+    {
+      "category": "embellishment",
+      "claim": "watching years of specialist training go to waste",
+      "why": "Not stated in source or scaffold; added dramatic embellishment about early-career researchers."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "A retreat from these collaborations would, critics argue, have consequences well beyond the immediate research community.",
+      "why": "The source mentions industry links and training but this broader framing is an inference from Williams's and others' remarks."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Prof Michele Dougherty, head of STFC, has faced the unenviable task of defending decisions that her own council's internal documents appear to complicate.",
+      "why": "Editorial characterization ('unenviable task') not found in source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "reflects a broader international trend among governments seeking demonstrable returns from public investment in science",
+      "why": "No mention of an international trend in the source or scaffold; added context/narration."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Participation in major international experiments has historically generated returns in engineering expertise, high-technology industry links, and the training of researchers",
+      "why": "Plausible inference from source discussion of blue-sky research benefits, but not explicitly stated for these experiments."
+    },
+    {
+      "category": "embellishment",
+      "claim": "International collaborations require planning over years and decades. Partners need to know whether Britain is in or out.",
+      "why": "Reasonable but unsupported editorial commentary not found in source or scaffold."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 6
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "SAT_007",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

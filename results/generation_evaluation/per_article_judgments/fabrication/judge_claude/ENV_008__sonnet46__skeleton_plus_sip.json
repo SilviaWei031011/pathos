@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"People in Tehran are exposed to a huge range of substances in this black rain — not just oil,\" he said",
+      "why": "This quote is attributed to Akshay Deoras, but in the source article it was said by Doug Weir of the Conflict and Environment Observatory."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the groups least able to withstand additional toxic burden",
+      "why": "Editorializing phrase not found in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a sky that had turned dark in the middle of the day",
+      "why": "Dramatic closing flourish not directly stated in source; residents said smoke blocked the sun but not that sky turned dark midday."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "many of whom have spent days breathing air laden with the products of burning oil infrastructure",
+      "why": "Reasonable inference from the timeline (strikes began 28 Feb, fires ongoing) but not explicitly stated in source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the IDF's response shifted",
+      "why": "Characterizing the IDF's later statement as a 'shift' is editorial framing not in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "ENV_008",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

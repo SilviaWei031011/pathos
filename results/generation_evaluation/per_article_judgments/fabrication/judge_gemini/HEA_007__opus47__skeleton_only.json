@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "promising better health, sharper minds, and longer lives",
+      "why": "The source mentions improving health and wellness, but does not specifically mention promises of sharper minds or longer lives."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Bars, shakes, cereals, pastas, and even waters now advertise extra grams of it on their packaging.",
+      "why": "The source mentions protein-enhanced products but does not list specific items like bars, shakes, cereals, pastas, or waters."
+    },
+    {
+      "category": "embellishment",
+      "claim": "pushups, squats, lunges, planks and similar movements done at home",
+      "why": "The source mentions bodyweight training and calisthenics but does not list specific exercises like pushups, squats, lunges, or planks."
+    },
+    {
+      "category": "embellishment",
+      "claim": "increasingly recognized in medical circles as a health issue, not merely a lifestyle preference. And blood pressure management remains one of the most consequential and underappreciated levers",
+      "why": "The source mentions these habits but does not add the commentary about them being 'increasingly recognized' or 'underappreciated levers'."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 0,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "HEA_007",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

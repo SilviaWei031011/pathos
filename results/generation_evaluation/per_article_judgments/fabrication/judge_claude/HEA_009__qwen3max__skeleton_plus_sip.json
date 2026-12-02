@@ -1,0 +1,83 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "including that of University of Kent student Meg Draper",
+      "why": "The source says Meg Draper died 'last October' at university, not that she was one of the two Canterbury deaths in the current outbreak cluster."
+    },
+    {
+      "category": "fabrication",
+      "claim": "19-year-old Meg Draper",
+      "why": "Meg Draper's age is never stated in the source material; '19-year-old' is invented."
+    },
+    {
+      "category": "fabrication",
+      "claim": "UKHSA announced on Friday",
+      "why": "No specific day of the week for the UKHSA announcement is given in the source materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The communication gap cost us our daughter.",
+      "why": "This quote is not found in the source article; Helen Draper's actual quotes are different."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Canterbury, Kent – May 2025",
+      "why": "The sources say '2025' but never specify the month of May."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"This isn't like measles, where one vaccine covers the entire threat,\" he said. \"MenB is more heterogeneous, which complicates broad vaccination strategies.\"",
+      "why": "This quote attributed to Pollard is not in the source material; the measles comparison is invented."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The vaccination effort is targeted but dynamic,\" Amirthalingam explained. \"We're acting swiftly based on epidemiological links, and we'll adjust as new data emerges.\"",
+      "why": "This quote attributed to Amirthalingam is not found in the source materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Pharmacies are seeing unprecedented requests,\" she said. \"Some have already run out of stock, and restocking takes time due to supply chain constraints.\"",
+      "why": "The exact wording and 'supply chain constraints' detail are not in the source; the actual quotes differ."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Young people aged 15 to 24 are the second-highest risk group after infants,\" said a spokesperson. \"One in four carry the bacteria asymptomatically, making universities potential hotspots. We need fairer pricing and clearer pathways for vaccination.\"",
+      "why": "This quote attributed to a Meningitis Now spokesperson is fabricated; no such quote appears in the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a barrier many families say should not exist during a public health emergency",
+      "why": "No families are quoted making this specific claim about cost barriers during a public health emergency."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "MenB can progress to sepsis and death within hours",
+      "why": "The source says MenB can cause sepsis and death but does not specify 'within hours'; this is medically accurate though."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Her case has become emblematic of a broader concern",
+      "why": "Editorializing language not directly supported but not contradicted by the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "studying at the University of Kent",
+      "why": "The source says Meg died 'while at university' but never specifies it was the University of Kent."
+    }
+  ],
+  "counts": {
+    "fabrication": 9,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 62,
+  "_meta": {
+    "article_id": "HEA_009",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

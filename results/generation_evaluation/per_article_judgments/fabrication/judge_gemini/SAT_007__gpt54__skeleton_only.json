@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "For ministers and UKRI leaders, the framework is intended to clarify how money is spent",
+      "why": "The source does not state the new framework was intended to clarify spending, only that the government thinks applied research will drive economic growth."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Early-career researchers often occupy a precarious position, relying on short-term grants and fellowships to stay in academia.",
+      "why": "General context about the precarious nature of early-career academic jobs is added for flavor and not explicitly in the source text."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "consequences can include reduced access to data, diminished influence within collaborations and damage to Britain’s reputation",
+      "why": "Plausible specific consequences of withdrawing from major international experiments, inferred from the source's mention of reducing involvement."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Supporters of that approach may see it as a way to make public spending more transparent and responsive.",
+      "why": "Speculation on the views of the new funding structure's supporters, which is not mentioned in the source material."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "SAT_007",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

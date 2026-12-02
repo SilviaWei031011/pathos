@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": false,
+    "where": true,
+    "why": true,
+    "how": true
+  },
+  "matches_human_lead_type": true,
+  "differences_vs_human": "Generated lead is a concise single-sentence summary; human lead is extremely long, multi-paragraph with extensive quotes and detail. Generated lead omits specific names, quotes, and broader implications for all Americans.",
+  "quality_0_to_100": 78,
+  "notes": "Strong, concise hard lead capturing key elements. Lacks specific timing, named sources, and the broader theme that all Americans' healthcare is at risk.",
+  "_meta": {
+    "article_id": "HEA_001",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

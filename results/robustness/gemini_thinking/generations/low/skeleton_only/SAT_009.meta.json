@@ -1,0 +1,52 @@
+{
+  "article_id": "SAT_009",
+  "condition": "skeleton_only",
+  "level": "low",
+  "attempt": 1,
+  "sdk_version": "1.51.0",
+  "python_version": "3.12.14",
+  "request": {
+    "model": "gemini-3.1-pro-preview",
+    "temperature": 0.7,
+    "max_output_tokens": 8192,
+    "thinking_config": {
+      "thinking_level": "LOW"
+    },
+    "system_prompt_md5": "17e65c04df039eb578dd26482c722aa4",
+    "user_prompt_md5": "913d622b0a2afabc5e47e008f8e301d8",
+    "prompt_builder": "scripts/generation/run_generation.py:build_prompts"
+  },
+  "transport_attempt_limit": 1,
+  "timestamp": "2026-09-17T12:52:20.859290+00:00",
+  "word_count": 880,
+  "in_range": true,
+  "usage_metadata": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 1060,
+    "candidates_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 1060
+      }
+    ],
+    "prompt_token_count": 942,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 942
+      }
+    ],
+    "thoughts_token_count": 1048,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 3050,
+    "traffic_type": "ON_DEMAND"
+  },
+  "model_version": "gemini-3.1-pro-preview",
+  "http_429_count_for_attempt": 0,
+  "elapsed_seconds": 19.447478959002183,
+  "finish_reasons": [
+    "FinishReason.STOP"
+  ]
+}

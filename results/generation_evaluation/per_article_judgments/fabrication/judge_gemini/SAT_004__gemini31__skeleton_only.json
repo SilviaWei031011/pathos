@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "messages can easily be forwarded or screenshotted",
+      "why": "The source mentions messages can be forwarded; adding 'screenshotted' is a plausible modern extension of how chat messages are shared."
+    },
+    {
+      "category": "embellishment",
+      "claim": "A poorly judged joke or an overly blunt criticism could quickly circulate",
+      "why": "The source warns against 'anything indecorous'; specifying a bad joke or blunt criticism is added narrative flavor."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a move that can cause real-world drama and hurt feelings",
+      "why": "The source calls deleting a member 'a little drastic'; the generated text adds specific emotional and social consequences."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Just as one would not walk into a physical room and begin shouting without understanding the tone of the gathering",
+      "why": "The source advises to 'lurk first' and 'err on the side of caution'; the physical room analogy is an added narrative flourish."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "SAT_004",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

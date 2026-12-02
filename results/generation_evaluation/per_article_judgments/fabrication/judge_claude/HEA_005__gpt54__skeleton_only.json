@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "discussed in Washington, D.C.",
+      "why": "The scaffold lists D.C. as primary location but the source article doesn't mention results being discussed there specifically."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Dr. Luke Laffin...and Dr. Steven Nissen...are among the clinicians watching the work",
+      "why": "The article downplays their role; they actually oversaw/co-authored the ANGPTL3 study, not merely 'watching' it."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "instead of identifying a molecule to block a disease process, scientists first identified people who were naturally protected and then tried to mimic that biology",
+      "why": "A reasonable inference from the source's description of the genetic findings, though not stated in this framing."
+    },
+    {
+      "category": "embellishment",
+      "claim": "permanent interventions also raise the stakes if something goes wrong",
+      "why": "Reasonable editorial commentary not directly stated in source but consistent with the safety concerns discussed."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Verve's PCSK9-targeted program was among the first to suggest that CRISPR might be used not only for rare inherited disorders but also for common chronic diseases",
+      "why": "Not explicitly stated in source; a plausible inference but not directly supported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The studies are less about replacing standard care than about finding an option for patients who continue to face major danger despite existing approaches",
+      "why": "Editorial framing not directly stated in source, though consistent with the focus on high-risk patients."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "HEA_005",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

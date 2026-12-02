@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"This is the worst-case scenario that for years made an attack on Iran look too dangerous to contemplate,\" said Maurice Obstfeld",
+      "why": "This is a fabricated quote. The human source uses different wording (\"nightmare scenario that deterred the U.S. from even thinking about an attack...\")."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The consequences could be most severe where people can least afford them,\" he said.",
+      "why": "This is a fabricated quote. Neither the scaffold nor the human source contains this exact quote from Maurice Obstfeld."
+    },
+    {
+      "category": "embellishment",
+      "claim": "...from Islamabad to Ohio...",
+      "why": "Rhetorical flourish using specific locations not explicitly named in the source text to represent Pakistan and the United States."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 0,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "EBF_006",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

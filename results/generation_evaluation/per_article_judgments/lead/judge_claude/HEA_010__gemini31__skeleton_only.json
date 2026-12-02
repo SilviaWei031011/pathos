@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": false,
+    "where": true,
+    "why": false,
+    "how": false
+  },
+  "matches_human_lead_type": true,
+  "differences_vs_human": "Omits specific actors (parents, students, health secretary, UKHSA). Uses vaguer language about 'intense scrutiny' rather than naming accusers and defenders. Lacks the health secretary's defense.",
+  "quality_0_to_100": 62,
+  "notes": "Captures core facts but lacks specificity of key actors and their positions. Reads slightly editorialized ('fast-moving', 'deadly').",
+  "_meta": {
+    "article_id": "HEA_010",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

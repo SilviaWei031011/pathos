@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "treating neighbors as an afterthought",
+      "why": "Editorializing language not found in source materials; the source only mentions community engagement and carbon neutrality."
+    },
+    {
+      "category": "embellishment",
+      "claim": "could help pull other funders off the sidelines",
+      "why": "Paraphrase adds 'off the sidelines' metaphor not in source; Farley said she hopes Jawando can 'galvanize her peers.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "in state capitals, in research labs, in the communities near data centers, and in the rooms where the rules for the next generation of AI are being written",
+      "why": "Rhetorical flourish not present in source materials; adds specific locales for dramatic effect."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "his administration has secured a string of favorable policies for major AI firms",
+      "why": "Source says 'secured favorable policies'; 'a string of' is a minor embellishment but reasonable inference from context."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "which has drawn opposition in communities around the country",
+      "why": "Source says 'public outcry grows'; 'around the country' is a reasonable inference but not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a venue that has grown more complicated, but not closed, under the new executive order",
+      "why": "Editorial characterization not directly stated in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "an early example of the kind of targeted worker protection Jawando views as a template for other sectors",
+      "why": "Source doesn't explicitly say Jawando views it as a 'template for other sectors'; reasonable inference from context."
+    },
+    {
+      "category": "embellishment",
+      "claim": "A more assertive Omidyar Network, she suggested, could help change that",
+      "why": "'More assertive' characterization is not directly from Farley's quotes in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 5
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "SAT_003",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

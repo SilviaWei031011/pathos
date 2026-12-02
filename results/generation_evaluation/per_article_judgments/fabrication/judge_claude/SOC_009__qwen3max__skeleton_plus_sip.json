@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"It was dark, and there was a puddle covering a deep pothole,\" she recounted in an interview with BBC Radio Wales.",
+      "why": "The actual quote was about not seeing the pothole and falling; the puddle detail is not in any direct quote from Williams."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We're seeing more punctures, bent alloys, and suspension issues,\" she said.",
+      "why": "Hannah Jones's actual quotes mention nails and potholes but not 'bent alloys' or 'suspension issues' specifically."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"When drivers can't see the depth or size of a pothole, the risk of damage—or injury—increases significantly,\" a spokesperson said.",
+      "why": "This RAC quote is fabricated; the source only says 'near constant rain' led to a 'sudden spike' of potholes hidden in puddles."
+    },
+    {
+      "category": "embellishment",
+      "claim": "described increasingly treacherous conditions on his daily commute",
+      "why": "The source does not mention Morgan's 'daily commute'; he describes general road conditions."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"You shouldn't have to fear walking down the street or driving to work,\" she said. \"Until these roads are properly fixed—not just patched—we're all at risk.\"",
+      "why": "This closing quote attributed to Sharon Williams does not appear in the source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The issue gained renewed attention this week",
+      "why": "The scaffold says data was released Thursday but doesn't characterize it as 'renewed attention this week'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "public skepticism persists",
+      "why": "Reasonable inference from residents' complaints and compensation rejection data, though not stated explicitly."
+    },
+    {
+      "category": "embellishment",
+      "claim": "As winter recedes, the question remains whether current efforts will outpace the rate of deterioration",
+      "why": "Editorial framing not present in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Responsibility for local road maintenance lies with Wales' 22 principal councils",
+      "why": "The number 22 is not in the source but is a well-known fact about Welsh local government; reasonable inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 45,
+  "_meta": {
+    "article_id": "SOC_009",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

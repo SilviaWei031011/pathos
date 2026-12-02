@@ -1,0 +1,22 @@
+{
+  "lead_type": "soft",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": true,
+    "where": true,
+    "why": true,
+    "how": true
+  },
+  "matches_human_lead_type": true,
+  "differences_vs_human": "Generated lead uses a specific news event as an anecdotal hook before broadening to the topic, while human lead uses a universal relatable experience. Generated lead is much longer and more detailed.",
+  "quality_0_to_100": 48,
+  "notes": "Overly long for a lead (3 sentences). Tries to do too much—specific event, broad context, and thesis. Reads more like a nut graf than a lead.",
+  "_meta": {
+    "article_id": "ENV_006",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

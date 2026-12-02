@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Rafah, located on the border with Egypt",
+      "why": "Geographic detail not mentioned in scaffold or source article, though factually accurate."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Rafah, once a primary refuge for displaced civilians",
+      "why": "Source says 'largely destroyed and mostly depopulated' but doesn't describe it as a 'primary refuge for displaced civilians'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "raising questions about the viability of deploying international troops into a potentially active conflict zone",
+      "why": "Editorial inference not stated in source or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the billions in pledged funds and the thousands of committed troops remain in a holding pattern",
+      "why": "Characterization not directly stated in sources, though implied by Israel's stance."
+    },
+    {
+      "category": "embellishment",
+      "claim": "designed to deter further escalation",
+      "why": "Source doesn't specify the purpose of the buildup as 'deterrence'; it describes warnings about denuclearization etc."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Officials present at the summit acknowledged that the Palestinian militant group has not yet shown a clear willingness to lay down its arms",
+      "why": "Source says a U.S. official spoke anonymously, not 'officials present at the summit' broadly."
+    },
+    {
+      "category": "fabrication",
+      "claim": "newly established Palestinian police force",
+      "why": "Source says Egypt and Jordan committed to 'train police' — never described as a 'Palestinian police force' or 'newly established'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "facilitating the delivery of aid and reconstruction materials",
+      "why": "Jeffers spoke of 'security' and 'peace'; the specific task of facilitating aid delivery is not attributed to the force in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "They noted that attendance at the Washington meeting lacked a traditional international mandate",
+      "why": "French FM said EC had 'no mandate'; Vatican said UN should manage crises. Combining both as 'they noted' is a slight stretch."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "UCW_005",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

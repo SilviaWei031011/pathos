@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "making it... one of the busiest in the United Kingdom.",
+      "why": "The source states it is Scotland's busiest station but does not mention its ranking within the UK."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the number of such retailers has grown rapidly across British high streets.",
+      "why": "The source does not mention the growth rate of vape shops on British high streets."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Glasgow's Victorian city centre, which retains much of its original commercial architecture.",
+      "why": "The source mentions Glasgow's architectural heritage but does not specifically describe the city centre retaining much of its original commercial architecture."
+    },
+    {
+      "category": "embellishment",
+      "claim": "businesses they had built over years.",
+      "why": "The source does not specify how long the affected business owners had been building their businesses."
+    },
+    {
+      "category": "embellishment",
+      "claim": "more than £100,000 raised within hours",
+      "why": "The source states the amount raised but does not specify the timeframe of 'within hours'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "one of the most damaging urban fires Scotland has seen in years.",
+      "why": "The source does not rank the fire's severity compared to other urban fires in Scotland in recent years."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 0,
+    "embellishment": 6
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "DAA_003",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

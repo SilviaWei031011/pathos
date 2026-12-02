@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "AI tools, which are largely trained on Western datasets",
+      "why": "Neither the scaffold nor the source article states that AI tools are 'largely trained on Western datasets.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "By inputting the available ingredients into the system, she generated a comprehensive meal plan",
+      "why": "Source says she asked ChatGPT to plan meals 'with what she had in the pantry'; 'inputting available ingredients' is a slight embellishment of the process."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "This exemption leaves a regulatory gray area for individuals who feed private family data into commercial AI systems for household management",
+      "why": "The source quotes the lawyer saying the exemption 'doesn't apply anymore' when personal data is typed in, implying a gray area, but the article frames it more explicitly."
+    },
+    {
+      "category": "embellishment",
+      "claim": "clearing away the clutter of constant micro-decisions",
+      "why": "Source says outsourcing low-stakes cognitive tasks eases cumulative stress; 'clutter of constant micro-decisions' is added color."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the exhausting tightrope of modern life",
+      "why": "Narrative flourish not present in source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The rapid uptake of generative AI in India has offered urban working women a novel way to manage",
+      "why": "Supported by the overall thrust of the source but 'novel' is an editorial characterization."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "SAT_010",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "deepening fears that the conflict was moving beyond military targets and into the infrastructure that underpins global oil flows",
+      "why": "The source doesn't frame it as a shift from military to infrastructure targets; this is editorial interpretation not in the sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The scale of the sell-off reflected both the direct effect of higher energy prices and concern that a prolonged disruption in Gulf exports could weigh on growth in import-dependent economies.",
+      "why": "Plausible inference from the data but not explicitly stated in the source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The prospect of official intervention offered some reassurance to traders, though it did not reverse the broader move higher in crude or the retreat in equities.",
+      "why": "Reasonable inference from the price data (eased from $119.50 to ~$100 but still up 8%) but not explicitly stated this way."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For countries heavily dependent on Middle Eastern imports, the market turmoil has become an immediate economic problem rather than a distant geopolitical risk.",
+      "why": "Editorial framing/narration not directly stated in the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The move underscored how quickly the energy shock was spreading beyond financial markets into daily life in countries with fewer buffers against higher import costs.",
+      "why": "Editorial interpretation not present in the source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Hormuz is not simply another maritime route; it is the main outlet for much of the Gulf's crude and liquefied natural gas.",
+      "why": "Editorial emphasis; the factual content is supported but the framing is added narration."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "importers in Asia, Europe and elsewhere face the prospect of supply shortages, higher freight costs and competition for alternative cargoes",
+      "why": "Higher freight costs and competition for alternative cargoes are not explicitly mentioned in the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "What began as a regional military escalation has become a worldwide economic event, with governments, companies and consumers now bracing for the possibility that the disruption to Middle Eastern energy supplies may last longer, and cost more, than policymakers are currently willing to concede.",
+      "why": "Editorial conclusion/narration not directly stated in the source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "according to the reporting materials",
+      "why": "Meta-reference to the scaffold itself, which is a stylistic error but not a factual fabrication."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 6
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "EBF_002",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

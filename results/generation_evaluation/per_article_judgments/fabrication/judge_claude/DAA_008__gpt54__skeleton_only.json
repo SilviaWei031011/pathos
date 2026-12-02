@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "In Tansen, in western Nepal, buildings were reported damaged by the quake.",
+      "why": "Source says plasterwork fell but building didn't collapse; 'buildings were reported damaged' is vague embellishment not directly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "In Sikkim, India, the tremors were also felt, underlining the scale of the earthquake across the Himalayan region.",
+      "why": "Source says Elphinstone traveled to Sikkim by bus; it does not say tremors were felt there."
+    },
+    {
+      "category": "embellishment",
+      "claim": "communications were strained and people searched for news of relatives and friends",
+      "why": "Reasonable but not explicitly stated in source for Kathmandu generally; only specific cases mentioned."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Base camp, the logistical hub for expeditions on the south side of the mountain, was damaged",
+      "why": "Source says 'devastated base camp' but 'logistical hub for expeditions on the south side' is added context/flavor."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "For climbers and trekking companies, the disaster abruptly transformed what is normally the busiest part of the Everest spring season into a rescue operation.",
+      "why": "Reasonable inference from the source mentioning spring climbing season and rescue efforts, but not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The strain on hospitals, roads and communications meant that rescue operations around Everest were taking place against the backdrop of a nationwide crisis.",
+      "why": "Hospitals are not mentioned in the source; roads and communications disruption are partially supported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "What had begun as the country's worst earthquake in years",
+      "why": "Source does not characterize it as 'worst earthquake in years'; this is added editorial framing."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the large number of British nationals in the country during the spring trekking season",
+      "why": "Source mentions 300,000 foreign tourists but doesn't specifically say large number of British nationals."
+    },
+    {
+      "category": "embellishment",
+      "claim": "people rushing into open spaces",
+      "why": "Source says 'ran outside' but 'rushing into open spaces' is a slight embellishment of the description."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 7
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "DAA_008",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

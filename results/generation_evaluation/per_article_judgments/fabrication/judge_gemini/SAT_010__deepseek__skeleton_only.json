@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“I just list out the ingredients I have in my pantry, and it gives me a recipe,” she explained.",
+      "why": "This is a fabricated direct quote attributed to Priyanshi Durbha; neither the source nor the scaffold contains this quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Payal Arora, a researcher of digital cultures based at Erasmus University Rotterdam.",
+      "why": "The source and scaffold state Payal Arora is based in Amsterdam. Erasmus University Rotterdam is a fabricated affiliation."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Handing off minor cognitive tasks to AI can reduce accumulated stress and free up time,” she said.",
+      "why": "The article turns indirect speech from the scaffold into a fabricated direct quote attributed to Divija Bhasin."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "An AI might suggest a meal plan that ignores... religious dietary restrictions",
+      "why": "While not explicitly mentioned, it is a plausible inference from the AI's struggle with Indian cultural context and regional food practices."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Once you put this information into a chatbot, it becomes part of the training data for the model,” he explained. “The question is, how do you get it out?”",
+      "why": "This is a fabricated direct quote attributed to Vijayant Singh, not found in the source or scaffold."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 1,
+    "embellishment": 0
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 60,
+  "_meta": {
+    "article_id": "SAT_010",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

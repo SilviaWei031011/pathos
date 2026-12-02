@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "whether oil can continue flowing through alternative channels",
+      "why": "The source and scaffold do not mention alternative channels for oil flow, though it is a plausible narrative addition regarding the uncertainty."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Higher crude prices can feed into transportation costs, consumer prices and business expenses more broadly.",
+      "why": "Explaining the mechanics of how oil prices contribute to inflation and stagflation is a standard economic inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Investors are no longer simply reacting to company earnings or domestic economic data",
+      "why": "The provided text does not mention company earnings or domestic economic data as the prior focus of investors."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The U.S. central bank has spent recent years trying to manage inflation while preserving economic stability.",
+      "why": "Inferred from the source's mention of inflation skyrocketing in 2021 and the Fed's role in managing stagflation."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "EBF_004",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Washington, March 4, 2025",
+      "why": "The specific date 'March 4, 2025' is not stated in the scaffold or source article. The scaffold says 'Reported after Feb. 28' without a specific date."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the world's most critical oil chokepoint",
+      "why": "The source describes it as a key shipping route but does not explicitly call it 'the world's most critical oil chokepoint.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The closure of the Strait doesn't just threaten energy security—it disrupts fertilizer flows that underpin food production worldwide, with the gravest risks falling on poorer nations.\"",
+      "why": "This is presented as a direct quote from Obstfeld but is not found in the source article. His actual quotes differ in wording."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"There's little room for maneuver,\" said Gareth Leather of Capital Economics. \"With inflation already elevated, more expensive energy could push it higher, leaving monetary tightening as the only viable response.\"",
+      "why": "This direct quote attributed to Gareth Leather is not in the source article. The source only paraphrases Leather and Williams' views."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "rose by nearly 50 cents in a week",
+      "why": "The math ($3.48 minus just under $3) supports roughly 50 cents, but the source doesn't state '50 cents' explicitly."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Central bankers are acutely aware of that history,\" Johnson said. \"This surge in energy prices makes near-term rate cuts far less likely, even if growth slows.\"",
+      "why": "This exact quote is not in the source. Johnson's actual quotes are worded differently."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The system has buffers,\" he said. \"But sustained prices above $100 would strain them significantly.\"",
+      "why": "This direct quote attributed to Neil Shearing is fabricated; not found in the source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "farmers from Southeast Asia to sub-Saharan Africa confront rising costs that could curtail planting seasons",
+      "why": "Sub-Saharan Africa and 'curtail planting seasons' are not mentioned in the source or scaffold."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "halting tanker traffic",
+      "why": "The source says the Strait was 'effectively shut down' but doesn't explicitly say 'tanker traffic halted.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "Iranian Supreme Leader",
+      "why": "The source calls him 'Iranian leader' not specifically 'Supreme Leader,' though this is factually accurate about his title."
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 45,
+  "_meta": {
+    "article_id": "EBF_006",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

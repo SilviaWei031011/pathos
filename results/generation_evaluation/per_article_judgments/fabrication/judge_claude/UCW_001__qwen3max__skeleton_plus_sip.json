@@ -1,0 +1,83 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Hostomel Airport near Kyiv",
+      "why": "The source article refers only to 'a key airport near Kyiv' without naming it Hostomel."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a move that would dramatically escalate American involvement on the ground",
+      "why": "Editorial characterization not present in source materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "perhaps titled *War and Limited Operations*, riffing on Leo Tolstoy's classic",
+      "why": "Source says The New Yorker replaced 'War' with 'Limited Combat Operation' on War and Peace cover, not 'War and Limited Operations'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "such euphemisms might soon require their own literary genre",
+      "why": "Invented editorial framing not in the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "lacks clear authorization under international law or a UN Security Council mandate",
+      "why": "Source says legal justification is 'nonexistent' per scholars but never mentions UN Security Council mandate specifically."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Though details of that operation remain classified",
+      "why": "Source does not say the Maduro operation details are classified."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Frolov noted that Citrinowicz's warning 'closely resembles lessons from Russia's war experience'",
+      "why": "Frolov actually said 'Sounds familiar' — the quoted phrase is fabricated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "strategic failure",
+      "why": "Source says 'heavy losses' but does not explicitly call the airport operation a 'strategic failure'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "while Israel participates in a broader coalition effort",
+      "why": "Source says Israel is part of the campaign but does not call it a 'coalition effort'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a narrative widely dismissed by historians and legal scholars",
+      "why": "Source does not mention historians or legal scholars dismissing Putin's specific claim."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "independent analysts and international law experts widely regard the justification as tenuous at best",
+      "why": "Source says 'scholars say' justification is 'nonexistent'; 'tenuous at best' softens the claim but is a reasonable paraphrase."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Humanitarian impacts inside Iran have not been reported in available sources, but the potential for escalation is clear",
+      "why": "The escalation editorializing is not in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "even a successful military campaign can drift into attritional warfare",
+      "why": "Actual quote is 'gradually slide into a war of attrition' — misquoted with different wording presented in quotation marks."
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 2,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 38,
+  "_meta": {
+    "article_id": "UCW_001",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

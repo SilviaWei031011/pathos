@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Similar modular or pod-based shelter concepts have been implemented or explored in secondary locations across the state, such as Traverse City",
+      "why": "The source states Traverse City grappled with encampments and expanded shelter availability, but does not mention them exploring or implementing modular pods."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "contractors... will be responsible for managing the site, providing security, and delivering the social services",
+      "why": "The source mentions seeking bids for 'service contractors' and 'housing support efforts,' making site management and security a plausible inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "viewing them as a much safer and more dignified shelter option compared to the streets or traditional congregate shelters.",
+      "why": "The source notes residents called them 'safe and clean living situations,' but does not explicitly compare them to 'traditional congregate shelters.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "If the project clears all logistical, contractual, and zoning hurdles as planned",
+      "why": "The source simply says 'If all things go according to plan'; specifying 'zoning hurdles' adds flavor not explicitly detailed in the text."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "SOC_005",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

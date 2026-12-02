@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Fars News Agency, a semi-official outlet",
+      "why": "The scaffold and source describe Fars as a 'hardline news agency', not 'semi-official'. Mehr is described as semi-official."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The formulation suggested that any relaxation would be selective, tied to state interests rather than to a broader reopening of communications for the public.",
+      "why": "Plausible editorial inference from Mohajerani's statement about restoring access for those who can 'broadcast the country's voice'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The statement blurred the line between dissent and collaboration with a wartime adversary, raising the stakes for any public mobilization.",
+      "why": "Editorial interpretation/narration not directly stated in sources but not contradicted."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The show of mobilization served multiple functions: projecting unity during wartime, signaling that the government retained a support base and occupying public space that might otherwise become a site for opposition.",
+      "why": "Analytical narration not present in sources, though not contradicted."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The absence of large protests did not necessarily indicate calm; rather, it reflected a tense environment in which heavy security, communications restrictions and repeated warnings may have raised the costs of visible dissent.",
+      "why": "Editorial interpretation not directly stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Foreign Minister Abbas Araghchi was among the senior Iranian figures named in reporting around the period, as Iran's political and security establishment confronted both external and internal pressures.",
+      "why": "Vague reference avoids the specific CBS/Zoom interview detail from the source; not fabrication but evasive embellishment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The government's actions also reflected a longstanding concern among Iranian authorities that moments of external confrontation can open space for internal opposition.",
+      "why": "Reasonable contextual inference consistent with the source material."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "UCW_008",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

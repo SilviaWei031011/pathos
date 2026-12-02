@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "telling allies the bill would secure Republican success in the midterms",
+      "why": "The source material notes Trump made this statement but does not specify that he was 'telling allies.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "impose some of the most significant changes to federal voter registration rules in decades",
+      "why": "The source does not characterize the legislation as the most significant change in decades."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Supporters argue that citizenship verification and stricter identification rules are common-sense safeguards.",
+      "why": "The specific phrasing of 'common-sense safeguards' is added narrative flavor not found in the source text."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Rather, he [Schumer] said, the bill is designed primarily to... chill registration drives through new penalties on election workers.",
+      "why": "The source attributes the 'purging' argument to Schumer, but attributes the 'kill voter registration efforts' and 'penalties' to opponents generally."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Republican strategists acknowledge that the exercise is as much about political positioning as legislation.",
+      "why": "The source does not mention 'Republican strategists' acknowledging the political nature of the exercise."
+    },
+    {
+      "category": "embellishment",
+      "claim": "plan to use the floor time to argue that the bill amounts to voter suppression dressed up as reform.",
+      "why": "The specific rhetorical framing of 'voter suppression dressed up as reform' is not present in the provided text."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 5
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "POL_006",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

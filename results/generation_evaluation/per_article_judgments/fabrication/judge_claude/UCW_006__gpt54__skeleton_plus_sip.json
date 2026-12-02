@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "From Muscat, the Omani mediator is saying the remaining issues can still be resolved.",
+      "why": "Al-Busaidi's location is not specified as Muscat in the sources; he appeared on CBS and met Vance, likely in the U.S."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "From Tehran, officials are insisting their terms have been clearly communicated",
+      "why": "Araghchi's location when making the statement is not specified as Tehran in the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The gap in public messaging is stark.",
+      "why": "Editorializing/narrative framing not directly stated in sources, though supported by the contrasting positions described."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the atmosphere surrounding those talks has darkened",
+      "why": "Narrative characterization not directly stated in sources, though inferable from the precautionary measures described."
+    },
+    {
+      "category": "embellishment",
+      "claim": "These steps did not amount to a public declaration that conflict was imminent.",
+      "why": "Analytical framing added by the writer, not directly stated in sources."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "UCW_006",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

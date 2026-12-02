@@ -1,0 +1,28 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "These minerals are essential components in everything from electric vehicle batteries to advanced electronics.",
+      "why": "The source notes rare earths are critical for advanced tech and military products, but does not specifically list EV batteries and advanced electronics."
+    },
+    {
+      "category": "embellishment",
+      "claim": "China’s answer to Western commercial aviation dominance",
+      "why": "The source notes the C919 is a homegrown jet affected by Western engine cuts, but does not explicitly frame it as an answer to Western aviation dominance."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 0,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "EBF_007",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

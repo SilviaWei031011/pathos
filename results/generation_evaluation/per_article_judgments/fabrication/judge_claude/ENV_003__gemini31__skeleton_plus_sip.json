@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "has ignited a fierce debate over the growing commercialisation of Australia's protected public lands",
+      "why": "\"fierce debate\" is editorializing not directly supported by the source materials, though a debate is clearly described."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The NPWS has strongly pushed back against this characterisation",
+      "why": "\"strongly pushed back\" is an embellishment; the source simply says NPWS responded/said the camps are not resorts."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "creates a two-tiered system of access",
+      "why": "Not a direct quote or claim from any source, but a reasonable inference from the critics' arguments about exclusion and price disparities."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The Gardens of Stone dispute is emblematic of a wider national trend",
+      "why": "Characterizing it as \"emblematic\" is editorial framing, though the article does situate it within a broader trend."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "ENV_003",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

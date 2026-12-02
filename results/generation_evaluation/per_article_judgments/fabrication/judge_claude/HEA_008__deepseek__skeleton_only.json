@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Lauren Macpherson, a 31-year-old cardiographer from Cardiff",
+      "why": "The human source article states she is 29 years old, not 31."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Described by the charity Brain Tumour Research as a 'game-changer,' vorasidenib is a targeted therapy pill",
+      "why": "Neither the source article nor the scaffold attributes the term 'game-changer' to Brain Tumour Research regarding vorasidenib."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The SMC is also still assessing the drug for use in Scotland",
+      "why": "The source article states vorasidenib has already been approved by the SMC for use in NHS Scotland."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"It was a complete shock,\" she said.",
+      "why": "This exact quote does not appear in the source article; it is a fabricated direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"I am lucky I have been able to access this drug, but so many others can't,\" she said. \"It shouldn't be down to whether you can pay for it.\"",
+      "why": "These direct quotes do not appear in the source article; they are fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"I'm trying to turn a negative into a positive by raising awareness,\" Ms Macpherson said.",
+      "why": "This direct quote does not appear in the source article; it is fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "describing the diagnosis as causing \"severe distress\" for her and her family",
+      "why": "Presented as a quote from Macpherson but these exact words appear only in the scaffold summary, not as her quote."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a step necessitated by the medication's impact on fertility",
+      "why": "The source says she's doing fertility treatment before starting vorasidenib, but doesn't explicitly state the drug impacts fertility."
+    },
+    {
+      "category": "embellishment",
+      "claim": "highlighting what patients call a 'postcode lottery' of availability",
+      "why": "The term 'postcode lottery' is not used in the source article or scaffold; it is editorial embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The falling suitcase acted as an accidental screening tool",
+      "why": "Metaphorical framing not in the source, though not contradicted."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The drug is licensed for use in Great Britain",
+      "why": "Neither the source article nor the scaffold states vorasidenib is licensed for use in Great Britain."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For Ms Macpherson and hundreds of others with similar tumours",
+      "why": "The number 'hundreds' is not stated in the source or scaffold."
+    }
+  ],
+  "counts": {
+    "fabrication": 8,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 55,
+  "_meta": {
+    "article_id": "HEA_008",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

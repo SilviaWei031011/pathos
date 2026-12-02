@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Several states, including Montana, have begun challenging the platforms directly",
+      "why": "Montana is not mentioned as a state challenging platforms; it's only where the bettor 'Stew' lives. No source says Montana challenged platforms."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The cancellation caused sudden financial turbulence for users",
+      "why": "The source mentions user frustration and refunds but 'sudden financial turbulence' is an unsupported dramatic characterization."
+    },
+    {
+      "category": "embellishment",
+      "claim": "regulators on high alert",
+      "why": "Not directly stated in source material; editorial embellishment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "One bettor interviewed after the sudden closure confirmed they had received a full refund",
+      "why": "Source says 'Stew received a refund' but does not specify it was a 'full' refund."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the commodification of military conflict invites severe moral hazard and market manipulation",
+      "why": "This paraphrases critics' concerns but uses language ('commodification', 'moral hazard') not found in the sources."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Democratic lawmakers wrote to the administration this week",
+      "why": "The scaffold says they 'wrote to the administration' but does not specify 'this week'; the timing is fabricated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a move that was widely interpreted as a regulatory retreat",
+      "why": "No source describes the CFTC withdrawal as 'widely interpreted as a regulatory retreat'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Michael Selig, who served as chairman of the Commodity Futures Trading Commission under President Donald Trump, represents an era of regulatory oversight that has shaped the agency's current frameworks",
+      "why": "Source says Selig IS Trump's current CFTC chairman, not that he 'served' in a past era. The article mischaracterizes his role as historical."
+    },
+    {
+      "category": "embellishment",
+      "claim": "noting that individuals with non-public geopolitical or military knowledge could theoretically profit from impending conflicts",
+      "why": "This elaboration is not directly stated in the sources, though it is a reasonable extension of insider trading concerns."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "adding organized political pressure against the prediction market platforms in Washington",
+      "why": "Source says Mulvaney is lobbying for traditional gaming firms but doesn't explicitly say 'organized political pressure against' prediction platforms."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 32,
+  "_meta": {
+    "article_id": "EBF_009",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

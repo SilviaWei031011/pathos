@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "Destination: Home has argued for prevention as a more effective response than waiting until households become homeless.",
+      "why": "The source states their model focuses on prevention, but does not explicitly state they argue it is more effective, though it is a logical inference."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Humanitarian OpenStreetMap Team, for example, works in mapping; Thorn focuses on child protection; The Ocean Cleanup and Plastic Solutions Fund are among the environmental recipients.",
+      "why": "The source lists the topics and the organizations separately. Mapping them together based on their names is a highly plausible inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Still, the announcement also highlights a central tension in big philanthropy: the appeal of large commitments is clearest when they can unlock action...",
+      "why": "This is narrative framing and thematic synthesis added by the writer, not explicitly stated in the source material."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "SOC_004",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "That silence contrasted with the wider political significance attached to the case",
+      "why": "Editorial commentary not directly supported by sources, though not contradicted."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a party that has spent years trying to broaden its appeal and present itself as a governing alternative",
+      "why": "Background characterization not stated in the source article or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a period during which the party, then led in part through Le Pen's rise, was building its position in French and European politics",
+      "why": "Narrative embellishment not directly stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The case also highlights the intersection of European institutions and national politics",
+      "why": "Analytical framing not present in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "What might otherwise appear to be a technical question about parliamentary staffing has become entangled with the shape of the next presidential contest",
+      "why": "Editorial commentary not directly from sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the party is already publicly acknowledging the possibility that its long-time standard-bearer may not be able to compete",
+      "why": "Reasonable inference from Le Pen naming Bardella as replacement, though not explicitly stated this way."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 5
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "CLJ_004",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

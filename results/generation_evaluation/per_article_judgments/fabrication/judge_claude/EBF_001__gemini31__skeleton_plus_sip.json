@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "pledged to press ahead with a steady expansion",
+      "why": "\"Pledged\" is stronger language than what the source supports; the company \"said\" or \"plans\" to continue opening stores."
+    },
+    {
+      "category": "embellishment",
+      "claim": "consumers to brace for consistently high retail coffee prices",
+      "why": "\"Brace\" is editorializing not present in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "fundamentally reshaping the economics of the global coffee sector",
+      "why": "Editorializing language not supported by any source statement."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the era of cheap coffee is firmly in the past, and the cost of a morning latte will remain heavily tethered to the complexities of global climate and international conflict",
+      "why": "Editorializing conclusion not directly stated by any source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "geopolitical instability is directly impacting the balance sheet",
+      "why": "Ford said conflict drives up energy costs affecting prices, but didn't say it directly impacts the balance sheet specifically."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a battered global coffee supply chain",
+      "why": "Characterization as 'battered' is editorial color not in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Ford attributes Caffè Nero's relative resilience to its status as an independent, privately held company",
+      "why": "Ford discussed flexibility from not having quarterly reporting targets; 'resilience' is a reasonable inference."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Costa's pre-tax losses widened and its same-store sales declined",
+      "why": "Source says Costa's 'losses widened and sales fell at established stores' — attributed to Costa's owner ditching sale plans, not specifically 'pre-tax losses'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "avoiding the intense pressures of quarterly financial reporting that dictate decisions at publicly traded corporations",
+      "why": "Ford said 'not trying to hit a quarterly reporting target'; calling them 'publicly traded corporations' is inference (Nero is private, rivals are corporate-owned)."
+    },
+    {
+      "category": "embellishment",
+      "claim": "faces a dual mandate: successfully integrating its multimillion-pound acquisitions to justify its £481 million debt load, while shielding its profit margins from volatile energy markets",
+      "why": "Editorial framing not stated by any source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Unlike some of its other acquisitions, the company plans to convert the Compass Coffee sites to the core Caffè Nero brand",
+      "why": "The contrast with other acquisitions is implied but not explicitly stated in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 4,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "EBF_001",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

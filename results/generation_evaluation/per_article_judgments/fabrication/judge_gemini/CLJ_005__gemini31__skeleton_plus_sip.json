@@ -1,0 +1,28 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "They argued that the sheer volume of financial evidence was improperly used to overcome these evidentiary gaps.",
+      "why": "The text connects the defense's complaint about the volume of financial evidence with their point about the lack of physical evidence."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The murders of Maggie and Paul Murdaugh initially presented a complex puzzle for investigators.",
+      "why": "Adds narrative flavor about the investigation being a 'complex puzzle' which is not explicitly stated in the source material."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 5,
+  "_meta": {
+    "article_id": "CLJ_005",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

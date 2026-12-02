@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "using an accelerated high-level meeting in New York to warn that the current diplomatic opening could quickly close",
+      "why": "The source says the opening is 'neither assured nor indefinite' but doesn't specifically say it could 'quickly close.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "His remarks highlighted a widening divide between states that see the board as a practical next step and those wary of bypassing existing institutions.",
+      "why": "This is an editorial inference not explicitly stated in the source, though it is plausible from the described tensions."
+    },
+    {
+      "category": "embellishment",
+      "claim": "reflecting the balancing act facing U.N. officials as they try to preserve the council's central role while engaging with a U.S.-led process that may shape events on the ground",
+      "why": "Interpretive narration not directly stated in the source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "That statement has reinforced concerns among diplomats that the policy is not temporary administration but a strategic shift with lasting consequences for any negotiated settlement.",
+      "why": "Plausible inference from the context but not explicitly stated in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Their interventions echoed the central message from most speakers: that the ceasefire, fragile as it is, has created an opening that could either be consolidated into a broader political process or lost amid unilateral moves and competing diplomatic agendas.",
+      "why": "Interpretive summary/narration not directly stated in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "one of the clearest indications yet that countries are considering practical contributions if an international deployment is agreed",
+      "why": "Editorial characterization not found in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "it also exposed the fragmented architecture of the diplomacy now surrounding the Palestinian territories, with New York and Washington operating on parallel tracks",
+      "why": "Interpretive narration; the source describes overlap/conflict but doesn't use 'fragmented architecture' or 'parallel tracks.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "Pakistan said Israel's settlement project in the territory 'has no legal validity' and 'clearly violates international law.'",
+      "why": "The source says Pakistan called it 'null and void' and a 'clear violation of international law,' not 'has no legal validity.'"
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "UCW_004",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

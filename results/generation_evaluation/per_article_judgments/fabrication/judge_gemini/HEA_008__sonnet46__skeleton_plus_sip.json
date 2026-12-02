@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "the postcode lottery on drug availability",
+      "why": "Uses the colloquial phrase 'postcode lottery' to describe the regional differences in drug availability, adding narrative flavor."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The disparity between the resources directed at brain cancers and those directed at more prominent cancer types has long been a source of frustration...",
+      "why": "Adds broader context about the frustration of patients and campaigners regarding funding disparities, which is not explicitly stated in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a hope that is not unreasonable in a field where treatment options have evolved considerably in recent years...",
+      "why": "Adds editorial commentary on the reasonableness of her hope and the evolution of treatment options in the field."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 0,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "HEA_008",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

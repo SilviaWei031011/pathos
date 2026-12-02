@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The reporting materials describe examples of altered app behavior...",
+      "why": "The text awkwardly breaks the fourth wall by referring directly to the prompt's 'reporting materials' rather than attributing it to a reporter's experience."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Natanson’s case arose from a search connected to the classified-information inquiry, not from any public allegation that she herself mishandled classified material.",
+      "why": "Plausibly infers she was not the target of the allegations since the source material specifies a Pentagon contractor was the one accused."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Apple’s most restrictive consumer security setting",
+      "why": "Infers it is the 'most' restrictive setting based on the source describing it as an 'extreme' protection tool."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Yet the Natanson case may broaden awareness of the feature beyond its intended audience, especially among journalists, activists and others...",
+      "why": "Adds speculative commentary about the future impact of the case on public awareness among specific groups."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "SAT_005",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

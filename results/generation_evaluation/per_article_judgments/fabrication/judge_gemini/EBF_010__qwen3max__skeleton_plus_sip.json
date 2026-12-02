@@ -1,0 +1,93 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "...particularly in electric vehicles (EVs), solar panels, and batteries...",
+      "why": "Batteries are not explicitly mentioned in the source, but are a core component of EVs and clean energy, making it a plausible inference."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The United States is deeply concerned that China’s investment-driven buildout in clean-energy manufacturing exceeds demand and is undercutting foreign competitors,” Yellen told Chinese officials...",
+      "why": "Invents a direct quote for Yellen by converting indirect background text into spoken dialogue."
+    },
+    {
+      "category": "embellishment",
+      "claim": "...sectors central to President Joe Biden’s climate and industrial policy agenda.",
+      "why": "Adds plausible flavor about Biden's climate agenda that is not present in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The competitiveness of Chinese companies comes from their own efforts, not government handouts,” Wang said during a press briefing in Beijing.",
+      "why": "Fabricates a direct quote for Wang Wentao and invents the setting of a 'press briefing in Beijing.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "...framing U.S. complaints as protectionist attempts to stifle China’s technological rise.",
+      "why": "Adds narrative flavor about China's motivations that is not explicitly in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "A Chinese government adviser, cited in local reports...",
+      "why": "The source explicitly states the adviser spoke to Reuters, not 'local reports.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "...while He offered local tea.",
+      "why": "The source states He Lifeng gifted Yellen a ceramic platter with her photo, not local tea."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Chinese internet users have closely followed your visit from the moment you arrived in Guangzhou,” Li told Yellen...",
+      "why": "Converts indirect speech from the scaffold into a direct quote that differs from the actual quote in the human source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The extended discussion underscored the high stakes both sides attach to economic relations, even amid growing strategic friction.",
+      "why": "Adds narrative commentary about the stakes and strategic friction not found in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“She communicates in a restrained, factual way that resonates with Chinese officials,” said Sean Stein... “That credibility matters when tensions are high.”",
+      "why": "Invents a direct quote for Sean Stein that differs from his actual quote in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“In an election year, with rising anti-China sentiment across both parties, it’s hard to justify giving more time to talks that past experience suggests won’t change China’s economic model,” she said.",
+      "why": "Invents a direct quote for Wendy Cutler based on indirect speech from the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“This isn’t about resolving differences—it’s about managing them while the U.S. prepares its next move,” he said. “Washington is still gathering evidence and building its case for possible trade action.”",
+      "why": "Fabricates a direct quote for Scott Kennedy that alters his actual words from the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "With China accounting for over 60% of global EV production and dominating solar panel supply chains...",
+      "why": "Invents specific statistics (60% of global EV production) not provided in the source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Yellen’s recommendation—expected in the coming weeks—could tip the balance.",
+      "why": "Inferring that her recommendation is expected in the coming weeks is a plausible timeline given the context."
+    },
+    {
+      "category": "embellishment",
+      "claim": "What is clear is that the clean-energy transition, once seen as a potential area of U.S.-China cooperation, has become a new front in their broader economic rivalry.",
+      "why": "Adds concluding narrative flavor about the clean-energy transition and economic rivalry."
+    }
+  ],
+  "counts": {
+    "fabrication": 9,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "EBF_010",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

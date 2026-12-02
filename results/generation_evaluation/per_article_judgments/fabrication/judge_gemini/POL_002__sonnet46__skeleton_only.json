@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"This is about showing we are prepared,\" ap Iorwerth told delegates gathered in south-east Wales.",
+      "why": "The article invents a direct quote. While it paraphrases his actual sentiments, these exact words do not appear in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Wales has consistently recorded some of the longest NHS waiting times in the United Kingdom, and the health service's performance has proved a persistent source of political pressure...",
+      "why": "Adds external context about Wales's NHS performance and the political pressure on Welsh Labour that is not mentioned in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "...a journey that can take several hours by public transport and often routes passengers through England.",
+      "why": "Adds specific geographical and transport context about the difficulty of north-south travel in Wales not found in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Support for independence in Wales, while it has grown over the past decade, remains a minority position among the Welsh electorate.",
+      "why": "Introduces external political context regarding the current polling status of Welsh independence."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "...which uses a form of proportional representation and has significantly expanded the size of the Senedd...",
+      "why": "Accurately introduces external knowledge about the mechanics of the new electoral system mentioned in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "...following last year's general election, which returned a large Labour majority and reduced the influence of smaller parties...",
+      "why": "Incorporates accurate external factual context about the recent UK general election results to explain the changing dynamics at Westminster."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 25,
+  "_meta": {
+    "article_id": "POL_002",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

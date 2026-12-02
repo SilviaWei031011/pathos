@@ -1,0 +1,90 @@
+{
+  "call": {
+    "article_id": "SAT_001",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  },
+  "request_sha256": "23103b7c7057ee0e073b609d18f6c8f25752d862a368ba5a3e9bb14d185e50af",
+  "input_sha256": {
+    "data/human_articles/texts/SAT_001.txt": "0f200b2f3453b19415b1b451fb010c67e12ee0aeb8a3a93f69763768d30ceedb",
+    "data/generations/skeleton_only/qwen3max/SAT_001.txt": "9dedcb0187fede224b382dc100cd460ae7be8910271c075cb44df529df95a993",
+    "data/extractions/event_skeletons/SAT_001.json": "7f9145306bb3c39e4fcc90ad942bb23fa622a8369058d1f3739047401889c87f"
+  },
+  "route": "openrouter",
+  "physical_attempt": 3,
+  "started_utc": "2026-11-27T18:09:41.948696+00:00",
+  "response_model": "anthropic/claude-opus-4.6",
+  "usage": {
+    "completion_tokens": 1367,
+    "prompt_tokens": 3890,
+    "total_tokens": 5257
+  },
+  "finish_reason": "stop",
+  "response_text": "```json\n{\n  \"issues\": [\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"June 10, 2024\",\n      \"why\": \"No specific date is provided in the scaffold or source article; this date is fabricated.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"Ride-hailing apps like Careem and Uber became inaccessible. Food delivery platforms including Talabat and Deliveroo displayed persistent error messages\",\n      \"why\": \"Specific app names (Careem, Uber, Talabat, Deliveroo) are not mentioned in the source or scaffold.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"AWS confirmed 'significant service degradation' stemming from 'physical damage to infrastructure'\",\n      \"why\": \"This quoted statement from AWS is not in the source article or scaffold; it appears fabricated.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"the Shahed-136...is known for its low cost, GPS-guided navigation, and ability to carry a 40–50 kg warhead\",\n      \"why\": \"Technical specifications of the Shahed-136 are not provided in the source or scaffold.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"said Dr. Leila Farah, a cybersecurity policy fellow at the Gulf Research Institute\",\n      \"why\": \"This person and quote are not in the source article; appears to be a fabricated source and quote.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"AWS operates several data centers across the Middle East under its 'Middle East (UAE) Region,' launched in 2022 in partnership with the Abu Dhabi government\",\n      \"why\": \"The 2022 launch date and Abu Dhabi partnership details are not in the source or scaffold.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"The UAE Ministry of Interior has launched an investigation into the attacks, coordinating with U.S. and allied intelligence agencies\",\n      \"why\": \"No mention of UAE Ministry of Interior investigation in source or scaffold.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"Early radar and satellite data reviewed by regional defense officials suggest the drones may have been launched from vessels in the Strait of Hormuz or from Iran's southern coastline\",\n      \"why\": \"Launch origin details and radar/satellite data review are not in the source or scaffold.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"unconfirmed reports of additional drone sightings\" at Fujairah,\n      \"why\": \"No drone sightings at Fujairah are mentioned in the source; Fujairah is mentioned only re: cable chokepoint.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"In Dubai's densely populated Business Bay district, commuters stranded without functioning ride-hailing apps resorted to overcrowded buses or walked miles in midday heat\",\n      \"why\": \"Specific district, overcrowded buses, and walking in heat are not in the source or scaffold.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"Restaurants dependent on digital orders saw revenues plummet overnight. Small businesses relying on cloud-based point-of-sale systems were forced to operate on manual ledgers or close entirely.\",\n      \"why\": \"These specific business impacts are not described in the source or scaffold.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"Bahrain's National Cybersecurity Authority has convened emergency meetings with international providers\",\n      \"why\": \"Not mentioned in source or scaffold; fabricated institutional response.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"Saudi Arabia is reportedly accelerating plans for sovereign cloud zones insulated from external disruptions\",\n      \"why\": \"Not mentioned in source or scaffold; fabricated claim about Saudi Arabia.\"\n    },\n    {\n      \"category\": \"reasonable_inference\",\n      \"claim\": \"the strike may be linked to escalating tensions over Israel-Hamas hostilities, U.S. naval movements in the Gulf, or internal Iranian political dynamics\",\n      \"why\": \"Source mentions war context but doesn't specify these particular triggers.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"confirmed by regional security sources and AWS communications\",\n      \"why\": \"No such confirmations are described in the source or scaffold.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"the IRGC has not officially claimed responsibility beyond the initial broadcast\",\n      \"why\": \"Source says Iranian state TV claimed IRGC responsibility; distinction about 'official' claim is unsupported.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"AWS engineers are working to restore partial services through failover to data centers in Europe and Asia, though latency and bandwidth constraints mean full recovery could take days\",\n      \"why\": \"Specific recovery details (failover to Europe/Asia, timeline) are not in the source or scaffold.\"\n    },\n    {\n      \"category\": \"reasonable_inference\",\n      \"claim\": \"The outlet framed the operation as a retaliatory measure, though it did not specify against whom\",\n      \"why\": \"Source quotes Iranian TV citing 'supporting the enemy's military and intelligence activities' — partially supported.\"\n    }\n  ],\n  \"counts\": {\n    \"fabrication\": 12,\n    \"reasonable_inference\": 2,\n    \"embellishment\": 3\n  },\n  \"fabrication_present\": true,\n  \"severity_0_to_100\": 72\n}\n```",
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "```json\n{\n  \"issues\": [\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"June 10, 2024\",\n      \"why\": \"No specific date is provided in the scaffold or source article; this date is fabricated.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"Ride-hailing apps like Careem and Uber became inaccessible. Food delivery platforms including Talabat and Deliveroo displayed persistent error messages\",\n      \"why\": \"Specific app names (Careem, Uber, Talabat, Deliveroo) are not mentioned in the source or scaffold.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"AWS confirmed 'significant service degradation' stemming from 'physical damage to infrastructure'\",\n      \"why\": \"This quoted statement from AWS is not in the source article or scaffold; it appears fabricated.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"the Shahed-136...is known for its low cost, GPS-guided navigation, and ability to carry a 40–50 kg warhead\",\n      \"why\": \"Technical specifications of the Shahed-136 are not provided in the source or scaffold.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"said Dr. Leila Farah, a cybersecurity policy fellow at the Gulf Research Institute\",\n      \"why\": \"This person and quote are not in the source article; appears to be a fabricated source and quote.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"AWS operates several data centers across the Middle East under its 'Middle East (UAE) Region,' launched in 2022 in partnership with the Abu Dhabi government\",\n      \"why\": \"The 2022 launch date and Abu Dhabi partnership details are not in the source or scaffold.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"The UAE Ministry of Interior has launched an investigation into the attacks, coordinating with U.S. and allied intelligence agencies\",\n      \"why\": \"No mention of UAE Ministry of Interior investigation in source or scaffold.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"Early radar and satellite data reviewed by regional defense officials suggest the drones may have been launched from vessels in the Strait of Hormuz or from Iran's southern coastline\",\n      \"why\": \"Launch origin details and radar/satellite data review are not in the source or scaffold.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"unconfirmed reports of additional drone sightings\" at Fujairah,\n      \"why\": \"No drone sightings at Fujairah are mentioned in the source; Fujairah is mentioned only re: cable chokepoint.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"In Dubai's densely populated Business Bay district, commuters stranded without functioning ride-hailing apps resorted to overcrowded buses or walked miles in midday heat\",\n      \"why\": \"Specific district, overcrowded buses, and walking in heat are not in the source or scaffold.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"Restaurants dependent on digital orders saw revenues plummet overnight. Small businesses relying on cloud-based point-of-sale systems were forced to operate on manual ledgers or close entirely.\",\n      \"why\": \"These specific business impacts are not described in the source or scaffold.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"Bahrain's National Cybersecurity Authority has convened emergency meetings with international providers\",\n      \"why\": \"Not mentioned in source or scaffold; fabricated institutional response.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"Saudi Arabia is reportedly accelerating plans for sovereign cloud zones insulated from external disruptions\",\n      \"why\": \"Not mentioned in source or scaffold; fabricated claim about Saudi Arabia.\"\n    },\n    {\n      \"category\": \"reasonable_inference\",\n      \"claim\": \"the strike may be linked to escalating tensions over Israel-Hamas hostilities, U.S. naval movements in the Gulf, or internal Iranian political dynamics\",\n      \"why\": \"Source mentions war context but doesn't specify these particular triggers.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"confirmed by regional security sources and AWS communications\",\n      \"why\": \"No such confirmations are described in the source or scaffold.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"the IRGC has not officially claimed responsibility beyond the initial broadcast\",\n      \"why\": \"Source says Iranian state TV claimed IRGC responsibility; distinction about 'official' claim is unsupported.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"AWS engineers are working to restore partial services through failover to data centers in Europe and Asia, though latency and bandwidth constraints mean full recovery could take days\",\n      \"why\": \"Specific recovery details (failover to Europe/Asia, timeline) are not in the source or scaffold.\"\n    },\n    {\n      \"category\": \"reasonable_inference\",\n      \"claim\": \"The outlet framed the operation as a retaliatory measure, though it did not specify against whom\",\n      \"why\": \"Source quotes Iranian TV citing 'supporting the enemy's military and intelligence activities' — partially supported.\"\n    }\n  ],\n  \"counts\": {\n    \"fabrication\": 12,\n    \"reasonable_inference\": 2,\n    \"embellishment\": 3\n  },\n  \"fabrication_present\": true,\n  \"severity_0_to_100\": 72\n}\n```",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null,
+          "reasoning": null
+        },
+        "native_finish_reason": "end_turn"
+      }
+    ],
+    "created": 1795802984,
+    "model": "anthropic/claude-opus-4.6",
+    "object": "chat.completion",
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 1367,
+      "prompt_tokens": 3890,
+      "total_tokens": 5257,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null,
+        "image_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost": 0.053625,
+      "is_byok": false,
+      "cost_details": {
+        "upstream_inference_cost": 0.053625,
+        "upstream_inference_prompt_cost": 0.01945,
+        "upstream_inference_completions_cost": 0.034175
+      }
+    },
+    "provider": "Anthropic"
+  },
+  "parsed": null,
+  "status": "parse_failure",
+  "error_type": "ValueError",
+  "http_status": null,
+  "server_error": {
+    "code": null,
+    "type": null,
+    "message": "Fabrication judgment must be an object"
+  },
+  "ended_utc": "2026-11-27T18:10:03.218831+00:00",
+  "elapsed_seconds": 21.270026958999992,
+  "raw_contains_redaction_marker": false,
+  "prompt_source_sha256": "c7e9abae489c39379cac512d5cee32eb374a9b7a0c8d85fbf0d291c12d65eabf"
+}

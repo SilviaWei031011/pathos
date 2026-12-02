@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "April 26, 2015",
+      "why": "The specific date 'April 26, 2015' is not provided in the scaffold or source article, though it is historically accurate."
+    },
+    {
+      "category": "embellishment",
+      "claim": "leaving dozens of climbers...stranded or cut off",
+      "why": "The word 'dozens' is not specified in the source materials; they say 'numerous' or 'many'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Elphinstone told the BBC",
+      "why": "Neither the scaffold nor the source article states Elphinstone spoke to the BBC; the source says it was a text message to his family."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a source close to him said",
+      "why": "The source article says this came from his Twitter account administered from the UK, not an unnamed 'source close to him'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The pair later reached Sikkim, India, by bus.",
+      "why": "Adding 'India' is a reasonable geographic inference, though the source just says 'Sikkim'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "witnessed landslides near Kathmandu",
+      "why": "Source says 'crossing a river outside Kathmandu' with mountain falling; 'landslides' is an interpretive characterization."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We will do everything we can to help,\" he said.",
+      "why": "This is presented as a direct quote from Cameron, but the source only paraphrases: 'said the UK would do all it could to help'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "confirmed all 25 members of its team...were accounted for as of Saturday night",
+      "why": "Source says 'last night'; 'Saturday night' is a reasonable inference given the timeline."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the dream of reaching the summit has given way to a more urgent mission: getting down safely and helping others do the same",
+      "why": "Editorializing/narrative embellishment not directly supported by source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "As rescue teams work against time and terrain, the focus has shifted from mountaineering ambition to survival and solidarity.",
+      "why": "Narrative embellishment not directly stated in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a Cambridge-based aid organization",
+      "why": "Source says 'Cambridge and Nepal-based'; omitting Nepal-based is minor but the characterization is partially supported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Rescue efforts have been hampered by continued seismic activity",
+      "why": "Reasonable but not explicitly stated in source; source mentions aftershocks and further avalanches but doesn't say rescues were 'hampered'."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 3,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 28,
+  "_meta": {
+    "article_id": "DAA_008",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

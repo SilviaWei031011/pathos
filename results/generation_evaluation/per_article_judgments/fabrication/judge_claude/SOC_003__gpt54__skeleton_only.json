@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "acknowledging that the recovery was taking longer than initially expected",
+      "why": "The scaffold/source don't state the Biden admin explicitly 'acknowledged' this as the reason for the extension."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Without ownership of land or homes to return to, many have had fewer pathways back into stable housing.",
+      "why": "Reasonable framing but not explicitly stated in the source; editorializing about renters' disadvantage."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the path to permanent stability can remain elusive for years",
+      "why": "Narrative embellishment not directly stated in source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "state and county leaders have made clear that they still see continued federal assistance as critical",
+      "why": "Implied by their actions (requesting extension, expressing optimism) but not a direct quote or explicit statement in source."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "SOC_003",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

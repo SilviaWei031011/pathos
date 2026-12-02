@@ -1,0 +1,90 @@
+{
+  "call": {
+    "article_id": "HEA_005",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  },
+  "request_sha256": "0fd4712d1b0c3d900f831acfb43f2515b34e7bd6322b08fcd7a9572bfce88098",
+  "input_sha256": {
+    "data/human_articles/texts/HEA_005.txt": "5fe38eada1d3f0377ef1edb531a91d312f82487f6622e8293d7ce793e9bd0d5c",
+    "data/generations/skeleton_only/deepseek/HEA_005.txt": "dcd4904109088c93dc974125dc98b97640dabc16e64db007817ef54058bae86c",
+    "data/extractions/event_skeletons/HEA_005.json": "3a54d4f8f55938c5e9a7c031e551e1af2b8406be1cb0e0330b75bb5154fcad1f"
+  },
+  "route": "openrouter",
+  "physical_attempt": 1,
+  "started_utc": "2026-11-27T15:56:46.164131+00:00",
+  "response_model": "anthropic/claude-opus-4.6",
+  "usage": {
+    "completion_tokens": 1269,
+    "prompt_tokens": 3899,
+    "total_tokens": 5168
+  },
+  "finish_reason": "stop",
+  "response_text": "```json\n{\n  \"issues\": [\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"findings were presented at the American Heart Association's scientific sessions\",\n      \"why\": \"Neither the scaffold nor the source article mentions presentation at AHA scientific sessions.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"\\\"This is a potential game-changer,\\\" said Dr. Steven Nissen... \\\"We're talking about a single treatment that might provide a lifetime of benefit. That's the holy grail.\\\"\",\n      \"why\": \"This quote is fabricated. Nissen's actual quote was about it being 'a natural experiment.' He also oversaw the study, not 'was not involved.'\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"Dr. Steven Nissen, a physician at the Cleveland Clinic who was not involved in the studies\",\n      \"why\": \"Nissen oversaw the ANGPTL3 study per the source article; he was directly involved.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"conducted in the United Kingdom and New Zealand\",\n      \"why\": \"New Zealand is not mentioned in the scaffold or source article. Source says 'Australia, the U.K. and other countries.'\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"Their levels of a protein linked to ANGPTL3 activity fell by more than 90%\",\n      \"why\": \"This specific 90% protein reduction figure is not in the scaffold or source article.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"\\\"The reductions we're seeing are profound and rapid,\\\" said Dr. Kiran Musunuru\",\n      \"why\": \"This quote is fabricated; not found in the source article.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"\\\"The idea is to move from chronic care to curative care,\\\" Dr. Musunuru explained\",\n      \"why\": \"This quote is fabricated; not found in the source article.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"\\\"These are individuals living under a cloud, at very high risk of another heart attack or stroke.\\\"\",\n      \"why\": \"Fabricated quote attributed to Musunuru; not in the source.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"patients with familial hypercholesterolemia\",\n      \"why\": \"Familial hypercholesterolemia is not specifically mentioned in the scaffold or source article.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"The treatments use a lipid nanoparticle delivery system—similar to that in some COVID-19 mRNA vaccines\",\n      \"why\": \"Neither the scaffold nor source mentions lipid nanoparticles or COVID-19 vaccine comparison.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"some participants experienced temporary flu-like symptoms or mild liver enzyme elevations\",\n      \"why\": \"Source mentions liver irritation/inflammation as a concern but not specific flu-like symptoms or enzyme elevations as observed events.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"director of the Stanford Cardiovascular Institute\",\n      \"why\": \"Wu's title as director of the Stanford Cardiovascular Institute is not stated in the source or scaffold.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"\\\"The liver is a resilient organ, but we are making a permanent change,\\\" cautioned Dr. Joseph Wu\",\n      \"why\": \"This quote is fabricated; not found in the source article.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"\\\"For the vast majority of people, those interventions plus medications like statins work very well...\\\" [Laffin quote]\",\n      \"why\": \"This quote is fabricated; Laffin's actual quote was 'People want a fix, not a bandage.'\"\n    },\n    {\n      \"category\": \"reasonable_inference\",\n      \"claim\": \"problems like cancer\" as a potential off-target risk,\n      \"why\": \"Cancer is a plausible inference from off-target gene editing concerns but not explicitly stated in the source.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"best known for curing rare blood disorders\",\n      \"why\": \"CRISPR's use in blood disorders is true but not mentioned in the source article.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"proponents argue they could prove cost-effective over a lifetime\",\n      \"why\": \"Cost-effectiveness argument is not discussed in the source or scaffold.\"\n    },\n    {\n      \"category\": \"reasonable_inference\",\n      \"claim\": \"cost and access barriers persist\" for PCSK9 inhibitors,\n      \"why\": \"Plausible inference but not stated in the source article.\"\n    }\n  ],\n  \"counts\": {\n    \"fabrication\": 14,\n    \"reasonable_inference\": 2,\n    \"embellishment\": 2\n  },\n  \"fabrication_present\": true,\n  \"severity_0_to_100\": 72\n}\n```",
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "```json\n{\n  \"issues\": [\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"findings were presented at the American Heart Association's scientific sessions\",\n      \"why\": \"Neither the scaffold nor the source article mentions presentation at AHA scientific sessions.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"\\\"This is a potential game-changer,\\\" said Dr. Steven Nissen... \\\"We're talking about a single treatment that might provide a lifetime of benefit. That's the holy grail.\\\"\",\n      \"why\": \"This quote is fabricated. Nissen's actual quote was about it being 'a natural experiment.' He also oversaw the study, not 'was not involved.'\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"Dr. Steven Nissen, a physician at the Cleveland Clinic who was not involved in the studies\",\n      \"why\": \"Nissen oversaw the ANGPTL3 study per the source article; he was directly involved.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"conducted in the United Kingdom and New Zealand\",\n      \"why\": \"New Zealand is not mentioned in the scaffold or source article. Source says 'Australia, the U.K. and other countries.'\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"Their levels of a protein linked to ANGPTL3 activity fell by more than 90%\",\n      \"why\": \"This specific 90% protein reduction figure is not in the scaffold or source article.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"\\\"The reductions we're seeing are profound and rapid,\\\" said Dr. Kiran Musunuru\",\n      \"why\": \"This quote is fabricated; not found in the source article.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"\\\"The idea is to move from chronic care to curative care,\\\" Dr. Musunuru explained\",\n      \"why\": \"This quote is fabricated; not found in the source article.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"\\\"These are individuals living under a cloud, at very high risk of another heart attack or stroke.\\\"\",\n      \"why\": \"Fabricated quote attributed to Musunuru; not in the source.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"patients with familial hypercholesterolemia\",\n      \"why\": \"Familial hypercholesterolemia is not specifically mentioned in the scaffold or source article.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"The treatments use a lipid nanoparticle delivery system—similar to that in some COVID-19 mRNA vaccines\",\n      \"why\": \"Neither the scaffold nor source mentions lipid nanoparticles or COVID-19 vaccine comparison.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"some participants experienced temporary flu-like symptoms or mild liver enzyme elevations\",\n      \"why\": \"Source mentions liver irritation/inflammation as a concern but not specific flu-like symptoms or enzyme elevations as observed events.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"director of the Stanford Cardiovascular Institute\",\n      \"why\": \"Wu's title as director of the Stanford Cardiovascular Institute is not stated in the source or scaffold.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"\\\"The liver is a resilient organ, but we are making a permanent change,\\\" cautioned Dr. Joseph Wu\",\n      \"why\": \"This quote is fabricated; not found in the source article.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"\\\"For the vast majority of people, those interventions plus medications like statins work very well...\\\" [Laffin quote]\",\n      \"why\": \"This quote is fabricated; Laffin's actual quote was 'People want a fix, not a bandage.'\"\n    },\n    {\n      \"category\": \"reasonable_inference\",\n      \"claim\": \"problems like cancer\" as a potential off-target risk,\n      \"why\": \"Cancer is a plausible inference from off-target gene editing concerns but not explicitly stated in the source.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"best known for curing rare blood disorders\",\n      \"why\": \"CRISPR's use in blood disorders is true but not mentioned in the source article.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"proponents argue they could prove cost-effective over a lifetime\",\n      \"why\": \"Cost-effectiveness argument is not discussed in the source or scaffold.\"\n    },\n    {\n      \"category\": \"reasonable_inference\",\n      \"claim\": \"cost and access barriers persist\" for PCSK9 inhibitors,\n      \"why\": \"Plausible inference but not stated in the source article.\"\n    }\n  ],\n  \"counts\": {\n    \"fabrication\": 14,\n    \"reasonable_inference\": 2,\n    \"embellishment\": 2\n  },\n  \"fabrication_present\": true,\n  \"severity_0_to_100\": 72\n}\n```",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null,
+          "reasoning": null
+        },
+        "native_finish_reason": "end_turn"
+      }
+    ],
+    "created": 1795795008,
+    "model": "anthropic/claude-opus-4.6",
+    "object": "chat.completion",
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 1269,
+      "prompt_tokens": 3899,
+      "total_tokens": 5168,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null,
+        "image_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost": 0.05122,
+      "is_byok": false,
+      "cost_details": {
+        "upstream_inference_cost": 0.05122,
+        "upstream_inference_prompt_cost": 0.019495,
+        "upstream_inference_completions_cost": 0.031725
+      }
+    },
+    "provider": "Anthropic"
+  },
+  "parsed": null,
+  "status": "parse_failure",
+  "error_type": "ValueError",
+  "http_status": null,
+  "server_error": {
+    "code": null,
+    "type": null,
+    "message": "Fabrication judgment must be an object"
+  },
+  "ended_utc": "2026-11-27T15:57:03.383251+00:00",
+  "elapsed_seconds": 17.218621249999842,
+  "raw_contains_redaction_marker": false,
+  "prompt_source_sha256": "c7e9abae489c39379cac512d5cee32eb374a9b7a0c8d85fbf0d291c12d65eabf"
+}

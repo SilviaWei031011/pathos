@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "...acknowledging the headwinds from a protracted property crisis...",
+      "why": "Neither the scaffold nor the source article mentions a property crisis; this is external knowledge brought into the generation."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Their passage is assured. Their success is anything but.",
+      "why": "Adds dramatic narrative flair about the certainty of the plans' passage and the uncertainty of their success."
+    },
+    {
+      "category": "embellishment",
+      "claim": "...treat the symptoms of a cyclical slowdown and perform major surgery on China’s economic model...",
+      "why": "Uses colorful medical metaphors to describe the economic policies and their intended effects."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 0,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "EBF_007",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

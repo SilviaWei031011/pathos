@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "sending the won sharply lower and prompting emergency interventions from economic authorities",
+      "why": "The source only mentions that the episode 'rattled its financial markets,' without specifying the currency's drop or emergency interventions."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the request for capital punishment against a former president is without precedent in the country's post-authoritarian democratic era",
+      "why": "The source states that former president Chun Doo-hwan was sentenced to death in 1996, contradicting the claim that it is without precedent."
+    },
+    {
+      "category": "fabrication",
+      "claim": "including convictions of former leaders Park Geun-hye and Lee Myung-bak on corruption-related charges",
+      "why": "These specific former leaders and their convictions are not mentioned in the provided source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "meaning a final resolution could be years away",
+      "why": "The source explicitly states that a verdict by the Supreme Court 'would likely come this year,' contradicting the claim that it could be years away."
+    },
+    {
+      "category": "embellishment",
+      "claim": "drew immediate condemnation at home and abroad",
+      "why": "The source does not mention international condemnation, though it notes domestic protests and political turmoil."
+    },
+    {
+      "category": "embellishment",
+      "claim": "lawmakers physically pushing past soldiers to exercise their constitutional duty",
+      "why": "The source says lawmakers 'managed to enter an assembly hall,' but does not specify that they physically pushed past soldiers."
+    },
+    {
+      "category": "embellishment",
+      "claim": "democracy survived not because the attempt was never made, but because institutions and citizens actively resisted it",
+      "why": "Adds dramatic narrative interpretation of the events not found in the source text."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The assembly voted to overturn the martial law decree, as required under South Korea's constitution",
+      "why": "Plausible inference that the assembly's vote to overturn the decree was a constitutional mechanism."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "suspending his presidential powers",
+      "why": "Plausible inference of the immediate effect of the National Assembly impeaching the president."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 45,
+  "_meta": {
+    "article_id": "CLJ_006",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

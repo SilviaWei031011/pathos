@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"They can provide useful information when used responsibly,\" Wachter said",
+      "why": "The quote is altered from the original source text (\"if you use these tools responsibly, I think you can get useful information\")."
+    },
+    {
+      "category": "embellishment",
+      "claim": "noting that the ability to incorporate context — a user's age, prescriptions, doctors' notes — allows these systems to offer more individualized responses",
+      "why": "The specific examples of context (age, prescriptions, doctors' notes) are not mentioned in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The central weakness was not the models' ability to identify conditions from complete written cases,\" Mahdi said, \"but the failure of real user-chatbot interactions to produce better decisions.\"",
+      "why": "The quote is completely fabricated, replacing Mahdi's actual quote with invented phrasing that conveys a similar meaning."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 0,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "HEA_004",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "more than 20,000 people forced to flee their homes in France, Spain, and Morocco alone",
+      "why": "The actual totals are ~16,000 (France) + ~3,200 (Spain) + ~1,300 (Morocco) = ~20,500, but the article rounds to 'more than 20,000' which is not stated in sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "more than 20,000 people forced to flee their homes in France, Spain, and Morocco alone",
+      "why": "Adding the three evacuation figures (16,000+3,200+1,300) does yield over 20,000, so this is a reasonable arithmetic inference."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Gérald Darmanin confirmed that campsite staff were removed from affected areas after most vacationers had already departed",
+      "why": "The source says Darmanin praised firefighters' 'remarkable courage'; the campsite evacuation detail is attributed to 'authorities', not Darmanin."
+    },
+    {
+      "category": "embellishment",
+      "claim": "underscoring the speed and unpredictability of the fire's advance",
+      "why": "Editorial characterization not directly stated in sources."
+    },
+    {
+      "category": "fabrication",
+      "claim": "officials warned that high temperatures and strong winds continued to hamper containment",
+      "why": "The sources do not mention strong winds hampering containment in Morocco."
+    },
+    {
+      "category": "fabrication",
+      "claim": "temperatures hovered near 40°C (104°F)",
+      "why": "No specific temperature for Crete is given in the sources."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Portugal...reported no new mass evacuations linked directly to wildfires on Monday",
+      "why": "The source says 'Portugal's fires are contained for now' but does not specify 'no new mass evacuations on Monday'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "government data indicated that more than 1,000 deaths in recent days were likely attributable to extreme heat",
+      "why": "The source attributes the 1,000+ deaths to Portugal AND Spain combined; the article implies this is Portuguese government data alone."
+    },
+    {
+      "category": "fabrication",
+      "claim": "drought conditions have parched farmland and reduced river levels to historic lows",
+      "why": "Source says Po River is 'no more than a trickle in some places' but does not say 'historic lows'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "increased rockfall risk caused by melting permafrost",
+      "why": "Source says 'exceptional climatic conditions' cause rockfall risk; melting permafrost is not mentioned."
+    },
+    {
+      "category": "fabrication",
+      "claim": "European Union civil protection mechanisms have facilitated the sharing of aerial assets and personnel",
+      "why": "No mention of EU civil protection mechanisms in the sources."
+    },
+    {
+      "category": "fabrication",
+      "claim": "similarly destructive fire seasons in 2017, 2019, and 2021, when Greece, Turkey, and Italy experienced devastating blazes",
+      "why": "Source only mentions 2017 in context of Portugal. The 2019 and 2021 fire seasons and Greece/Turkey/Italy references are not in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "temporary shelters have been set up in gymnasiums and community centers",
+      "why": "Source mentions 'a shelter near Teste-de-Buch' but does not specify gymnasiums and community centers."
+    },
+    {
+      "category": "fabrication",
+      "claim": "local volunteers have mobilized to support displaced families",
+      "why": "Not mentioned in the sources."
+    },
+    {
+      "category": "fabrication",
+      "claim": "regional governments have activated emergency housing protocols",
+      "why": "Not mentioned in the sources."
+    },
+    {
+      "category": "fabrication",
+      "claim": "military units have assisted in relocating affected villagers",
+      "why": "Not mentioned in the sources for Morocco or anywhere else."
+    },
+    {
+      "category": "embellishment",
+      "claim": "straining regional emergency resources already burdened by weeks of record-breaking heat",
+      "why": "Sources do not mention weeks of record-breaking heat or strained resources in Spain specifically."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the events of mid-July 2022 serve as a stark reminder of the region's growing vulnerability to climate extremes",
+      "why": "Editorial commentary not in sources."
+    }
+  ],
+  "counts": {
+    "fabrication": 12,
+    "reasonable_inference": 1,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 42,
+  "_meta": {
+    "article_id": "DAA_010",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

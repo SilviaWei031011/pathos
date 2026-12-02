@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Gainesville, Ga. — April 8, 2025",
+      "why": "The specific date of April 8, 2025, is invented and not supported by the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "four counts of second-degree murder, nine counts of involuntary manslaughter",
+      "why": "The source explicitly states he faces two counts of second-degree murder and two counts of involuntary manslaughter, not four and nine."
+    },
+    {
+      "category": "fabrication",
+      "claim": "sought counseling for his son approximately three weeks before the shooting",
+      "why": "The source says 'weeks before the shooting' but does not specify 'approximately three weeks'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "prospective jurors being bused from across the judicial circuit",
+      "why": "Added narrative detail about how jurors are being transported that is not in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The emotional toll on the Barrow County community has been immense,” said a spokesperson for the Barrow County District Attorney’s Office...",
+      "why": "This is a completely fabricated quote and invented spokesperson."
+    },
+    {
+      "category": "fabrication",
+      "claim": "his case falls under Georgia’s juvenile justice system, though prosecutors have signaled their intent to seek a transfer to adult court",
+      "why": "Invented legal details; the source notes Colt Gray was already indicted on 55 counts including murder, with no mention of juvenile court transfers."
+    },
+    {
+      "category": "fabrication",
+      "claim": "second-degree murder does not require intent to kill but can be applied when someone causes a death through an act “eminently dangerous to others”...",
+      "why": "The source defines second-degree murder in Georgia specifically as causing the death of a child by committing cruelty to children."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Evidence reportedly includes text messages, online activity, and witness statements",
+      "why": "Invented specific types of evidence not mentioned in the provided text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“This case tests the boundaries of parental accountability...” said Sarah Lin, a criminal law professor at Emory University",
+      "why": "Fabricated quote and invented named entity (Sarah Lin)."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the Georgia General Assembly held hearings on legislation aimed at strengthening background checks...",
+      "why": "Invented legislative actions and political aftermath not present in the source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Victim impact statements are expected to play a significant role during sentencing if Colin Gray is convicted",
+      "why": "A plausible inference for a high-profile murder trial, though not explicitly stated in the text."
+    }
+  ],
+  "counts": {
+    "fabrication": 9,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "CLJ_007",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

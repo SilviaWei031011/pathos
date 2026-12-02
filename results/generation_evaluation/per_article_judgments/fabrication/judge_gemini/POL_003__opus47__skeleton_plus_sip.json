@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "congressman Wesley Hunt",
+      "why": "The source texts identify Wesley Hunt only as a Republican Senate candidate, not as a congressman."
+    },
+    {
+      "category": "embellishment",
+      "claim": "he has largely brushed off as politically motivated",
+      "why": "The sources state Paxton weathered allegations of corruption and infidelity, but do not mention him brushing them off as politically motivated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a region where Republicans have made striking gains in recent elections",
+      "why": "The sources do not mention Republicans making striking gains in the Rio Grande Valley in recent elections; this is external knowledge."
+    },
+    {
+      "category": "fabrication",
+      "claim": "its enormous media markets",
+      "why": "The sources do not mention Texas's enormous media markets as a factor limiting how broadly the election's lessons apply."
+    },
+    {
+      "category": "embellishment",
+      "claim": "its largest stronghold",
+      "why": "The sources do not explicitly describe Texas as the largest stronghold of Trump-era conservatism."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 0,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "POL_003",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

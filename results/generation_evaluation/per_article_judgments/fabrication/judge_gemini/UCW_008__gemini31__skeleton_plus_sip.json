@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "the semi-official Fars News Agency",
+      "why": "The provided texts describe Fars News Agency as 'hardline,' whereas 'semi-official' is used to describe Mehr News Agency."
+    },
+    {
+      "category": "fabrication",
+      "claim": "BBC Persian, which boasts an audience of 24 million people worldwide—the majority of them inside Iran—is entirely blocked and routinely jammed by Iranian authorities.",
+      "why": "The audience statistics of 24 million and the claims about BBC Persian being entirely blocked and routinely jammed are not in the provided materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "classified and treated as an enemy combatant",
+      "why": "The source states they would be treated as an 'enemy' rather than a protester; adding 'combatant' is a plausible editorial phrasing in a war context."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 1,
+    "embellishment": 0
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 45,
+  "_meta": {
+    "article_id": "UCW_008",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

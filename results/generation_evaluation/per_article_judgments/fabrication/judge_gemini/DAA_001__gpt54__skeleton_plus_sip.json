@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Katherine, farther south in the Northern Territory",
+      "why": "The source material mentions Katherine but does not specify its geographical location relative to Darwin or the rest of the territory."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "repeated heavy falls have saturated catchments and increased the risk that rivers will stay high for days",
+      "why": "Inferred from the source stating that rivers will stay at elevated levels for some time given how much rain has already fallen."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The emergency message from local authorities was unusually direct",
+      "why": "The source provides the direct quotes and warnings, but characterizing the message as 'unusually direct' is an added narrative flourish."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 5,
+  "_meta": {
+    "article_id": "DAA_001",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

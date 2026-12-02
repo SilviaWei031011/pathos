@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "such as journalists, activists and government officials",
+      "why": "The source materials do not specify these exact professions as the intended users of Lockdown Mode, though it fits the context."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Natanson herself has not been accused of wrongdoing.",
+      "why": "The text notes the investigation targets a Pentagon contractor, but does not explicitly state that Natanson is unaccused."
+    },
+    {
+      "category": "embellishment",
+      "claim": "whether from commercial spyware, state-backed hackers",
+      "why": "The source mentions advanced spyware and cyberattacks, but does not specifically name commercial spyware or state-backed hackers."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Courts have generally treated memorized passcodes as more protected than fingerprints or facial scans",
+      "why": "The source attributes the protection of passcodes over biometrics to experts, not explicitly to general court rulings."
+    },
+    {
+      "category": "embellishment",
+      "claim": "whether investigators used third-party forensic tools to try to bypass its protections",
+      "why": "The source materials do not mention third-party forensic tools as an unresolved question."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Apple, which was not a party to the search, has not publicly commented on this specific case",
+      "why": "The source materials do not state whether Apple commented on the specific case or was a party to the search."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 4,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "SAT_005",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

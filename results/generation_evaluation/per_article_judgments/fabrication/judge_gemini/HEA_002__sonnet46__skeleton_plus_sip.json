@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "1960, the year measles vaccines were introduced",
+      "why": "The source states vaccines were introduced 'in the 1960s' and the chart stopped in 1960, not that 1960 was the exact year vaccines were introduced."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The subcommittee heard no testimony from anyone who had reviewed them.",
+      "why": "The source notes the sensitivity analyses are not public, but does not explicitly state that no one at the hearing testified to having reviewed them."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The subcommittee did not address the parallel: the unpublished American study... has released no data at all.",
+      "why": "The source juxtaposes the lack of data for both studies but does not explicitly state that the subcommittee failed to address this hypocrisy."
+    },
+    {
+      "category": "embellishment",
+      "claim": "What the hearing did make visible was the machinery by which an unpublished, unverified document... can be treated as meaningful scientific evidence",
+      "why": "This is a concluding narrative synthesis that goes beyond the provided facts to offer a thematic takeaway."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 0,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 20,
+  "_meta": {
+    "article_id": "HEA_002",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

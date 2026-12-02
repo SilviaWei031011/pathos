@@ -1,0 +1,22 @@
+{
+  "lead_type": "soft",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": true,
+    "where": false,
+    "why": false,
+    "how": false
+  },
+  "matches_human_lead_type": false,
+  "differences_vs_human": "Generated lead is soft/narrative style vs human's hard lead. Omits specific detail of 36 stabbings. More wordy and less impactful. Adds mother's name (Carol Quinton) and year (1992) not in human lead.",
+  "quality_0_to_100": 48,
+  "notes": "Overly long and narrative for a lead. Loses urgency and key detail (36 stabbings). Three sentences where one would suffice.",
+  "_meta": {
+    "article_id": "CLJ_008",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

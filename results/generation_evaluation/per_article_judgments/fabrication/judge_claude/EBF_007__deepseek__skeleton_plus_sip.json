@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "chart an economic course through turbulent global waters",
+      "why": "Metaphorical embellishment not in source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "acknowledging the headwinds from a protracted property crisis and wary households",
+      "why": "Neither the scaffold nor the human source article mentions a 'property crisis'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "His vision of 'self-reliance' in technology has been galvanized by years of U.S. restrictions",
+      "why": "The phrase 'self-reliance' and 'galvanized by years' are editorial characterizations not directly in the sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The concern among trading partners is that the new focus on semiconductors, robotics, and aviation could follow a similar pattern",
+      "why": "Plausible inference from the source's discussion of overcapacity risks, but not explicitly stated about those specific sectors."
+    },
+    {
+      "category": "embellishment",
+      "claim": "perform major surgery on China's economic model",
+      "why": "Metaphorical language not present in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a world increasingly wary of its exports and anxious about its technological ascent",
+      "why": "Editorial characterization that goes beyond the source's more measured language."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Their passage is assured. Their success is anything but.",
+      "why": "Reasonable inference from the 'rubber-stamp legislature' description in the human source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "crucial for electronics and defense systems",
+      "why": "Source says 'advanced tech and military products'; 'electronics and defense systems' is a slight recharacterization."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "its primary geopolitical rival works to stymie that ascent",
+      "why": "Reasonable inference from U.S. tech restrictions described in sources, but 'stymie' is editorial."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 3,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "EBF_007",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

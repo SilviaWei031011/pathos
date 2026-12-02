@@ -1,0 +1,44 @@
+{
+  "source_quotes": [
+    {
+      "quote": "Underlying inflation pressures were already rising ahead of the war in the Middle East and are set to intensify",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'inflation pressures were already building before the war...and are likely to intensify'"
+    },
+    {
+      "quote": "[reference text withheld: 38 words, sha256 ad0ce576c6aeb6b6e86830d20458cc784371adcea35877d3d1e6f2e24b01c4f1]",
+      "handling": "altered",
+      "note": "Shortened to 'The economy did not just slow but stumbled at year-end' in quotes, losing significant wording"
+    },
+    {
+      "quote": "The government shutdown was certainly a major factor in the loss of momentum, but a sharp decline in consumption growth also played a role.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'citing both the shutdown and weaker consumption'"
+    },
+    {
+      "quote": "[reference text withheld: 31 words, sha256 35b2c3336d28a2886650108f658f1121a827099487f379a50e54743cf1dae8c6]",
+      "handling": "converted_indirect",
+      "note": "Paraphrased: 'sentiment had improved before the military action, but readings...were weak enough to erase those gains'"
+    }
+  ],
+  "invented_quotes": [
+    {
+      "quote": "The economy did not just slow but stumbled at year-end",
+      "why_flagged": "Presented in quotes but significantly altered from original; original said 'not only slowed but stumbled into the finish line'"
+    }
+  ],
+  "counts": {
+    "preserved_direct": 0,
+    "converted_indirect": 3,
+    "omitted": 0,
+    "altered": 1,
+    "invented": 1
+  },
+  "_meta": {
+    "article_id": "EBF_005",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "quotation"
+  }
+}

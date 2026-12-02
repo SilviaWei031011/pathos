@@ -1,0 +1,98 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Maputo, Mozambique — January 13, 2024",
+      "why": "The year 2024 is likely incorrect; the article discusses the 2026 academic year, suggesting the events are in 2025 or 2026."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The water came so fast we had no time to save anything,\" said Tomaz Antonio Mlau... \"We lost our tools, our home, everything.\"",
+      "why": "Fabricated quote. The source quotes Mlau differently—he said they boarded a rescue boat and brought a change of clothes."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"My fields are underwater. Even if the rain stops today, it will take months before I can plant again—if ever.\"",
+      "why": "Fabricated quote attributed to Chivindzi. His actual quotes in the source are different."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The supply chain is broken,\" said João Matlombe... \"Until the waters recede and roads are cleared, we cannot guarantee consistent delivery of goods to affected regions.\"",
+      "why": "Fabricated quote. The source only says Matlombe explained roads were flooded; no such quote exists."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We are grateful for the support, but the situation is overwhelming,\" Sidat said. \"We still have people cut off, and our resources are stretched thin.\"",
+      "why": "Fabricated quote. Sidat's actual quotes in the source are different from this."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Children's education is important, but so is their immediate safety and shelter,\" Tovela said. \"We must balance both priorities.\"",
+      "why": "Fabricated quote. Tovela's actual statement in the source is different."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We just want to go home,\" said Chivindzi. \"But right now, home is under water.\"",
+      "why": "Fabricated quote. Chivindzi's actual closing quote is \"We'll restart life from scratch.\""
+    },
+    {
+      "category": "fabrication",
+      "claim": "While South African authorities have not confirmed any recent discharges",
+      "why": "No source supports this claim about South African authorities' confirmation or lack thereof."
+    },
+    {
+      "category": "fabrication",
+      "claim": "more than 1,000 kilometers north of Maputo",
+      "why": "The source says Tete is more than 1,500km from Maputo, not 1,000km."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Using boats and helicopters",
+      "why": "Helicopters are not mentioned in the source or scaffold; only boats are referenced."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Aerial assessments conducted over the weekend revealed extensive flooding",
+      "why": "Source mentions 'aerial views' but not formal 'aerial assessments conducted over the weekend.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "Mozambique, one of Africa's most climate-vulnerable nations...Cyclones Idai and Kenneth in 2019, which killed more than 600 people",
+      "why": "Background context not in source or scaffold; adds unsupported historical detail."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Experts say rising global temperatures are intensifying rainfall patterns in the region",
+      "why": "Not mentioned in source or scaffold; editorial addition."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Humanitarian organizations are mobilizing food, clean water, and medical supplies",
+      "why": "Not mentioned in source or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The INGD has issued warnings about possible new flooding events, particularly if upstream dams release more water or if tropical systems develop in the Indian Ocean",
+      "why": "No such INGD warning is mentioned in the source; the dam concern comes from the mayor."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "With forecasts predicting additional rainfall in the coming days, officials fear conditions could deteriorate further",
+      "why": "The mayor expressed concern about worsening conditions due to South African rain; forecast detail is inferred."
+    }
+  ],
+  "counts": {
+    "fabrication": 9,
+    "reasonable_inference": 1,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 72,
+  "_meta": {
+    "article_id": "DAA_006",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

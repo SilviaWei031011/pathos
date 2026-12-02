@@ -1,0 +1,88 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "January 2026",
+      "why": "No specific date is given in the source material; this date is invented."
+    },
+    {
+      "category": "fabrication",
+      "claim": "NASHVILLE, Tenn.—With a winter storm bearing down on Tennessee last week, crews from the Nashville Department of Transportation rolled out trucks to spray salt brine onto city roadways",
+      "why": "Entirely fabricated scene. No mention of Nashville, Tennessee, or Nashville Department of Transportation in source materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "enabling them to melt ice at temperatures as low as -20°F",
+      "why": "The -20°F figure is not found in any source material; it is invented."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "High concentrations can be toxic to aquatic life and disrupt ecosystems",
+      "why": "Sources say chlorides pollute fresh water and sand runoff kills natural growth, but 'toxic to aquatic life' is an inference."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Chlorides accelerate the corrosion of rebar inside concrete and contribute to surface scaling and cracking",
+      "why": "Sources mention concrete crumbling/deterioration but don't specifically mention rebar corrosion or scaling."
+    },
+    {
+      "category": "embellishment",
+      "claim": "symptoms often mistaken for drought or disease",
+      "why": "Not stated in source materials; added narrative color."
+    },
+    {
+      "category": "embellishment",
+      "claim": "smothering aquatic habitats and altering sediment composition",
+      "why": "Sources say sand kills natural growth but don't mention smothering habitats or altering sediment composition."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Dr. Alison Manchester",
+      "why": "The title 'Dr.' is not used in any source material for Manchester."
+    },
+    {
+      "category": "fabrication",
+      "claim": "even in small amounts—can cause vomiting or more serious gastrointestinal distress",
+      "why": "Source says 'if they swallow enough salt' — the article changes this to 'even in small amounts' and adds 'gastrointestinal distress.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "If you wait, you're dealing with compacted snow and ice, which requires more deicer—or heavier equipment—to remove",
+      "why": "This quote is fabricated; Tirado's actual quote discusses going out multiple times to keep surfaces clear."
+    },
+    {
+      "category": "embellishment",
+      "claim": "shorten the lifespan of driveways, sidewalks, and bridges",
+      "why": "Bridges are not mentioned in source materials; driveways and sidewalks are."
+    },
+    {
+      "category": "fabrication",
+      "claim": "from Portland, Oregon, where hardware stores stockpile salt and shovels",
+      "why": "Portland, Oregon is not mentioned in any source material; this is invented."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Nashville, where crews prep roads days in advance",
+      "why": "Nashville scenario is entirely fabricated; not in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Tirado recommends shoveling during storms rather than waiting until they end",
+      "why": "Tirado's advice is paraphrased but the framing as a general recommendation slightly embellishes; source is more nuanced."
+    }
+  ],
+  "counts": {
+    "fabrication": 8,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 52,
+  "_meta": {
+    "article_id": "ENV_006",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

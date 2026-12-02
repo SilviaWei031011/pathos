@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "A report released on 20 May 2021 by the charity Save the Children",
+      "why": "The specific date '20 May 2021' is not stated in either the scaffold or the human source article. The scaffold explicitly says 'exact publication date not stated in article'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "A key driver of the persistent crisis is in-work poverty, which has surged in recent years",
+      "why": "The characterization of in-work poverty as 'a key driver' and having 'surged' is editorial framing not explicitly stated in the sources, though the data supports the trend."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The human impact behind the statistics paints a grim picture of daily life for affected households",
+      "why": "Narrative embellishment not directly from the source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The crisis has also intersected with educational inequalities",
+      "why": "Framing language not present in sources, though the underlying facts about home learning struggles are supported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The scale of material deprivation is perhaps most visibly reflected in the reliance on emergency food support",
+      "why": "Editorial framing/narration not in the source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Suggesting a potentially more radical policy response to the structural issues at play",
+      "why": "The human source article mentions 'more radical ideas' in the BBC correspondent's analysis; this is a reasonable paraphrase."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 25,
+  "_meta": {
+    "article_id": "SOC_008",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

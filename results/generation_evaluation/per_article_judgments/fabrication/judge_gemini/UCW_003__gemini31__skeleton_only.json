@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "from the Afghan stronghold of Kandahar",
+      "why": "Kandahar is a fabricated named entity not mentioned in the provided scaffold or human source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The temporary reprieve brokered in Doha has effectively shattered",
+      "why": "This contradicts the source text, which explicitly states that despite the clashes and setbacks, the ceasefire 'has largely held'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The failure of the diplomatic negotiations on Thursday night",
+      "why": "The source states talks stalled on Nov. 7 and overnight clashes were reported Friday, making it a reasonable inference that Nov. 7 was a Thursday."
+    },
+    {
+      "category": "embellishment",
+      "claim": "triggered alarm in capitals around the world",
+      "why": "The source mentions the fighting 'alarmed the international community,' making 'capitals around the world' a stylistic narration."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 45,
+  "_meta": {
+    "article_id": "UCW_003",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

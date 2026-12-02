@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Bundaberg MP Tom Smith said the situation was rapidly developing, with authorities trying to move people out before conditions worsened.",
+      "why": "Smith's actual quote was about bridges closing and making decisions about where to stay; 'rapidly developing' and 'trying to move people out' are not supported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Those warnings pointed to a broader pattern across central and southern Queensland",
+      "why": "The source does not specifically characterize the pattern as 'central and southern Queensland'; it refers more broadly to Queensland."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Bureau representative Daniel Hayes said river levels would stay elevated even after rain had passed",
+      "why": "The BoM statement said this, but it was not specifically attributed to Hayes in the source. Hayes discussed other aspects."
+    },
+    {
+      "category": "embellishment",
+      "claim": "authorities were warning that the full extent of flooding might not yet be visible",
+      "why": "Not a direct claim from any source; inferred from warnings that areas not yet flooded could still flood."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a flood event that local leaders had been monitoring for days",
+      "why": "The source says days of heavy rain but doesn't explicitly say local leaders had been monitoring for days."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "DAA_001",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

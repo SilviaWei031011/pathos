@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "it may affect not only the current political debate but also how historians and policymakers interpret the record of past governments",
+      "why": "Plausible inference from the Resolution Foundation's findings about Blair-era targets, but not explicitly stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "A downward statistical revision could therefore change the headline numbers without changing the day-to-day reality for households",
+      "why": "Editorially synthesized point consistent with source material but not a direct quote or stated claim from any source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The debate matters because official poverty figures carry real political weight. They are used to judge whether governments are succeeding or failing",
+      "why": "Contextual narration not directly stated in sources, though consistent with the overall framing."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "it may alter the baseline from which those changes are judged",
+      "why": "Logical inference from the fact that historical figures will be revised, but not explicitly stated in sources."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 5,
+  "_meta": {
+    "article_id": "SOC_007",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

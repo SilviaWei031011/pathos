@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"The international situation remains volatile,\" the Chinese government stated in its annual plan... \"We must rely more on our own market to sustain growth.\"",
+      "why": "This is presented as a direct quote from the annual plan but does not match the actual quote provided in the source materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"China must secure its existing advantage,\" the document states",
+      "why": "Fabricated direct quote. The source says China should 'preserve' or 'maintain' its advantage in rare earths but this exact quote is invented."
+    },
+    {
+      "category": "fabrication",
+      "claim": "quantum computing",
+      "why": "The source says 'quantum technology,' not 'quantum computing.' These are related but not identical terms."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "exacerbated by high youth unemployment, property sector distress, and cautious consumer behavior",
+      "why": "Youth unemployment and property sector distress are not mentioned in the source materials, though they are widely known facts about China's economy."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The government's response includes calls for infrastructure investment, urbanization initiatives, and social safety net improvements",
+      "why": "These specific policy responses are not mentioned in the source materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "without deeper reforms to address income inequality, financial regulation, and private-sector confidence, some experts warn that fiscal stimulus alone may prove insufficient",
+      "why": "No experts in the source materials made these specific claims about income inequality, financial regulation, or fiscal stimulus."
+    },
+    {
+      "category": "embellishment",
+      "claim": "countries across Europe, Southeast Asia, and Latin America are grappling with the fallout from China's export surge",
+      "why": "Specific regions not named in source materials; source only mentions 'other countries' generally."
+    },
+    {
+      "category": "fabrication",
+      "claim": "infrastructure partnerships under Beijing's Belt and Road Initiative",
+      "why": "Belt and Road Initiative is not mentioned anywhere in the source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "cementing their role as guiding documents for ministries, state-owned enterprises, and local governments alike",
+      "why": "The specific entities guided by these plans are not detailed in the source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "China's leadership appears committed to a path of controlled decoupling",
+      "why": "The term 'controlled decoupling' is not used in the source materials; this is editorial characterization."
+    },
+    {
+      "category": "embellishment",
+      "claim": "After decades of export-led expansion lifted hundreds of millions into the middle-income bracket",
+      "why": "Source says China reached 'middle-income nation' status but doesn't specify 'hundreds of millions' lifted."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a stance that has only hardened under the Trump administration",
+      "why": "Not explicitly stated in sources but reasonably inferable from the tariff and restriction context."
+    }
+  ],
+  "counts": {
+    "fabrication": 6,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 42,
+  "_meta": {
+    "article_id": "EBF_007",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "elements": [
+    {
+      "field": "headline_event",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "date_or_period",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "primary_location",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "secondary_locations[0]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "secondary_locations[1]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "secondary_locations[2]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "core_actors[0]",
+      "classification": "used_modified",
+      "note": "Title says 'chief executive' instead of 'CEO'"
+    },
+    {
+      "field": "core_actors[1]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "core_actors[2]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "core_actors[3]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "core_actors[4]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "trigger",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "key_developments[0]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "key_developments[1]",
+      "classification": "used_modified",
+      "note": "Says 'substantially more' not 'at least twice'"
+    },
+    {
+      "field": "key_developments[2]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "key_developments[3]",
+      "classification": "used_modified",
+      "note": "Called 'calcium magnesium acetate'; dissolved O2 omitted"
+    },
+    {
+      "field": "key_developments[4]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "key_developments[5]",
+      "classification": "used_modified",
+      "note": "Mentions drying/cuts/vomiting but not sodium toxicity"
+    },
+    {
+      "field": "key_developments[6]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "key_developments[7]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "institutional_responses[0]",
+      "classification": "used_modified",
+      "note": "Advice attributed generally, not directly to SIMA"
+    },
+    {
+      "field": "institutional_responses[1]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "human_impact",
+      "classification": "used_modified",
+      "note": "Covers pets/plants/concrete but less specific detail"
+    },
+    {
+      "field": "unresolved",
+      "classification": "used_faithfully"
+    }
+  ],
+  "counts": {
+    "used_faithfully": 17,
+    "used_modified": 6,
+    "omitted": 0,
+    "not_applicable": 0
+  },
+  "overall_faithfulness_0_to_100": 85,
+  "_meta": {
+    "article_id": "ENV_006",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "info_usage"
+  }
+}

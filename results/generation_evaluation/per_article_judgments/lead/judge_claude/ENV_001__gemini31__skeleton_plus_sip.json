@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": false,
+    "where": true,
+    "why": true,
+    "how": false
+  },
+  "matches_human_lead_type": true,
+  "differences_vs_human": "Generated lead lacks direct quotes and specific examples (Poland, Finland, rewilding). It is more abstract and summarizing. Includes timing reference to Iran invasion but no specific date. Misses concrete details like wetlands and tanks.",
+  "quality_0_to_100": 58,
+  "notes": "Accurate but overly abstract and lacks the vivid specifics and direct quotes that make the human lead compelling. Reads more like a summary than a news lead.",
+  "_meta": {
+    "article_id": "ENV_001",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

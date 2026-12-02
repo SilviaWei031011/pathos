@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "The outbreak has resulted in the deaths of two people in Canterbury, including university student Meg Draper",
+      "why": "The source states Meg Draper died last October, separate from the current outbreak's two deaths."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "other symptoms such as severe headache, fever, vomiting, muscle pain, and a stiff neck",
+      "why": "The source text cuts off the list of symptoms, so the model used external medical knowledge to list standard meningitis symptoms."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The deep distress experienced by the families of the victims... has sent ripples of anxiety throughout the region",
+      "why": "The emotional impact on the wider region is added for narrative flavor and is not explicitly stated in the sources."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "HEA_009",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

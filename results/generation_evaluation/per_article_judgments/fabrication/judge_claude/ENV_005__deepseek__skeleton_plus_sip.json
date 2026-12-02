@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "producing that serving of beef generates about 10 pounds more carbon dioxide than producing an equivalent serving of chicken",
+      "why": "The source says swapping beef for chicken saves about 10 pounds total, not that beef generates 10 pounds MORE than chicken."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "6 million homes",
+      "why": "The source says 1 in 10 of 60 million households; 6 million is a correct calculation but not explicitly stated in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The findings arrive amid persistent debates over the roles of individual action versus systemic policy in addressing climate change.",
+      "why": "This contextual framing is not stated in the source materials, though it is a plausible editorial observation."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The AP's calculations are not a policy prescription but a thought experiment",
+      "why": "The source does not characterize the analysis as a 'thought experiment'; this is editorial framing."
+    },
+    {
+      "category": "embellishment",
+      "claim": "while purchasing an electric vehicle or installing a heat pump represents a significant financial decision often dependent on affordability, infrastructure, and incentives",
+      "why": "Not stated in the source materials; added editorial commentary."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The combined potential reductions from these four changes alone...would total over 200 billion pounds of CO2 annually",
+      "why": "Arithmetic sum of 13+175+11+1.5 = 200.5 billion; correct math but not explicitly stated in source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Leah Stokes, an associate professor of environmental politics",
+      "why": "The source says 'environment politics,' not 'environmental politics.' Minor but technically inaccurate."
+    },
+    {
+      "category": "embellishment",
+      "claim": "its iconic 501 jeans",
+      "why": "The word 'iconic' is not used in the source materials; added descriptive embellishment."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 22,
+  "_meta": {
+    "article_id": "ENV_005",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

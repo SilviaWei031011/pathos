@@ -1,0 +1,125 @@
+{
+  "elements": [
+    {
+      "field": "headline_event",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "date_or_period",
+      "classification": "used_modified",
+      "note": "Omits explicit mention of 2025 for launch."
+    },
+    {
+      "field": "primary_location",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "secondary_locations[0]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "secondary_locations[1]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "secondary_locations[2]",
+      "classification": "used_modified",
+      "note": "Omits United Kingdom."
+    },
+    {
+      "field": "core_actors[0]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "core_actors[1]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "core_actors[2]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "core_actors[3]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "core_actors[4]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "trigger",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "key_developments[0]",
+      "classification": "used_modified",
+      "note": "Omits mention of the waiting list."
+    },
+    {
+      "field": "key_developments[1]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "key_developments[2]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "key_developments[3]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "key_developments[4]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "key_developments[5]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "key_developments[6]",
+      "classification": "used_modified",
+      "note": "Omits 95% stat and specific reasons for breakdown."
+    },
+    {
+      "field": "key_developments[7]",
+      "classification": "used_modified",
+      "note": "Omits recommendation to consult multiple chatbots."
+    },
+    {
+      "field": "institutional_responses[0]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "institutional_responses[1]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "institutional_responses[2]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "human_impact",
+      "classification": "used_modified",
+      "note": "Omits 'hundreds of millions of people'."
+    },
+    {
+      "field": "unresolved",
+      "classification": "used_modified",
+      "note": "Omits limited testing and follow-up questions."
+    }
+  ],
+  "counts": {
+    "used_faithfully": 18,
+    "used_modified": 7,
+    "omitted": 0,
+    "not_applicable": 0
+  },
+  "overall_faithfulness_0_to_100": 86,
+  "_meta": {
+    "article_id": "HEA_004",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "info_usage"
+  }
+}

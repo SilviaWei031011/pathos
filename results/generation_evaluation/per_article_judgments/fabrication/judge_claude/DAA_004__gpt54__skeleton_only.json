@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Civil defense workers, army soldiers and residents joined the effort",
+      "why": "The source mentions rescue teams and medical teams but does not specifically mention 'civil defense workers' or 'army soldiers'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the deployment reflected the pressure on local health services as hospitals and clinics in eastern Afghanistan faced a sudden influx of patients with trauma injuries",
+      "why": "While plausible, the source does not specifically describe pressure on local health services or a 'sudden influx of patients with trauma injuries'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Villages that lost homes also faced disruption to water, transport and access to treatment, leaving survivors exposed in the aftermath",
+      "why": "The source mentions clean water as a need but does not describe 'disruption to water' or survivors being 'exposed in the aftermath'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Sherine Ibrahim, a country director for an aid agency",
+      "why": "The source identifies Sherine Ibrahim as the International Rescue Committee country director for Afghanistan, not vaguely 'an aid agency'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The night-time timing of the quake likely added to the toll, catching people inside their homes as structures failed",
+      "why": "The source implies this (quake hit before midnight, people sleeping) but doesn't explicitly state nighttime timing increased the toll."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Aftershocks also complicated rescue efforts, raising fears of further collapses while people were still searching through unstable debris",
+      "why": "The source mentions aftershocks followed but does not say they complicated rescue efforts or raised fears of further collapses."
+    },
+    {
+      "category": "embellishment",
+      "claim": "civil defense workers and army soldiers still trying to pull people from collapsed buildings",
+      "why": "Repeated unsupported claim about civil defense workers and army soldiers; source does not mention these groups."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "DAA_004",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

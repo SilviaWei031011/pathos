@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "the Aberdeenshire-based brewer",
+      "why": "The specific location of BrewDog's headquarters (Aberdeenshire) is external knowledge not provided in the source or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "led by its voluble co-founder James Watt",
+      "why": "The adjective 'voluble' is an added characterization of James Watt not found in the provided texts."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "fits a broader pattern of cost-cutting and strategic retrenchment",
+      "why": "The source mentions BrewDog posting £37m losses and a recent deal resulting in the loss of 38 pubs and 500 jobs, making this a plausible synthesis."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The disclosure mechanics of the Kinrara sale have added to that unease.",
+      "why": "Connects the lack of transparency in the sale price (using a loophole) to the broader concerns raised by campaigners about corporate landownership."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a market whose credibility, pricing and regulation remain in flux",
+      "why": "While the source notes the market may be stalling, specific claims about its credibility and regulation being 'in flux' are added external context."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "ENV_002",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

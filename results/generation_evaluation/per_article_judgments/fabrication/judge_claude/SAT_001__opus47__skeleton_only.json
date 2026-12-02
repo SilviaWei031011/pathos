@@ -1,0 +1,103 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "one of the most visible civilian technology disruptions the Gulf has ever seen",
+      "why": "Superlative characterization not stated in source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "A taxi that cannot be booked. A grocery order that will not go through. A bank transfer that fails to clear.",
+      "why": "Dramatized narration; source mentions similar disruptions but not in this rhetorical style."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Data centres are anonymous, windowless buildings; their names rarely appear on maps.",
+      "why": "Descriptive color not found in source or scaffold."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Cloud providers are designed with redundancy in mind, routing traffic and data between multiple facilities so that the loss of any one site is invisible to users.",
+      "why": "General cloud architecture knowledge; not explicitly stated in source but consistent with it."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "services that depend on its regional infrastructure began to falter almost immediately",
+      "why": "Scaffold says 'immediate impact'; 'falter' is a reasonable paraphrase."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the pre-dawn quiet of Sunday",
+      "why": "Atmospheric detail not in source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Amazon, for its part, moved quickly to advise clients",
+      "why": "'Moved quickly' is inferred; source says Amazon advised clients but doesn't characterize speed."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Shipping, oil facilities, and military installations have all figured in past episodes",
+      "why": "General background context not explicitly in source, though broadly true."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Striking them produces no oil plumes, no burning tankers, no immediate military effect.",
+      "why": "Rhetorical flourish not in source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The Shahed 136, the loitering munition reportedly used in the initial strike, is a relatively inexpensive Iranian-designed drone that has become familiar from other conflicts.",
+      "why": "General knowledge about Shahed 136; source mentions Ukraine conflict context but not this exact framing."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Its deployment against AWS facilities — if confirmed — would mark a significant expansion in how such weapons are being used",
+      "why": "Source says it is 'believed to be a first' for targeting commercial datacentres; this is a reasonable restatement."
+    },
+    {
+      "category": "fabrication",
+      "claim": "independent verification of the damage, of the precise number of drones involved, and of Iran's full intentions has yet to emerge",
+      "why": "Source does not mention lack of independent verification or uncertainty about number of drones; this is invented detail."
+    },
+    {
+      "category": "embellishment",
+      "claim": "In a country where cash has receded from daily commerce and where app-based services mediate almost every transaction",
+      "why": "Characterization of UAE cashless society not stated in source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "They are likely to shape the region's digital future for years.",
+      "why": "Editorial conclusion not in source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "water deployed by firefighters to contain the blaze caused further damage to server infrastructure inside the building",
+      "why": "Source says water caused 'further damage' but does not specify 'server infrastructure inside the building'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Service restoration will depend on how quickly AWS can route around the damaged facilities, repair what can be repaired, and bring new capacity online.",
+      "why": "Reasonable inference about recovery process, not stated in source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Fujairah, the UAE emirate facing the Gulf of Oman just outside the Strait, has previously been the site of maritime incidents blamed on Iran.",
+      "why": "Source mentions Fujairah as a cable chokepoint but not past maritime incidents specifically."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 6,
+    "embellishment": 9
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "SAT_001",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

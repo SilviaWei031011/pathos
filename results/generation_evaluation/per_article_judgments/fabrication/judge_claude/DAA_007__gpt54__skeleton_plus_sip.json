@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "the disaster had become both a humanitarian and diplomatic issue for the British government",
+      "why": "Editorializing not directly stated in sources; sources only say Cameron would brief MPs."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the case illustrated the strain placed on consular systems when families seek answers faster than officials can verify information from a disaster zone",
+      "why": "Analytical commentary not present in source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "where the force of the water had been overwhelming",
+      "why": "Descriptive embellishment not directly stated in sources; Crook said little chance of survival in 'main element'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "mirroring the wider uncertainty over the condition of the reactors themselves",
+      "why": "Editorial commentary not present in source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "in communities where entire neighbourhoods had been erased",
+      "why": "Dramatic phrasing not directly supported; sources say 'whole communities devastated' but not 'neighbourhoods erased'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "that uncertainty defined the moment",
+      "why": "Editorial/narrative flourish not in source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "British authorities were still trying on Monday",
+      "why": "The date 14 March 2011 was a Monday; this is a correct inference from the scaffold's date."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "officials in Tokyo expanded consular efforts to help anxious travellers and families",
+      "why": "Reasonable summary of reinforced staffing and airport teams, though 'expanded' is interpretive."
+    },
+    {
+      "category": "embellishment",
+      "claim": "adding to the international effort converging on the disaster zone",
+      "why": "Narrative embellishment; sources don't describe an international effort 'converging'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Alice was believed to be at a refuge centre",
+      "why": "Sources say Rosie tried to alert authorities to her daughter's location at a refuge centre; 'believed to be' is a slight softening."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 7
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "DAA_007",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

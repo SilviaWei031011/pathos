@@ -1,0 +1,28 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "The article repeatedly attributes facts and quotes to \"the reporting materials.\"",
+      "why": "The generation breaks the fourth wall by citing the AI prompt's internal JSON key (\"reporting_materials\") as a source instead of real-world entities."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The allegations, if proven, would place the incident among the most serious terrorism-related cases in New York in recent years.",
+      "why": "A plausible journalistic assessment given the WMD charges, ISIS inspiration, and the cited context of the 2017 subway bombing."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 0
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "CLJ_001",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

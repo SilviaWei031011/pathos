@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "students now queueing at pharmacies across Kent",
+      "why": "The source mentions increased demand and stock shortages but does not describe students physically queueing at pharmacies."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Their case has become a touchstone for campaigners",
+      "why": "The source doesn't explicitly call the Drapers' case a 'touchstone' but this is a reasonable editorial characterization given the context."
+    },
+    {
+      "category": "embellishment",
+      "claim": "that review cannot come soon enough",
+      "why": "Editorial/narrative flourish not directly supported by any quote or statement in the source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "awareness of the gap in coverage should be improved",
+      "why": "Meningitis Now called for fair pricing and wider availability; 'improved awareness' is a reasonable inference but not explicitly stated by the charity."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "HEA_009",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

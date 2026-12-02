@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“We’re trying to be proactive in creating a safe, managed environment,” said Lansing City Council member Peter Spadafore.",
+      "why": "This quote is completely invented. The source article contains different quotes from Spadafore."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "That opportunity arose from a stalled project nearly 100 miles away.",
+      "why": "Kalamazoo is about 70-75 miles from Lansing, making 'nearly 100 miles' a slightly inaccurate but reasonable inference of distance."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“There’s a push and pull,” said Nick Cook... “Communities are struggling with visible encampments and public pressure... The question is always about the bridge”",
+      "why": "This quote is fabricated. The source article quotes Cook saying it's 'just another tool in the tool bag'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“It’s a more dignified option than a tent or a doorway,” said one attendee, according to city officials.",
+      "why": "The source article mentions locals calling it a 'good start' but does not provide this direct quote from an attendee."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Where do people go after the pod?” asked Deyanira Nevárez Martínez... “The plan needs to be clear that this is temporary with a direct link to services...”",
+      "why": "This quote is fabricated. The source article paraphrases her concerns about them being a 'temporary stopgap' but does not include this exact quote."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "These contractors would be responsible for the 24/7 management of the pod community, including security, maintenance, and providing critical support services...",
+      "why": "The source mentions seeking bids for 'service contractors', and inferring standard shelter services like security and case management is reasonable."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The service provider component is absolutely key,” Coleman said. “This isn’t just about putting up units. It’s about providing the support...”",
+      "why": "This quote is fabricated. The source article quotes Coleman discussing sharing plans and expectations with locations, not this statement."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The feedback will inform the final plan that goes before the City Council for approval, a step that is still months away.",
+      "why": "Adding that the council approval is 'months away' is a narrative embellishment based on the June 2026 timeline."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The perfect cannot be the enemy of the good. These pods can be part of the solution if they are implemented well...” he [Nick Cook] said.",
+      "why": "This is a second fabricated quote attributed to Nick Cook that does not appear in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "In a move that encapsulates the complex, often contradictory pressures facing cities nationwide...",
+      "why": "This is narrative flavor added by the AI to introduce the topic, not supported by facts but not contradicting them."
+    },
+    {
+      "category": "embellishment",
+      "claim": "This dual-track approach—enforcement alongside planning for structured shelter—highlights a tension common in municipal homelessness policy.",
+      "why": "Narrative synthesis of the facts provided, adding thematic flavor."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The pod project sits at the intersection of urgent need, fiscal reality, bureaucratic process, and philosophical debate...",
+      "why": "Concluding narrative flourish that summarizes the themes without introducing new unsupported facts."
+    }
+  ],
+  "counts": {
+    "fabrication": 6,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "SOC_005",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

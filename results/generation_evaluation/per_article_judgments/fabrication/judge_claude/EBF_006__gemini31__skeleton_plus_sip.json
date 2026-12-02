@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The reallocation has severely squeezed the commercial sector",
+      "why": "The source says restaurants warned of possible shutdowns but doesn't describe a 'severe squeeze' on the broader commercial sector."
+    },
+    {
+      "category": "embellishment",
+      "claim": "poses an existential economic threat to highly exposed developing nations like Pakistan",
+      "why": "Source describes Pakistan as in an 'especially bleak position' but does not use the term 'existential economic threat.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "as crop yields are threatened by a lack of affordable nutrients",
+      "why": "Source mentions higher fertilizer costs and food shortages but does not specifically mention crop yields being threatened by lack of nutrients."
+    },
+    {
+      "category": "embellishment",
+      "claim": "leaving markets in a state of deep uncertainty",
+      "why": "Reasonable characterization but not directly stated in source materials in those terms."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the government has begun rationing",
+      "why": "Source says India 'prioritizes gas supplies for households'; calling this 'rationing' is an inference, not explicitly stated."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Vietnam has formally encouraged citizens to work from home",
+      "why": "Source says Vietnam is 'encouraging people to work from home' but doesn't say it was done 'formally.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "Oil markets reacted violently to the escalation",
+      "why": "Dramatic characterization not in source; source describes a surge but doesn't use 'violently.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "the global economy might weather the storm",
+      "why": "Paraphrasing source content with added metaphorical language not in original."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 6
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "EBF_006",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

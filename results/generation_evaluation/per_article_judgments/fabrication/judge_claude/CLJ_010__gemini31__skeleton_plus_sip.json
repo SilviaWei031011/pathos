@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "The internal friction peaked over late amendments submitted by the Socialists, which successfully raised the self-determination age threshold",
+      "why": "The word 'peaked' and 'successfully' are inferences; the source says amendments were introduced but doesn't say they 'successfully' passed."
+    },
+    {
+      "category": "embellishment",
+      "claim": "She stressed that her son's identity is an inherent fact of his existence, not a phase to be cured or debated.",
+      "why": "Paraphrase adds 'cured or debated' framing not explicitly in the source, though it aligns with the mother's general sentiment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Opponents of the transgender self-identification bill have seized on the controversy surrounding that previous law to bolster their arguments.",
+      "why": "The source doesn't explicitly say opponents 'seized on' the prior law; it says Claveria noted it could cause caution."
+    },
+    {
+      "category": "embellishment",
+      "claim": "families like Jorge's are watching the political clock",
+      "why": "Narrative embellishment not directly stated in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the legislative effort to secure self-identification rights in Spain could be stopped entirely",
+      "why": "Laguna said PP victory would 'spell the end of the law'; 'stopped entirely' is a close paraphrase but slightly amplified."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a procedural detour that pulls the legislation off a fast-track committee route",
+      "why": "'Procedural detour' is editorial characterization, though factually consistent with the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Laguna argues that her son does not need psychological confirmation of his identity, and that his legal recognition should not be tethered to extensive medical interventions.",
+      "why": "The source says she 'rejected the idea... that he needed a psychologist to tell him whether he was transgender' — close but slightly reframed."
+    },
+    {
+      "category": "embellishment",
+      "claim": "He would often ask his parents whether he would be able to grow a beard and have a penis like his father when older.",
+      "why": "Wait — this detail IS in the human source but is NOT in the generated article. No issue here."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 4,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "CLJ_010",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

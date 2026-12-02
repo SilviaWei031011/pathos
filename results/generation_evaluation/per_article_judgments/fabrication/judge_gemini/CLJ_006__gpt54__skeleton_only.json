@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "raising immediate alarm over whether civilian institutions could continue to function freely",
+      "why": "The source mentions troops encircling the National Assembly and evoking traumatic memories, but the specific alarm about civilian institutions is added flavor."
+    },
+    {
+      "category": "embellishment",
+      "claim": "shook confidence at home and abroad",
+      "why": "While the source notes disrupted diplomacy and unsettled markets, 'shook confidence at home and abroad' is a narrative generalization."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "That step has given the investigations a degree of separation from regular prosecutorial channels",
+      "why": "The source mentions the appointment of independent counsels, from which it is reasonably inferred that this separates the probe from regular prosecutors."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "CLJ_006",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

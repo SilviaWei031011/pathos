@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "last year’s 12-day war between Israel and Iranian-backed forces",
+      "why": "The source mentions a 12-day war launched by Israel but does not specify that it was fought against \"Iranian-backed forces.\""
+    },
+    {
+      "category": "embellishment",
+      "claim": "Rafael Grossi... has consistently emphasized the necessity of full cooperation and transparency for any credible diplomatic solution.",
+      "why": "The source only notes Grossi had a timely exchange on non-proliferation issues; it does not detail his consistent public messaging on transparency."
+    },
+    {
+      "category": "fabrication",
+      "claim": "hope that a return to the 2015 nuclear deal... might still be possible",
+      "why": "The 2015 nuclear deal is never mentioned in the provided source text or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "core disputes are believed to revolve around... guarantees against future unilateral withdrawals from any agreement.",
+      "why": "The source does not mention guarantees against future unilateral withdrawals as one of the core disputes."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The visit to Tel Aviv and Jerusalem will place Rubio in direct conversation with Israeli Prime Minister Benjamin Netanyahu",
+      "why": "While not explicitly stated, it is highly plausible that the U.S. Secretary of State would meet with the Israeli Prime Minister during his visit."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Vice President JD Vance... has been closely involved in internal discussions on the Iran portfolio.",
+      "why": "This is a plausible inference drawn from the fact that the Omani mediator briefed Vance directly on the negotiations."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "UCW_006",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

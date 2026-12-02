@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "More than 3,000 kilometres away in the Northern Territory",
+      "why": "The distance of '3,000 kilometres' between Bundaberg and Darwin is not stated in the source materials, though it is roughly accurate."
+    },
+    {
+      "category": "embellishment",
+      "claim": "stretched emergency services across northern Australia",
+      "why": "No source material mentions emergency services being 'stretched'; this is narrative embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "conservation mandates",
+      "why": "Sources say residents were 'urged' to conserve water, not given mandates. 'Mandates' overstates the language used."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the deadly gamble of driving through floodwaters",
+      "why": "Characterizing it as a 'deadly gamble' is editorial embellishment not found in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "some of its highest three-day rainfall totals in recent memory",
+      "why": "The qualifier 'in recent memory' is not in the source; the source just says 'highest three-day rainfall totals.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "engineers battle to restore Darwin's water supply",
+      "why": "No mention of 'engineers' in source materials; PowerWater said restoration was a priority but didn't specify engineers."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "weather systems like tropical low 29U are capable of unleashing significantly heavier rainfall than they would have in a cooler climate",
+      "why": "This is a reasonable inference from the stated 7% moisture increase per 1C warming, but not explicitly stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "caps off a season of historic extremes",
+      "why": "Characterizing it as 'historic extremes' is editorial framing not directly stated in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "authorities are pleading with residents to remain vigilant",
+      "why": "'Pleading' is an embellished characterization of the official warnings described in source materials."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 8
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "DAA_001",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

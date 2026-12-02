@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Shallow earthquakes tend to cause disproportionate destruction because their energy dissipates less before reaching the surface",
+      "why": "Source only says 'shallower quakes tend to cause more damage'; the energy dissipation explanation is added editorial detail."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the region's dense population of rural villages proved catastrophic",
+      "why": "No source mentions 'dense population of rural villages' as a factor."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Images released by the Nangarhar Media Center showed preparations to receive victims at the airport",
+      "why": "No mention of 'Nangarhar Media Center' in any source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The Ministry of Public Health released photographs showing blood donations being collected for earthquake victims at Nangarhar Regional Hospital",
+      "why": "No source mentions blood donations or photographs from the Ministry of Public Health or 'Nangarhar Regional Hospital'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "civil defense workers, army soldiers, and rescue teams worked to pull survivors from damaged buildings",
+      "why": "Sources mention rescuers and medical teams but not specifically 'civil defense workers' or 'army soldiers'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The Taliban government, which has governed Afghanistan since August 2021, has limited international recognition and faces significant restrictions on aid flows",
+      "why": "Not stated in sources but is widely known factual context about the Taliban government."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "many have reported reduced funding and operational capacity in recent years",
+      "why": "Sources mention global funding cuts but don't explicitly say organizations reported reduced operational capacity broadly."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Much of the country sits along active seismic fault lines",
+      "why": "Not mentioned in any source material, though factually true; added as background narration."
+    },
+    {
+      "category": "embellishment",
+      "claim": "many of which pass through narrow valleys or along unstable terrain",
+      "why": "Sources describe mountainous terrain and blocked roads but don't mention 'narrow valleys' or 'unstable terrain' specifically."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a discrepancy that illustrated the persistent difficulty of independently verifying figures in a country where international access is constrained",
+      "why": "Editorial inference not stated in sources, though plausible given the context."
+    },
+    {
+      "category": "embellishment",
+      "claim": "communities can be effectively isolated for days",
+      "why": "Sources mention isolation and blocked roads but don't specify 'days' as a timeframe."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 3,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 28,
+  "_meta": {
+    "article_id": "DAA_004",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

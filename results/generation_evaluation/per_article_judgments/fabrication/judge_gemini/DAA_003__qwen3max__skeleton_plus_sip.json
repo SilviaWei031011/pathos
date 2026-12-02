@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Susan Aitken issued a public appeal... citing 'significant and unexpected consequences'",
+      "why": "Misattributes John Swinney's words to Susan Aitken."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"It is a major relief that no serious injuries have been reported... But the physical damage and transport disruption are severe...\"",
+      "why": "Fabricated direct quote; converts a third-person paraphrase from the scaffold into a direct quote for John Swinney."
+    },
+    {
+      "category": "fabrication",
+      "claim": "experts have long warned about their potential to cause explosive thermal runaway events.",
+      "why": "Introduces external technical facts and expert consensus not present in the provided text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We have vape shops operating in 175-year-old buildings next to critical national infrastructure... That’s a recipe for disaster...\"",
+      "why": "Fabricated direct quote for Paul Sweeney; invents wording not found in his actual quotes in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Reopening can only be scheduled once staff can enter safely and complete necessary checks,\"",
+      "why": "Fabricated direct quote; converts a third-person paraphrase from the scaffold into a direct quote."
+    },
+    {
+      "category": "embellishment",
+      "claim": "left a trail of destruction for dozens of small businesses",
+      "why": "Exaggerates the number of affected businesses; the source lists several but does not specify 'dozens'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "operated tattoo studios and beauty services in the building for years.",
+      "why": "The source does not state how long these businesses had been operating there."
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 0,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "DAA_003",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

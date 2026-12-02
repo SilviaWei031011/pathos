@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "paralyzing daily life for millions",
+      "why": "\"Paralyzing\" is an embellishment; sources say people couldn't use certain apps, not that daily life was paralyzed."
+    },
+    {
+      "category": "embellishment",
+      "claim": "at severe risk",
+      "why": "Source says \"said to be in trouble,\" not \"at severe risk.\" This amplifies the language."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The coordinated destruction immediately disrupted regional cloud computing services",
+      "why": "\"Destruction\" is not stated in sources; the sources describe disruption and damage, not confirmed destruction."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Amazon issued a stark warning to its clients",
+      "why": "The word \"stark\" is editorial embellishment not found in sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Adding advanced military-grade defenses to this equation could significantly alter the financial calculus of the region's technological expansion",
+      "why": "This is a plausible inference from the cost data and defense discussion but not explicitly stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "has fundamentally altered the region's risk landscape",
+      "why": "Editorial characterization not directly stated in sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "particularly if Iran continues to prove it can reach across the Gulf to sever the region's connection to the global digital economy",
+      "why": "Gorman's actual quote is about demonstrating capability to target Gulf digital infrastructure; \"sever the region's connection\" is an inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Iran can exert severe economic and public-safety pressure on its neighbors",
+      "why": "\"Severe\" is added; source says \"creates pressure\" without the qualifier."
+    },
+    {
+      "category": "fabrication",
+      "claim": "crashed into land and exploded into a fireball",
+      "why": "Source says the drone \"turned to fireball on striking land nearby\" — \"crashed into land\" implies direct ground impact, subtly different."
+    },
+    {
+      "category": "embellishment",
+      "claim": "presenting itself as a secure haven for international business",
+      "why": "Not stated in sources; editorial characterization."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 7
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "SAT_001",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

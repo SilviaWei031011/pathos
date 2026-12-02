@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "on the north side of Columbus",
+      "why": "The scaffold says businesses are 'north of downtown Columbus along Cleveland Avenue' but doesn't specify 161 Child Care's location as north side."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Those allegations have not been substantiated in the reporting",
+      "why": "The sources don't explicitly say allegations were unsubstantiated, but the evidence presented (inspections passed, 0.2% closures) supports this inference."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the questions that still hang over who exactly has been driving past his building",
+      "why": "Scaffold notes identities of people gathering outside were not established, so this is a reasonable inference framed narratively."
+    },
+    {
+      "category": "embellishment",
+      "claim": "one of the largest in the United States",
+      "why": "Neither the scaffold nor the source article explicitly calls Columbus's Somali community 'one of the largest in the United States.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the empty parking spaces where customers used to be",
+      "why": "Mohammed mentions loss of customers and people in the parking lot, but 'empty parking spaces' is an inferred detail."
+    },
+    {
+      "category": "embellishment",
+      "claim": "have spent the last two months navigating a climate of open hostility",
+      "why": "The timeframe is roughly correct but 'open hostility' is editorial characterization not directly quoted from sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Omar said of Somali nationals who may be facing deportation",
+      "why": "The source says 'has to go back' about TPS holders; 'deportation' is a reasonable inference but the word isn't used in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 4,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "SOC_002",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

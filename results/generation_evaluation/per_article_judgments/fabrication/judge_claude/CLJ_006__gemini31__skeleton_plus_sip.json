@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The prosecution's demand for the death penalty marks the climax of a legal and political crisis",
+      "why": "Characterizing this as the 'climax' is editorial narration not supported by sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Yoon's decree collapsed within hours",
+      "why": "The sources say lawmakers voted it down that night but don't explicitly say it collapsed 'within hours.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The institutional backlash was swift",
+      "why": "Reasonable characterization of the timeline but not explicitly stated in sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Lee Jae Myung, the former Democratic Party leader whose perceived threat Yoon had cited to justify his emergency decree",
+      "why": "Yoon cited the Democratic Party broadly, not Lee personally; this is a slight conflation but reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the legal battle will likely continue well beyond that decision",
+      "why": "Editorial characterization not directly stated in sources, though implied by appeal rights."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the current administration is maintaining a measured public stance regarding the prosecution of its predecessor",
+      "why": "Characterizing the stance as 'measured' is editorial judgment not in the sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Prior to the investigation's conclusion, there had been widespread public speculation",
+      "why": "Sources say 'speculation' but not 'widespread public speculation'; minor embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The sudden military mobilization revived dark memories",
+      "why": "Sources say 'traumatic memories'; 'dark memories' is a slight rewording/embellishment."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 5
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "CLJ_006",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

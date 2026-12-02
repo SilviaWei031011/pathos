@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "sectors the Biden administration has identified as central to its industrial policy",
+      "why": "The source materials mention protecting U.S. producers and workers, but do not explicitly state that these sectors are central to Biden's industrial policy."
+    },
+    {
+      "category": "fabrication",
+      "claim": "administration officials have also discussed the possibility of opening a new Section 301 investigation",
+      "why": "The source attributes the possibility of a new Section 301 investigation or WTO complaint to 'China trade experts' and as an option for Yellen, not as an ongoing discussion among administration officials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The review will determine whether those tariffs are renewed, expanded or modified.",
+      "why": "The source only mentions a review of 'whether to renew those duties,' but expanding or modifying them is a plausible inference of what a tariff review entails."
+    },
+    {
+      "category": "embellishment",
+      "claim": "and both parties have shown appetite for a tougher trade posture",
+      "why": "The source mentions 'rising anti-China sentiment in the United States' during an election year, but does not explicitly mention the bipartisan appetite for a tougher trade posture."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "EBF_010",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Clinicians were primarily looking for signs of a concussion or localized injury from the blunt-force trauma",
+      "why": "The source says the CT scan was to check she had not fractured her spine, not for concussion."
+    },
+    {
+      "category": "embellishment",
+      "claim": "What the imaging revealed, however, was an unexplained abnormality deep within her brain",
+      "why": "The word 'deep' is not supported; the source says doctors 'spotted a shadow on her brain' without specifying depth."
+    },
+    {
+      "category": "embellishment",
+      "claim": "reducing the wait time from a third of a year to roughly three weeks",
+      "why": "\"A third of a year\" is a stylistic rephrasing of four months but four months is not exactly a third of a year (which is ~4 months). Minor embellishment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "grade two tumours are generally slower-growing",
+      "why": "The source actually calls it 'a rare, fast-growing incurable brain tumour,' so calling it slower-growing is misleading inference vs glioblastoma."
+    },
+    {
+      "category": "embellishment",
+      "claim": "to monitor the remaining 20 percent of the tumour for any signs of renewed growth",
+      "why": "The source says scans are to 'monitor her tumour'; the specific purpose of watching the remaining 20% for renewed growth is embellished."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a targeted therapy drug designed specifically for patients with certain types of brain tumours",
+      "why": "Source describes vorasidenib as 'a less aggressive treatment' for certain patients; 'targeted therapy' is a reasonable but unsupported characterization."
+    },
+    {
+      "category": "embellishment",
+      "claim": "working to raise awareness alongside organizations such as the charity Brain Tumour Research",
+      "why": "The source mentions Brain Tumour Research providing statistics but doesn't say Lauren is working alongside them in her campaign."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "she must first undergo fertility treatment before she can safely begin taking the medication",
+      "why": "Source says she is going through fertility treatment before starting vorasidenib but doesn't explicitly say it's for safety reasons."
+    },
+    {
+      "category": "embellishment",
+      "claim": "making the surgery particularly delicate",
+      "why": "Not stated in the source; inferred from the location in the speech cortex."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 3,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 25,
+  "_meta": {
+    "article_id": "HEA_008",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

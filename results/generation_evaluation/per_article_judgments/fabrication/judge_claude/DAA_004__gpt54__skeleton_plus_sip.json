@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "civil defense workers and army soldiers worked to pull out the injured and carry bodies from the debris",
+      "why": "Neither the scaffold nor the human source mentions civil defense workers or army soldiers participating in rescue efforts."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Images released by the Nangarhar Media Center showed preparations to receive earthquake victims at the airport",
+      "why": "The Nangarhar Media Center is not mentioned in the scaffold or human source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "photographs from the Ministry of Public Health showed blood donations being collected at Nangarhar Regional Hospital",
+      "why": "No mention of blood donations or Ministry of Public Health photographs in the scaffold or human source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "communities cut off by landslides or debris",
+      "why": "Landslides are not mentioned in the scaffold or human source; only blocked roads are referenced."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "near the border of Nangarhar and Kunar provinces",
+      "why": "The scaffold says centered near Jalalabad in Nangarhar; describing it as near the border of both provinces is a plausible inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "adding to panic in an area where homes are often built from materials that are especially vulnerable to collapse",
+      "why": "The scaffold mentions building materials but does not describe panic from aftershocks specifically."
+    },
+    {
+      "category": "embellishment",
+      "claim": "What emerged by Monday was not only the scale of one night's destruction in Kunar, but also the familiar pattern of disaster in Afghanistan",
+      "why": "Editorializing/narrative framing not directly supported by source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The discrepancy underscored the difficulty of establishing accurate counts in a country where remote settlements, weak infrastructure and damaged communications often hamper disaster reporting",
+      "why": "Reasonable editorial inference from the facts about communication disruptions and remote terrain."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Survivors and local residents searched by hand through broken concrete, brick and mud-built structures for relatives and neighbors",
+      "why": "The human source mentions people digging with hands; specifying concrete/brick/mud structures is slight embellishment but broadly consistent."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "DAA_004",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

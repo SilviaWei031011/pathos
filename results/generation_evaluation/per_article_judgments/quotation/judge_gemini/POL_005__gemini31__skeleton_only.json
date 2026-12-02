@@ -1,0 +1,99 @@
+{
+  "source_quotes": [
+    {
+      "quote": "bring this fight straight to Donald Trump’s door.",
+      "handling": "altered",
+      "note": "The quote was changed to 'take the fight to Donald Trump.' but kept in quotation marks."
+    },
+    {
+      "quote": "We are ready to take our democracy back into our own hands,",
+      "handling": "omitted",
+      "note": "Not present in the generated article."
+    },
+    {
+      "quote": "Only in this country can a kid like me serve in the halls of Congress,",
+      "handling": "omitted",
+      "note": "Not present in the generated article."
+    },
+    {
+      "quote": "And now we must come together as Democrats and as Americans to make sure that we return to the principles...",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as calling for 'Democratic unity' and urging supporters to rally behind Stratton."
+    },
+    {
+      "quote": "I wanted to make sure there was no AIPAC money. That’s important to me,",
+      "handling": "omitted",
+      "note": "Not present in the generated article."
+    },
+    {
+      "quote": "People are ready for change, they want to see a functional Congress,",
+      "handling": "omitted",
+      "note": "Not present in the generated article."
+    },
+    {
+      "quote": "We haven’t had one in quite some time.",
+      "handling": "omitted",
+      "note": "Not present in the generated article."
+    },
+    {
+      "quote": "political hero",
+      "handling": "omitted",
+      "note": "Not present in the generated article."
+    },
+    {
+      "quote": "Are we going to double down on our progressive values, or are we going to shrink away from protecting the most vulnerable?",
+      "handling": "omitted",
+      "note": "Not present in the generated article."
+    },
+    {
+      "quote": "We are going to stand up, we are going to fight.",
+      "handling": "omitted",
+      "note": "Not present in the generated article."
+    },
+    {
+      "quote": "unmitigated disaster",
+      "handling": "omitted",
+      "note": "Not present in the generated article."
+    },
+    {
+      "quote": "This is the fight of our lives,",
+      "handling": "omitted",
+      "note": "Not present in the generated article."
+    },
+    {
+      "quote": "Everything we care about is under siege from Washington.",
+      "handling": "omitted",
+      "note": "Not present in the generated article."
+    },
+    {
+      "quote": "who felt left behind.",
+      "handling": "omitted",
+      "note": "Not present in the generated article."
+    },
+    {
+      "quote": "I want to work together to make Illinois government work again at all levels,",
+      "handling": "omitted",
+      "note": "Not present in the generated article."
+    }
+  ],
+  "invented_quotes": [
+    {
+      "quote": "take the fight to Donald Trump.",
+      "why_flagged": "This exact phrasing does not appear in the source text; it is an altered version of a real quote."
+    }
+  ],
+  "counts": {
+    "preserved_direct": 0,
+    "converted_indirect": 1,
+    "omitted": 13,
+    "altered": 1,
+    "invented": 1
+  },
+  "_meta": {
+    "article_id": "POL_005",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "quotation"
+  }
+}

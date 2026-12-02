@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The stated rationale was to make funding flows more transparent",
+      "why": "The source material does not mention transparency as a stated rationale for the new funding structure; it only notes the system is historically opaque."
+    },
+    {
+      "category": "embellishment",
+      "claim": "suggesting that the reorganisation may have achieved, by administrative means, what would have been politically contentious if announced directly.",
+      "why": "This is narrative flavor adding political commentary about the motives and methods behind the reorganisation, which is not stated in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "reflects a broader international trend among governments seeking demonstrable returns from public investment in science.",
+      "why": "The source discusses the UK government's focus on economic growth, but does not contextualise it as part of a broader international trend."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 0,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "SAT_007",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

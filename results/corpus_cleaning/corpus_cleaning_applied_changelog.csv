@@ -1,0 +1,91 @@
+article_id,topic_prefix,action_type,source_used,original_word_count,cleaned_word_count,word_count_delta,notes
+CLJ_001,CLJ,policy:both_clean_copy_original,copy_original,991,991,0,
+CLJ_002,CLJ,policy:both_clean_copy_original,copy_original,1061,1061,0,
+CLJ_003,CLJ,policy:high_confidence_deletion_shared,shared,884,855,-29,WARN shared-cleaning: claude and gemini texts differ despite high_confidence_deletion_candidate
+CLJ_004,CLJ,policy:high_confidence_deletion_shared,shared,959,905,-54,WARN shared-cleaning: claude and gemini texts differ despite high_confidence_deletion_candidate
+CLJ_005,CLJ,policy:both_clean_copy_original,copy_original,947,947,0,
+CLJ_006,CLJ,policy:high_confidence_deletion_shared,shared,919,878,-41,WARN shared-cleaning: claude and gemini texts differ despite high_confidence_deletion_candidate
+CLJ_007,CLJ,human:use_judge,gemini,969,920,-49,
+CLJ_008,CLJ,policy:both_clean_copy_original,copy_original,991,991,0,
+CLJ_009,CLJ,policy:both_clean_copy_original,copy_original,1402,1402,0,
+CLJ_010,CLJ,human:use_judge,gemini,770,767,-3,"human_explicit; 用户明确人工决定：采用Gemini的767词版本，删除网页残留“, opens new tab ”。"
+DAA_001,DAA,policy:both_clean_copy_original,copy_original,933,933,0,
+DAA_002,DAA,policy:both_clean_copy_original,copy_original,864,864,0,
+DAA_003,DAA,policy:both_clean_copy_original,copy_original,904,904,0,
+DAA_004,DAA,human:use_judge,gemini,1356,914,-442,
+DAA_005,DAA,human:use_judge,gemini,1028,769,-259,user_authorized_nonbody_rule; Gemini第2次解析成功；与Claude删除同样6段图注和3处导航，但保留原文正文标点，按用户指定DAA规则直接采用Gemini。最终769词，历史773词仅作参照（差−4），不凑词数。
+DAA_006,DAA,human:use_judge,gemini,1173,1027,-146,
+DAA_007,DAA,human:use_judge,claude,1198,1173,-25,
+DAA_008,DAA,human:use_judge,claude,1111,1005,-106,
+DAA_009,DAA,policy:high_confidence_deletion_shared,shared,928,875,-53,WARN shared-cleaning: claude and gemini texts differ despite high_confidence_deletion_candidate
+DAA_010,DAA,human:use_judge,claude,1026,850,-176,
+EBF_001,EBF,policy:both_clean_copy_original,copy_original,872,872,0,
+EBF_002,EBF,policy:both_clean_copy_original,copy_original,1106,1106,0,
+EBF_003,EBF,policy:high_confidence_deletion_shared,shared,1047,999,-48,WARN shared-cleaning: claude and gemini texts differ despite high_confidence_deletion_candidate
+EBF_004,EBF,policy:high_confidence_deletion_shared,shared,1099,1071,-28,WARN shared-cleaning: claude and gemini texts differ despite high_confidence_deletion_candidate
+EBF_005,EBF,policy:high_confidence_deletion_shared,shared,976,931,-45,WARN shared-cleaning: claude and gemini texts differ despite high_confidence_deletion_candidate
+EBF_006,EBF,policy:high_confidence_deletion_shared,shared,1258,1210,-48,WARN shared-cleaning: claude and gemini texts differ despite high_confidence_deletion_candidate
+EBF_007,EBF,human:use_judge,gemini,1146,787,-359,user_authorized_nonbody_rule; 两评分器均建议787词，非正文删除相同；Claude替换正文标点，Gemini保留原标点且只删图注、导航/分享、相关阅读等已核实非正文内容，按新增规则直接采用Gemini。历史790词仅作参照（差−3）。
+EBF_008,EBF,policy:high_confidence_deletion_shared,shared,908,897,-11,
+EBF_009,EBF,policy:both_clean_copy_original,copy_original,1178,1178,0,
+EBF_010,EBF,human:use_judge,claude,769,769,0,user_authorized_nonbody_rule; 双方均判原文干净；两份标准化建议与原文逐字节相同，保留原文769词，与当时清洗词数一致。Claude/Gemini选择不影响任何字节。
+ENV_001,ENV,human:use_judge,claude,768,768,0,user_authorized_nonbody_rule; 双方均判原文干净；两份标准化建议与原文逐字节相同，保留原文768词，与当时清洗词数一致；保留全部正文括注。
+ENV_002,ENV,policy:both_clean_copy_original,copy_original,912,912,0,
+ENV_003,ENV,policy:high_confidence_deletion_shared,shared,1278,1268,-10,WARN shared-cleaning: claude and gemini texts differ despite high_confidence_deletion_candidate
+ENV_004,ENV,human:use_judge,claude,1239,968,-271,
+ENV_005,ENV,policy:high_confidence_deletion_shared,shared,1232,988,-244,WARN shared-cleaning: claude and gemini texts differ despite high_confidence_deletion_candidate
+ENV_006,ENV,human:use_judge,gemini,1155,894,-261,
+ENV_007,ENV,human:use_judge,claude,1215,972,-243,
+ENV_008,ENV,policy:high_confidence_deletion_shared,shared,993,969,-24,
+ENV_009,ENV,policy:high_confidence_deletion_shared,shared,901,894,-7,
+ENV_010,ENV,human:use_judge,claude,737,737,0,user_authorized_nonbody_rule; Claude保留原文737词，与当时清洗词数一致，按规则2优先采用。Gemini仅删除相关阅读交叉引用和独立货币换算尾注，未改叙事正文句子；最终采用Claude，保留全部原文信息及标点。
+HEA_001,HEA,policy:both_clean_copy_original,copy_original,1213,1213,0,
+HEA_002,HEA,policy:high_confidence_deletion_shared,shared,1039,992,-47,WARN shared-cleaning: claude and gemini texts differ despite high_confidence_deletion_candidate
+HEA_003,HEA,policy:both_clean_copy_original,copy_original,1003,1003,0,
+HEA_004,HEA,human:use_judge,claude,914,831,-83,
+HEA_005,HEA,human:use_judge,claude,1000,934,-66,
+HEA_006,HEA,policy:high_confidence_deletion_shared,shared,944,886,-58,WARN shared-cleaning: claude and gemini texts differ despite high_confidence_deletion_candidate
+HEA_007,HEA,human:use_judge,gemini,1209,803,-406,user_authorized_nonbody_rule; 双方均建议803词，与当时清洗词数一致；已核图注、导航、相关阅读、广告脚本等非正文删除相同。Claude改动正文标点，Gemini保留原标点和全部正文小标题，按新增规则直接采用Gemini。
+HEA_008,HEA,human:use_judge,gemini,1062,1042,-20,
+HEA_009,HEA,human:use_judge_with_custom_edit,claude,1375,1376,1,base=original; op1:literal_replace replaced=1
+HEA_010,HEA,policy:both_clean_copy_original,copy_original,837,837,0,
+POL_001,POL,policy:high_confidence_deletion_shared,shared,932,907,-25,WARN shared-cleaning: claude and gemini texts differ despite high_confidence_deletion_candidate
+POL_002,POL,policy:both_clean_copy_original,copy_original,1005,1005,0,
+POL_003,POL,policy:both_clean_copy_original,copy_original,955,955,0,
+POL_004,POL,policy:both_clean_copy_original,copy_original,901,901,0,
+POL_005,POL,policy:both_clean_copy_original,copy_original,1100,1100,0,
+POL_006,POL,human:use_judge,gemini,1222,989,-233,
+POL_007,POL,policy:high_confidence_deletion_shared,shared,1160,1111,-49,WARN shared-cleaning: claude and gemini texts differ despite high_confidence_deletion_candidate
+POL_008,POL,policy:both_clean_copy_original,copy_original,1162,1162,0,
+POL_009,POL,policy:both_clean_copy_original,copy_original,1290,1290,0,
+POL_010,POL,policy:both_clean_copy_original,copy_original,984,984,0,
+SAT_001,SAT,policy:both_clean_copy_original,copy_original,1197,1197,0,
+SAT_002,SAT,policy:high_confidence_deletion_shared,shared,941,925,-16,WARN shared-cleaning: claude and gemini texts differ despite high_confidence_deletion_candidate
+SAT_003,SAT,human:use_judge,gemini,820,769,-51,user_authorized_nonbody_rule; 双方只删同一块相关阅读，均为769词。Claude替换正文弯引号/撇号，Gemini保留原标点且正文字符不变，直接采用Gemini；历史773词仅作参照（差−4）。
+SAT_004,SAT,policy:high_confidence_deletion_shared,shared,1093,1061,-32,WARN shared-cleaning: claude and gemini texts differ despite high_confidence_deletion_candidate
+SAT_005,SAT,policy:high_confidence_deletion_shared,shared,875,825,-50,WARN shared-cleaning: claude and gemini texts differ despite high_confidence_deletion_candidate
+SAT_006,SAT,policy:high_confidence_deletion_shared,shared,922,890,-32,WARN shared-cleaning: claude and gemini texts differ despite high_confidence_deletion_candidate
+SAT_007,SAT,policy:both_clean_copy_original,copy_original,1488,1488,0,
+SAT_008,SAT,policy:both_clean_copy_original,copy_original,917,917,0,
+SAT_009,SAT,policy:both_clean_copy_original,copy_original,928,928,0,
+SAT_010,SAT,human:use_judge,claude,779,779,0,user_authorized_nonbody_rule; 双方均判原文干净；两份标准化建议与原文逐字节相同，保留原文779词，与当时清洗词数一致。
+SOC_001,SOC,policy:high_confidence_deletion_shared,shared,903,897,-6,WARN shared-cleaning: claude and gemini texts differ despite high_confidence_deletion_candidate
+SOC_002,SOC,policy:both_clean_copy_original,copy_original,1016,1016,0,
+SOC_003,SOC,policy:high_confidence_deletion_shared,shared,1115,1066,-49,WARN shared-cleaning: claude and gemini texts differ despite high_confidence_deletion_candidate
+SOC_004,SOC,policy:high_confidence_deletion_shared,shared,944,897,-47,WARN shared-cleaning: claude and gemini texts differ despite high_confidence_deletion_candidate
+SOC_005,SOC,policy:both_clean_copy_original,copy_original,1033,1033,0,
+SOC_006,SOC,policy:high_confidence_deletion_shared,shared,886,840,-46,WARN shared-cleaning: claude and gemini texts differ despite high_confidence_deletion_candidate
+SOC_007,SOC,human:custom_manual,custom_manual,1107,1070,-37,base=original; op1:literal_replace_all replaced=6; op2:literal_replace replaced=1
+SOC_008,SOC,human:custom_manual,custom_manual,994,959,-35,base=original; op1:literal_replace replaced=1; op2:literal_replace replaced=1; op3:literal_replace replaced=1
+SOC_009,SOC,human:use_judge,claude,1225,1206,-19,
+SOC_010,SOC,policy:both_clean_copy_original,copy_original,1451,1451,0,
+UCW_001,UCW,policy:both_clean_copy_original,copy_original,821,821,0,
+UCW_002,UCW,policy:both_clean_copy_original,copy_original,1211,1211,0,
+UCW_003,UCW,policy:high_confidence_deletion_shared,shared,941,897,-44,WARN shared-cleaning: claude and gemini texts differ despite high_confidence_deletion_candidate
+UCW_004,UCW,policy:high_confidence_deletion_shared,shared,1101,1072,-29,WARN shared-cleaning: claude and gemini texts differ despite high_confidence_deletion_candidate
+UCW_005,UCW,human:use_judge,gemini,1160,1130,-30,
+UCW_006,UCW,policy:high_confidence_deletion_shared,shared,1403,1363,-40,WARN shared-cleaning: claude and gemini texts differ despite high_confidence_deletion_candidate
+UCW_007,UCW,human:use_judge,claude,978,917,-61,
+UCW_008,UCW,human:use_judge,claude,1019,986,-33,
+UCW_009,UCW,policy:both_clean_copy_original,copy_original,1305,1305,0,
+UCW_010,UCW,policy:high_confidence_deletion_shared,shared,1493,1489,-4,

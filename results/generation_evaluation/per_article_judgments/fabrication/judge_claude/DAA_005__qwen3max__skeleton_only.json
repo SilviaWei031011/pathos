@@ -1,0 +1,103 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Bogo, a port city of roughly 80,000 residents",
+      "why": "The human source says Bogo has about 90,000 residents, not 80,000."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Its shallow depth—less than 10 kilometers below the seabed",
+      "why": "The specific depth of 'less than 10 kilometers' is not stated in either the scaffold or the human source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "collapse of a gymnasium in San Remigio during an emergency meeting of first responders",
+      "why": "The human source says it was a basketball game with spectators, not an emergency meeting of first responders."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We were discussing evacuation routes when everything came crashing down,\" he recounted from a hospital bed.",
+      "why": "Fabricated quote. Sinangote was watching basketball, not discussing evacuation routes. No hospital bed detail in source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "volunteers covered the small body with a blanket. \"They were visiting for a family event,\" he said. \"Now there's nothing left but grief.\"",
+      "why": "Fabricated quote and scene. Source says Gelig stroked a cadaver bag; wife was the hotel receptionist, not visiting."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Losing Ian is a deep blow to our organization... He embodied selflessness, and his death reminds us of the risks our volunteers take every day.\"",
+      "why": "Fabricated quote attributed to Pang. Her actual quotes in the source are different."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"No one should have to sleep under the open sky after losing everything,\" Marcos said... \"We will ensure shelter, food, and psychosocial support are available as we begin rebuilding.\"",
+      "why": "Fabricated quote attributed to President Marcos. No such quote appears in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a routine safety protocol for field personnel during disasters",
+      "why": "This characterization of the Red Cross check as 'routine safety protocol' is not stated in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "disrupting maritime traffic and local commerce",
+      "why": "The source says the seaport collapsed but does not mention disruption to maritime traffic or commerce."
+    },
+    {
+      "category": "embellishment",
+      "claim": "As of Thursday, dozens of minor tremors had already been recorded in the region.",
+      "why": "Not stated in the source. Aftershocks are mentioned as a fear but no count is given."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The last major quake to strike the area was a magnitude 7.2 event in Bohol in 2013, which killed over 200 people",
+      "why": "The 2013 Bohol earthquake is not mentioned in the source. While real, introducing it as context is unsupported by given materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Makeshift altars dot street corners. Children play quietly near tents labeled with family names.",
+      "why": "Invented scene-setting details not found in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We lost neighbors, friends, parts of our history,\" said a local shopkeeper whose store collapsed",
+      "why": "Fabricated quote from an unnamed shopkeeper not present in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Water, food, and medical teams are being deployed to remote barangays cut off by landslides or damaged bridges. Engineers from the Department of Public Works and Highways have begun assessing structural integrity",
+      "why": "Specific operational details not found in the source article."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "central Cebu is not among the country's most seismically active zones",
+      "why": "Source says the fault hadn't moved in 400 years, making this a reasonable inference."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "noting Japan's own vulnerability to seismic events and its readiness to share technical expertise in disaster resilience",
+      "why": "Source only quotes Ishiba saying Japan stands with Philippines; expertise-sharing claim is unsupported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "heavy machinery rumbles as crews begin clearing debris—a slow, somber prelude to reconstruction",
+      "why": "Narrative embellishment not found in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 9,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 82,
+  "_meta": {
+    "article_id": "DAA_005",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

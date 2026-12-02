@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "navigating a city that has recently tightened enforcement against those sleeping outside",
+      "why": "Editorializing/narrative framing not directly stated in sources, though enforcement actions are documented."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The nonprofit eventually abandoned its plans and sold the units to Lansing after failing to secure land for the project in Kalamazoo.",
+      "why": "Source says nonprofit 'struggled with land acquisition' and 'given up plans'; 'eventually abandoned' is a reasonable paraphrase."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "so that no specific location assumes it has been selected before officials have the opportunity to directly explain the plan and expectations to the surrounding neighborhood",
+      "why": "Coleman said she didn't want any location 'to think that they are the number one' option; 'surrounding neighborhood' is inferred."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 5,
+  "_meta": {
+    "article_id": "SOC_005",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "lead_type": "soft",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": true,
+    "where": true,
+    "why": false,
+    "how": true
+  },
+  "matches_human_lead_type": true,
+  "differences_vs_human": "Generated lead is much more concise, omitting Trump's rhetoric, ICE operations, broader community impact, and quotes. Focuses narrowly on the break-in and preceding intimidation at one daycare.",
+  "quality_0_to_100": 52,
+  "notes": "Captures the opening anecdote well but misses the broader political context (Trump, ICE, TPS) that the human lead weaves in. Too narrow for such a complex story.",
+  "_meta": {
+    "article_id": "SOC_002",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

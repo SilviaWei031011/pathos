@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "For those in shelters, access to food and other essentials depends heavily on the same transport networks now under water.",
+      "why": "The source notes food shortages in shelters and nationwide shortages due to road closures, making it a plausible link."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The national toll since October suggests a season of repeated weather shocks, with the latest inundation adding to previous losses.",
+      "why": "The source notes 125 deaths since October; 'repeated weather shocks' is a narrative addition to explain the cumulative toll."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The combination of ongoing rainfall, saturated ground and concerns over possible additional dam discharges...",
+      "why": "The source mentions continuous rain and flooding, but 'saturated ground' is a narrative addition."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "DAA_006",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

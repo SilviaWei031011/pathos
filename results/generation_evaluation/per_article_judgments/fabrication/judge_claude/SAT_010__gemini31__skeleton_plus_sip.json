@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Facing the daily demands of a full-time job",
+      "why": "The source says she works in tech but doesn't specify 'full-time job' as a daily demand she was facing at that moment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The result was an immediate reduction in her domestic planning burden.",
+      "why": "This narrative framing is not directly stated in the source; it's an editorial characterization of her experience."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the invisible, low-stakes cognitive labor that often leads to burnout",
+      "why": "The source mentions cumulative stress but does not use the term 'burnout' or 'invisible labor'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "to help manage the strain of her dual responsibilities",
+      "why": "Agarwal describes mental load metaphorically but doesn't specifically frame it as 'strain of dual responsibilities'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "allows women to focus on higher-priority tasks at work and at home",
+      "why": "Bhasin says it preserves time and eases stress; focusing on higher-priority tasks is a plausible inference but not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The law imposes strict obligations on companies",
+      "why": "The word 'strict' is not used in the source materials; the law's obligations are described without that characterization."
+    },
+    {
+      "category": "embellishment",
+      "claim": "leaving users vulnerable to how their data might be stored or utilized by the models in the future",
+      "why": "Singh mentions difficulty extracting data from trained models but doesn't explicitly say users are 'vulnerable' to future storage/utilization."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "continues to drive their adoption among India's working mothers",
+      "why": "The article discusses examples but doesn't explicitly state that relief is 'driving adoption'; this is a reasonable editorial inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "she has still encountered culturally unsuitable recipe suggestions",
+      "why": "The source gives a specific cucumber/salad example; 'culturally unsuitable' is a slight editorial reframing but not contradicted."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 7
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "SAT_010",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

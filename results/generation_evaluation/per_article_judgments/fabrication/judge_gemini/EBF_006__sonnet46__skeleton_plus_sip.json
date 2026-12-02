@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"This is the scenario that for decades was supposed to be too catastrophic to allow\"",
+      "why": "The article invents a direct quote for Maurice Obstfeld that does not appear in the provided materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"There is no spare global capacity that can cover what moves through it.\"",
+      "why": "The article invents a direct quote for Simon Johnson that alters the exact wording found in the human source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"When essential costs go up, people cut back on optional purchases\"",
+      "why": "The article invents a direct quote for Mark Mathews based on a paraphrase in the scaffold, altering his actual quote from the human source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The fertilizer disruption could produce major food shortages\"",
+      "why": "The article invents a direct quote for Maurice Obstfeld based on a paraphrase, rather than using his actual quote from the human source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "at a critical point in the agricultural calendar",
+      "why": "The provided materials do not mention the current timing being a critical point in the agricultural calendar."
+    },
+    {
+      "category": "embellishment",
+      "claim": "risks of a global recession",
+      "why": "The materials mention reduced worldwide economic output, but do not explicitly warn of a global recession."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Iranian Supreme Leader",
+      "why": "The materials refer to Khamenei as 'Iranian leader,' and the model correctly inferred his formal title."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a jump of roughly 20 percent in a matter of days",
+      "why": "The price rose from $3 to $3.48 (a 16% increase), which the model reasonably approximated as roughly 20 percent."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 60,
+  "_meta": {
+    "article_id": "EBF_006",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

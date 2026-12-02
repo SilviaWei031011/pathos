@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "the deadliest school shooting in the state's history",
+      "why": "Neither the scaffold nor the human source article describes this as the deadliest school shooting in Georgia's history."
+    },
+    {
+      "category": "embellishment",
+      "claim": "or, worse, actively facilitated the attack by providing the weapon",
+      "why": "The phrase 'actively facilitated the attack' is editorial characterization not found in the source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Gray's defense has not publicly detailed its trial strategy, but the proceedings are expected to hinge on questions of foreseeability",
+      "why": "The source materials do not discuss the defense's trial strategy or state what the proceedings are 'expected to hinge on.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "represent one of the most aggressive applications yet of the legal theory that parents can bear criminal responsibility for arming a child they had reason to believe was dangerous",
+      "why": "This characterization is not stated in the source materials; it is editorial commentary."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Colt Gray, now 15",
+      "why": "Neither the scaffold nor the human source states Colt Gray's current age as 15; he was 14 at the time of the shooting."
+    },
+    {
+      "category": "fabrication",
+      "claim": "about 25 miles west of Gainesville in Winder",
+      "why": "Winder is not described as west of Gainesville in the sources; the 25-mile figure refers to the distance between the two cities."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The two proceedings — father and son tried separately — reflect the legal complexity of an attack that devastated a community northeast of Atlanta and left four families without a teacher or a child. For the families...the trial of Colin Gray is the first formal reckoning in a courtroom. It is unlikely to be the last.",
+      "why": "Narrative embellishment and editorial commentary not found in the source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "In Illinois, Robert Crimo Jr. was convicted on misdemeanor charges",
+      "why": "The source says he 'pleaded guilty to misdemeanors and was sentenced'; 'convicted' is a reasonable inference from a guilty plea."
+    },
+    {
+      "category": "embellishment",
+      "claim": "is drawing national attention",
+      "why": "The source materials do not state the case is drawing national attention, though it is plausible."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 1,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 32,
+  "_meta": {
+    "article_id": "CLJ_007",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

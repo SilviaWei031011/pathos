@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "a single intravenous infusion",
+      "why": "The source mentions a 'single infusion'; specifying 'intravenous' is a highly plausible medical inference for this type of treatment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Those naturally occurring 'knockouts'",
+      "why": "Using the biological term 'knockouts' to describe people with naturally nonfunctioning genes is a reasonable scientific inference."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "But those require repeated dosing.",
+      "why": "Inferred from the contrast between existing injected drugs and the new 'one-time' gene-editing intervention."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Statins have long been the mainstay of treatment, and they have saved countless lives.",
+      "why": "The claim that statins have 'saved countless lives' is a narrative flourish not explicitly stated in the source material."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "HEA_005",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

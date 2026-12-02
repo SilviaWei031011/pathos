@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Protein-enhanced products — bars, powders, fortified snacks — have become a dominant category in the food industry",
+      "why": "The source mentions protein products but does not specify bars, powders, fortified snacks, or their dominance in the food industry."
+    },
+    {
+      "category": "embellishment",
+      "claim": "January is traditionally the most profitable month for gym chains, as resolution-makers sign up in large numbers, many of whom will stop attending within weeks.",
+      "why": "The source materials do not mention gym profitability or the specific drop-off rate of resolution-makers, though it fits the general theme."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Intravenous vitamin therapy... often at dedicated wellness clinics... marketed as a remedy for everything from fatigue to hangovers.",
+      "why": "The source mentions IV therapy for overindulging (hangovers), but does not mention dedicated wellness clinics or fatigue."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Microbiome test kits, which have been marketed as a way to analyze gut bacteria and guide dietary choices",
+      "why": "The source mentions microbiome testing kits but does not explicitly define them as analyzing gut bacteria to guide dietary choices, though this is accurate."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "HEA_007",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

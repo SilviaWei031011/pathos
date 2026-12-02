@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "bringing a section of one of Britain's busiest transport hubs to a standstill",
+      "why": "No mention in source or scaffold that the station was brought to a standstill or that services were disrupted."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "defeat conventional firefighting techniques",
+      "why": "Rein said batteries are 'resistant to suppression' and 'difficult to bring under control'; 'defeat conventional techniques' is a slight paraphrase."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The observation complicates a debate that in recent years has focused almost entirely on the vulnerability of Glasgow's older buildings. It raises the possibility that contemporary retail contents...may be as decisive a factor",
+      "why": "This editorial analysis/framing is not stated in the source material, though it is a plausible inference from Rein's comments."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Writing yesterday, the architect and critic Rory Olcayto",
+      "why": "Source says 'Yesterday's fire looks like...' as a quote; it doesn't say Olcayto was 'writing yesterday' — he may have been speaking."
+    },
+    {
+      "category": "fabrication",
+      "claim": "In an essay last year, Olcayto urged urgent action",
+      "why": "Source says the essay was published in 2024; calling it 'last year' implies the article is from 2025, but the scaffold doesn't confirm this."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a feature that can allow fires to spread upward with devastating speed",
+      "why": "Source says buildings 'are unlikely to have compartmentalisation'; the 'devastating speed' characterization is inferred, not stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "regular, low-level care that heads off the kind of slow deterioration that leaves buildings vulnerable when a spark eventually comes",
+      "why": "Murphy said 'proactive rather than reactive'; the specific phrasing about 'slow deterioration' and 'a spark' is embellishment."
+    },
+    {
+      "category": "fabrication",
+      "claim": "where hazardous materials were found to have amplified the danger",
+      "why": "Source says Sweeney said 'high-risk materials used in a historic building' (combustible foam); 'found to have' implies official finding not stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "how many more historic buildings can Glasgow afford to lose before prevention, rather than response, becomes the defining posture of its civic life?",
+      "why": "Rhetorical flourish not supported by any source quote or fact; editorial embellishment."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "DAA_002",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": false,
+    "what": true,
+    "when": false,
+    "where": true,
+    "why": true,
+    "how": true
+  },
+  "matches_human_lead_type": true,
+  "differences_vs_human": "Omits First Minister Swinney's pledge of financial help, no mention of timing (Sunday), no mention of injuries/relief, no specific closure duration. More concise but misses key political angle.",
+  "quality_0_to_100": 62,
+  "notes": "Solid summary of the fire event but misses key news developments (Swinney's financial pledge, closure timeline, no injuries). Lacks 'when'.",
+  "_meta": {
+    "article_id": "DAA_003",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

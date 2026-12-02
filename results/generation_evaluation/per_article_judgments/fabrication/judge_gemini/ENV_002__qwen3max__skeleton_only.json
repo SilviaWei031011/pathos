@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"We see long-term potential in high-integrity natural climate solutions,\" a spokesperson said, emphasizing their focus on \"additionality\"",
+      "why": "The source provides a different quote from the spokesperson about confidentiality; it does not contain this quote about additionality."
+    },
+    {
+      "category": "fabrication",
+      "claim": "It [BrewDog] retains two other Scottish estates—Dorback near Grantown-on-Spey and Blackburn & Hartsgarth near Langholm",
+      "why": "The source explicitly states that Oxygen Conservation, not BrewDog, purchased and owns the Dorback and Blackburn & Hartsgarth estates."
+    },
+    {
+      "category": "fabrication",
+      "claim": "referencing government funding streams like the Peatland ACTION programme.",
+      "why": "The source mentions 'public grants' but does not name the 'Peatland ACTION programme'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "With just over 500 individuals owning half of the country’s private rural land",
+      "why": "This specific statistic about Scottish land ownership is not present in the provided source text or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "legally binding goals that include a 75% reduction by 2030",
+      "why": "The source text does not mention Scotland's specific emissions reduction targets or the 75% figure."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Watt stepped down as CEO amid... growing criticism over workplace culture and greenwashing allegations.",
+      "why": "The source notes Watt was replaced and the company posted losses, but does not mention workplace culture or greenwashing allegations."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The 9,000-acre Kinrara estate",
+      "why": "Calculated from the source's figures: £8.85m total at £2,351 per hectare equals approx 3,764 hectares, which is about 9,300 acres."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The October 2024 transaction",
+      "why": "The generated article is datelined April 2025, making 'October last year' from the source align with October 2024."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Regulatory uncertainty looms large: the UK government has yet to establish a mandatory framework... global carbon credit prices have fluctuated",
+      "why": "Adds broader market context and regulatory details not explicitly detailed in the source text, though it fits the narrative of a stalling market."
+    }
+  ],
+  "counts": {
+    "fabrication": 6,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "ENV_002",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

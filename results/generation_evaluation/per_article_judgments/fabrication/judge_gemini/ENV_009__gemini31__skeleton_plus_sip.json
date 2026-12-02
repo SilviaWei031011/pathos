@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The interplay between ocean temperatures and atmospheric pressure creates a feedback loop that drives the global weather impacts of the ENSO cycle.",
+      "why": "The source material mentions both ocean temperatures and atmospheric pressure but does not explicitly describe their interaction as a 'feedback loop'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The cyclical return of El Niño in 2026 raises the prospect of renewed global temperature spikes.",
+      "why": "Inferred from the facts that El Niño raises global temperatures and that the 2024 record heat was intensified by El Niño."
+    },
+    {
+      "category": "embellishment",
+      "claim": "governments, agricultural sectors, and vulnerable communities face a closing window to prepare for the profound global disruptions",
+      "why": "Adds dramatic narrative flavor ('closing window to prepare') not present in the source text."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "ENV_009",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "families who had been seeing specialists for puberty blockers, hormone therapy, or mental health support tied to gender dysphoria will need to look elsewhere — often to providers in states with their own restrictions already in place, or to out-of-pocket arrangements beyond the reach of many families",
+      "why": "The source does not discuss families looking elsewhere, state-level restrictions as barriers, or out-of-pocket arrangements specifically."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "pushing private health systems to abandon programs rather than risk the loss of federal reimbursement across their entire operations",
+      "why": "Plausible inference from the fact that hospitals ended programs after the rule was proposed, but not explicitly stated in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "elevated suicide risk among transgender youth",
+      "why": "The source mentions 'more stressed', 'more mental illness', and 'possibly dying' but does not specifically mention 'suicide risk'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "medical organizations have long held that gender-affirming care, including hormone therapy, is medically necessary for many transgender patients, and that abrupt discontinuation carries physical and psychological risks",
+      "why": "The source does not explicitly cite medical organizations making these specific claims, though it's a widely known position."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the WHO...treats gender-affirming care as part of standard health services for those who need it",
+      "why": "The source only says WHO warns against conflating gender with sex; it doesn't say WHO treats gender-affirming care as standard services."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "medical organizations have consistently said that such surgeries are not part of pediatric gender-affirming care",
+      "why": "Not explicitly stated in the source, though McCreight's finding of no under-18 phalloplasty cases supports this inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "which typically involve reversible medications and mental health support",
+      "why": "The source mentions puberty blockers and hormones but does not characterize pediatric interventions as 'typically reversible'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "they could not find a documented example of a patient under 18 receiving that procedure in the United States",
+      "why": "The source says 'in the research they reviewed' — not specifically 'in the United States'. The geographic qualifier is added."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Legal challenges are expected once the regulation is published in its final form",
+      "why": "Neither the source nor the scaffold mentions expected legal challenges."
+    },
+    {
+      "category": "embellishment",
+      "claim": "state-level responses may further complicate the picture, with some states likely to try to backfill coverage and others to echo the federal restrictions",
+      "why": "No mention of state-level responses in the source or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Programs that took years to build are being dismantled in weeks",
+      "why": "The source does not discuss the timeline of how long programs took to build or how quickly they are being dismantled."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the scientists whose research underpins the medical consensus on gender-affirming care say they are watching federal policy move, as one put it, in a direction the evidence does not support",
+      "why": "This paraphrased quote is not directly attributable to any specific statement in the source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "one of the most significant federal moves against transgender medical care to date",
+      "why": "Editorial characterization not found in the source or scaffold."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 3,
+    "embellishment": 8
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 22,
+  "_meta": {
+    "article_id": "HEA_001",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

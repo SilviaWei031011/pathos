@@ -1,0 +1,158 @@
+{
+  "elements": [
+    {
+      "field": "headline_event",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "date_or_period",
+      "classification": "used_modified",
+      "note": "Changed date to January 2026."
+    },
+    {
+      "field": "primary_location",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "secondary_locations[0]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "secondary_locations[1]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "secondary_locations[2]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "secondary_locations[3]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "core_actors[0]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "core_actors[1]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "core_actors[2]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "core_actors[3]",
+      "classification": "used_modified",
+      "note": "Omitted 'fiber expert' description."
+    },
+    {
+      "field": "core_actors[4]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "core_actors[5]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "core_actors[6]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "core_actors[7]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "core_actors[8]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "core_actors[9]",
+      "classification": "omitted",
+      "note": "Not mentioned in text."
+    },
+    {
+      "field": "core_actors[10]",
+      "classification": "omitted",
+      "note": "Not mentioned in text."
+    },
+    {
+      "field": "trigger",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "key_developments[0]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "key_developments[1]",
+      "classification": "omitted",
+      "note": "Omitted EPN calculation details."
+    },
+    {
+      "field": "key_developments[2]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "key_developments[3]",
+      "classification": "used_modified",
+      "note": "Omitted report name and specific brand names."
+    },
+    {
+      "field": "key_developments[4]",
+      "classification": "used_modified",
+      "note": "Omitted comparison to U.S.-made toilet paper."
+    },
+    {
+      "field": "key_developments[5]",
+      "classification": "omitted",
+      "note": "Omitted bamboo renewable energy detail."
+    },
+    {
+      "field": "key_developments[6]",
+      "classification": "used_modified",
+      "note": "Omitted Kimberly-Clark and Georgia-Pacific."
+    },
+    {
+      "field": "key_developments[7]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "institutional_responses[0]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "institutional_responses[1]",
+      "classification": "used_modified",
+      "note": "Omitted specific conservation criteria."
+    },
+    {
+      "field": "institutional_responses[2]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "human_impact",
+      "classification": "used_modified",
+      "note": "Omitted expert suggestion on price falling."
+    },
+    {
+      "field": "unresolved",
+      "classification": "used_modified",
+      "note": "Omitted bamboo context dependency."
+    }
+  ],
+  "counts": {
+    "used_faithfully": 20,
+    "used_modified": 8,
+    "omitted": 4,
+    "not_applicable": 0
+  },
+  "overall_faithfulness_0_to_100": 75,
+  "_meta": {
+    "article_id": "ENV_007",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "info_usage"
+  }
+}

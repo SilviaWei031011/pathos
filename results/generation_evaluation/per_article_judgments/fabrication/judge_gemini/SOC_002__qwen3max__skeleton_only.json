@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "March 2024... former President Donald Trump... unless extended by the Biden administration",
+      "why": "The source text places the events during the Trump administration, not in 2024 under the Biden administration."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Though nothing was stolen",
+      "why": "The source mentions a break-in at the daycare but does not specify whether anything was taken."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We felt targeted just for being who we are,\" he said.",
+      "why": "This is a fabricated quote attributed to Abukar Mohammed."
+    },
+    {
+      "category": "fabrication",
+      "claim": "reiterating past claims that Somali immigrants were prone to extremism and resistant to assimilation",
+      "why": "The source only states Trump claimed 'the Somalis are ripping off the country'; the specific claims about extremism and assimilation are invented."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"It gave people permission to act on their hate,\" Omar said.",
+      "why": "This is a fabricated quote attributed to Hassan Omar."
+    },
+    {
+      "category": "embellishment",
+      "claim": "marked by unmarked vehicles and agents questioning people near Somali neighborhoods",
+      "why": "The source mentions ICE agents turning up in cars, but does not specify unmarked vehicles or agents questioning people on the street."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The agents weren’t just going after criminals,\" said Kawther Musa... \"They were showing up near schools, grocery stores, and mosques...\"",
+      "why": "This is a completely fabricated quote attributed to Kawther Musa."
+    },
+    {
+      "category": "fabrication",
+      "claim": "estimated 25,000 Somali Americans residing in central Ohio",
+      "why": "The source states the Somali community in Columbus numbers around 60,000 people, not 25,000."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The measure, supported by Mayor Andrew Ginther",
+      "why": "Mayor Andrew Ginther is not mentioned in the source text or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"This is about protecting our neighbors,\" said Councilmember Shayla Favor, who sponsored the legislation.",
+      "why": "Councilmember Shayla Favor and her quote are entirely fabricated; she does not appear in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We built this place to serve our community,\" he said. \"Now we’re spending money on cameras instead of books and toys.\"",
+      "why": "This is a fabricated quote attributed to Abukar Mohammed."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We’re not asking for special treatment,\" said Omar... \"We’re asking to live without fear...\"",
+      "why": "This is a fabricated quote attributed to Hassan Omar."
+    }
+  ],
+  "counts": {
+    "fabrication": 10,
+    "reasonable_inference": 0,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "SOC_002",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

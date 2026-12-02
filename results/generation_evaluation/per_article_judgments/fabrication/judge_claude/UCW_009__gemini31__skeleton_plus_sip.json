@@ -1,0 +1,83 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "the crisis, which escalated following Iran's subsequent missile and drone attacks, has laid bare Europe's internal fractures",
+      "why": "The scaffold mentions Iran's attacks as a trigger but 'laid bare Europe's internal fractures' is editorial embellishment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "London described as defensive",
+      "why": "The scaffold says 'defensive strikes' and the UK agreed; attributing the 'defensive' label specifically to London is a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The sharpest break from Washington's military campaign came from Spain",
+      "why": "Characterizing Spain's stance as 'the sharpest break' is editorial narration not explicitly stated in sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Spain currently stands as the only NATO member not to have bowed to recent pressure from US President Donald Trump to increase defense spending",
+      "why": "The scaffold says 'All NATO members except Spain agreed under Trump pressure to increase defence spending' — this is a fair restatement."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Kaja Kallas notably avoided questioning Washington over the legality or strategic wisdom of the strikes",
+      "why": "Source says she didn't question Washington; adding 'strategic wisdom' is a minor embellishment beyond what's stated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "an orderly and credible political transition in Iran",
+      "why": "Von der Leyen said 'a credible transition in Iran is urgently needed.' The word 'orderly' appears in the scaffold but NOT in the human source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Other European leaders have opted for silence",
+      "why": "The source says Meloni kept a 'low profile,' not that she opted for 'silence.' Slight embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "consumers are bracing for higher energy and food costs",
+      "why": "Sources mention worry about impact on consumers but 'bracing' is narrative embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The conflict has violently reignited the debate over European strategic autonomy",
+      "why": "'Violently reignited' is dramatic editorial language not supported by the sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "European capitals are feeling increasingly exposed",
+      "why": "Plausible inference from the context about changing US priorities and nuclear concerns."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Sweden, Germany, and Poland have recently approached France",
+      "why": "The word 'recently' is not in the sources; the timing is unspecified. Minor inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a continent that still cannot act as a single strategic entity",
+      "why": "Editorial conclusion not directly stated in sources, though consistent with the theme."
+    },
+    {
+      "category": "embellishment",
+      "claim": "whether further massive civilian evacuations will be needed",
+      "why": "The word 'massive' is not in the sources; they say 'tens of thousands' but don't characterize evacuations as 'massive.'"
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 4,
+    "embellishment": 8
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "UCW_009",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

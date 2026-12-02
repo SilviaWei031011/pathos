@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "a coalition of researchers and relationship experts is pushing back",
+      "why": "The word 'coalition' implies organized coordination; the source describes independent researchers, not a coalition."
+    },
+    {
+      "category": "embellishment",
+      "claim": "At its most extreme, the romanticization of intense, volatile connections can trap individuals in dangerous situations",
+      "why": "Editorializing framing not directly stated in the source, though loosely implied by the Dutton/Painter discussion."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a serious argument is often interpreted as a red flag that they have chosen the wrong partner, leading to sudden doubts and breakups",
+      "why": "Source says they 'doubt their commitment after conflict'; 'sudden doubts and breakups' is a plausible but slightly extended inference."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Studies suggest that hormonal contraception can fundamentally affect a person's attraction patterns",
+      "why": "Source says contraception 'can dampen shifts in attraction'; 'fundamentally affect' is a stronger characterization but broadly supported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The science suggests that a successful relationship is not something you find pre-assembled; rather, it is something you build",
+      "why": "Summarizing editorial conclusion not directly quoted from any source, though consistent with Carroll's views."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "individuals may be freed from the burden of questioning their relationships after every conflict",
+      "why": "Reasonable inference from the research discussed, but not explicitly stated in the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Knee found that people with growth-oriented views of love remain more committed through difficulties, viewing conflict as a hurdle to be navigated rather than a sign of cosmic incompatibility",
+      "why": "The 'cosmic incompatibility' phrasing and 'hurdle to be navigated' are not from Knee's findings; Carroll made the growth-belief arguments."
+    },
+    {
+      "category": "embellishment",
+      "claim": "A foundational 1993 study",
+      "why": "The source does not describe the Dutton/Painter study as 'foundational'; this is added characterization."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 3,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "SOC_010",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "lead_type": "soft",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": false,
+    "where": true,
+    "why": false,
+    "how": true
+  },
+  "matches_human_lead_type": false,
+  "differences_vs_human": "Generated lead uses a soft/feature-style opening ('illusion of the cloud shattered') vs human's hard news approach with specific time, details, and attribution. Lacks precise timing (4:30am Sunday), omits Iran's stated justification, and compresses into two sentences.",
+  "quality_0_to_100": 62,
+  "notes": "Well-written but overly editorializing ('illusion shattered'). Missing key specifics: exact time, number of strikes, Iran's stated motive. Reads more like analysis than news lead.",
+  "_meta": {
+    "article_id": "SAT_001",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

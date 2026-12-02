@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": false,
+    "what": true,
+    "when": true,
+    "where": true,
+    "why": true,
+    "how": false
+  },
+  "matches_human_lead_type": true,
+  "differences_vs_human": "Generated lead specifies date (9 March) and mentions 'overnight strikes over the weekend' rather than Monday. Does not name WHO specifically. Uses 'public health officials' generically.",
+  "quality_0_to_100": 72,
+  "notes": "Solid hard lead covering key elements but omits WHO attribution and is slightly less precise on sourcing. Date framing differs from human lead.",
+  "_meta": {
+    "article_id": "ENV_008",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

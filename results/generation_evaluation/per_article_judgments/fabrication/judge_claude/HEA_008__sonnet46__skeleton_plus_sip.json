@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "the accident that sent her to hospital in Swindon for an emergency CT scan would also save her life — or at least give her the chance to understand how much of it remained",
+      "why": "Editorializing/narrative embellishment not stated in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The postcode lottery on drug availability",
+      "why": "The phrase 'postcode lottery' is editorial characterization not used in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The disparity between the resources directed at brain cancers and those directed at more prominent cancer types has long been a source of frustration for patients, families and campaigners in the field",
+      "why": "This general claim about long-standing frustration is not stated in the source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "few cancer diagnoses begin with a piece of luggage",
+      "why": "Reasonable editorial observation, not a factual claim from sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a hope that is not unreasonable in a field where treatment options have evolved considerably in recent years",
+      "why": "Editorial inference about the field's progress, not stated in sources."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The Welsh Government has said that final decision is expected before the end of the year",
+      "why": "Sources say 'later this year' / 'later in the year' — 'before the end of the year' is a slightly different and more specific claim not in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "where new drugs like vorasidenib represent a different approach to managing lower-grade tumours",
+      "why": "Editorial characterization not directly stated in source materials."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "HEA_008",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

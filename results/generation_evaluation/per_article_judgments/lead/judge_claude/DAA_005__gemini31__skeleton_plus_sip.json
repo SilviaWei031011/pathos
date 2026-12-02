@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": false,
+    "what": true,
+    "when": true,
+    "where": true,
+    "why": false,
+    "how": true
+  },
+  "matches_human_lead_type": false,
+  "differences_vs_human": "Human lead is soft/narrative, focusing on a father's grief over his son's body. Generated lead is a hard news summary with casualty figures and broad damage description, lacking the emotional human element.",
+  "quality_0_to_100": 52,
+  "notes": "Competent hard lead but misses the article's emotional tone. Casualty figures may not match source. Generic compared to human's powerful narrative approach.",
+  "_meta": {
+    "article_id": "DAA_005",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

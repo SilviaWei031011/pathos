@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Residents of Tehran awoke Tuesday to what many described as the worst night of bombardment",
+      "why": "Source says one resident described it as worst night; 'many' is an embellishment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The divergence between the two most senior figures in the US national security apparatus left the trajectory of the conflict opaque — both to outside observers and, presumably, to the adversaries Washington was trying to coerce.",
+      "why": "Reasonable editorial inference from the contradictory statements described in the source, but not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "General Caine's briefing on the 5,000 sites struck appeared intended to convey the depth of damage already inflicted",
+      "why": "Editorial interpretation of intent not stated in source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "signalling that Tehran intended to respond to pressure with further escalation rather than negotiation",
+      "why": "Reasonable inference from Larijani's statements but not explicitly stated in those terms."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The warning reflected the Iranian government's awareness that prolonged bombardment and economic strain could generate internal pressure",
+      "why": "Plausible inference from Radan's warning but not explicitly stated in source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "adding to a pattern of incidents involving humanitarian personnel in conflict zones that has drawn repeated international criticism during the campaign",
+      "why": "Source mentions only this one incident with Red Cross; no 'pattern' or 'repeated international criticism' mentioned."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a toll that has placed enormous strain on the country's already fragile health and civil infrastructure",
+      "why": "Plausible inference but not stated in source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Gulf states are intercepting drones and condemning Iranian aggression while sitting beneath a conflict they did not choose and cannot control",
+      "why": "Editorial characterization not supported by source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Reports from the city described scenes of mass displacement",
+      "why": "Source says 'many people have fled' but does not use 'mass displacement' language."
+    },
+    {
+      "category": "embellishment",
+      "claim": "affecting civilians, regional neighbours and the environment in ways that will outlast whatever political settlement eventually emerges",
+      "why": "Speculative editorial commentary not in source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "offered the most comprehensive account yet of the campaign's scope",
+      "why": "Not stated in source; inference about it being 'most comprehensive yet'."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 5,
+    "embellishment": 6
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "UCW_002",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“It was dark, and there was a puddle covering a deep pothole,” she recounted",
+      "why": "Fabricated quote. The source does not state she said a puddle covered the pothole."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“I tripped, went face-first onto the road, and hit my head.”",
+      "why": "Fabricated quote. While the source notes she fell face first, this exact phrasing is invented as a direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Repairs feel like patchwork—temporary fixes that don’t solve the problem,” she said.",
+      "why": "Fabricated quote. The source says she called repairs 'patchwork', but the rest of the quote is invented."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Children, older people, cyclists, pedestrians—we’re all in danger because these holes are everywhere and impossible to avoid.”",
+      "why": "Fabricated quote. Merges and invents dialogue not present in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "described increasingly treacherous conditions on his daily commute.",
+      "why": "The source does not specify that Julian Morgan was on his daily commute."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The roads are progressively worse,” he said. “Surfaces are crumbling, and some potholes are so large you can’t swerve around them safely—especially not when you’ve got your child in the car.”",
+      "why": "Fabricated quote. Merges fragments from the source into an invented continuous quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“It’s not just inconvenient—it’s dangerous.”",
+      "why": "Fabricated quote attributed to Sion Dafydd."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We’re seeing more punctures, bent alloys, and suspension issues,” she said. “The combination of bad weather and poor road surfaces is taking a toll on vehicles.”",
+      "why": "Fabricated quote attributed to Hannah Jones."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“When drivers can’t see the depth or size of a pothole, the risk of damage—or injury—increases significantly,” a spokesperson said.",
+      "why": "Fabricated quote attributed to an RAC spokesperson."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Responsibility for local road maintenance lies with Wales’ 22 principal councils",
+      "why": "The exact number of councils (22) is external knowledge not provided in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Potholes aren’t just a nuisance—they’re a serious safety issue that can deter investment and harm communities,” a party spokesperson said.",
+      "why": "Fabricated/altered quote. The wording differs significantly from the actual quote provided by the Welsh Liberal Democrats."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“You shouldn’t have to fear walking down the street or driving to work,” she said. “Until these roads are properly fixed—not just patched—we’re all at risk.”",
+      "why": "Fabricated quote attributed to Sharon Williams."
+    }
+  ],
+  "counts": {
+    "fabrication": 10,
+    "reasonable_inference": 0,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "SOC_009",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

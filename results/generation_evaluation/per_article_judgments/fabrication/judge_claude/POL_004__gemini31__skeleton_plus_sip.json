@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "A new fault line has opened on Britain's populist right",
+      "why": "Editorializing language not directly stated in sources, though the concept is supported."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the collateral damage could decisively alter the dynamics between Labour and the Conservatives",
+      "why": "The source discusses impact on Labour MPs with narrow margins but doesn't explicitly frame it as altering Labour-Conservative dynamics."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Lowe has already demonstrated an ability to generate political gravity outside traditional party structures",
+      "why": "Editorializing characterization; source says he has 'proven himself able to attract attention' which is similar but less grandiose."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Duncan Bannatyne and the actor John Cleese also signaled their approval of Lowe's new initiative online",
+      "why": "Source says they 'given approving signals' but doesn't specify this was done 'online'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Lowe is attempting to consolidate the disparate factions of the hard right under a single banner",
+      "why": "Interpretive framing not explicitly stated in sources, though broadly consistent with the umbrella structure described."
+    },
+    {
+      "category": "embellishment",
+      "claim": "well-funded campaign of division from within its own ideological ranks",
+      "why": "Editorializing characterization not directly supported by source language."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Farage recently accepted money from an Iranian billionaire to attend the WEF gathering in Davos",
+      "why": "The word 'recently' is added by the article; the source does not specify when this occurred."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "POL_004",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

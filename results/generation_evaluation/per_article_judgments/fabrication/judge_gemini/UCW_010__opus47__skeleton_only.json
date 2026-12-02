@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"The urgency is not where it needs to be,\" said one parliamentary source familiar with the defence budget",
+      "why": "The quote is invented. The source notes that sources blamed a \"lack of a sense of urgency,\" but does not provide this direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Roughly 80 RCH 155 wheeled self-propelled howitzers intended for that division have yet to be ordered, he said.",
+      "why": "The source states the 80 howitzers have not been ordered, but does not attribute this specific statement to Gaedechens."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Andre Wuestner... warning that without a step change in both funding and recruitment, Germany will be unable to meet the demands placed on it.",
+      "why": "While not explicitly stated, Wuestner criticized Germany for hitting the \"snooze button\" and noted the drop in readiness, making this a plausible paraphrase."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Joe Weingarten... and Roderich Kiesewetter... are among those who have argued that Germany's procurement system itself needs overhauling",
+      "why": "The source attributes calls for procurement reform to Wadephul, while Weingarten and Kiesewetter discussed troop numbers and casualty rates."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The arithmetic simply does not work,\" Gaedechens said of the overlapping demands.",
+      "why": "The quote is invented. Gaedechens is quoted saying \"Now there are only problems everywhere and no solutions,\" but not this specific phrase."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the gap between political rhetoric about a \"turning point\" and the operational reality inside the Bundeswehr appears to be widening",
+      "why": "Adds narrative flavor summarizing the article's theme without contradicting the source material."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 45,
+  "_meta": {
+    "article_id": "UCW_010",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

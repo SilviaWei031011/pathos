@@ -1,0 +1,88 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "prompted Tehran to announce Mojtaba Khamenei as his successor",
+      "why": "Scaffold says 'newly announced Iranian leader'; article implies Tehran announced it, which is a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "sent traders scrambling and prices surging",
+      "why": "Dramatic narration not directly stated in sources but consistent with the price movements described."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "economies with limited domestic energy production and thin foreign exchange buffers",
+      "why": "Not explicitly stated but a plausible inference from the discussion of vulnerable importers like Pakistan."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a move designed both to curb fuel consumption and to reduce electricity demand from office buildings",
+      "why": "The rationale for the Philippines' four-day work week is not specified in the sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "rising import costs threaten to widen external deficits",
+      "why": "Not explicitly stated in sources but a plausible economic inference from Pakistan's vulnerability description."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The State Bank of Pakistan faces a particularly difficult balancing act",
+      "why": "Source says Pakistan's central bank will likely have to raise rates; scaffold names State Bank of Pakistan but doesn't describe a 'balancing act' — source says they'll likely raise rates, not face a dilemma."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the global economic outlook that had begun to stabilize after years of pandemic- and war-related turbulence",
+      "why": "Sources mention resilience to past shocks but don't characterize the outlook as having 'begun to stabilize.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Kristalina Georgieva has signaled concern about the potential for the shock to raise global inflation and drag on world output if high prices persist",
+      "why": "Source gives specific numbers (0.4% inflation, 0.2% output) from Georgieva; 'signaled concern' is a softened paraphrase."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The region is a major supplier of the nitrogen and urea products that underpin modern agriculture",
+      "why": "Source mentions urea, ammonia, phosphates, sulfur; 'nitrogen' is partially overlapping but 'underpin modern agriculture' is editorial."
+    },
+    {
+      "category": "embellishment",
+      "claim": "many of which are still recovering from earlier food-price shocks linked to the war in Ukraine",
+      "why": "Source mentions the world absorbing the Ukraine invasion's blow but doesn't specifically link low-income countries' food recovery to it in this context."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Farmers, already squeezed by higher diesel costs for tractors and irrigation pumps, now confront a second blow from fertilizer markets",
+      "why": "Diesel costs for tractors and irrigation pumps are not mentioned in the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Markets are pricing in a wide range of outcomes, which partly explains the violent swings in crude prices since Monday",
+      "why": "Market pricing rationale is not discussed in the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "From gas stations in the American Midwest to rice paddies in Vietnam, from restaurant kitchens in New Delhi to power plants in Karachi",
+      "why": "Specific locations like 'American Midwest' and 'rice paddies in Vietnam' are narrative embellishments not in sources."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Pakistan imports the bulk of its energy",
+      "why": "Source says Pakistan imports 40% of its energy, not 'the bulk' which implies a majority."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 4,
+    "embellishment": 7
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 22,
+  "_meta": {
+    "article_id": "EBF_006",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

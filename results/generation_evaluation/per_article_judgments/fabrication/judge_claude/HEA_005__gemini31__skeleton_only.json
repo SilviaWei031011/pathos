@@ -1,0 +1,83 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "For decades, the battle against dangerously high cholesterol has been fought with daily pills, strict dietary regimens, and a suite of ongoing lifestyle modifications.",
+      "why": "Narrative framing not directly stated in sources, though generally true and not contradicted."
+    },
+    {
+      "category": "embellishment",
+      "claim": "shifting the paradigm from chronic disease management to a single, permanent genetic intervention",
+      "why": "Editorializing language not present in source material, though the concept is implied."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Over years of study, researchers drew on extensive genetic findings",
+      "why": "The word 'extensive' is embellishment; sources say 'genetic findings' without that qualifier."
+    },
+    {
+      "category": "embellishment",
+      "claim": "who were struggling with uncontrolled, dangerously high cholesterol levels",
+      "why": "Sources say 'people at high risk from uncontrolled cholesterol' but don't specifically describe the 15 participants this way."
+    },
+    {
+      "category": "fabrication",
+      "claim": "demonstrated rapid and significant changes in the participants' blood lipid profiles",
+      "why": "The word 'rapid' is arguably supported by 'within two weeks,' but 'blood lipid profiles' as a phrase is not in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the geographic footprint of this research is now rapidly expanding",
+      "why": "Sources say U.S. sites are opening and next-step study planned, but 'rapidly expanding' is editorial embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "has captured the attention of the broader medical and scientific communities",
+      "why": "Not directly stated in sources; inferred from expert quotes and interest."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Because the therapies permanently alter the patient's DNA, the threshold for safety is exceptionally high",
+      "why": "Reasonable but editorializing; sources discuss permanence and safety concerns but don't use 'threshold' language."
+    },
+    {
+      "category": "embellishment",
+      "claim": "do not inadvertently splice or disable other, vital segments of the patient's genetic code",
+      "why": "Sources mention off-target concerns but don't use the word 'splice' or elaborate this way."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "those for whom traditional medications have failed or who have severe genetic predispositions to dangerous blood fat levels",
+      "why": "Sources say 'people at very high risk' and mention inherited genes; the specific phrasing is an inference."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Eli Lilly has announced that U.S. study sites for its related research are opening",
+      "why": "Source says 'A Lilly spokesperson said U.S. study sites are opening' — not a formal announcement by Eli Lilly."
+    },
+    {
+      "category": "embellishment",
+      "claim": "offering a potential lifeline where other treatments have fallen short",
+      "why": "Dramatic language not in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the journey from early clinical testing to a widely available treatment will require years of rigorous scientific and medical validation",
+      "why": "Reasonable but not explicitly stated in sources; editorial conclusion."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 1,
+    "embellishment": 10
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "HEA_005",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

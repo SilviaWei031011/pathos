@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "sparking a political debate over funding and responsibility",
+      "why": "Embellishment framing; the scaffold mentions political responses but doesn't describe it as a 'sparked debate'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"I went face first and hit my head on the road,\" Ms Williams told BBC Radio Wales Phone In.",
+      "why": "The actual quote is slightly different; she said 'I ended up falling over, and I hit my head on the road' — not 'I went face first'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "\"The roads are just crumbling away,\" he said",
+      "why": "The actual quote was 'road surfaces crumbling' and 'literally crumbling'; 'just crumbling away' is a paraphrased/altered quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The roads are getting worse and more dangerous,\" Mr Dafydd said.",
+      "why": "The source quotes Dafydd saying 'roads are getting worse' and potholes 'can be very dangerous' separately; this combined quote is fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Water seeps into cracks in the road surface, freezes, expands, and then thaws, weakening the structure until it collapses under traffic.",
+      "why": "This freeze-thaw mechanism explanation is not in the source article or scaffold; attributed to RAC but not supported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "ahead of the next Senedd election",
+      "why": "No mention of an upcoming Senedd election in the source or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We want to see a guarantee introduced so we can improve safety on our roads,\" he said.",
+      "why": "This is not the actual quote from Sam Rowlands; the real quote is different in wording."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"People across Wales have had to put up with deteriorating transport infrastructure because Labour has failed to give councils a sustainable funding settlement to get on with the job,\" he argued.",
+      "why": "This is a fabricated/altered quote; the actual quote uses different phrasing ('paying the price', 'inability')."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "his young son",
+      "why": "The source says 'my son' but doesn't specify the son is young; reasonable inference from context of parental worry."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a growing winter of discontent on Wales's roads",
+      "why": "Narrative flourish not supported by source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The coming months will test whether the promised funding and accelerated repairs can outpace the deterioration",
+      "why": "Speculative editorial commentary not in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 1,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 38,
+  "_meta": {
+    "article_id": "SOC_009",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

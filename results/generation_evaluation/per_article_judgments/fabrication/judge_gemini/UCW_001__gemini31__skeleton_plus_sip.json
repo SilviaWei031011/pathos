@@ -1,0 +1,23 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "The president was reportedly encouraged to consider such bold maneuvers [deploying elite troops] by the apparent success of a US operation... that captured Venezuelan President Nicolás Maduro.",
+      "why": "The source links the Maduro operation to Trump's confidence entering the broader confrontation, not specifically to the idea of deploying elite troops."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 0
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "UCW_001",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

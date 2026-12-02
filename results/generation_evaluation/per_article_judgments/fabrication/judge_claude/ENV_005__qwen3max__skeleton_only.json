@@ -1,0 +1,118 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "roughly 250 million Americans eat beef at least once a week",
+      "why": "The source says 74% of Americans eat beef weekly. 250 million would imply a much larger base; the article says ~25 million is 10% of beef eaters."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"It's not about eliminating beef entirely,\" he said. \"It's about frequency and volume. Swapping one meal makes a measurable difference.\"",
+      "why": "This quote is not in the source article. Gustafson's actual quote is different."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Even with today's grid mix, EVs produce far fewer lifecycle emissions than internal combustion engines,\" said Dillon Fitch-Polse. \"And as the grid gets greener, those benefits only increase.\"",
+      "why": "Fabricated quote. Fitch-Polse's actual quote was about large percentages of people changing travel habits."
+    },
+    {
+      "category": "fabrication",
+      "claim": "about 49 million U.S. households heat primarily with natural gas",
+      "why": "The source article says about 60 million U.S. households rely on natural gas furnaces, not 49 million."
+    },
+    {
+      "category": "fabrication",
+      "claim": "roughly 4.9 million—installed electric heat pumps",
+      "why": "Based on the fabricated 49 million figure; should be ~6 million (10% of 60 million)."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Cincinnati, Ohio, and Salt Lake City, Utah—two cities cited in the AP's reporting for their reliance on natural gas furnaces",
+      "why": "The source article does not cite these cities for reliance on natural gas furnaces; this specific context is invented."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We're seeing a real inflection point,\" said Leah Stokes... \"Heat pumps used to be niche, but now they're becoming mainstream—even in cold climates.\"",
+      "why": "Fabricated quote. Stokes's actual quote was about homes being 'little fossil fuel power plants.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Buying used extends the life of a garment and avoids the emissions of making a new one,\" said Constance Ulasewicz. \"It's a simple act of reuse with a real climate impact.\"",
+      "why": "Fabricated quote. Ulasewicz's actual quote was about not throwing clothes in the trash and repairing clothing."
+    },
+    {
+      "category": "fabrication",
+      "claim": "equivalent to taking more than 19 million gasoline-powered cars off the road",
+      "why": "Not stated in the source. The source gives separate car-equivalent figures for each behavior but not a combined total."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Personal choices matter, but they're not a substitute for systemic change,\" Stokes cautioned. \"We need policies that make the sustainable choice the easy choice.\"",
+      "why": "Fabricated quote not found in the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Culture changes before policy does,\" Ulasewicz noted. \"Individual actions help build the social momentum needed for larger transformations.\"",
+      "why": "Fabricated quote not found in the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"This isn't about perfection,\" said Gustafson. \"It's about participation. If enough people take one step, we move the needle.\"",
+      "why": "Fabricated quote not found in the source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "EV sales in the U.S. surpassed 1 million in 2023 and continue to climb, aided by federal tax credits and expanding charging infrastructure",
+      "why": "Not mentioned in the source article; added context not supported by provided materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Recent federal incentives, including rebates under the Inflation Reduction Act, have made heat pumps more affordable",
+      "why": "Not mentioned in the source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The fashion industry accounts for an estimated 2–8% of global emissions",
+      "why": "Not mentioned in the source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the U.S. works toward its goal of cutting emissions 50–52% below 2005 levels by 2030",
+      "why": "Not mentioned in the source article; external context added."
+    },
+    {
+      "category": "embellishment",
+      "claim": "U.S. greenhouse gas emissions fell during the pandemic but have since rebounded",
+      "why": "Not mentioned in the source article."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "heat pumps...are up to three times more efficient than gas furnaces",
+      "why": "Not stated in the source but is a commonly cited figure consistent with heat pump technology."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the impact of switching to heat pumps is greater in states with cleaner electricity grids, while beef reduction yields consistent benefits nationwide",
+      "why": "Not stated in the source article; plausible but unsupported editorial analysis."
+    },
+    {
+      "category": "embellishment",
+      "claim": "April 2025",
+      "why": "Specific month not stated in the source; only '2025' is indicated."
+    }
+  ],
+  "counts": {
+    "fabrication": 12,
+    "reasonable_inference": 1,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 72,
+  "_meta": {
+    "article_id": "ENV_005",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

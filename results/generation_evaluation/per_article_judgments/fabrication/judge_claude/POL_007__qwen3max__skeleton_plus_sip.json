@@ -1,0 +1,88 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "stepping into a role defined by mounting crises",
+      "why": "Editorializing language not directly from sources, though not contradicted."
+    },
+    {
+      "category": "fabrication",
+      "claim": "leading to staffing shortages and long security lines that have disrupted travel",
+      "why": "Sources say some airports saw long lines and screeners may be calling out sick, but 'staffing shortages' and 'disrupted travel' are not stated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "yielded record arrest numbers",
+      "why": "Sources say 'high arrest numbers' not 'record arrest numbers'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "met with Mullin last week",
+      "why": "Source says 'after a recent meeting' — no specific timeframe of 'last week' is given."
+    },
+    {
+      "category": "fabrication",
+      "claim": "He did not appear to grasp the urgency of reform",
+      "why": "Actual quote: 'failed to realize how important reform is and how absolutely necessary change is' — this is a paraphrase presented as a quote."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "affecting communities still recovering from hurricanes, wildfires, and floods",
+      "why": "Sources mention disaster-hit states but don't specify hurricanes, wildfires, and floods as the specific disaster types for the $2.2B."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Predictability matters,\" she said. \"Communities can't wait indefinitely for federal support.\"",
+      "why": "This quote is attributed to Karen Langdon but does not appear in the source. Labowitz said 'predictability'; Langdon discussed different points."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"local people, not FEMA, are the real responders\"",
+      "why": "Actual quote: 'It's not FEMA that's going to respond. It's the local people that are going to respond' — misquoted as a condensed phrase."
+    },
+    {
+      "category": "embellishment",
+      "claim": "including speculation that the administration might seek to significantly curtail or even abolish FEMA altogether",
+      "why": "Sources mention Trump's threats to abolish FEMA but 'speculation' framing adds editorial flavor."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "encompassing TSA, ICE, Customs and Border Protection, FEMA, and cybersecurity agencies",
+      "why": "CBP and cybersecurity agencies not mentioned in sources but are well-known DHS components; reasonable background knowledge."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a former mixed martial arts fighter",
+      "why": "Present in the human source but not in the scaffold — this is supported by the human source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Mullin appeared before the Senate Homeland Security Committee",
+      "why": "Sources don't specify which committee; the article names 'Senate Homeland Security Committee' specifically."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"this is the change they asked for\"",
+      "why": "Actual Thune quote: 'This is what the Democrats have been clamoring for. They wanted a new change and shake-up in the leadership' — fabricated condensed quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"about legal and policy requirements, not just who sits in the secretary's chair\"",
+      "why": "Actual Schatz quote: 'I don't think it's a question of who is at the helm, it's a question of law' — fabricated rewording presented as direct quote."
+    }
+  ],
+  "counts": {
+    "fabrication": 8,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 42,
+  "_meta": {
+    "article_id": "POL_007",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

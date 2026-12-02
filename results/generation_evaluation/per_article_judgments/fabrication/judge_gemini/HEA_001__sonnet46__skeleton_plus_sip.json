@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "she explained... She described... She added... She said",
+      "why": "The generated article repeatedly uses she/her pronouns for Jess McLaughlin, but the human source explicitly states that McLaughlin uses they/them pronouns."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Transgender youth already face elevated rates of depression and suicidality, and access to affirming care has been associated in research with improved mental health outcomes.",
+      "why": "Neither the scaffold nor the human source mentions specific research on depression/suicidality rates or improved mental health outcomes."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the invocation of phalloplasty appeared to be designed to alarm rather than to accurately describe what care is actually being provided to minors.",
+      "why": "Inferring the motive behind citing a $150,000 surgery that isn't performed on minors is a plausible editorial interpretation of McCreight's findings."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "HEA_001",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

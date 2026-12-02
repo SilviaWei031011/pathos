@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "traveled from Pennsylvania to New York City to participate in the demonstration",
+      "why": "The sources state the suspects attacked the anti-Islam protest by throwing explosives at protesters, not that they participated in it."
+    },
+    {
+      "category": "fabrication",
+      "claim": "attempting and conspiring to use a weapon of mass destruction, which carries a maximum sentence of life in prison",
+      "why": "The sources do not mention a conspiracy charge for the WMD or a maximum sentence of life in prison."
+    },
+    {
+      "category": "fabrication",
+      "claim": "and using an explosive device during a crime of violence.",
+      "why": "This specific charge is not listed among the five offenses detailed in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“New York City will not tolerate violence or attempts to incite terror among our residents,” he said. “I am grateful to the NYPD officers...",
+      "why": "This is a fabricated quote. The source contains different exact quotes and paraphrases for Mayor Mamdani's statement."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "arraigned before Federal Magistrate Judge Gary Stein",
+      "why": "The source notes Stein signed the criminal complaint and they were to be arraigned, making it a plausible inference he would preside."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The use of the weapon of mass destruction statute, typically associated with large-scale terrorist plots...",
+      "why": "Adds flavor and context about the statute not present in the source, but does not contradict it."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The case will likely focus on the defendants’ stated motives, their construction and transportation of the devices...",
+      "why": "Journalistic narration about the future focus of the case, not explicitly in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The peaceful resolution... averted a tragedy, but the criminal complaint paints a picture of a plot that, if successful, could have had deadly consequences...",
+      "why": "Dramatic narration summarizing the event's potential impact, supported by the facts but adding flavor."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "CLJ_001",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

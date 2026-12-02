@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The decision...has ignited a fierce political debate over national identity and the legacy of Winston Churchill",
+      "why": "\"national identity\" framing is editorializing beyond what the sources state."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The polling and analytics firm YouGov was among the core actors involved in the landscape of this public opinion gathering",
+      "why": "YouGov conducted an independent poll; it was not involved in the Bank's consultation process."
+    },
+    {
+      "category": "embellishment",
+      "claim": "uniting party leaders who rarely align on domestic policy",
+      "why": "Not stated in sources; editorial embellishment about how rarely they agree."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The complex, non-uniform textures found in nature—such as fur, feathers, and natural habitats—are expected to provide an ideal canvas for the advanced printing techniques",
+      "why": "Source mentions moving elements like bird wings/deer running, not fur/textures as anti-counterfeiting aids."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "ensuring the focus remains strictly on undomesticated native species",
+      "why": "The Bank said household pets won't be allowed, but didn't explicitly say only 'undomesticated native species'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "This panel will spend the coming months deliberating",
+      "why": "Sources say shortlist will be presented in summer but don't specify months of deliberation."
+    },
+    {
+      "category": "embellishment",
+      "claim": "one of the most significant aesthetic and cultural changes to the currency in modern history",
+      "why": "Subjective characterization not supported by sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the next series of banknotes will feature native British wildlife on their reverse sides...flora and fauna",
+      "why": "Sources say wildlife, not flora; the article adds 'flora' without support."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 22,
+  "_meta": {
+    "article_id": "EBF_008",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Other communities that have pursued similar concepts, from Traverse City to Burlington, Vermont, have faced parallel debates about neighborhood acceptance, zoning and permanence.",
+      "why": "The source states Traverse City closed an encampment and expanded shelter, but does not say it pursued modular pods or faced zoning debates about them."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "city leaders say they now see the pods as a potentially safer, more dignified alternative to the tent encampments",
+      "why": "The source attributes the view of pods as a safe/clean alternative to local residents, though it is plausible city leaders share this view."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "organizations that would actually operate the pod community and provide case management, supportive services and day-to-day oversight",
+      "why": "The source mentions seeking 'service contractors' for 'housing support efforts,' making these specific duties a plausible inference."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Outcomes have varied widely, often depending less on the pods themselves than on the quality of the services wrapped around them...",
+      "why": "Inferred from the source's mention of Burlington's increased length of stay and advocates questioning the transition to long-term housing."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a silence that has fueled speculation and, in some neighborhoods, concern.",
+      "why": "The source notes Kalamazoo residents had location concerns, but does not state Lansing's undisclosed locations have fueled neighborhood speculation."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Advocates have pointed out that enforcement actions can displace people from established locations without providing a clear alternative...",
+      "why": "The source notes the juxtaposition of enforcement and winter risks, but does not explicitly quote advocates making this specific argument."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 3,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "SOC_005",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

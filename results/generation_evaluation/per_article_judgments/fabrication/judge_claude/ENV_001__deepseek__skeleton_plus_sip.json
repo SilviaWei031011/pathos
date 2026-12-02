@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "amid criticism that the bloc is weakening its green ambitions under pressure from right-wing political forces and industry lobbying",
+      "why": "The source mentions 'rightwing populists' but does not mention 'industry lobbying' as a source of pressure."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Her focus regarding water services is universal affordability rather than specifying whether systems should be publicly or privately managed.\"",
+      "why": "This is presented as a direct quote from Roswall but is actually paraphrased scaffold language, not a quote she gave."
+    },
+    {
+      "category": "embellishment",
+      "claim": "This proposal emerges against a backdrop of heightened security concerns in Europe and growing environmental strain.",
+      "why": "General contextual framing not explicitly stated in the source, though broadly implied."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the traditional separation between environmental health and national security is obsolete",
+      "why": "Roswall did not explicitly say this; it is an editorial characterization of her position."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the extent to which national defence ministries will embrace and fund ecological restoration as a security tool is untested",
+      "why": "Editorial analysis not present in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "she is attempting to forge a new political consensus for environmental action in an increasingly uncertain world",
+      "why": "Editorial interpretation not directly supported by source quotes."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "where sewage pollution has provoked public outrage",
+      "why": "The source mentions government attention to sewage problems but does not explicitly describe 'public outrage'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Countries should invest in nature and use it as a form of border protection because it can both improve security and increase biodiversity,\" Roswall said.",
+      "why": "Presented as a direct quote but is scaffold paraphrase. Actual quote was 'Investing in nature and using nature as a natural border control...'"
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 1,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 25,
+  "_meta": {
+    "article_id": "ENV_001",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

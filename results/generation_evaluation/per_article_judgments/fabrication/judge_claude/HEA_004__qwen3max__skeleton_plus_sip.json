@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "The U.S. Food and Drug Administration has begun exploring frameworks for evaluating AI-based clinical support tools, though consumer-facing chatbots like ChatGPT Health currently fall outside its purview unless marketed as medical devices.",
+      "why": "No mention of the FDA or any regulatory framework exploration in the scaffold or human source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "\"People are already using these tools,\" said Dr. Robert Wachter... \"The question isn't whether they'll be used—it's how we can guide people to use them responsibly.\"",
+      "why": "This quote is not found in the human source article or scaffold. Wachter's actual quotes differ."
+    },
+    {
+      "category": "embellishment",
+      "claim": "\"Right now, they're mostly reactive,\" he said. \"But if they could guide the conversation like a good doctor—probing for symptoms, clarifying timelines, checking for red flags—that would be a game-changer.\"",
+      "why": "This specific quote is fabricated. Wachter's actual quote about follow-ups uses different wording ('more doctor-ish')."
+    },
+    {
+      "category": "embellishment",
+      "claim": "\"They can help you prepare questions for your doctor or explain what a lab result might mean,\" Wachter said. \"But if you're having chest pain, trouble breathing, or a sudden severe headache? Call 911. Don't ask a chatbot.\"",
+      "why": "This specific quote is not in the source article. Wachter discussed emergency symptoms but not with these exact words."
+    },
+    {
+      "category": "embellishment",
+      "claim": "\"Patients and physicians alike need to maintain a healthy skepticism,\" said Dr. Lloyd Minor",
+      "why": "Minor's actual quote uses 'a degree of healthy skepticism' and doesn't include 'physicians alike' or the rest of this quote."
+    },
+    {
+      "category": "embellishment",
+      "claim": "\"These models are powerful, but they're not infallible. They should never be the sole basis for a health decision.\"",
+      "why": "This is not Minor's actual quote. His real quote says 'you should never be relying just on what you're getting out of a large language model.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "\"Giving your medical records to a large language model is not the same as giving them to a new doctor. The privacy safeguards are fundamentally different.\"",
+      "why": "Minor's actual quote says 'uploading their medical chart' and 'handing it to a new doctor' with 'completely different privacy standards.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "\"The problem wasn't the model's knowledge,\" said Adam Mahdi... \"People often left out key details, and the chatbots sometimes mixed accurate advice with incorrect or irrelevant information.\"",
+      "why": "Mahdi's actual quote is 'That was not the problem' and 'The place where things fell apart was during the interaction.' Rest is paraphrased as quote."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "privacy advocates warn that terms of service can change, and enforcement mechanisms remain limited compared to HIPAA's penalties",
+      "why": "Not stated in source materials but is a reasonable inference from the privacy discussion."
+    },
+    {
+      "category": "embellishment",
+      "claim": "suggesting a controlled rollout as the company monitors performance and user feedback",
+      "why": "The waiting list is mentioned but the reason (monitoring performance and feedback) is not stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "from minor rashes to medication side effects",
+      "why": "Specific examples not mentioned in source materials; added as illustrative color."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 9
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 42,
+  "_meta": {
+    "article_id": "HEA_004",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The emergency meeting—moved up from Thursday...",
+      "why": "The source materials describe it as an 'advanced' or 'accelerated high-level session,' not an 'emergency meeting.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Annexation violates the U.N. Charter and core principles of international law... It directly contradicts even President Trump’s own stated plan...”",
+      "why": "This is a fabricated direct quote. The source provides different exact wording for Mansour's statement."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The world’s attention will be in Washington tomorrow, not here,” Saar said...",
+      "why": "This is a fabricated direct quote. The source paraphrases Saar's remark about the world's attention."
+    },
+    {
+      "category": "fabrication",
+      "claim": "asserting that “no nation has a stronger documented and biblical connection” to the territory",
+      "why": "This is a fabricated direct quote. The source quotes Saar saying 'historical and documented right to the land of the Bible.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Israeli Energy Minister Eli Cohen acknowledged last week that the policy effectively establishes...",
+      "why": "The source says the process was launched 'in the last several weeks' but does not specify Cohen made his remarks 'last week.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "Foreign Minister Ishaq Dar emphasized that “Israel’s settlement project has no legal validity under international law”",
+      "why": "This is a fabricated direct quote. The scaffold provides this exact phrasing as a paraphrase of Pakistan's position, not a quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“This is an action-oriented initiative,” he [Waltz] said",
+      "why": "This is a fabricated direct quote. The scaffold paraphrases Waltz describing the board as action-oriented."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Our futures are intertwined,” he [Tamir] said.",
+      "why": "This is a fabricated direct quote. The source article quotes Tamir saying 'Our futures are interdependent.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "Indonesian Foreign Minister Retno Marsudi attended Wednesday’s session",
+      "why": "The name 'Retno Marsudi' is not provided in the input scaffold or human source article; it is a hallucinated named entity."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Gaza must not remain trapped between war and peace,” she [Cooper] said. “We have a chance to help create a better future for both Israelis and Palestinians.”",
+      "why": "These are fabricated direct quotes. The source provides different exact wording ('no man's land between peace and war') and paraphrases the rest."
+    }
+  ],
+  "counts": {
+    "fabrication": 8,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "UCW_004",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "shattered cities, remote villages, and isolated mountain camps",
+      "why": "\"remote villages\" not mentioned in source; embellishment of the scope of destruction."
+    },
+    {
+      "category": "embellishment",
+      "claim": "brought down buildings and infrastructure",
+      "why": "Source mentions damaged roads and buildings shaking but doesn't specifically say buildings were brought down broadly."
+    },
+    {
+      "category": "embellishment",
+      "claim": "severely disrupted communications",
+      "why": "Source mentions communication difficulties implicitly but doesn't explicitly state communications were severely disrupted."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The disruption to communication networks has made it extraordinarily difficult for authorities to account for all foreign nationals",
+      "why": "Not explicitly stated in source; inferred from difficulty contacting some groups."
+    },
+    {
+      "category": "embellishment",
+      "claim": "overwhelmed hospitals",
+      "why": "No mention of hospitals being overwhelmed in the source article or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "continue to terrorize the local population",
+      "why": "Editorializing not supported by specific source claims."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Rescue operations in the Everest area... are heavily dependent on weather conditions and the cessation of aftershocks",
+      "why": "Plausible inference but not explicitly stated in source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Alex Staniforth, a British climber from Chester, described the terrifying ordeal, stating that he feared for his life as the avalanche descended upon the mountain",
+      "why": "Source says his Twitter account (administered from UK) reported this; Staniforth didn't directly state it himself in that manner."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The destruction of the route below them has left them marooned at high altitude",
+      "why": "Plausible inference from Mazur's tweet about icefall team and being on a 'tiny island' but not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "collapsed buildings of Kathmandu",
+      "why": "Source doesn't specifically mention collapsed buildings in Kathmandu."
+    },
+    {
+      "category": "embellishment",
+      "claim": "transformed the landscape in an instant",
+      "why": "Dramatic embellishment not directly from source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The tremors were felt over a vast geographic area. The seismic waves rolled through western Nepal, affecting areas such as Tansen, and were felt as far away as Sikkim in India",
+      "why": "Source mentions Sikkim as a destination reached by bus, not necessarily where tremors were felt."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a military climbing unit stationed on the mountain",
+      "why": "Source says a team of six British soldiers hoping to reach the summit; 'stationed on the mountain' implies a military posting."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "international rescue and assistance efforts are rapidly mobilizing",
+      "why": "Source mentions British charities and UK experts but doesn't describe broad international mobilization."
+    },
+    {
+      "category": "embellishment",
+      "claim": "wait anxiously for the sound of approaching rescue helicopters",
+      "why": "Narrative embellishment not from source."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 4,
+    "embellishment": 8
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "DAA_008",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

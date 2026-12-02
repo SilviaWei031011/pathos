@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"The defendant spent more than a year preparing to impose martial law in order to remove political opponents and consolidate power,\" the prosecution stated",
+      "why": "This is presented as a direct quote from the prosecution in court on Tuesday, but the source material presents this as a summary finding, not a direct quote."
+    },
+    {
+      "category": "embellishment",
+      "claim": "In an unprecedented legal move that has gripped the nation",
+      "why": "The article notes Chun Doo-hwan faced a death sentence too, so it's not unprecedented. 'Gripped the nation' is unsupported editorializing."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "South Korea...is considered a de facto abolitionist country, making an actual execution of Yoon highly improbable even if the sentence were upheld",
+      "why": "The 'de facto abolitionist' label is not stated in sources but is a reasonable inference from no executions since 1997 and courts rarely issuing death."
+    },
+    {
+      "category": "embellishment",
+      "claim": "As the court adjourned to deliberate, the nation was left awaiting a judgment that will not only determine the fate of a former president but also offer a definitive legal interpretation",
+      "why": "Editorializing/narrative embellishment not supported by source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The verdict will answer a fundamental question: were the events of December 2024 a president's lawful last resort, or an attempted coup? The answer will resonate through the country's politics and history for years to come.",
+      "why": "Narrative embellishment and editorializing not found in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "carefully distancing the executive branch from the court's specific decision",
+      "why": "Interpretive characterization not stated in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "highlighting how sentences from multiple trials could accumulate",
+      "why": "The word 'accumulate' is an inference; Park said other sentences 'could matter' if Yoon avoids death/life, but accumulation is implied."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The events of December 2024 unfolded with a speed and intensity that shocked South Korea",
+      "why": "Narrative embellishment; sources describe turmoil but don't use 'speed and intensity that shocked.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "including Cho",
+      "why": "The sources say Lee appointed three independent counsels but do not specify that Cho was directly one of the three appointed by Lee."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 22,
+  "_meta": {
+    "article_id": "CLJ_006",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

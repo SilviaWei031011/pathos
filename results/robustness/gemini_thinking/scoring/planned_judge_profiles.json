@@ -1,0 +1,256 @@
+{
+  "gpt54": {
+    "expected_response_model": "gpt-5.4-2026-03-05",
+    "emotion": {
+      "endpoint": "https://api.openai.com/v1/responses",
+      "model": "gpt-5.4",
+      "reasoning": {
+        "effort": "none"
+      },
+      "text": {
+        "format": {
+          "type": "json_object"
+        }
+      },
+      "max_output_tokens": 512,
+      "not_sent": [
+        "temperature",
+        "top_p"
+      ]
+    },
+    "distance": {
+      "endpoint": "https://api.openai.com/v1/chat/completions",
+      "model": "gpt-5.4",
+      "temperature": 0,
+      "top_p": 1,
+      "max_completion_tokens": 3000,
+      "not_sent": [
+        "reasoning_effort",
+        "response_format"
+      ]
+    }
+  },
+  "deepseek_v4_pro": {
+    "expected_response_model": "deepseek-v4-pro",
+    "emotion": {
+      "endpoint": "https://api.deepseek.com/chat/completions",
+      "model": "deepseek-v4-pro",
+      "temperature": 0,
+      "max_tokens": 512,
+      "response_format": {
+        "type": "json_object"
+      },
+      "extra_body": {
+        "thinking": {
+          "type": "disabled"
+        }
+      },
+      "not_sent": [
+        "top_p"
+      ]
+    },
+    "distance": {
+      "endpoint": "https://api.deepseek.com/chat/completions",
+      "model": "deepseek-v4-pro",
+      "temperature": 0,
+      "max_tokens": 2500,
+      "proposed_max_tokens": 2500,
+      "max_tokens_confirmation_required": false,
+      "max_tokens_evidence": "runner 默认值；历史启动参数未记录",
+      "response_format": {
+        "type": "json_object"
+      },
+      "extra_body": {
+        "thinking": {
+          "type": "disabled"
+        }
+      },
+      "not_sent": [
+        "top_p"
+      ]
+    }
+  },
+  "sonnet46": {
+    "deferred": false,
+    "request_model": "claude-sonnet-4-6",
+    "endpoint": "https://api.anthropic.com/v1/messages",
+    "emotion": {
+      "temperature": 0,
+      "max_tokens": 512,
+      "not_sent": [
+        "thinking",
+        "top_p"
+      ],
+      "model": "claude-sonnet-4-6",
+      "endpoint": "https://api.anthropic.com/v1/messages"
+    },
+    "distance": {
+      "temperature": 0,
+      "max_tokens": 3000,
+      "not_sent": [
+        "thinking",
+        "top_p"
+      ],
+      "model": "claude-sonnet-4-6",
+      "endpoint": "https://api.anthropic.com/v1/messages"
+    },
+    "historical_emotion_response_models": {
+      "claude-sonnet-4-6": 14804,
+      "anthropic/claude-4.6-sonnet-20260217": 3916
+    },
+    "expected_direct_endpoint_response_model": "claude-sonnet-4-6",
+    "expected_response_model": "claude-sonnet-4-6"
+  },
+  "main_response_model_evidence": {
+    "gpt54_emotion_K8": {
+      "gpt-5.4-2026-03-05": 18720
+    },
+    "deepseek_emotion_K8": {
+      "deepseek-v4-pro": 18720
+    },
+    "deepseek_distance": {
+      "deepseek-v4-pro": 3510
+    },
+    "gpt54_sonnet_distance_note": "Historical distance outputs retain request model identifiers, not the response model field; the GPT expected returned version is anchored to the main emotion ledger and the user-provided baseline."
+  },
+  "retry_plan": {
+    "retryable_statuses": "429 and every HTTP 500--599",
+    "backoff_seconds": [
+      60,
+      120,
+      240,
+      480,
+      600
+    ],
+    "stop_on_cumulative_transient_error": 6,
+    "budget_key": "judge, track, level, condition, article_id, segment_idx/task/sample_idx for emotion OR run for distance",
+    "request_interval_seconds": 0,
+    "sdk_max_retries": 0,
+    "other_api_errors": "archive safe error type/status and stop",
+    "parse_or_version_failure": "archive full response and stop; no silent repair or parameter fallback",
+    "retryable_transport_errors": [
+      "APITimeoutError",
+      "APIConnectionError"
+    ],
+    "transport_error_storage": {
+      "status": null,
+      "event_type": "transient_error",
+      "http_status": null,
+      "error_type": "actual SDK exception class",
+      "elapsed_seconds": "actual observed duration"
+    },
+    "timeout_defaults_changed": false,
+    "retry_policy": "scoring_call_transient_v2_transport"
+  },
+  "call_counts_without_retries": {
+    "per_judge": {
+      "emotion": 576,
+      "distance": 108,
+      "total": 684
+    },
+    "two_active_judges": {
+      "emotion": 1152,
+      "distance": 216,
+      "total": 1368
+    },
+    "smoke_two_judges": {
+      "emotion": 32,
+      "distance": 6,
+      "total": 38
+    },
+    "remaining_batch_after_reusing_smoke": {
+      "emotion": 1120,
+      "distance": 210,
+      "total": 1330
+    },
+    "sonnet_remaining_after_smoke": {
+      "emotion": 560,
+      "distance": 105,
+      "total": 665
+    }
+  },
+  "reference_corpus_targets": {
+    "article_ids": [
+      "CLJ_010",
+      "ENV_001",
+      "SAT_010"
+    ],
+    "sonnet_endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "sonnet_request_model": "anthropic/claude-sonnet-4.6",
+    "sonnet_expected_response_model": "anthropic/claude-sonnet-4.6",
+    "provider": {
+      "order": [
+        "anthropic"
+      ],
+      "allow_fallbacks": false
+    },
+    "existing_other_articles": "preserve direct Anthropic request and response records",
+    "parse_failures": {
+      "max_extra_attempts": 4,
+      "delays_seconds": [
+        2,
+        4,
+        6,
+        8
+      ],
+      "request_changes": false
+    }
+  },
+  "network_retry_budget": {
+    "scope_article_ids": [
+      "CLJ_010",
+      "ENV_001",
+      "SAT_010"
+    ],
+    "max_transient_errors_per_round": 6,
+    "post_exhaustion_pause_seconds": 600,
+    "post_exhaustion_probe_attempts": 1,
+    "sonnet_max_concurrency": 1,
+    "retired_transient_grants": [
+      {
+        "call": {
+          "judge": "sonnet46",
+          "track": "distance",
+          "article_id": "SAT_010",
+          "level": "low",
+          "condition": "skeleton_only",
+          "run": 1,
+          "call_key": "run1"
+        },
+        "request_sha256": "e018df747962f974f80c47f65531d8ab670a7bc4ab84084e7d6df579ef4ffdf2",
+        "records": [
+          {
+            "transport_attempt": 1,
+            "record_path": "retry_archive/sonnet46/distance/low/SAT_010/run1/timeout/response_01.json",
+            "record_sha256": "3403fc16c2af8d7bfefac5aa2c615bd647a01ba0c44926a5254cd2779ba5e492"
+          },
+          {
+            "transport_attempt": 2,
+            "record_path": "retry_archive/sonnet46/distance/low/SAT_010/run1/connection/response_01.json",
+            "record_sha256": "145af796938d1ee7f7c329151ba9fb2826493211575f9c975ea548eb2e773456"
+          },
+          {
+            "transport_attempt": 3,
+            "record_path": "retry_archive/sonnet46/distance/low/SAT_010/run1/connection/response_02.json",
+            "record_sha256": "32e1a3108663a083070db50897933604a8631a91e342ac0f380157d126ecf9b2"
+          },
+          {
+            "transport_attempt": 4,
+            "record_path": "retry_archive/sonnet46/distance/low/SAT_010/run1/connection/response_03.json",
+            "record_sha256": "194e51388e19ada3e739e83f920736f84661a24055623ba274afe8a86ae2e700"
+          },
+          {
+            "transport_attempt": 5,
+            "record_path": "retry_archive/sonnet46/distance/low/SAT_010/run1/connection/response_04.json",
+            "record_sha256": "8b87a9fda6fe49747142f440efa41587c4c39f0190f4ad44e2251fc18f32c232"
+          },
+          {
+            "transport_attempt": 6,
+            "record_path": "retry_archive/sonnet46/distance/low/SAT_010/run1/connection/response_05.json",
+            "record_sha256": "51257998ba6f72a33187da9319c1c0a6c0da00bd6f109998b7d1f04d9f2b92b8"
+          }
+        ]
+      }
+    ]
+  }
+}

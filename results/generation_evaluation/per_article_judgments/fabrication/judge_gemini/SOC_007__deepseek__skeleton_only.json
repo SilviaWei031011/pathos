@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "officials have identified a persistent and growing gap... discovery of this widening 'measurement gap'",
+      "why": "Contradicts the source, which explicitly states that the under-accounting of benefits income has been 'broadly stable over the years'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The decision to integrate administrative data marks a significant step towards more accurate and robust income statistics,” said Tom Wernham",
+      "why": "This is a fabricated direct quote. The source contains a different direct quote from Wernham."
+    },
+    {
+      "category": "fabrication",
+      "claim": "A DWP spokesperson stated the revision “does not change the amount of benefits paid or the number of claimants,”",
+      "why": "Converts an indirect factual statement from the scaffold/source into a fabricated direct quote attributed to a spokesperson."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We welcome improvements to how poverty data is collected and understood,” said Lucy Schonegevel... “More accurate data is vital...”",
+      "why": "Fabricated direct quotes. The first converts indirect speech from the scaffold; the second is entirely invented."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“This change will probably show fewer people in relative low income than earlier estimates indicated,” he [Benjamin Gregg] noted",
+      "why": "Fabricated direct quote created by converting an indirect statement attributed to the Centre for Social Justice in the scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "...particularly from means-tested programs.",
+      "why": "The source does not specify that the underestimation of benefits is particularly from means-tested programs."
+    },
+    {
+      "category": "embellishment",
+      "claim": "...amid a cost-of-living crisis, frozen benefit rates, and the aftermath of the pandemic.",
+      "why": "These specific causes of worsening family hardship are not mentioned in the source text or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "...reduce demand for food banks.",
+      "why": "Food banks are not mentioned in the provided text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "...include metrics like family breakdown, debt, addiction...",
+      "why": "While the source mentions worklessness and material deprivation, family breakdown, debt, and addiction are not mentioned."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The revisions will affect the statistical legacy of the 2019-2024 Conservative government and will establish a new baseline for Sir Keir Starmer...",
+      "why": "Plausible inference based on the timeline of the data revision (back to 2018) and the mention of Starmer's government."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The change also highlights a broader shift in social science and government statistics towards the use of “big data”...",
+      "why": "Adds broader context about social science trends that is not present in the source material."
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 1,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "SOC_007",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "June 2024",
+      "why": "The provided text does not specify June 2024 as the current date or the date of these events."
+    },
+    {
+      "category": "fabrication",
+      "claim": "diVine—a short-form video app developed by former Vine founder Jack Dorsey",
+      "why": "The source states Vine was Dorsey's app, not that he developed the reboot app diVine."
+    },
+    {
+      "category": "fabrication",
+      "claim": "In the words of one digital policy analyst tracking the issue, 'We’re entering an era where ‘Is this real?’ is no longer a philosophical question...'",
+      "why": "This quote and the unnamed digital policy analyst are entirely invented."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Pixelfed—an open-source, decentralized photo-sharing platform",
+      "why": "The source describes Pixelfed as an ad-free Instagram rival with servers, but does not explicitly state it is open-source or decentralized."
+    },
+    {
+      "category": "embellishment",
+      "claim": "given how deeply embedded generative models have become in content creation pipelines—even among legitimate creators",
+      "why": "Adds explanatory flavor for why avoiding AI is difficult, which is not present in the source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The wave of platform-level interventions began in late 2023 and has accelerated through early 2024",
+      "why": "Plausible inference from the source stating testing 'began late last year' and discussing recent rollouts."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "SAT_006",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

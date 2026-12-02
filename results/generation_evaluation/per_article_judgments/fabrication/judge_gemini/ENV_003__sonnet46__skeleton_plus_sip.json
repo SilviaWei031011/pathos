@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "after a long campaign by advocates who wanted the landscape shielded from industrial and commercial pressures.",
+      "why": "The source texts do not mention a prior campaign by advocates to shield the landscape from industrial and commercial pressures."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The conservation area was declared only three years ago",
+      "why": "Infers the current year is 2025 based on the 2022 declaration date, which is plausible but not explicitly stated in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Australia has moved to the forefront of a global trend",
+      "why": "The source says Australia is at the 'forefront' of this development, making it a reasonable inference that it is part of a broader global trend."
+    },
+    {
+      "category": "embellishment",
+      "claim": "seeing a private accommodation complex proposed so soon after that declaration feels like a betrayal of what protection is supposed to mean.",
+      "why": "Adds narrative flavor to Muir's feelings of grief and anger, framing it as a 'betrayal' without direct support from the text."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "ENV_003",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

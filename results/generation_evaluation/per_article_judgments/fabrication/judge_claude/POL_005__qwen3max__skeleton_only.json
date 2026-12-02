@@ -1,0 +1,118 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Durbin, the state's senior senator and Senate Majority Whip",
+      "why": "The source says Durbin was 'the Senate's longtime No. 2 Democrat,' not specifically Majority Whip at retirement. Title may be inaccurate."
+    },
+    {
+      "category": "fabrication",
+      "claim": "after more than two decades in office",
+      "why": "Durbin's tenure length is not specified in the source or scaffold. He served since 1997, so ~28 years, but this is not sourced."
+    },
+    {
+      "category": "fabrication",
+      "claim": "We are going to take this fight to Donald Trump and the MAGA extremists",
+      "why": "The actual quote was 'bring this fight straight to Donald Trump's door.' 'MAGA extremists' is fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "signaling her intent to nationalize the race around issues like abortion rights, climate change, and voting access",
+      "why": "Source says she pledged Medicare for all, higher wages, abolish ICE. Abortion, climate, voting access are not mentioned."
+    },
+    {
+      "category": "fabrication",
+      "claim": "She also pledged to continue Durbin's legacy of constituent service and legislative pragmatism",
+      "why": "No such pledge appears in the source or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Tracy, who chaired the state GOP from 2013 to 2017",
+      "why": "Source says Tracy led the Illinois Republican Party from 2021 to 2024, not 2013-2017."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Our democracy depends on us coming together",
+      "why": "Krishnamoorthi's actual concession quote was different; this is a fabricated quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Kelly, who represented the 2nd District and emphasized her record on gun violence prevention and economic equity, has not yet issued a formal statement",
+      "why": "Gun violence prevention and economic equity emphasis not in source; no statement status not sourced."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Bean previously served three terms in Congress before stepping down in 2011",
+      "why": "Source calls her 'former U.S. Rep.' but does not specify three terms or 2011 departure."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Bailey, the state senator from Xenia",
+      "why": "Source says 'former state senator'; Xenia is not mentioned in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Pritzker...will seek a second term",
+      "why": "Source says Pritzker 'is the first governor to seek a third term since the 1980s,' not a second term."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Bailey, a staunch conservative endorsed by Trump",
+      "why": "Source does not say Bailey was endorsed by Trump in this race."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Illinois has not elected a Republican to the Senate since 1998",
+      "why": "Source says the state last had a Republican senator 'a decade ago' (Mark Kirk). Kirk was elected in 2010."
+    },
+    {
+      "category": "embellishment",
+      "claim": "drawing national attention and significant outside spending",
+      "why": "Source mentions super PAC spending but 'national attention' is editorial embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "access to his extensive political network",
+      "why": "Not stated in source; editorial embellishment about Pritzker's network."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the race remained competitive until the final weeks",
+      "why": "Source describes a competitive race but doesn't specify timing of competitiveness."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a message calibrated to mobilize the Democratic base while appealing to independents",
+      "why": "Strategic framing not supported by source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "has centered his campaign on opposition to Pritzker's pandemic policies and tax increases",
+      "why": "Source says Bailey blamed Pritzker for 'rising costs' but doesn't mention pandemic policies or tax increases specifically."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The governor's re-election bid is considered among the most expensive and closely watched gubernatorial races in the nation",
+      "why": "Not stated in source; editorial characterization."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Tracy's campaign argues that inflation, crime, and voter fatigue with Democratic leadership could create openings",
+      "why": "No such arguments from Tracy's campaign appear in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 15,
+    "reasonable_inference": 1,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 72,
+  "_meta": {
+    "article_id": "POL_005",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

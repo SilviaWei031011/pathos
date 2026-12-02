@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "the deadliest American wildfire in a century",
+      "why": "Neither the scaffold nor the human source article describe the Maui fire as 'the deadliest American wildfire in a century.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "the stakes are measured in sleepless nights",
+      "why": "Narrative embellishment not supported by any source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "ending assistance now would amount to a second displacement — one that could permanently alter the demographics of West Maui",
+      "why": "Huguenin warned about impact on rental market; 'second displacement' and 'permanently alter demographics' are inferred, not directly quoted."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a measure aimed at returning thousands of units to the long-term rental market",
+      "why": "The sources say the bill bans short-term rentals in apartment-zoned properties but don't specify 'thousands of units' being returned."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "No comprehensive backup plan for survivors in the direct lease program or those receiving financial assistance has been publicly described.",
+      "why": "Reasonable inference from the sources, which mention contingency plans only for Kilohana, but stated as fact."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a move that is no longer possible",
+      "why": "Source says Ka La'i Ola is full with a waitlist; 'no longer possible' is an editorial characterization not explicitly stated."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "an acceleration of the outward migration of local families to the mainland",
+      "why": "Sources mention advocates warning people could leave the island; 'acceleration of outward migration' is a plausible inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 4,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "SOC_003",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

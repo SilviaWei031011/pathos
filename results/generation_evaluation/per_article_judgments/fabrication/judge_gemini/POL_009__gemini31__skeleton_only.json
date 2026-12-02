@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "having twice resigned from Tony Blair’s cabinet",
+      "why": "The sources mention 'previous sackings from government' but do not state that he resigned twice from Tony Blair's cabinet."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "prepared to replace Karen Pierce, the outgoing UK ambassador",
+      "why": "The source identifies her as the 'former' ambassador, making it a reasonable inference that she was the outgoing one being replaced."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Mandelson possessed the political gravity required to engage effectively with figures such as Mike Waltz",
+      "why": "The source notes Karen Pierce spoke with Waltz, but does not state Mandelson was hired specifically to engage with him."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Senior civil servant Matthew Rycroft is among the figures involved in the broader governmental apparatus... regarding the approval process",
+      "why": "The sources only place Rycroft in 2002 writing a memo to Tony Blair, not involved in the recent 2024 approval process for Mandelson."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "POL_009",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

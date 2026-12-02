@@ -1,0 +1,54 @@
+{
+  "source_quotes": [
+    {
+      "quote": "anti-state activities",
+      "handling": "omitted",
+      "note": "The specific quote was removed, though the general concept of subverting institutions was described."
+    },
+    {
+      "quote": "a self-coup",
+      "handling": "omitted",
+      "note": "The quote was removed, replaced by broader descriptions of unlawfully concentrating power."
+    },
+    {
+      "quote": "frenzied",
+      "handling": "omitted",
+      "note": "The quote and specific characterization of the investigation were left out."
+    },
+    {
+      "quote": "manipulation",
+      "handling": "omitted",
+      "note": "The quote was omitted from the generated article."
+    },
+    {
+      "quote": "distortion",
+      "handling": "omitted",
+      "note": "The quote was omitted from the generated article."
+    },
+    {
+      "quote": "excessive",
+      "handling": "converted_indirect",
+      "note": "Paraphrased indirectly as 'extreme sentences requested by the independent counsel'."
+    }
+  ],
+  "invented_quotes": [
+    {
+      "quote": "according to law, principle and public expectations.",
+      "why_flagged": "The source text presented this as indirect speech without quotes; the generation enclosed it in double quotes."
+    }
+  ],
+  "counts": {
+    "preserved_direct": 0,
+    "converted_indirect": 1,
+    "omitted": 5,
+    "altered": 0,
+    "invented": 1
+  },
+  "_meta": {
+    "article_id": "CLJ_006",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "quotation"
+  }
+}

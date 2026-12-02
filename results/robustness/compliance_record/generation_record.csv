@@ -1,0 +1,7 @@
+model,first_pass_calls_logged,preexisting_skipped,first_pass_api_failures,first_pass_failure_types,first_drafts_below_800,first_drafts_above_1500,ever_out_of_range_cells,ever_out_of_range_direction,retained_not_first_draft,retained_regenerated_for_length,final_out_of_range,articles_without_attempt_log
+gpt54,172,8,1,HTTP 400,0,1,1,above,2,1,0,11
+gemini31,172,8,44,"42 rate limit (HTTP 429), 2 empty response",2,0,2,below,2,2,0,11
+deepseek,172,8,1,connection,22,0,25,below,43,43,0,8
+opus47,180,0,0,,0,0,0,,0,0,0,0
+sonnet46,180,0,0,,0,0,0,,0,0,0,0
+qwen3max,180,0,0,,0,0,0,,0,0,0,0

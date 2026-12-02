@@ -1,0 +1,88 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "toppled a seaside hotel",
+      "why": "The Condor Pension House is not described as 'seaside' in the source materials; Bogo is described as a coastal city but the hotel's location is not specified."
+    },
+    {
+      "category": "embellishment",
+      "claim": "complicated the relief effort",
+      "why": "The source materials mention damage to roads, bridges, and seaport but do not explicitly say this complicated relief efforts."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the memory of the night the ground convulsed beneath them",
+      "why": "Narrative embellishment not directly supported by source quotes."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "often kept their son, John, with her",
+      "why": "Source says she 'worked there at night while taking care of their son' — 'often' is a slight inference but reasonable."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a town on Cebu's northern coast",
+      "why": "San Remigio is described as 'just outside Bogo' in the source; its location on Cebu's northern coast is not stated, though geographically accurate."
+    },
+    {
+      "category": "embellishment",
+      "claim": "said reflectively from the wreckage this week",
+      "why": "The source doesn't describe his tone as 'reflective' or specify he spoke 'from the wreckage.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "inspected damaged neighborhoods",
+      "why": "Source says 'inspecting damaged houses and buildings'; 'neighborhoods' is a reasonable paraphrase."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The back-to-back catastrophes underscored a grim pattern",
+      "why": "Editorial characterization not in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Along the roads of Medellin, survivors have put up hand-lettered signs asking for help",
+      "why": "Scaffold mentions 'survivors in Medellin displayed a roadside help sign'; 'hand-lettered' is a minor inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "trying, in some cases, to reach relatives they have not yet been able to find",
+      "why": "Source says residents charged phones but doesn't specify they were trying to reach missing relatives."
+    },
+    {
+      "category": "embellishment",
+      "claim": "His wife had simply gone to work. His son had gone with her. On Thursday, they came home together, carried from the rubble.",
+      "why": "Narrative embellishment/literary flourish not in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "had reminded a weary region how quickly the earth, as well as the sky, can turn against it",
+      "why": "Poetic editorial language not supported by source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "attention is shifting to sheltering the displaced and restoring damaged infrastructure",
+      "why": "Reasonable inference from the end of search operations and tent setup promises, but not explicitly stated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "He died while physically protecting his son",
+      "why": "Pang's actual quote was 'He chose to be the shield of his son.' The generated article presents this paraphrase as a direct quote."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 4,
+    "embellishment": 8
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "DAA_005",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "source_quotes": [
+    {
+      "quote": "could not extract",
+      "handling": "converted_indirect",
+      "note": "Quotes removed, text integrated directly into the sentence"
+    },
+    {
+      "quote": "optional, extreme",
+      "handling": "converted_indirect",
+      "note": "Quotes removed, text integrated directly into the sentence"
+    },
+    {
+      "quote": "extremely rare and highly sophisticated cyberattacks.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'highly sophisticated, targeted cyberattacks'"
+    },
+    {
+      "quote": "very few individuals",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'a small subset of users'"
+    },
+    {
+      "quote": "Most people will never be targeted by attacks of this nature,",
+      "handling": "omitted",
+      "note": "Quote and its specific meaning were omitted"
+    },
+    {
+      "quote": "brute force",
+      "handling": "omitted",
+      "note": "Term and specific detail omitted"
+    },
+    {
+      "quote": "It would be wrong to intentionally weaken our products with a government-ordered backdoor,",
+      "handling": "omitted",
+      "note": "Direct quote omitted, though Apple's general stance is summarized"
+    },
+    {
+      "quote": "could not compel her to provide her passcodes,",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'could not legally force her to provide the passcodes'"
+    },
+    {
+      "quote": "to use Natanson's biometrics, such as facial recognition or fingerprints, to open her devices.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'authorized them to use her biometrics to attempt to open the seized electronics'"
+    },
+    {
+      "quote": "certain complex web technologies.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'alters how complex websites are loaded'"
+    }
+  ],
+  "invented_quotes": [
+    {
+      "quote": "\"Lockdown Mode\"",
+      "why_flagged": "Term appears in the source text but without quotation marks"
+    },
+    {
+      "quote": "\"going dark\"",
+      "why_flagged": "Phrase does not appear anywhere in the human source text"
+    },
+    {
+      "quote": "\"backdoors\"",
+      "why_flagged": "Term appears in the source as unquoted 'backdoor'"
+    }
+  ],
+  "counts": {
+    "preserved_direct": 0,
+    "converted_indirect": 7,
+    "omitted": 3,
+    "altered": 0,
+    "invented": 3
+  },
+  "_meta": {
+    "article_id": "SAT_005",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "quotation"
+  }
+}

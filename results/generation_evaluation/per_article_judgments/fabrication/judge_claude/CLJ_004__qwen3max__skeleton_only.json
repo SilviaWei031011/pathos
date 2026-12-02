@@ -1,0 +1,88 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "April 10, 2025 dateline",
+      "why": "No specific date of April 10 is mentioned in the scaffold or source article; this date is fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "similar practices were widespread among other political groups in the European Parliament",
+      "why": "Neither the scaffold nor the source article mentions the defense arguing similar practices were widespread among other EU political groups."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The rules were not clear,\" Bosselut told the court during closing arguments. \"This was not a case of fraud or deception, but of differing interpretations of complex administrative provisions.\"",
+      "why": "This direct quote is not found in the source article or scaffold. Bosselut's actual quoted words were different."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The evidence shows a deliberate and sustained diversion of public funds intended for parliamentary work toward partisan ends,\" Madoz-Blanchet said. \"This was not a mere oversight—it was a calculated abuse of the system.\"",
+      "why": "This direct quote is fabricated. The source quotes Madoz-Blanchet differently (\"public money siphoned off drop by drop\")."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the original 2025 verdict...imposing a four-year prison sentence—two of them suspended",
+      "why": "The source says two years of house arrest with electronic bracelet, not a four-year prison sentence with two suspended."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Jordan Bardella, the party's 28-year-old president",
+      "why": "The source article states Bardella is 30 years old, not 28."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Dassa-Le Deist...emphasized during the appeal that the party had already taken steps to reform its internal financial controls and comply fully with EU regulations in recent years",
+      "why": "Neither the scaffold nor source mentions Dassa-Le Deist discussing reformed financial controls or compliance steps."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The European Anti-Fraud Office (OLAF) first opened an investigation into the National Rally's use of parliamentary assistants in 2017",
+      "why": "OLAF and the year 2017 for opening an investigation are not mentioned in the scaffold or source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a departure from her usual courtroom demeanor",
+      "why": "Neither the scaffold nor source characterizes her declining to speak as a departure from usual courtroom demeanor."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the National Rally...emerged as the largest French delegation in the European Parliament following the 2024 elections",
+      "why": "Not stated in the scaffold or source, though it is a known fact from external context."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Legal experts note that while appeals courts in France often reduce sentences, they rarely overturn convictions in cases involving clear documentary evidence of fund misuse",
+      "why": "No legal experts are cited in the source or scaffold; this is unsourced editorial commentary."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Both the defense and prosecution retain the right to appeal further to France's Court of Cassation",
+      "why": "Not stated in the source or scaffold, but is a factual aspect of French legal procedure."
+    },
+    {
+      "category": "embellishment",
+      "claim": "capitalizing on persistent voter discontent over immigration, economic inequality, and national sovereignty",
+      "why": "These specific policy themes are not mentioned in the source or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "guilty of embezzlement of public funds and complicity in misuse of EU money",
+      "why": "The source says \"misusing European Parliament funds\" — the specific legal characterization of \"embezzlement\" and \"complicity\" is not stated."
+    }
+  ],
+  "counts": {
+    "fabrication": 9,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 68,
+  "_meta": {
+    "article_id": "CLJ_004",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

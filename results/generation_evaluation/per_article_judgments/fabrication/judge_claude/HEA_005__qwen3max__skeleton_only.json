@@ -1,0 +1,113 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "The findings, published this month in The New England Journal of Medicine",
+      "why": "The source says results were reported in November; 'this month' is fabricated timing."
+    },
+    {
+      "category": "fabrication",
+      "claim": "No serious adverse events were reported during the initial monitoring period",
+      "why": "Neither the scaffold nor the source article states that no serious adverse events were reported."
+    },
+    {
+      "category": "fabrication",
+      "claim": "some participants experienced transient elevations in liver enzymes, a common indicator of liver stress, though these resolved without intervention",
+      "why": "Source mentions liver irritation/inflammation risk but does not report specific liver enzyme elevations or their resolution."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Eli Lilly, which acquired Verve in a $4.8 billion deal finalized in late 2023",
+      "why": "The source says Verve is a subsidiary of Eli Lilly but gives no acquisition price or date; $4.8B and late 2023 are invented."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Dr. Joseph Wu, a physician and director of the Stanford Cardiovascular Institute",
+      "why": "Source identifies Wu as 'Dr. Joseph Wu of Stanford University'; the title 'director of the Stanford Cardiovascular Institute' is not stated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The liver is an ideal organ for gene editing because it's accessible via intravenous delivery, regenerates well, and plays a central role in lipid metabolism...\"",
+      "why": "This quote attributed to Dr. Joseph Wu does not appear in the source article; it is fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The idea is to mimic nature's own protective mutations...you might provide a permanent solution for patients who struggle to control their cholesterol despite maximal medical therapy.\"",
+      "why": "This quote attributed to Dr. Musunuru is not in the source article; fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"This could be a game-changer for high-risk patients who haven't responded adequately to existing treatments\"",
+      "why": "This quote attributed to Dr. Laffin is not in the source article; fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The biology is compelling, and the early numbers are impressive...Rigorous phase 2 and 3 studies are essential.\"",
+      "why": "This quote attributed to Dr. Nissen is not in the source article; fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"While emerging technologies like gene editing hold exciting potential, they do not replace foundational lifestyle and medical interventions...\" the AHA said.",
+      "why": "This AHA statement/quote is not in the source article; fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"What we're seeing is the beginning of a new chapter in cardiovascular medicine...But like any good story, we need to read more than just the first page before we know how it ends.\"",
+      "why": "This quote attributed to Dr. Musunuru is not in the source article; fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Early signs suggest that cholesterol reductions have persisted for at least six months in some individuals",
+      "why": "Source says some Verve participants tracked for two years, not six months; this specific claim is unsupported."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Eli Lilly confirmed this week that clinical trial sites in the United States are opening",
+      "why": "Source says 'A Lilly spokesperson said U.S. study sites are opening'; 'confirmed this week' is fabricated timing."
+    },
+    {
+      "category": "embellishment",
+      "claim": "due in part to evolving regulatory pathways for gene-editing medicines",
+      "why": "Source does not explain why initial trials were conducted outside the U.S."
+    },
+    {
+      "category": "embellishment",
+      "claim": "potentially hundreds of thousands of dollars—raising concerns about equitable access",
+      "why": "Source does not discuss pricing or equitable access concerns."
+    },
+    {
+      "category": "embellishment",
+      "claim": "regulators at the Food and Drug Administration are closely monitoring developments...officials have indicated they are preparing frameworks",
+      "why": "No mention of FDA monitoring or framework preparation in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "PCSK9 inhibitors...require regular administration—typically every few weeks",
+      "why": "Source mentions injected medicines blocking PCSK9 protein but doesn't specify dosing frequency; this is common knowledge."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "particularly those with inherited conditions like familial hypercholesterolemia",
+      "why": "Source mentions inherited genes triggering very high cholesterol but doesn't name familial hypercholesterolemia specifically."
+    },
+    {
+      "category": "embellishment",
+      "claim": "unintended changes to other parts of the genome—which could potentially lead to cancer or other complications",
+      "why": "Source mentions off-target concern but does not specifically mention cancer."
+    }
+  ],
+  "counts": {
+    "fabrication": 12,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 62,
+  "_meta": {
+    "article_id": "HEA_005",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

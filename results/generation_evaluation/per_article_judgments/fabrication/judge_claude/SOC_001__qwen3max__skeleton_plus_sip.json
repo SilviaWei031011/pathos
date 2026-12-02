@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "risks institutionalizing a two-tiered system of refugee access based on political expediency rather than humanitarian principle",
+      "why": "Editorial framing not directly stated by any source; embellishes critics' views beyond what was quoted."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We need the ability to respond quickly when the world changes,\" Hill told parliament",
+      "why": "This direct quote is not found in the source article or scaffold. Hill's actual quotes are different."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"It is entirely consistent to say some people have a legitimate claim to protection, and others do not,\" Taylor said.",
+      "why": "This direct quote is fabricated. Taylor's actual quote was about the soccer players going through the process."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"This sets a dangerous precedent,\" she said.",
+      "why": "This direct quote attributed to Steggall is not in the source. Her actual quotes were about racism and abuse by future govts."
+    },
+    {
+      "category": "embellishment",
+      "claim": "supporting wars but refusing responsibility for the refugees they create",
+      "why": "Paraphrase of Shoebridge but presented in quotes; his actual words were different and more detailed."
+    },
+    {
+      "category": "fabrication",
+      "claim": "called the bill \"deeply troubling\"",
+      "why": "Karapanagiotidis actually called it \"truly appalling\" per the source article. \"Deeply troubling\" is fabricated."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "contradicts national values of fairness and compassion",
+      "why": "Power said it subverts 'Australian values' — 'fairness and compassion' is a reasonable elaboration but adds specifics."
+    },
+    {
+      "category": "fabrication",
+      "claim": "former U.S. President Donald Trump",
+      "why": "The source refers to Trump as 'US president' (current), not 'former U.S. President.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "While Trump's remarks appeared incidental, they marked the moment the government chose to act on the athletes' cases",
+      "why": "Source only says Burke used Trump's posts as a time reference; no claim the government 'chose to act' at that moment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the door to protection may soon narrow—or close altogether—based not on individual need, but on the stroke of a ministerial pen",
+      "why": "Editorial/narrative flourish not supported by any source statement."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "amendments to the Migration Act",
+      "why": "The scaffold says 'migration law' but doesn't specifically name the 'Migration Act'; reasonable inference for Australian context."
+    },
+    {
+      "category": "embellishment",
+      "claim": "lawmakers under pressure to balance national security, migration management, and humanitarian obligations in a volatile global climate",
+      "why": "General editorial framing not directly stated in sources."
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 45,
+  "_meta": {
+    "article_id": "SOC_001",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "details of his condition were not immediately available",
+      "why": "The source explicitly states Sean James was posting updates on Instagram and noted they were 'lucky on north side,' so his condition was known."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The Mountain Trust... dispatched disaster specialists to the country to assess the damage",
+      "why": "The source says UK experts travelled to assess damage, but The Mountain Trust was mounting a fundraising expedition, not dispatching the specialists."
+    },
+    {
+      "category": "embellishment",
+      "claim": "officials warning that the figure was expected to rise as rescue teams reached more remote areas",
+      "why": "Neither the scaffold nor the source mentions officials warning that the death toll was expected to rise."
+    },
+    {
+      "category": "embellishment",
+      "claim": "before the monsoon arrives in June",
+      "why": "The source mentions the spring climbing season, but does not mention the monsoon arriving in June."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The mountain was unusually busy when the tremors struck",
+      "why": "The source notes it was the spring season when most attempts are made, but does not state it was 'unusually busy'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "waiting out the instability with limited supplies",
+      "why": "The source does not mention climbers having limited supplies, though it is a highly plausible inference for stranded climbers."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "DAA_008",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

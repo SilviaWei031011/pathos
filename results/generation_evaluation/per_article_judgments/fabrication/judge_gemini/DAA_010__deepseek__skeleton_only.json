@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "turned skies orange",
+      "why": "The sources do not mention the color of the sky, though it is a common visual detail associated with wildfires."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "destroyed homes",
+      "why": "The sources mention massive fires and evacuations near houses, making it highly plausible that homes were destroyed, though not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "consumed vast tracts of pine forest",
+      "why": "The sources mention 'forest fires' but do not specify that they were 'pine' forests."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We are facing an exceptional situation,” said French Interior Minister Gerald Darmanin",
+      "why": "This is a fabricated quote. The source only states that Darmanin praised firefighters' 'remarkable courage'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "threatening agriculture and drinking water supplies",
+      "why": "A logical deduction from the source mentioning a state of emergency due to the Po River being reduced to a trickle."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a direct consequence of permafrost thaw and unstable ground",
+      "why": "The source attributes rockfalls to 'exceptional climatic conditions'; permafrost thaw is a scientifically accurate inference for Alpine rockfalls."
+    },
+    {
+      "category": "fabrication",
+      "claim": "relying on shared European Union emergency resources, such as the EU’s Civil Protection Mechanism",
+      "why": "The EU's Civil Protection Mechanism is a specific named entity and institutional response not mentioned in either provided source."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 3,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 45,
+  "_meta": {
+    "article_id": "DAA_010",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

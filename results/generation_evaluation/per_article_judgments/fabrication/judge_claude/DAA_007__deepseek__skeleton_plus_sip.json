@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "British authorities are engaged in a parallel, urgent effort to account for thousands of UK nationals caught in the disaster zone",
+      "why": "The sources say officials were trying to establish how many were unaccounted for, not that thousands were 'caught in the disaster zone'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "59 specialists drawn from fire and rescue services across England and Wales",
+      "why": "The source lists specific fire services from England and Wales, so this is a reasonable inference, though not explicitly stated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a second explosion at the facility",
+      "why": "The source says the plant 'experienced two explosions' total; calling it 'a second explosion' is consistent, but the article frames it as 'Following a second explosion' which is accurate."
+    },
+    {
+      "category": "fabrication",
+      "claim": "pumping water into another after its fuel rods were nearly fully exposed",
+      "why": "The source says operators were injecting water into reactor 2 specifically; the generated article says 'another' reactor, implying a different reactor from the meltdown one, but the source indicates the same reactor 2 had both issues."
+    },
+    {
+      "category": "embellishment",
+      "claim": "where hundreds of thousands have been displaced",
+      "why": "No source material provides a figure of 'hundreds of thousands' displaced."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The coming days will test the reach of diplomacy and the limits of rescue in one of the most complex disasters of the modern age",
+      "why": "Editorial commentary not supported by any source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a grim projection that hints at the scale of loss yet to be fully documented",
+      "why": "Editorializing not present in source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "In London, Prime Minister David Cameron was due to update Members of Parliament",
+      "why": "The source says Cameron would update MPs at 1530 GMT but doesn't specify 'In London', though Parliament is in London."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Ms. Caffyn told the BBC",
+      "why": "The human source says she made the complaint but the scaffold says she 'criticised British authorities'; the human source doesn't explicitly attribute the quote to BBC, though BBC is the source article publisher."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Fukushima Daiichi nuclear plant",
+      "why": "Neither the scaffold nor the human source article uses the name 'Daiichi'; they refer only to 'Fukushima nuclear plant'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "started operations in the ravaged east coast town of Ofunato",
+      "why": "The source says the team arrived Sunday and was 'starting work'; saying they started on Monday is a reasonable inference from the 14 March date."
+    },
+    {
+      "category": "fabrication",
+      "claim": "she had been travelling with seven other international students",
+      "why": "The source says Alice was 'among a group of seven international students', meaning seven total, not seven others plus Alice."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 3,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 25,
+  "_meta": {
+    "article_id": "DAA_007",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

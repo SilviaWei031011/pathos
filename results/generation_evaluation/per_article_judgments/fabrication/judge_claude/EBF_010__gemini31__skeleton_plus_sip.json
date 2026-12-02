@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "allowing her to deliver difficult messages without inflaming diplomatic tensions",
+      "why": "Stein said she talks in a 'dispassionate way' but the article adds interpretation about not inflaming diplomatic tensions."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Yellen's standing in Beijing appears unique among current U.S. officials",
+      "why": "Not explicitly stated in sources; inferred from Stein's and Cutler's comments about her credibility and relationships."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Yellen's assessment could tip the scales on whether to renew those tariffs",
+      "why": "Sources say she has an 'elevated voice' but don't say her assessment could 'tip the scales.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "the launch of new talks may serve as either a final off-ramp or a diplomatic prelude to a more aggressive U.S. trade posture",
+      "why": "Analytical framing not directly stated in sources, though consistent with the general tenor."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "featuring significantly more cultural and public engagement this time around",
+      "why": "Source says she 'spent less time socializing' on first trip; 'significantly more' is a reasonable inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "EBF_010",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

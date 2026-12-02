@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "a windsurfing club in the English Midlands",
+      "why": "Nottingham is located in the East Midlands of England, making this a geographically accurate and plausible inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a small but cumulative theft of their attention",
+      "why": "Adds narrative flavor to explain why asking easily searchable questions is bad etiquette, which is not explicitly stated in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a team Slack channel is not the place for holiday snaps",
+      "why": "Provides a specific, invented example of posting personal stuff in a work chat to illustrate the source's general rule."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the pace, the tone, the in-jokes",
+      "why": "Adds specific examples of what constitutes a group's 'culture' that new members should observe before contributing."
+    },
+    {
+      "category": "embellishment",
+      "claim": "would become unbearable in a group of thirty",
+      "why": "The source specifically mentions a group of 50 or more; using 30 is an illustrative embellishment of the same principle."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "founded on the legacy of Emily Post",
+      "why": "Plausible and factually correct background information about The Emily Post Institute that was not provided in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "A close-knit family chat may call for quiet muting rather than a conspicuous exit",
+      "why": "Invents a specific scenario (close-knit family chat) to illustrate the source's advice on when to mute versus leave."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Debrett's in London",
+      "why": "Correctly infers the headquarters location of the British etiquette guide Debrett's."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a windsurfing club on the banks of the Trent",
+      "why": "Infers that the Trent Windsurfing Club is located on the River Trent, which is factually accurate."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 4,
+    "embellishment": 5
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "SAT_004",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

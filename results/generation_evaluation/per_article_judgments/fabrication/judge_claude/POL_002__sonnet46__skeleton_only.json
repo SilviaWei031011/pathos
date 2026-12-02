@@ -1,0 +1,93 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"This is about showing we are prepared,\" ap Iorwerth told delegates",
+      "why": "This is presented as a direct quote but does not appear in the source article. The actual quotes are different."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Wales has consistently recorded some of the longest NHS waiting times in the United Kingdom",
+      "why": "Not stated in the source article or scaffold; added background context not supported by provided materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the Welsh Labour government that has held power in Cardiff Bay since devolution began in 1999",
+      "why": "Not in source materials. While factually true, it is added context not supported by the provided inputs."
+    },
+    {
+      "category": "embellishment",
+      "claim": "specific fiscal mechanisms were not detailed in the conference presentation",
+      "why": "Not stated in source article or scaffold; this is an editorial inference without support."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a policy that has gained traction across several European countries and has been debated in Westminster",
+      "why": "Not mentioned in source materials; added contextual embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a journey that can take several hours by public transport and often routes passengers through England",
+      "why": "Not in source materials; added geographic/transport context."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Support for independence in Wales, while it has grown over the past decade, remains a minority position among the Welsh electorate",
+      "why": "Not stated in source materials but is a plausible inference from ap Iorwerth's strategic positioning on independence."
+    },
+    {
+      "category": "embellishment",
+      "claim": "which uses a form of proportional representation and has significantly expanded the size of the Senedd",
+      "why": "Details about the electoral system type and Senedd expansion are not in the source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The consensus among analysts is that the new system is likely to produce a fragmented result",
+      "why": "No analysts are cited in the source; this is editorial embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "who leads Plaid's small group of MPs in the House of Commons",
+      "why": "Not stated in source materials; added context."
+    },
+    {
+      "category": "embellishment",
+      "claim": "following last year's general election, which returned a large Labour majority and reduced the influence of smaller parties",
+      "why": "Not mentioned in source materials; added political context."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the longstanding, if sometimes loosely coordinated, alignment between the two parties on questions of devolution",
+      "why": "Editorial characterization not supported by source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Welsh Labour, which has governed Wales since the Senedd's inception, has faced mounting criticism over the performance of public services",
+      "why": "Plausible inference from context but not explicitly stated in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Lindsay Whittle...whose presence underscored the party's attempts to build support in parts of south Wales that have historically been Labour strongholds",
+      "why": "Reasonable inference from Caerphilly context but not explicitly stated in source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "on Saturday",
+      "why": "The source article mentions Saturday for the cheerleading competition context, but the roadmap launch day isn't explicitly confirmed as Saturday in the scaffold."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 3,
+    "embellishment": 11
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 22,
+  "_meta": {
+    "article_id": "POL_002",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

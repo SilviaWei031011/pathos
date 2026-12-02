@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "generative AI has made it easier and cheaper to produce large volumes of images, short videos and songs",
+      "why": "The source mentions a flood of AI content, making it a reasonable inference that production has become easier and cheaper."
+    },
+    {
+      "category": "embellishment",
+      "claim": "creating new moderation and recommendation challenges for platforms built to maximize engagement",
+      "why": "The idea that platforms are 'built to maximize engagement' is a common industry fact added as narrative flavor, not explicitly in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "mislabeled or fraudulent uploads can also affect listening environments and platform payouts",
+      "why": "Inferred from the source stating that uploaders of AI tracks are 'trying to make money by fraudulent streams'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "AI-generated works can crowd feeds, search results and recommendation systems, making it harder for human creators to stand out.",
+      "why": "A logical deduction from the source mentioning a 'flood of AI slop' and artists seeking platforms that ban AI to showcase human work."
+    },
+    {
+      "category": "embellishment",
+      "claim": "That marks a shift from the early period of generative AI, when companies focused largely on enabling creation tools or experimenting with labels.",
+      "why": "Provides historical context and narrative flavor about the 'early period of generative AI' not found in the source text."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "SAT_006",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "a stance that complicates the logistics of international security guarantees and the military hubs proposed by the U.K. and France",
+      "why": "The source doesn't explicitly say Putin's stance complicates the UK/France military hubs, though it's a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The Paris summit illustrates a dual-track approach by Ukraine and its allies: maintaining military pressure on Russia in the present while attempting to construct a robust, internationally backed deterrent for the future.",
+      "why": "This analytical framing is not stated in the sources but is an editorial characterization not contradicted by the facts."
+    },
+    {
+      "category": "embellishment",
+      "claim": "occasionally threatened to overshadow the proceedings",
+      "why": "The sources mention tensions and shifting focus but don't say they 'threatened to overshadow' the proceedings."
+    },
+    {
+      "category": "embellishment",
+      "claim": "keeping the focus squarely on the security guarantees",
+      "why": "Editorial characterization of Macron's intent; the source just says he declined to answer the Greenland question."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Underscoring Starmer's point that the war remains highly active while diplomats plan for a postwar future",
+      "why": "Narrative framing connecting the drone strikes to Starmer's comments; not stated in sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The claims from the unauthorized Ukrainian official were not immediately met with a public response from Russian authorities",
+      "why": "The source says no Russian comment on Paris developments; it doesn't specifically say no response to the drone strike claims."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "UCW_007",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

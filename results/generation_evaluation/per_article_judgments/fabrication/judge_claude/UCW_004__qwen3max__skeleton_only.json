@@ -1,0 +1,93 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "the United Nations Security Council convened an emergency high-level session",
+      "why": "The source calls it a high-level session moved up a day, not an 'emergency' session."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"have no legal validity under international law\"",
+      "why": "The source quotes Dar calling actions 'null and void' and a 'clear violation of international law,' not this exact phrasing presented as a direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"threaten the very foundation of peace efforts\"",
+      "why": "Mansour said 'constitutes an existential threat to ongoing peace efforts'; this is a fabricated direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"While the Security Council engages in rhetoric, real progress is being made elsewhere,\" Saar said",
+      "why": "This direct quote is fabricated. Saar said attention was not on the U.N. session and focus would be on the Board of Peace."
+    },
+    {
+      "category": "embellishment",
+      "claim": "including land seizures, settlement expansions, and increased military operations",
+      "why": "Source mentions land regulation process and settlement project but not 'land seizures' or 'increased military operations' specifically."
+    },
+    {
+      "category": "fabrication",
+      "claim": "which issued a joint statement calling the measures \"illegal, provocative, and counterproductive\"",
+      "why": "The source says the statement condemned actions and underlined 'strong opposition to any form of annexation'; this quoted language is fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"technical fixes without political legitimacy will not sustain peace\"",
+      "why": "This direct quote attributed to Hiba Qasas is not found in the source article; it is fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"security arrangements must be paired with credible pathways to Palestinian self-determination—or they will collapse under their own contradictions\"",
+      "why": "This direct quote attributed to Nadav Tamir is fabricated; the source quotes him differently."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The U.S., represented by Ambassador Mike Waltz, reiterated support for Israel's right to self-defense but also affirmed the importance of a two-state solution",
+      "why": "Source shows Waltz criticized non-joiners and defended the Board of Peace; no mention of affirming two-state solution."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"unilateral actions that prejudge final status issues undermine trust and must cease\"",
+      "why": "This direct quote attributed to Yvette Cooper is fabricated; the source quotes her differently."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Trump announced on Wednesday that participants in the Board of Peace had pledged $5 billion",
+      "why": "Source says 'Trump said this week,' not specifically on Wednesday."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the window for consolidating peace, DiCarlo warned, \"is narrow—and closing.\"",
+      "why": "DiCarlo said the opening is 'neither assured nor indefinite'; 'narrow—and closing' is a fabricated quote."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "includes representatives from the U.S., Israel, select Arab states, and international partners like Pakistan and Indonesia",
+      "why": "Source mentions Pakistan accepted; Indonesia's military readiness is noted but Board membership composition is inferred."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Analysts note that the dual-track approach...reflects broader geopolitical fractures",
+      "why": "No analysts are cited in the source; this is editorial embellishment."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Mansour warned that formal annexation would...render a viable Palestinian state impossible",
+      "why": "Source quotes Mansour on 'existential threat to ongoing peace efforts' but not about rendering a state 'impossible.'"
+    }
+  ],
+  "counts": {
+    "fabrication": 10,
+    "reasonable_inference": 1,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 62,
+  "_meta": {
+    "article_id": "UCW_004",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

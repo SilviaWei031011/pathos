@@ -1,0 +1,23 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "A report released on 20 May 2021 by the charity Save the Children",
+      "why": "The specific date '20 May 2021' is invented; the input scaffold explicitly states that the exact publication date is not stated in the article."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 0,
+    "embellishment": 0
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "SOC_008",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

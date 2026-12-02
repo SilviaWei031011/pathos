@@ -1,0 +1,88 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "September 2025",
+      "why": "The article does not specify a date beyond 'Tuesday'; September 2025 is fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Scientists are being silenced,\" Siri told the subcommittee",
+      "why": "This direct quote from Siri is not found in the source article. It appears to be a fabricated quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"This is not about transparency—it's about amplifying discredited theories that endanger public health,\" he said",
+      "why": "This direct quote attributed to Blumenthal is not in the source article. Fabricated quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Senator Johnson defended the hearing as necessary oversight. \"When institutions refuse to release data or punish dissenting scientists, public trust erodes,\" he said.",
+      "why": "This direct quote attributed to Johnson is not in the source article. Fabricated quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We're seeing children hospitalized—and dying—from a disease we had under control,\" he said. \"That's not conspiracy. That's epidemiology.\"",
+      "why": "This direct quote attributed to Scott is not in the source article. Fabricated quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "several states have reported clusters linked to undervaccinated communities, including in Texas, Florida, and Ohio",
+      "why": "Specific states (Texas, Florida, Ohio) are not mentioned in the source article. Fabricated detail."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the MMR (measles, mumps, rubella) vaccine, which is over 97% effective with two doses",
+      "why": "This specific efficacy figure is not in the source article or scaffold. Fabricated statistic in context."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a think tank known for its criticism of pandemic-era public health measures",
+      "why": "The source does not describe the Brownstone Institute this way, though it is a known characterization."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "some routine childhood vaccines, such as the pneumococcal conjugate vaccine, are known to reduce the incidence of ear infections",
+      "why": "Source says no plausible explanation for vaccines increasing ear infections; this specific vaccine detail is added but is factually accurate."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a long-debunked concern stemming from a fraudulent 1998 study",
+      "why": "The source does not mention the 1998 Wakefield study, though this is widely known background context."
+    },
+    {
+      "category": "fabrication",
+      "claim": "He did not provide documentation to support the claim of institutional suppression.",
+      "why": "The source does not state whether Siri provided documentation or not beyond sensitivity analyses being unavailable."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Blumenthal...noting the timing amid a surge in measles cases across the country",
+      "why": "Source does not attribute this specific remark about timing to Blumenthal."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "including selective statistics and misleading context—such as omitting global declines in measles mortality due to vaccination when discussing historical death rates",
+      "why": "Source says Johnson's chart stopped in 1960, omitting post-vaccine data; attributing this to ICAN materials is a slight misattribution."
+    },
+    {
+      "category": "fabrication",
+      "claim": "published in July 2025",
+      "why": "Source says 'published this July' but does not specify 2025; it could be July 2025 but the year is assumed/added."
+    }
+  ],
+  "counts": {
+    "fabrication": 8,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 55,
+  "_meta": {
+    "article_id": "HEA_002",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

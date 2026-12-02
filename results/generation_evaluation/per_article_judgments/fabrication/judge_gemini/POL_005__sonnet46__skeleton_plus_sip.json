@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Lupe Castillo, who also ran unopposed on her side.",
+      "why": "The provided text does not specify Lupe Castillo's gender; assigning the pronoun 'her' is an invention."
+    },
+    {
+      "category": "embellishment",
+      "claim": "holding it would be central to any effort to maintain or expand their presence in the chamber.",
+      "why": "The strategic national importance of the Senate seat to the Democratic majority is not mentioned in the source text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the question is what role — if any — a five-term congressman who gave up his seat to run will play in the fights ahead.",
+      "why": "Speculation about Krishnamoorthi's future political role adds narrative flavor not found in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "making Tracy a significant underdog in a state that leans heavily Democratic.",
+      "why": "Inferred from the fact that Illinois is a 'Democratic stronghold' and hasn't had a GOP senator in a decade."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The episode drew attention in the final hours of the campaign, though it did not appear to derail Stratton's path to victory.",
+      "why": "Inferred from the timeline: the endorsement was withdrawn on Monday, and she won the primary on Tuesday."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "POL_005",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

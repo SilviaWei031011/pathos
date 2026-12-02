@@ -1,0 +1,83 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "With the Welsh parliament elections two months away",
+      "why": "The election is in May and the conference is in 'spring', making 'two months' a plausible inference for a March conference."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We are taking preparation for government seriously,” and “We want to show voters we could begin acting immediately if entrusted with power.”",
+      "why": "Converts indirect paraphrases from the scaffold into direct quotes."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Cooperation is what Welsh voters expect,”",
+      "why": "Converts an indirect paraphrase from the scaffold into a direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“formidable responsibility,” and “longstanding missed opportunities and pressure to deliver.”",
+      "why": "Converts indirect paraphrases from the scaffold into direct quotes."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“reconfiguration of Britain.”",
+      "why": "Converts an indirect phrase from the scaffold into a direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The choice on Wales’s constitutional future should rest with the Welsh public,” and “It is wrong to suggest Wales could never function on its own.”",
+      "why": "Converts indirect paraphrases from the scaffold into direct quotes."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a direct response to longstanding grievances over internal connectivity",
+      "why": "Adds narrative flavor and motivation for the coach service not explicitly stated in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Westminster previously treated Wales dismissively... but now regards Plaid as a meaningful political threat rather than a minor regional curiosity.”",
+      "why": "Converts an indirect paraphrase of Liz Saville Roberts from the scaffold into a direct quote."
+    },
+    {
+      "category": "embellishment",
+      "claim": "highlighting a potential Celtic alliance in the ongoing debate over the British constitution",
+      "why": "Adds narrative interpretation to John Swinney's message not present in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“One party needs to lead the anti-Reform effort and be larger than Reform,”",
+      "why": "Converts an indirect paraphrase from the scaffold into a direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Welsh politics is distinct,”",
+      "why": "Converts an indirect paraphrase from the scaffold into a direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "as ap Iorwerth noted, Plaid “does not have the wealthy financial backers that Labour and Reform are said to have.”",
+      "why": "Falsely attributes a background fact to ap Iorwerth and presents it as a direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Younger people want to hear about future plans... rather than repeated references to the mining past.”",
+      "why": "Converts an indirect paraphrase of Lindsay Whittle from the scaffold into a direct quote."
+    }
+  ],
+  "counts": {
+    "fabrication": 10,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 70,
+  "_meta": {
+    "article_id": "POL_002",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

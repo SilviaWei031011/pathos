@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“Countries should invest in nature and use it as a form of border protection because it can both improve security and increase biodiversity,” she said.",
+      "why": "The article fabricates a direct quote by putting quotation marks around a paraphrased statement from the input scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Heavy military vehicles such as tanks struggle to pass through wetlands,” she explained",
+      "why": "The article fabricates a direct quote by putting quotation marks around a paraphrased statement from the input scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Large parts of Europe are already experiencing severe water stress because of scarcity, resource pressure, and in some places insufficient rainfall,” she warned.",
+      "why": "The article fabricates a direct quote by putting quotation marks around a paraphrased statement from the input scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Governments may also have to contribute where contamination sources are unknown,” she conceded",
+      "why": "The article fabricates a direct quote by putting quotation marks around a paraphrased statement from the input scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We share the same goals on maintaining ambitious environmental standards,” she said",
+      "why": "The article fabricates a direct quote by putting quotation marks around a paraphrased statement from the input scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We are not reversing course,” she said. “We are emphasizing implementation in a more efficient and simplified way.”",
+      "why": "The article fabricates a direct quote by putting quotation marks around a paraphrased statement from the input scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“European industries are pursuing the green transition because they see it as a major source of competitive advantage,” she said",
+      "why": "The article fabricates a direct quote by putting quotation marks around a paraphrased statement from the input scaffold."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Traditionally, environmental policy has been siloed from security planning; Roswall contends this separation is no longer tenable...",
+      "why": "Plausible contextual framing of Roswall's policy shift, though not explicitly stated in the provided text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "...environmental protection is no longer a luxury—it is a necessity for survival.",
+      "why": "Stylistic concluding narration that adds dramatic flavor without contradicting the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 7,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 50,
+  "_meta": {
+    "article_id": "ENV_001",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

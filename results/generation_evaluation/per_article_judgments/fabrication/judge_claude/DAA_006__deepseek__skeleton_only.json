@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "For the second time in three months, the Inkomati River has burst its banks",
+      "why": "Neither the scaffold nor the source article states the river burst its banks twice in three months."
+    },
+    {
+      "category": "fabrication",
+      "claim": "In November, the same Inkomati River overflowed, killing at least two people and displacing hundreds in Marracuene",
+      "why": "No November flooding event is mentioned in the scaffold or source article. Deaths and details are invented."
+    },
+    {
+      "category": "fabrication",
+      "claim": "rescue operations by boat and helicopter, plucking people from rooftops and trees",
+      "why": "Helicopter use is not mentioned in the source or scaffold. Only boats are referenced for evacuation."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We are suffering here due to a lack of food,\" she said.",
+      "why": "This is a fabricated quote. Mivinga's actual quote was \"There isn't yet enough food to eat.\""
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We left everything behind,\" said Tomaz Antonio Mlau",
+      "why": "Fabricated direct quote. Mlau said they \"had to abandon all their belongings and only managed to bring a change of clothes.\""
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We lost our houses, our possessions, our livestock and our fields,\" he said.",
+      "why": "Fabricated quote attributed to Chivindzi. His actual words differ in the source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "laid bare the acute vulnerability of one of Africa's most climate-threatened nations to increasingly volatile weather patterns",
+      "why": "Editorial framing not present in source or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Scientists have long warned that a warming atmosphere intensifies the hydrological cycle",
+      "why": "General climate science commentary not in the source or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The nation is still recovering from the catastrophic cyclones Idai and Kenneth in 2019, which killed over 600 people",
+      "why": "Historical context not in source or scaffold; could be factually accurate but is added background."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The country, with a long Indian Ocean coastline and numerous river basins, is consistently ranked among the world's most vulnerable to extreme weather",
+      "why": "General background claim not in source or scaffold."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Tete described as 'the central city of Tete, hundreds of kilometres from the flood zone'",
+      "why": "Source says 'more than 1,500km from Maputo'; 'hundreds of kilometres' understates the distance significantly."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Samaria Tovela announced that the cabinet is expected to consider postponing",
+      "why": "Source says Tovela 'hinted' at it; 'announced' is a slight overstatement but broadly supported."
+    }
+  ],
+  "counts": {
+    "fabrication": 6,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 52,
+  "_meta": {
+    "article_id": "DAA_006",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

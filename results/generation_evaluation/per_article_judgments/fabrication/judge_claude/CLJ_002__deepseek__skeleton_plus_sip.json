@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "This March, police foiled an audacious attempt by four armed men",
+      "why": "The armed warehouse attempt was in March 2024, not March 2025 ('this March'). The article conflates the timeline."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The \"Five to Twelve\" campaign is a stark metaphor: the clock is ticking, and Belgium's institutions are in a race against time.",
+      "why": "Editorial/narrative embellishment not directly supported by sources, though not contradicted."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The unresolved questions are existential.",
+      "why": "Characterizing the questions as 'existential' is editorial embellishment beyond source language."
+    },
+    {
+      "category": "embellishment",
+      "claim": "an audacious attempt",
+      "why": "The word 'audacious' is editorial color not found in the source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The crisis is anchored in the Port of Antwerp, a critical European entry point for cocaine.",
+      "why": "Reasonable summary/inference from the data about 70%+ of cocaine entering through Antwerp and Rotterdam."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the problem appears to be adapting faster than the state",
+      "why": "Inference from the drop in seizures and officials' warnings, not directly stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a sustained assault on state institutions",
+      "why": "Dramatic framing not directly quoted from sources, though consistent with their tone."
+    },
+    {
+      "category": "embellishment",
+      "claim": "turned the port into a battleground",
+      "why": "Metaphorical language not present in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "whose name implies the system is at a breaking point",
+      "why": "The source says 'counting down to doomsday'; 'breaking point' is a reasonable paraphrase but slightly different."
+    },
+    {
+      "category": "embellishment",
+      "claim": "an increasingly desperate campaign by Belgian magistrates",
+      "why": "The word 'desperate' is editorial characterization not in the sources."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 3,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "CLJ_002",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

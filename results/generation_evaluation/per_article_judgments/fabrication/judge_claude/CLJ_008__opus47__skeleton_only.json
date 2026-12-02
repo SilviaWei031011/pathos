@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"I was handed back to the man who killed my mother,\" Ms Ahern has said",
+      "why": "This specific quote is not found in the human source article or the scaffold. It appears to be a fabricated direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Jade Ward was killed by her estranged husband, Russell Marsh",
+      "why": "The source article says Russell Marsh was Jade Ward's 'ex-partner', not her 'estranged husband'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "More than a year and a half after Parliament approved it, Jade's Law is still not operating",
+      "why": "Passed May 2024, and the article's reporting context supports this timeframe as approximately correct."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a process that can be slow, expensive and emotionally gruelling",
+      "why": "The source mentions families having to fight but doesn't specifically describe it as 'expensive' or 'emotionally gruelling'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Her intervention is pointed: she is not a campaigner drawing on abstract principle",
+      "why": "Editorial characterization not directly supported by source material but not contradicted."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the family courts will, in effect, step in automatically to strip the perpetrator of the legal power to shape the children's lives",
+      "why": "The source says parental rights will be 'suspended on sentencing in court' — family courts stepping in is an inference."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Legislation can sit on the statute book for months or years before the provisions are formally brought into force by a commencement order",
+      "why": "General legal background knowledge, not stated in source, but accurate and contextually reasonable."
+    },
+    {
+      "category": "embellishment",
+      "claim": "asking that no other child be placed in that position because the machinery of commencement has been slow to turn",
+      "why": "Rhetorical flourish not directly from source material."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 3,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "CLJ_008",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

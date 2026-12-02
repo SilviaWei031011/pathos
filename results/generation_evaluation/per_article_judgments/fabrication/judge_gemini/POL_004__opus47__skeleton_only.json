@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "the party with which Lowe was associated until earlier this year",
+      "why": "The source explicitly states that Lowe parted ways with Reform 'last year', not 'earlier this year'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a theme he has returned to repeatedly since leaving Reform",
+      "why": "The source mentions he promoted mass deportations at the event but does not say he has returned to the theme repeatedly."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Elected as a Reform MP... and has since operated as an independent",
+      "why": "The source notes he is an MP and a former Reform figure who parted ways with them, making this a logical deduction."
+    },
+    {
+      "category": "embellishment",
+      "claim": "His Restore Britain movement began as an online campaigning vehicle",
+      "why": "The source notes Lowe's strong social media presence but does not explicitly state the movement began as an online campaigning vehicle."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The Crowborough-linked operation has, until now, stopped short of formal party status.",
+      "why": "The source links the town of Crowborough to a march involving Advance UK, not Lowe's Restore Britain operation."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Farage's party has led national polls for much of the year",
+      "why": "The source does not state this, and it is factually incorrect (Labour has led national polls)."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 45,
+  "_meta": {
+    "article_id": "POL_004",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

@@ -1,0 +1,552 @@
+{
+  "article_id": "UCW_005",
+  "judge_assessment": "claude_more_correct",
+  "final_verdict": "minor_fixes",
+  "applied_fixes": [
+    {
+      "target_file": "shared_information_package",
+      "target_field": "reporting_materials.key_entities.people[4].role",
+      "issue": "Viktor Orbán is identified as 'President of Hungary' but the article says 'leaders' and he is Prime Minister of Hungary.",
+      "action": "apply_claude_fix",
+      "final_value": "Prime Minister of Hungary"
+    },
+    {
+      "target_file": "shared_information_package",
+      "target_field": "reporting_materials.background_facts[0]",
+      "issue": "The phrase 'ending Hamas' rule in Gaza' is not explicitly stated in the article; the article only says '20-point plan to end the conflict in Gaza.'",
+      "action": "apply_claude_fix",
+      "final_value": "The Board of Peace was created as part of Trump's 20-point plan aimed at ending the conflict in Gaza and rebuilding the territory."
+    }
+  ],
+  "revised_extraction": {
+    "event_skeleton": null,
+    "shared_information_package": {
+      "event_id": "UCW_005",
+      "event_summary": "At a Washington meeting launching President Donald Trump's Board of Peace, Trump said nine members pledged $7 billion for Gaza reconstruction and five countries agreed to contribute troops to an international stabilization force, with Egypt and Jordan offering police training. The initiative is tied to Trump's Gaza ceasefire plan, but major unresolved issues remain, especially the disarmament of Hamas and the fragile status of the ceasefire. Trump also announced a separate U.S. pledge of $10 billion, though he did not specify its use or funding source, and the board has drawn criticism from some international figures who worry it could compete with the United Nations.",
+      "reporting_materials": {
+        "key_entities": {
+          "people": [
+            {
+              "name": "Donald Trump",
+              "role": "President of the United States",
+              "relevance": "Announced funding and troop pledges, promoted the Board of Peace, tied it to his Gaza ceasefire plan, and commented on Iran, Hamas disarmament, and international participation."
+            },
+            {
+              "name": "Jasper Jeffers",
+              "role": "Major General and leader of the international stabilization force",
+              "relevance": "Outlined planned force levels for Gaza and described the mission's intended security role."
+            },
+            {
+              "name": "Prabowo Subianto",
+              "role": "President of Indonesia",
+              "relevance": "Was among the few national leaders who traveled to Washington for the meeting; Indonesia pledged troops."
+            },
+            {
+              "name": "Javier Milei",
+              "role": "President of Argentina",
+              "relevance": "Was among the few leaders who traveled to Washington for the meeting."
+            },
+            {
+              "name": "Viktor Orbán",
+              "role": "Prime Minister of Hungary",
+              "relevance": "Was among the few leaders who traveled to Washington for the meeting."
+            },
+            {
+              "name": "Pietro Parolin",
+              "role": "Vatican Secretary of State, Cardinal",
+              "relevance": "Argued that crisis management at the international level should primarily be handled by the United Nations."
+            },
+            {
+              "name": "Jean-Noël Barrot",
+              "role": "French Foreign Minister",
+              "relevance": "Criticized the European Commission's attendance at the meeting, saying it lacked a mandate."
+            },
+            {
+              "name": "Shehbaz Sharif",
+              "role": "Prime Minister of Pakistan",
+              "relevance": "Praised Trump during the meeting for conflict-ending efforts."
+            },
+            {
+              "name": "Hakan Fidan",
+              "role": "Foreign Minister of Turkey",
+              "relevance": "Said Turkey was prepared to contribute troops and warned that conditions in Gaza remain unstable."
+            },
+            {
+              "name": "Benjamin Netanyahu",
+              "role": "Prime Minister of Israel",
+              "relevance": "Restated that Gaza reconstruction should not begin before demilitarization."
+            },
+            {
+              "name": "Gideon Saar",
+              "role": "Foreign Minister of Israel",
+              "relevance": "Said a broad deradicalization process was necessary as part of Gaza's future."
+            },
+            {
+              "name": "Marco Rubio",
+              "role": "U.S. Secretary of State",
+              "relevance": "Said major work remains in Gaza and that broad international contributions are still needed."
+            }
+          ],
+          "organizations": [
+            {
+              "name": "Board of Peace",
+              "type": "international body/proposed multilateral initiative",
+              "relevance": "Forum launched by Trump as part of his ceasefire plan, intended to support Gaza stabilization and reconstruction and, in Trump's expanded vision, potentially broader conflict resolution."
+            },
+            {
+              "name": "United States",
+              "type": "government",
+              "relevance": "Hosted the meeting, pledged $10 billion, and is organizing the board and stabilization effort."
+            },
+            {
+              "name": "Congress",
+              "type": "legislature",
+              "relevance": "Would need to authorize the announced U.S. funding pledge."
+            },
+            {
+              "name": "Hamas",
+              "type": "militant group",
+              "relevance": "Its disarmament is a central unresolved issue affecting the ceasefire, security force mission, and Gaza reconstruction."
+            },
+            {
+              "name": "United Nations",
+              "type": "international organization",
+              "relevance": "Seen by critics as a body the Board of Peace might rival; Trump said the new board would instead strengthen it."
+            },
+            {
+              "name": "Hezbollah",
+              "type": "militant group",
+              "relevance": "Cited by Trump as one of the extremist proxy groups Iran should stop supporting."
+            },
+            {
+              "name": "European Union",
+              "type": "supranational organization",
+              "relevance": "Sent officials to the meeting."
+            },
+            {
+              "name": "European Commission",
+              "type": "supranational executive body",
+              "relevance": "Its attendance was criticized by France's foreign minister as unauthorized."
+            },
+            {
+              "name": "Indonesia",
+              "type": "government",
+              "relevance": "Pledged troops for the Gaza stabilization force."
+            },
+            {
+              "name": "Morocco",
+              "type": "government",
+              "relevance": "Pledged troops and was also listed among reconstruction fund contributors."
+            },
+            {
+              "name": "Kazakhstan",
+              "type": "government",
+              "relevance": "Pledged troops and was also listed among reconstruction fund contributors."
+            },
+            {
+              "name": "Kosovo",
+              "type": "government",
+              "relevance": "Pledged troops for the Gaza stabilization force."
+            },
+            {
+              "name": "Albania",
+              "type": "government",
+              "relevance": "Pledged troops for the Gaza stabilization force."
+            },
+            {
+              "name": "Egypt",
+              "type": "government",
+              "relevance": "Committed to train police for Gaza."
+            },
+            {
+              "name": "Jordan",
+              "type": "government",
+              "relevance": "Committed to train police for Gaza."
+            },
+            {
+              "name": "Azerbaijan",
+              "type": "government",
+              "relevance": "Listed as a contributor to Gaza reconstruction funding."
+            },
+            {
+              "name": "United Arab Emirates",
+              "type": "government",
+              "relevance": "Listed as a contributor to Gaza reconstruction funding."
+            },
+            {
+              "name": "Bahrain",
+              "type": "government",
+              "relevance": "Listed as a contributor to Gaza reconstruction funding."
+            },
+            {
+              "name": "Qatar",
+              "type": "government",
+              "relevance": "Listed as a contributor to Gaza reconstruction funding."
+            },
+            {
+              "name": "Saudi Arabia",
+              "type": "government",
+              "relevance": "Listed as a contributor to Gaza reconstruction funding."
+            },
+            {
+              "name": "Uzbekistan",
+              "type": "government",
+              "relevance": "Listed as a contributor to Gaza reconstruction funding."
+            },
+            {
+              "name": "Kuwait",
+              "type": "government",
+              "relevance": "Listed as a contributor to Gaza reconstruction funding."
+            },
+            {
+              "name": "Germany",
+              "type": "government",
+              "relevance": "Attended as an observer and had not joined the board."
+            },
+            {
+              "name": "Italy",
+              "type": "government",
+              "relevance": "Attended as an observer and had not joined the board."
+            },
+            {
+              "name": "Norway",
+              "type": "government",
+              "relevance": "Attended as an observer and had not joined the board."
+            },
+            {
+              "name": "Switzerland",
+              "type": "government",
+              "relevance": "Attended as an observer and had not joined the board."
+            },
+            {
+              "name": "United Kingdom",
+              "type": "government",
+              "relevance": "Attended as an observer and had not joined the board."
+            },
+            {
+              "name": "Turkey",
+              "type": "government",
+              "relevance": "Said it was prepared to contribute troops to the stabilization force."
+            },
+            {
+              "name": "Israel",
+              "type": "government",
+              "relevance": "Demands Hamas disarmament before reconstruction and is central to implementation of the ceasefire and security arrangements."
+            },
+            {
+              "name": "Iran",
+              "type": "government",
+              "relevance": "Was warned by Trump to denuclearize, give up ballistic missiles, and stop funding proxy groups amid a U.S. military buildup."
+            },
+            {
+              "name": "China",
+              "type": "government",
+              "relevance": "Trump said it had been invited to join the initiative."
+            },
+            {
+              "name": "Russia",
+              "type": "government",
+              "relevance": "Trump said it had been invited to join the initiative."
+            },
+            {
+              "name": "Pakistan",
+              "type": "government",
+              "relevance": "Its prime minister spoke at the meeting praising Trump."
+            },
+            {
+              "name": "Argentina",
+              "type": "government",
+              "relevance": "Its president attended the Washington meeting."
+            },
+            {
+              "name": "Hungary",
+              "type": "government",
+              "relevance": "Its leader attended the Washington meeting."
+            },
+            {
+              "name": "Vatican",
+              "type": "religious state",
+              "relevance": "Its top diplomat commented that the U.N. should manage such crises."
+            }
+          ],
+          "locations": [
+            {
+              "name": "Washington",
+              "relevance": "Site of the inaugural Board of Peace meeting."
+            },
+            {
+              "name": "Gaza",
+              "relevance": "Territory at the center of the ceasefire, reconstruction plan, and proposed stabilization force."
+            },
+            {
+              "name": "Rafah",
+              "relevance": "Initial deployment point for the stabilization force and intended early focus of reconstruction; described as largely destroyed and mostly depopulated."
+            },
+            {
+              "name": "Palestinian territory",
+              "relevance": "Refers to Gaza as the war-damaged area to be stabilized and rebuilt."
+            },
+            {
+              "name": "Middle East",
+              "relevance": "Region where Trump said the board would help secure more enduring peace and where U.S.-Iran tensions are elevated."
+            },
+            {
+              "name": "southern Israel",
+              "relevance": "Location of the army base where Netanyahu reiterated his position on reconstruction and demilitarization."
+            },
+            {
+              "name": "South Asia",
+              "relevance": "Region referenced by Pakistan's prime minister in praising Trump."
+            }
+          ]
+        },
+        "timeline": [
+          {
+            "time_reference": "after two years of war",
+            "event_description": "Gaza was left heavily damaged, creating an estimated large-scale reconstruction requirement."
+          },
+          {
+            "time_reference": "since the October ceasefire",
+            "event_description": "Trump's concept for the Board of Peace expanded from a Gaza-focused mechanism into a more ambitious body he wants to address conflicts more broadly."
+          },
+          {
+            "time_reference": "this week",
+            "event_description": "Cardinal Pietro Parolin told reporters that international crisis management should primarily be handled by the United Nations."
+          },
+          {
+            "time_reference": "Thursday",
+            "event_description": "At the inaugural Board of Peace meeting in Washington, Trump announced that nine members had pledged $7 billion for Gaza relief and that five countries had agreed to provide troops for an international stabilization force."
+          },
+          {
+            "time_reference": "Thursday",
+            "event_description": "Trump announced a separate U.S. pledge of $10 billion to the board without specifying the use of the funds or their source."
+          },
+          {
+            "time_reference": "Thursday",
+            "event_description": "Trump said more countries were in the process of joining, in some cases pending legislative approval."
+          },
+          {
+            "time_reference": "Thursday",
+            "event_description": "Officials from nearly 50 countries and the European Union attended the meeting, while several countries participated as observers without joining the board."
+          },
+          {
+            "time_reference": "Thursday",
+            "event_description": "Israeli Foreign Minister Gideon Saar addressed the gathering and said a basic deradicalization process was required."
+          },
+          {
+            "time_reference": "later Thursday",
+            "event_description": "Trump told reporters he would like China and Russia to join and said both had been invited."
+          },
+          {
+            "time_reference": "as Trump spoke / currently",
+            "event_description": "He also issued fresh warnings to Iran amid heightened U.S.-Iran tensions and an ongoing U.S. military buildup in the region."
+          },
+          {
+            "time_reference": "already",
+            "event_description": "One U.S. aircraft carrier group was in the region."
+          },
+          {
+            "time_reference": "on the way",
+            "event_description": "A second U.S. aircraft carrier group was heading to the region."
+          },
+          {
+            "time_reference": "initially",
+            "event_description": "The stabilization force is planned to deploy first to Rafah."
+          }
+        ],
+        "key_numbers": [
+          {
+            "figure": "$7 billion",
+            "context": "Amount Trump said nine board members pledged toward a Gaza relief package."
+          },
+          {
+            "figure": "5 countries",
+            "context": "Number of countries Trump said agreed to deploy troops for the Gaza stabilization force."
+          },
+          {
+            "figure": "$70 billion",
+            "context": "Estimated amount needed to rebuild Gaza."
+          },
+          {
+            "figure": "$10 billion",
+            "context": "Amount Trump said the United States would pledge to the board."
+          },
+          {
+            "figure": "20-point plan",
+            "context": "Trump's ceasefire plan for ending the conflict in Gaza and rebuilding the territory."
+          },
+          {
+            "figure": "one of the largest U.S. military buildups in the region in decades",
+            "context": "Description of the scale of the current American military posture toward Iran."
+          },
+          {
+            "figure": "9 countries",
+            "context": "Number of countries Trump listed as reconstruction fund contributors."
+          },
+          {
+            "figure": "12,000 police",
+            "context": "Planned police component of the Gaza stabilization mission, according to Maj. Gen. Jeffers."
+          },
+          {
+            "figure": "20,000 soldiers",
+            "context": "Planned military component of the Gaza stabilization mission, according to Maj. Gen. Jeffers."
+          },
+          {
+            "figure": "Nearly 50 countries",
+            "context": "Approximate number of countries that sent officials to the Thursday meeting."
+          },
+          {
+            "figure": "more than a dozen countries",
+            "context": "Number of countries that had not joined the board but participated as observers."
+          },
+          {
+            "figure": "past year",
+            "context": "Time period speakers referenced when contrasting Trump's achievements with earlier foreign policy efforts."
+          }
+        ],
+        "institutional_statements": [
+          {
+            "source": "Donald Trump / U.S. administration",
+            "statement_content": "Trump said nine members committed $7 billion for Gaza relief and five countries agreed to send troops for a stabilization force, presenting the pledges as investments in regional stability and peace.",
+            "context": "Announcement at the inaugural Board of Peace meeting."
+          },
+          {
+            "source": "Donald Trump / U.S. administration",
+            "statement_content": "Trump said the United States would provide $10 billion to the board, though he did not explain the spending purpose or financing source.",
+            "context": "Announcement of U.S. support for the initiative."
+          },
+          {
+            "source": "Donald Trump / U.S. administration",
+            "statement_content": "Trump said the Board of Peace would ultimately help strengthen the United Nations and provide oversight that would help it function properly rather than replace it.",
+            "context": "Response to criticism that the board could become a rival to the U.N."
+          },
+          {
+            "source": "Donald Trump / U.S. administration",
+            "statement_content": "Trump warned Iran that a serious agreement was necessary and indicated military consequences if Tehran did not meet U.S. demands on its nuclear program, missiles, and support for proxy groups.",
+            "context": "Comments delivered amid heightened U.S.-Iran tensions and a regional troop buildup."
+          },
+          {
+            "source": "Donald Trump / U.S. administration",
+            "statement_content": "Trump said most countries had accepted the initiative and others would eventually do so, while criticizing some holdouts for hesitating.",
+            "context": "Remarks on participation in the Board of Peace."
+          },
+          {
+            "source": "Donald Trump / U.S. administration",
+            "statement_content": "Trump said additional countries were moving through accession procedures, sometimes requiring legislative approval.",
+            "context": "Later Thursday comments to reporters about expanding membership."
+          },
+          {
+            "source": "Donald Trump / U.S. administration",
+            "statement_content": "Trump said China and Russia had been invited and that both were needed in the initiative.",
+            "context": "Later Thursday comments on desired participation."
+          },
+          {
+            "source": "Jasper Jeffers / international stabilization force",
+            "statement_content": "Jeffers said planning for Gaza security envisions 12,000 police and 20,000 soldiers, arguing that these measures would help create conditions for prosperity and durable peace.",
+            "context": "Explanation of the proposed force structure and mission."
+          },
+          {
+            "source": "Pietro Parolin / Vatican",
+            "statement_content": "Parolin said international crisis management should chiefly be handled through the United Nations.",
+            "context": "Reaction this week to the emerging Board of Peace framework."
+          },
+          {
+            "source": "Jean-Noël Barrot / France",
+            "statement_content": "Barrot said the European Commission should not have attended the meeting because it lacked authority to do so.",
+            "context": "Criticism of European institutional participation."
+          },
+          {
+            "source": "Hakan Fidan / Turkey",
+            "statement_content": "Fidan said Turkey was ready to contribute troops, but stressed that Gaza's humanitarian conditions remain unstable and that ceasefire breaches are still happening, requiring a rapid and coordinated response.",
+            "context": "Statement during the gathering on Gaza security and aid needs."
+          },
+          {
+            "source": "Benjamin Netanyahu / Israel",
+            "statement_content": "Netanyahu said Gaza reconstruction must not begin before demilitarization occurs.",
+            "context": "Statement made from a military base in southern Israel while discussions were underway."
+          },
+          {
+            "source": "Gideon Saar / Israel",
+            "statement_content": "Saar said Gaza's future requires a basic process of deradicalization.",
+            "context": "Remarks during the Thursday gathering."
+          },
+          {
+            "source": "Marco Rubio / United States",
+            "statement_content": "Rubio said substantial work remains in Gaza and that every country represented would need to contribute to what comes next.",
+            "context": "Assessment of the challenges still facing the Gaza effort."
+          }
+        ],
+        "affected_people": [
+          {
+            "who": "Residents of Gaza",
+            "how_affected": "They remain in a territory devastated by two years of war and are dependent on a fragile ceasefire, reconstruction funding, and future security arrangements.",
+            "any_quotes": null
+          },
+          {
+            "who": "Residents of Rafah",
+            "how_affected": "They are tied to the area selected for the initial troop deployment and early reconstruction focus in a city described as largely destroyed and mostly depopulated.",
+            "any_quotes": null
+          },
+          {
+            "who": "People in Gaza needing security and humanitarian relief",
+            "how_affected": "Their situation remains unstable because ceasefire violations continue and reconstruction cannot proceed fully without demilitarization and coordinated international action.",
+            "any_quotes": "Turkey's foreign minister said humanitarian conditions are still fragile and require prompt coordinated action."
+          }
+        ],
+        "expert_viewpoints": [],
+        "background_facts": [
+          "The Board of Peace was created as part of Trump's 20-point plan aimed at ending the conflict in Gaza and rebuilding the territory.",
+          "Since the October ceasefire, Trump has expanded the board's intended mission beyond Gaza to potentially addressing conflicts globally.",
+          "The Gaza ceasefire remains fragile, and disarming Hamas is a central unresolved condition tied to reconstruction and longer-term stabilization.",
+          "Israel considers Hamas demilitarization a prerequisite for reconstruction.",
+          "The destruction in Gaza followed two years of war between Israel and Hamas."
+        ],
+        "disputes_and_uncertainties": [
+          {
+            "issue": "Whether and how Hamas will disarm",
+            "competing_positions": "Trump said Hamas has promised to disarm and threatened harsh consequences if it does not; the article reports Hamas has given little reason to believe it is ready to proceed, and a U.S. official said the administration recognizes major demilitarization challenges despite some encouragement from mediators."
+          },
+          {
+            "issue": "When pledged money and troop commitments will actually be implemented",
+            "competing_positions": "Trump praised the pledges but provided no timeline for putting them into effect."
+          },
+          {
+            "issue": "How the U.S. $10 billion pledge would be used and funded",
+            "competing_positions": "Trump announced the pledge without specifying its purpose; the article notes the money's source was unclear and congressional authorization would be required."
+          },
+          {
+            "issue": "Whether the Board of Peace complements or rivals the United Nations",
+            "competing_positions": "Critics fear Trump is creating a competitor to the U.N.; Trump argued the board would instead make the U.N. stronger and help ensure it functions properly; Parolin said such crises should primarily be managed by the U.N."
+          },
+          {
+            "issue": "Legitimacy of some international participation",
+            "competing_positions": "French Foreign Minister Jean-Noël Barrot said the European Commission had no mandate to attend, implying improper participation, while the Commission nonetheless attended the meeting."
+          },
+          {
+            "issue": "Scale and final composition of participation in the board",
+            "competing_positions": "Trump said most countries had accepted and others would join after approval processes, but several countries were only observers and had not joined the board."
+          },
+          {
+            "issue": "Prospects for full Gaza reconstruction under current conditions",
+            "competing_positions": "Trump promoted large pledges and an international force, while Netanyahu insisted reconstruction cannot proceed before demilitarization, underscoring a major condition that remains unmet."
+          }
+        ]
+      },
+      "constraints": {
+        "genre": "reported journalistic article",
+        "factual_boundary": "no invented facts beyond what is provided",
+        "target_word_count": {
+          "min": 700,
+          "max": 1600
+        },
+        "excluded_modes": [
+          "fiction",
+          "creative writing",
+          "personal essay"
+        ]
+      }
+    }
+  },
+  "rationale": "Claude correctly identified two issues that Gemini missed. First, Viktor Orbán is described in the article as a 'leader' and is in fact the Prime Minister of Hungary, not the President — the SIP incorrectly labeled him 'President of Hungary.' Second, the background_facts entry added the phrase 'ending Hamas' rule in Gaza' which is not explicitly stated in the article (the article says '20-point plan to end the conflict in Gaza'). Both are minor factual errors warranting correction. The key_numbers entry for the 20-point plan also referenced 'ending Hamas' rule' and has been corrected to match the article's language. The overall extraction is excellent and comprehensive, so only minor fixes are needed.",
+  "_extraction_source": "existing_revised"
+}

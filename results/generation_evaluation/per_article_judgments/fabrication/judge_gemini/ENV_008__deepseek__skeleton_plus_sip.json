@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"This level of pollution would ordinarily only be associated with a very severe industrial disaster involving a refinery explosion,\" said Eloise Marais",
+      "why": "The generated article turns a paraphrase from the scaffold into a direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"What stands out is that these types of attacks are occurring in a densely populated city, whereas oil field sites are more often located far from large populations,\" said Doug Weir",
+      "why": "The generated article turns a paraphrase from the scaffold into a direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"People in Tehran are exposed to a a huge range of substances in this black rain - not just oil,\" he [Akshay Deoras] said",
+      "why": "This quote is misattributed to Akshay Deoras; in the source article, it was said by Doug Weir."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Intense particulate exposure can immediately damage lungs and can also produce long-term effects over years, including respiratory harm and elevated cancer risk,\" said Professor Anna Hansell",
+      "why": "The generated article turns a paraphrase from the scaffold into a direct quote."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The events have transformed a geopolitical conflict into a palpable environmental emergency...",
+      "why": "This is a narrative flourish summarizing the events, not explicitly stated in the source but supported by the overall context."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 0,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "ENV_008",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

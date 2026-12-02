@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“The reality is, there were no survivors,” Sheriff Craft said. “We are releasing these names with heavy hearts, knowing that for 16 families, life will never be the same.”",
+      "why": "This is a completely fabricated quote attributed to Sheriff Craft."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Tyler Bailey, a former classmate, posted a remembrance on social media, calling her “a bright light taken too soon.”",
+      "why": "The quote 'a bright light taken too soon' is fabricated. The source provides a different quote from Bailey."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“There’s a real need to take care of these families—not just today, but in the weeks and months ahead,” Davis said.",
+      "why": "This is a fabricated quote. The source only states that the sheriffs emphasized a 'need to take care' of the families."
+    },
+    {
+      "category": "fabrication",
+      "claim": "As Sheriff Craft put it during Monday’s briefing: “This isn’t just a Hickman County tragedy. It’s a Tennessee tragedy.”",
+      "why": "This is a completely fabricated quote attributed to Sheriff Craft."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“One victim was a teacher. Another was my neighbor’s husband. And another was one of my best friends,” he said",
+      "why": "The article converts indirect speech from the source into a fabricated direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "remembered by neighbor Tiffany Story as part of a “close-knit community” where “we rally around each other like family.”",
+      "why": "The quote 'we rally around each other like family' is fabricated. The source provides a different quote from Story."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Her former colleague Matt Reinhart, who worked alongside her for 30 years in the corrections system",
+      "why": "Factual error. The source states Clifton worked in corrections for 20 years, while Reinhart had a 30-year career."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Vigils have been held in Waverly, McEwen, and Bucksnort. Churches have opened their doors for counseling.",
+      "why": "Invented specific events. The source only mentions one weekend vigil and does not mention churches opening for counseling."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Officials have not ruled out any potential causes, including equipment malfunction, human error, or other factors common in industrial accidents...",
+      "why": "A plausible inference about the ongoing ATF investigation, though not explicitly stated in the sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The agency has not indicated whether the blast was accidental or intentional, and no timeline has been provided for when a determination might be reached.",
+      "why": "A plausible inference given that the cause is still unknown and under investigation."
+    }
+  ],
+  "counts": {
+    "fabrication": 8,
+    "reasonable_inference": 2,
+    "embellishment": 0
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "DAA_009",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

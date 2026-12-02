@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "a controversy that preceded the introduction of Jane Austen on the £10",
+      "why": "The source mentions the 2013 controversy and that Austen is currently on the £10, but does not explicitly state the controversy preceded her introduction."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a point some observers have raised as the discussion over future designs has widened",
+      "why": "The source states the fact about the lack of ethnic minority representation, but attributing it to 'some observers' in the current debate is added flavor."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the Bank is treating the wildlife theme as a settled outcome... not to reopen the question of whether wildlife belongs on the notes at all",
+      "why": "This is an analytical conclusion summarizing the Bank's firm stance on moving forward with the wildlife theme despite political backlash."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "EBF_008",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

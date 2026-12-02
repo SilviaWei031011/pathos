@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"The etiquette of digital communication is exactly the same as the etiquette of any other communication... It's about being considerate to the people who are receiving your messages.\"",
+      "why": "This is presented as a direct quote from Wesson but does not match any quote in the source article. The source says principles are the same but uses different wording."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Before you post, think about the nature of the group,\" Wesson advised.",
+      "why": "Fabricated direct quote. Wesson's actual quotes in the source article do not include this phrasing."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Lurk, as it were, for a little while,\" he suggested",
+      "why": "Fabricated direct quote. The source article does not contain this quote from Wesson; it paraphrases the advice differently."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The golden rule is, if you wouldn't say it in the office environment, then don't put it on a work chat,\" Wesson said.",
+      "why": "Fabricated direct quote not found in the source article. Wesson's actual advice about work chats uses different language."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "symbols carry wildly different meanings across cultures and generations",
+      "why": "The source mentions the difference between crying and crying-with-laughter emoji but does not specifically mention cultures or generations."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a ubiquitous and sometimes fraught artery of modern communication",
+      "why": "Colorful descriptive language not in the source but not contradicted."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the age of the perpetual ping",
+      "why": "Narrative flourish not present in source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "phone trees, email chains, or face-to-face meetings",
+      "why": "\"Phone trees\" is an embellishment; the source mentions phone, email, and in-person but not phone trees."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a collective effort to codify what good digital citizenship looks like",
+      "why": "Editorial framing/narration not in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "say, three people planning dinner",
+      "why": "Source says \"three of you in the group\" but doesn't specify the scenario as planning dinner."
+    },
+    {
+      "category": "embellishment",
+      "claim": "in an age of limited data plans",
+      "why": "The source mentions wasting data but doesn't frame it as \"an age of limited data plans.\""
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 2,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 42,
+  "_meta": {
+    "article_id": "SAT_004",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

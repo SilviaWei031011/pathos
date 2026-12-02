@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "levels not seen since devastating floods in 2013",
+      "why": "The source mentions floods occurred in 2013, but does not state that the current 7.5-metre forecast is a level not seen since then."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Once those bridges close, you won’t be able to get out.\"",
+      "why": "This is a fabricated quote attributed to Tom Smith. The source only quotes him saying people need to make a decision on where to stay."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"For many, this is triggering difficult memories,\"",
+      "why": "This is a fabricated quote attributed to Helen Blackburn. Her actual quote was about mental health and anxiety from previous floods."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Rivers are still rising in many places... Even where it’s no longer raining, the sheer volume of water already in the system means flooding can worsen...\"",
+      "why": "This is a fabricated quote attributed to Daniel Hayes. While it paraphrases his point, it is presented as a direct quote not found in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Do not drive through floodwaters—it only takes 15 centimetres to knock an adult off their feet, and 30 centimetres to float a car,\"",
+      "why": "This is a fabricated quote with invented statistics attributed to Anthony Albanese. His actual quote was 'If it's flooded, forget it'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Bargara, just north of Bundaberg",
+      "why": "The source only says Bargara is 'near' Bundaberg. The specific directional detail 'just north' is invented (and geographically incorrect)."
+    }
+  ],
+  "counts": {
+    "fabrication": 6,
+    "reasonable_inference": 0,
+    "embellishment": 0
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "DAA_001",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

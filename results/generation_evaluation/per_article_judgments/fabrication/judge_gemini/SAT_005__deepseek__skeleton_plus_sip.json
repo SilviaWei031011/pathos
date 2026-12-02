@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "introduced in 2022",
+      "why": "The source materials do not state the year Lockdown Mode was introduced, only that it is available in newer operating systems."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a reporter covering national education issues",
+      "why": "The source materials do not specify Hannah Natanson's reporting beat."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The Washington Post did not immediately comment on the specifics of the case but has previously defended its journalists’ work.",
+      "why": "The source materials contain no information about the Washington Post's response or past defense of its journalists."
+    },
+    {
+      "category": "fabrication",
+      "claim": "That standoff ended when the FBI paid an undisclosed third party to access the phone",
+      "why": "The source materials do not mention how the 2016 San Bernardino iPhone standoff was resolved."
+    },
+    {
+      "category": "fabrication",
+      "claim": "crimes ranging from terrorism to child exploitation",
+      "why": "The source materials mention terrorism but do not mention child exploitation as an argument used by law enforcement."
+    },
+    {
+      "category": "fabrication",
+      "claim": "A passcode, however, is deemed testimonial... and is therefore more strongly protected under the Fifth Amendment right against self-incrimination.",
+      "why": "The source materials do not mention the Fifth Amendment, 'testimonial' evidence, or 'physical evidence' regarding passcodes vs biometrics."
+    },
+    {
+      "category": "fabrication",
+      "claim": "mercenary spyware—sophisticated, expensive surveillance software allegedly used by some governments to target journalists, dissidents, and politicians.",
+      "why": "The source materials mention 'advanced spyware' but do not specify 'mercenary spyware' or its use by governments against specific groups."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "without triggering data-erasure safeguards",
+      "why": "The source mentions brute force attempts; it is a reasonable technical inference that electronic entry bypasses data-erasure safeguards."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a shield for activists, journalists, and diplomats",
+      "why": "The source says the feature is for people targeted 'because of who they are or what they do,' making these professions a plausible inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "fuel further discussion in Congress and the courts",
+      "why": "Adds narrative flavor about future discussions in specific government branches not mentioned in the text."
+    }
+  ],
+  "counts": {
+    "fabrication": 7,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "SAT_005",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "journalists, activists, human rights workers, diplomats, and others who could be targeted by state-sponsored spyware or advanced hacking operations",
+      "why": "The source mentions individuals targeted because of who they are, but does not list these specific professions or state-sponsored spyware."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the Fifth Amendment's protection against self-incrimination generally covers memorized information like passwords but not physical characteristics",
+      "why": "The source explains passcodes are harder to compel than biometrics, but does not mention the Fifth Amendment or self-incrimination."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Apple's argument is that a backdoor capable of being used by law enforcement could, by definition, be exploited by malicious actors as well.",
+      "why": "The source states Apple believes backdoors weaken products, making the risk of malicious exploitation a plausible logical extension."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The Washington Post has not publicly detailed its response to the investigation or the search",
+      "why": "The provided text contains no information regarding The Washington Post's public response or lack thereof."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "SAT_005",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

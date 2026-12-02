@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "It is a comparison scientists have made since shortly after Watson... realized in 1953",
+      "why": "The source attributes the comparison to Darwin and Mendel only to Bruce Stillman on Friday, not to scientists since 1953."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Watson, Chicago-born and recently arrived in England",
+      "why": "The source materials do not state that Watson was in England or had recently arrived there at the time of the discovery."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "X-ray crystallography performed by Rosalind Franklin and her graduate student Raymond Gosling in London",
+      "why": "The source mentions 'X-ray research' and lists London as a location, making crystallography and the specific location plausible inferences."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Franklin... did not live to be considered for it",
+      "why": "The text notes she died in 1958; the rule against posthumous Nobel prizes is common knowledge, making this a reasonable inference."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The immediate scientific payoff of the 1953 paper was enormous.",
+      "why": "The source mentions the 1953 discovery; inferring it was published in a paper is a standard and reasonable assumption."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "how hereditary information is stored in the sequence of DNA's chemical bases",
+      "why": "The source says it showed how hereditary information is stored; specifying 'chemical bases' is basic biological knowledge."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the rapidly growing industry of consumer genealogy",
+      "why": "The source mentions genealogy and tracing family trees, but 'rapidly growing industry of consumer' adds unsupported narrative flavor."
+    },
+    {
+      "category": "embellishment",
+      "claim": "raised ethical questions — about privacy, about inequality",
+      "why": "The source mentions ethical questions about altering genomes, but does not specifically list privacy or inequality."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Cold Spring Harbor Laboratory on Long Island",
+      "why": "The source says New York; specifying Long Island is accurate external geographic knowledge."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Colleagues said his commitment to the project was personal as well as scientific",
+      "why": "The source states his motivation was personal but does not attribute this knowledge to his colleagues."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a summation that was widely echoed and that continues to frame assessments of his legacy",
+      "why": "The source provides Collins's quote but does not state it was widely echoed or that it frames his legacy."
+    },
+    {
+      "category": "embellishment",
+      "claim": "His defenders emphasize... His critics point to...",
+      "why": "The source presents his achievements and controversies but does not explicitly frame the discourse around defenders and critics."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 5,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "SAT_002",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

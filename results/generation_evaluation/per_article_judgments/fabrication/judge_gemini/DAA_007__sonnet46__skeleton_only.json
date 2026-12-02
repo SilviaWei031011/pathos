@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Japanese authorities themselves were struggling to account for hundreds of thousands of displaced and missing people.",
+      "why": "The source states 'thousands and thousands of people are missing,' not hundreds of thousands."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The team, one of the largest specialist rescue deployments Britain has sent abroad",
+      "why": "The source notes it is one of 17 'heavy teams' globally, but does not state it is one of Britain's largest deployments abroad."
+    },
+    {
+      "category": "fabrication",
+      "claim": "rescue officials maintained that people had been pulled alive from rubble days after previous major earthquakes around the world.",
+      "why": "This statement from rescue officials is entirely invented and not present in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Tokyo - a city more than 200 kilometres from the plant but one where anxiety about radiation was already affecting the behaviour of both residents and visitors.",
+      "why": "The distance to Tokyo and the behavioral impact of radiation anxiety on its residents and visitors are not mentioned in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Sendai — the largest city in the disaster zone",
+      "why": "The source mentions Sendai but does not state it is the largest city in the disaster zone."
+    },
+    {
+      "category": "embellishment",
+      "claim": "roads destroyed, ports damaged, and local emergency services stretched far beyond capacity.",
+      "why": "These are plausible scene-setting details about logistical challenges that are not explicitly in the source text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "many were sheltering in emergency centres with limited food, water and heating in cold winter conditions",
+      "why": "Plausible details about the conditions in emergency centres that are not provided in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "entire neighbourhoods reduced to splintered timber and twisted metal, fishing boats deposited far inland",
+      "why": "Descriptive flavor about the tsunami's destruction not found in the source text."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Prime Minister David Cameron was among those who addressed the British public about the disaster",
+      "why": "The source says Cameron was to 'update MPs,' which is a public parliamentary address, making this a plausible inference."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Hague acknowledged the enormous difficulty of operating in areas where entire communities had been swept away and normal infrastructure had ceased to function.",
+      "why": "The source attributes similar sentiments to the ambassador and mentions cut phone lines, making this a plausible paraphrase/inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "DAA_007",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

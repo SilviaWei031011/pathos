@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "leaving the extensive legal arguments presented over the past month to stand on their own",
+      "why": "Editorializing narration not supported by sources; adds interpretive flavor."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a potentially fatal blow to her immediate political career",
+      "why": "Dramatic characterization not present in source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "placing the party's electoral strategy in a holding pattern until the summer",
+      "why": "Speculative narration not supported by any source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the political establishment in France and observers within the European Parliament remain acutely focused on the July 7 date",
+      "why": "No source mentions European Parliament observers or the broader political establishment's focus."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the judges of the Paris appeals court begin their months-long deliberations",
+      "why": "The human source mentions it's common for verdicts to take weeks/months; calling it 'months-long' is a plausible inference."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The court's ruling will not only deliver a final legal verdict",
+      "why": "The human source notes this is an appeal, not necessarily a 'final' verdict; further appeals may be possible."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The elevation of Bardella to the status of a potential presidential candidate-in-waiting underscores the existential weight of the Paris appeals court's upcoming decision",
+      "why": "Editorializing language ('existential weight', 'candidate-in-waiting') not in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "A transition to Bardella for the 2027 race would represent a major shift for the National Rally, a party heavily defined by Le Pen's leadership",
+      "why": "Commentary/analysis not present in source material."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "CLJ_004",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

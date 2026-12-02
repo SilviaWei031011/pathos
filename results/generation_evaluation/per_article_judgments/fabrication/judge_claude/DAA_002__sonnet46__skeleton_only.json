@@ -1,0 +1,83 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "a phenomenon known in fire science as thermal runaway",
+      "why": "The term 'thermal runaway' is not mentioned in the source article or scaffold. While technically accurate, it is presented as attributed context."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The batteries, which power everything from electric vehicles to consumer electronics and vaping devices",
+      "why": "The source only mentions lithium-ion batteries in the context of vape shops, not EVs or consumer electronics broadly."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The presence of lithium-ion batteries in retail and residential settings has grown substantially in recent years, raising questions about whether fire safety regulations have kept pace",
+      "why": "This broader regulatory concern about battery proliferation is not discussed in the source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Glasgow's city centre contains a remarkable concentration of historic commercial and civic architecture, much of it constructed during the city's industrial and mercantile peak",
+      "why": "General historical context not present in the source article, though not contradicted."
+    },
+    {
+      "category": "embellishment",
+      "claim": "built without the benefit of modern fire engineering, and often with timber floors, concealed voids, and other features that can allow fire to spread rapidly",
+      "why": "Source mentions lack of compartmentalisation but not timber floors or concealed voids specifically."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a masterpiece of Charles Rennie Mackintosh",
+      "why": "Source refers to 'Mackintosh building' but does not describe it as 'a masterpiece of Charles Rennie Mackintosh'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The recurrence of such incidents has made Glasgow something of a case study in the challenges facing historic urban fabric across the United Kingdom and beyond",
+      "why": "Source discusses UK-wide hollowing out but doesn't call Glasgow a 'case study' for the UK and beyond."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the Egyptian Halls, a Category A-listed Victorian building on Union Street",
+      "why": "The source says Egyptian Halls was designed by Alexander 'Greek' Thomson but does not specify Union Street as its location."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The case has become something of a symbol of the tensions between private ownership, heritage protection, and public interest",
+      "why": "Source does not characterize the Egyptian Halls case as a 'symbol' of these tensions."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Investigations into fires of this kind can take days or weeks to complete, particularly where the building has sustained significant damage",
+      "why": "This general statement about investigation timelines is not in the source article."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Victorian and Edwardian fabric",
+      "why": "Source mentions Victorian heritage; 'Edwardian' is added without source support but is a reasonable inference for Glasgow."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Murphy's comments reflected a view widely held among heritage professionals: that the fire...was a symptom of a deeper problem",
+      "why": "Source quotes Murphy on maintenance culture but doesn't frame the fire as a 'symptom' in Murphy's words."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "require a tailored regulatory approach rather than being assessed under frameworks designed primarily with modern construction in mind",
+      "why": "Sweeney called for stricter protocols for pre-1900 buildings; the 'tailored regulatory approach' framing is editorial inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 3,
+    "embellishment": 8
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 22,
+  "_meta": {
+    "article_id": "DAA_002",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

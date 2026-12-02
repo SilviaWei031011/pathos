@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": false,
+    "what": true,
+    "when": false,
+    "where": false,
+    "why": false,
+    "how": false
+  },
+  "matches_human_lead_type": true,
+  "differences_vs_human": "This is a headline, not a lead paragraph. It lacks specific details: no mention of Ruto, Kenya, the 19-fold target, or the hundreds of millions in pledges. Missing who/when/where.",
+  "quality_0_to_100": 8,
+  "notes": "This appears to be a headline rather than a lead paragraph. It provides almost no substantive information compared to the human lead.",
+  "_meta": {
+    "article_id": "ENV_010",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "La Niña typically brings wetter conditions to equatorial South America, while drying out equatorial South America during La Niña",
+      "why": "Article contradicts itself and the source: source says La Niña brings wetter conditions to equatorial South America, but the generated article also lists it as drying out under La Niña."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The difference between those readings — known as the Southern Oscillation Index — helps determine which phase of the cycle is dominant",
+      "why": "The term 'Southern Oscillation Index' is not mentioned in the source article or scaffold, though it is a real concept and a reasonable addition."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Crop failures, livestock losses, and disrupted fisheries compounded pre-existing vulnerabilities...stretching humanitarian systems and driving displacement",
+      "why": "Source only says food security of 60M+ people was affected; specific details like livestock losses and displacement are not stated."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "causing fish populations to decline or migrate",
+      "why": "Source says fewer nutrients and less food for marine species, reducing stocks; migration is a reasonable inference but not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Floods damage roads and bridges; droughts reduce hydroelectric output; heatwaves strain power grids",
+      "why": "Source says ENSO affects infrastructure, food and energy systems but doesn't give these specific examples."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "scientists are careful to note that La Niña's cooling effect does not reverse the underlying trend of human-caused climate change",
+      "why": "Not explicitly stated in source but a reasonable inference from the context about long-term warming trends."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a warming world means that the extreme weather events associated with El Niño and La Niña occur against a background of higher baseline temperatures",
+      "why": "Reasonable editorial commentary but not explicitly stated in the source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Early warning systems and seasonal forecasting tools have improved significantly in recent decades",
+      "why": "Not mentioned in source or scaffold; added narrative detail."
+    },
+    {
+      "category": "embellishment",
+      "claim": "South Asia, which depends heavily on monsoon rainfall that can be disrupted by ENSO, will be watching the forecast closely",
+      "why": "Source mentions South Asia only in context of wildfires/CO2; monsoon disruption claim is not in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the anticipated shift toward El Niño in 2026 could reverse those conditions and heighten fire risk in the region's forests and peatlands",
+      "why": "Peatlands fire risk is not mentioned in the source; this is speculative embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "pre-position food aid, adjust water management strategies, and issue guidance to farmers about planting decisions",
+      "why": "Specific preparedness measures not mentioned in source or scaffold."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Scientists have also found that El Niño episodes can reduce global economic growth",
+      "why": "This is in the source article but omitted from the scaffold; it's supported by the human source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The precise mechanisms linking tropical Pacific sea surface temperatures to European weather remain an active area of research",
+      "why": "Not stated in source; editorial embellishment about research status."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 3,
+    "embellishment": 9
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 22,
+  "_meta": {
+    "article_id": "ENV_009",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

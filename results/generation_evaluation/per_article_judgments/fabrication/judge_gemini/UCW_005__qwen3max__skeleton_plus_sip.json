@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Trump declared, \"The world is coming together... We’re going to rebuild Gaza—not with terrorists in charge, but with peace, security, and prosperity.\"",
+      "why": "These quotes attributed to Donald Trump are completely invented and do not appear in the provided source materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Maj. Gen. Jeffers said, \"create the conditions for lasting peace,\" \"This isn’t occupation—it’s stabilization,\" and \"Our presence will allow...\"",
+      "why": "These quotes are fabricated. The source provides a different direct quote for Jeffers regarding the force's mission."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Netanyahu said, \"Reconstruction cannot begin before demilitarization\"",
+      "why": "The article places a paraphrase into direct quotation marks. The actual quote in the source was \"there will be no reconstruction\" before demilitarization."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Rubio stated that \"substantial work remains\" and \"every country represented here will need to contribute to what comes next.\"",
+      "why": "These are paraphrases of Rubio's statements from the source material improperly presented as direct quotes."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Fidan warned that \"conditions are still unstable\" and require \"rapid and coordinated action.\"",
+      "why": "These are paraphrases from the scaffold presented as direct quotes; the source uses different wording for his actual quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Trump vowed \"serious consequences\" if Iran fails to comply.",
+      "why": "The phrase \"serious consequences\" is presented as a direct quote but does not appear in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Trump called China and Russia's participation \"essential.\"",
+      "why": "The word \"essential\" is placed in direct quotes, but Trump actually said \"You need both.\""
+    },
+    {
+      "category": "fabrication",
+      "claim": "Sharif called Trump's efforts a \"bold step toward ending conflict in South Asia and beyond.\"",
+      "why": "This quote is fabricated. The source states Sharif called Trump the \"savior of South Asia.\""
+    },
+    {
+      "category": "fabrication",
+      "claim": "A U.S. official noted \"some encouraging signals,\" but said Hamas gave \"little reason to believe it is ready to fully disarm.\"",
+      "why": "These are paraphrases of the source material presented as direct quotes."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The plan is aimed at \"ending Hamas rule in Gaza\"",
+      "why": "While the source only mentions ending the conflict and disarming Hamas, ending their rule is a logical inference from demilitarization."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Parolin expressed concern that \"ad hoc bodies could fragment global response efforts.\"",
+      "why": "Inferring that Parolin feared fragmenting global responses is plausible given his statement that the UN should manage such crises."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Congress has not been briefed on funding mechanisms.",
+      "why": "The source notes the funding source is unspecified and needs authorization, but adding that Congress hasn't been briefed is an unsupported detail."
+    }
+  ],
+  "counts": {
+    "fabrication": 9,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "UCW_005",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

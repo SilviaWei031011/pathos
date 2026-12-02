@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "published by Save the Children on 20 May 2021",
+      "why": "The exact publication date is explicitly stated as not provided in the input scaffold, making '20 May 2021' an invented date."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The figures published this week, she noted, capture only the situation before the first lockdown — meaning the true current picture could be considerably worse.",
+      "why": "This analysis is misattributed to Melanie Simmonds; in the source text, this observation is made in the reporter's own voice."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We want to reduce inequality,\" Thomas said, \"but we need support from both governments to do so.\"",
+      "why": "This is a fabricated direct quote. The source and scaffold only provide indirect speech for Huw Thomas regarding these specific points."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The charity [Child Poverty Action Group] has joined Save the Children in pressing the UK Government specifically to abandon planned cuts to Universal Credit",
+      "why": "The source only states that Save the Children called for the abandonment of Universal Credit cuts; it does not mention CPAG joining this specific demand."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a benefit that many low-income working families depend on as their primary financial safety net.",
+      "why": "Adds descriptive flavor about Universal Credit that is generally true but not explicitly stated in the source text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "measured in meals skipped, heating turned down and opportunities quietly foreclosed.",
+      "why": "Narrative flourish summarizing the human impact, not directly supported by the text but thematically consistent."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 0,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 45,
+  "_meta": {
+    "article_id": "SOC_008",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Walk through almost any grocery store in 2026 and the shelves tell a story of a country fixated on protein. Bars, shakes, cereals, pastas, and even waters now advertise extra grams of it on their packaging.",
+      "why": "The source mentions protein-enhanced products generally but does not describe specific grocery store shelves or list these product types."
+    },
+    {
+      "category": "embellishment",
+      "claim": "boutique classes are not prerequisites for getting stronger or fitter",
+      "why": "Boutique classes are not mentioned in the source article or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "pushups, squats, lunges, planks and similar movements done at home",
+      "why": "The source mentions calisthenics/bodyweight workouts but does not list specific exercises like pushups, squats, lunges, or planks."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "These offerings are often marketed with the promise of personalized optimization",
+      "why": "The source doesn't use the phrase 'personalized optimization' but this is a reasonable characterization of the products described."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Chasing test results, numbers, and interventions that were never designed for healthy users can distract from the less glamorous habits",
+      "why": "This editorial framing is not directly stated in the source but is a narrative embellishment consistent with the overall message."
+    },
+    {
+      "category": "embellishment",
+      "claim": "They are not new, they are not proprietary, and they cannot be bottled",
+      "why": "Rhetorical flourish not present in the source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "blood pressure management remains one of the most consequential and underappreciated levers in preventive care",
+      "why": "Source says it 'often goes undiagnosed and causes a range of health problems' — this is a reasonable inference from that."
+    },
+    {
+      "category": "embellishment",
+      "claim": "amplified by politicians and online commentators",
+      "why": "Source mentions politicians in the intro but does not specifically say they amplified doubts about food dyes, fluoride, etc."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The pitch is not flashy, and it will not sell many supplements.",
+      "why": "Editorial color not present in the source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "long, hot shower rituals marketed as self-care",
+      "why": "Source mentions 'everything shower' and hourlong showers but does not describe them as 'hot' or 'marketed as self-care.'"
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 8
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "HEA_007",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "inputs": [
+    {
+      "path": "results/emotion_dynamics/cross_method/article_metrics/K8_full_corpus/emotion_dynamics_article_level_K8.csv",
+      "sha256": "559123ee8a472b8092fca054635c6c363d0281bd433e8277f9ef59c164ba4b98"
+    },
+    {
+      "path": "results/emotion_dynamics/cross_method/article_metrics/K8_human_corpus/emotion_dynamics_article_level_K8.csv",
+      "sha256": "33ad2905df83d39bcc189b0dea21f9c06c0739d192fa590810acd0bc0a84ea0c"
+    },
+    {
+      "path": "results/emotion_dynamics/llm_judge/by_source_headline_K8.csv",
+      "sha256": "17cd23126bb5a7fb735ce4242cbc2fa2d7ba8733afe3ee42696eed4e7a7086f0"
+    },
+    {
+      "path": "results/emotion_dynamics/llm_judge/consensus_ekman7_K8.csv",
+      "sha256": "d519c62c405c9f0f3407fff39272538ace318d58c9aa56bbad497a92e05459b0"
+    },
+    {
+      "path": "results/distance_evaluation/scores/gpt54_dimensions.csv",
+      "sha256": "80871e98dbe01bbf18990338f519312a3fe6b12ed13da2de8e1c22ed2eabca22"
+    },
+    {
+      "path": "results/distance_evaluation/scores/sonnet46_dimensions.csv",
+      "sha256": "e2dd0dd4ab1d60affc2001cb56dcdc15ee7e341ba49e2823de6e68a3b95ade55"
+    },
+    {
+      "path": "results/distance_evaluation/scores/deepseek_v4_pro_dimensions.csv",
+      "sha256": "622cf467a7ce97bd70d951c70f4d837c1bdecaafc497e2c6a48c0101c8791042"
+    },
+    {
+      "path": "results/emotion_dynamics/condition_comparisons/human_vs_llm_SO_only.csv",
+      "sha256": "73026bdfc292084151823909142cf25e38e85f5e2f0cf29133b914d9f9824453"
+    },
+    {
+      "path": "results/distance_evaluation/condition_comparisons/human_vs_llm_SO_only.csv",
+      "sha256": "3a7b0cf7ca0103f3d4f0a523848ac2db8b7c2d82bda977b5e41343c4d828a98d"
+    },
+    {
+      "path": "results/distance_evaluation/condition_comparisons/SO_vs_SIP_paired.csv",
+      "sha256": "dfc2a76d54e289278003fbcca23cf68e1791daf717af132c03fd238fa7caad57"
+    }
+  ],
+  "script": {
+    "path": "scripts/robustness/paired_tests.py",
+    "sha256": "c90356e92d88bd7f9226ab8bfde51969c401fb35cd0528a0cdb84ff0f3475eba"
+  },
+  "started_at_utc": "2026-11-27T19:18:10.418860+00:00",
+  "completed_at_utc": "2026-11-27T19:18:11.573888+00:00",
+  "unit": "reference article (n = 90); differences are first minus second (LLM minus human, or Skeleton-Plus-SIP minus Skeleton-Only)",
+  "tests": "scipy.stats.ttest_rel; scipy.stats.wilcoxon(zero_method='wilcox', two-sided, default method)",
+  "effect_sizes": "d_z = mean difference / SD of differences; Cohen's d with pooled SD of the two groups",
+  "multiple_comparisons": "scipy.stats.false_discovery_control(method='bh') within family and condition",
+  "bootstrap": "percentile 95% interval; linear 2.5th/97.5th percentiles; reference articles resampled with replacement; one shared index matrix",
+  "seed": 20261128,
+  "n_resamples": 10000,
+  "random_generator": "numpy.random.RandomState (MT19937)",
+  "verification": {
+    "max_abs_difference_welch_p_vs_saved": 2.1094237467877974e-15,
+    "max_relative_difference_wilcoxon_p_vs_saved": 0.0
+  },
+  "wilcoxon_messages": [],
+  "models": [
+    "gpt54",
+    "opus47",
+    "sonnet46",
+    "gemini31",
+    "deepseek",
+    "qwen3max"
+  ],
+  "raters": [
+    "gpt54",
+    "sonnet46",
+    "deepseek_v4_pro"
+  ],
+  "conditions": [
+    "skeleton_only",
+    "skeleton_plus_sip"
+  ],
+  "reference_count": 90,
+  "environment": {
+    "python": "3.9.6",
+    "numpy": "2.0.2",
+    "scipy": "1.13.1",
+    "platform": "macOS-26.5.1-arm64-arm-64bit"
+  }
+}

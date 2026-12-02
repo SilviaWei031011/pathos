@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "In a packed courtroom at the South Carolina Supreme Court",
+      "why": "The source material does not describe the courtroom as 'packed' or mention the crowd size."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the admission of what he called a “tsunami” of evidence",
+      "why": "The word 'tsunami' is a fabricated direct quote not found in the provided text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“This was a murder trial, not a fraud trial,” Harpootlian told the five justices",
+      "why": "This is a fabricated direct quote. Additionally, the specific number of justices (five) is not mentioned in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“This was a narrative. It was a story that had to be told to the jury,” Waters said",
+      "why": "This is a fabricated direct quote attributed to prosecutor Creighton Waters."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The hearing, which lasted about an hour",
+      "why": "The duration of the hearing is not in the source text. The model likely conflated this with Murdaugh claiming he hadn't seen his family for 'about an hour'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Hill, who resigned",
+      "why": "The source refers to Hill as the 'former' clerk, making her resignation or departure a plausible inference."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We all agree the clerk’s conduct was improper,” he said during the hearing",
+      "why": "This is a fabricated direct quote attributed to Chief Justice Kittredge, altering his actual provided quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "takes allegations of outside influence on a jury “very seriously,”",
+      "why": "The phrase 'very seriously' is presented as a direct quote but does not appear in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“There is no basis to vacate these murder verdicts,” he said",
+      "why": "This is a fabricated direct quote attributed to Waters, improperly converting a paraphrase of court filings into spoken dialogue."
+    },
+    {
+      "category": "fabrication",
+      "claim": "whether the financial evidence had “taken over the trial,”",
+      "why": "This is a fabricated direct quote attributed to a justice."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a botched suicide-for-hire plot",
+      "why": "This detail about Murdaugh's past relies on external knowledge and is entirely absent from the provided source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“What he does not accept is the murder convictions,” Griffin said. “He maintains his innocence.”",
+      "why": "These are fabricated direct quotes. The model paraphrased Griffin's actual quote from the source text and improperly placed it in quotation marks."
+    }
+  ],
+  "counts": {
+    "fabrication": 10,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "CLJ_005",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "an Iranian drone strike ignited a fire near petrochemical plants in Dubai",
+      "why": "The source says the fire was near petrochemical plants in the UAE but does not specify Dubai as the location of the drone strike/fire."
+    },
+    {
+      "category": "embellishment",
+      "claim": "systematically dismantles Iranian infrastructure",
+      "why": "The source describes strikes but does not characterize them as 'systematically dismantling' infrastructure."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Fires burned across the city into Tuesday morning",
+      "why": "Source mentions fires but not that they burned 'across the city into Tuesday morning' specifically."
+    },
+    {
+      "category": "embellishment",
+      "claim": "older and less mobile residents remain trapped in the city amid the devastation",
+      "why": "Source says they were 'unable to leave'; 'trapped amid the devastation' is an embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the state is battling both an environmental crisis and potential civil unrest",
+      "why": "Framing as 'battling an environmental crisis and potential civil unrest' is editorial embellishment not in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "attempting to capitalize on the wartime chaos",
+      "why": "Source does not describe protesters as 'capitalizing on wartime chaos'; this is added editorial framing."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The Lebanese Red Cross vehemently condemned",
+      "why": "Source says 'condemned'; 'vehemently' is an unsupported intensifier."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The conflict also continues to rage unabated on its western front",
+      "why": "Characterizing Lebanon as a 'western front' and conflict as 'raging unabated' is editorial embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a deeply entrenched conflict with no immediate off-ramp in sight",
+      "why": "Editorial characterization not present in the source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the regional conflict continues to widen",
+      "why": "The source describes attacks on multiple countries but doesn't explicitly say the conflict is 'widening'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a multi-theater war with devastating impacts on civilian populations",
+      "why": "Editorial framing not directly stated in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Israel weighing a broader ground offensive in Lebanon",
+      "why": "Source says 'widened offensive'; article specifies 'ground offensive' which is not stated in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 9
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "UCW_002",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

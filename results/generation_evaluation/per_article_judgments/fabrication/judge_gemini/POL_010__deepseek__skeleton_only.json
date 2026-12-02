@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Chancellor George Osborne",
+      "why": "George Osborne is not mentioned in the source text or scaffold; only David Cameron is mentioned."
+    },
+    {
+      "category": "fabrication",
+      "claim": "most notably in the nuclear energy sector",
+      "why": "Neither the source nor the scaffold mentions Chinese investment in UK infrastructure or the nuclear energy sector."
+    },
+    {
+      "category": "fabrication",
+      "claim": "human rights issues in Xinjiang and Hong Kong",
+      "why": "The provided texts do not mention human rights issues specifically in Xinjiang or Hong Kong."
+    },
+    {
+      "category": "fabrication",
+      "claim": "specific economic areas where mutual interest exists, such as clean energy and financial services",
+      "why": "Financial services are not mentioned in the source or scaffold as an area of economic focus or mutual interest."
+    },
+    {
+      "category": "fabrication",
+      "claim": "including lawyers, activists, and Uyghur intellectuals",
+      "why": "The source mentions Chinese nationals fleeing the country but does not specify lawyers, activists, or Uyghur intellectuals."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "expected in the coming weeks",
+      "why": "The scaffold states the visit is 'Upcoming,' making 'in the coming weeks' a plausible editorial inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "observers anticipating confidence-building memorandums of understanding",
+      "why": "The specific mention of 'memorandums of understanding' adds flavor not supported by the text, though it aligns with the idea of a limited thaw."
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "POL_010",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

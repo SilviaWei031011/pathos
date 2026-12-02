@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": true,
+    "where": true,
+    "why": false,
+    "how": true
+  },
+  "matches_human_lead_type": true,
+  "differences_vs_human": "Generated lead says officials 'announced' which may overstate; adds specific date (2018); omits the reason (concerns about inaccurate household income reflection); uses stronger language ('major overhaul').",
+  "quality_0_to_100": 68,
+  "notes": "Captures core story but 'announced' may be inaccurate; omits key 'why' about household income concerns; slightly editorializes with 'major'.",
+  "_meta": {
+    "article_id": "SOC_007",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

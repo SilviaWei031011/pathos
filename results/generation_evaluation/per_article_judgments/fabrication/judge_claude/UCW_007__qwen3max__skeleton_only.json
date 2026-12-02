@@ -1,0 +1,93 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Paris, France — Tuesday, January 9, 2024",
+      "why": "The date January 9, 2024 is fabricated. Orthodox Christmas Eve is January 6, and the event likely occurred in 2025, not 2024."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The goal is not just to stop the war, but to ensure it never restarts,\" Zelenskyy told reporters",
+      "why": "This quote is not found in the source article. Zelenskyy's actual quotes are different."
+    },
+    {
+      "category": "embellishment",
+      "claim": "These facilities would serve as logistical anchors for sustained Western support, enabling rapid resupply and maintenance of Ukrainian defenses without requiring foreign combat troops on the ground—a red line both Kyiv and its allies have consistently upheld.",
+      "why": "The source says Putin ruled out NATO troops; it does not say Kyiv and allies upheld this as their own red line."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Ukraine's pre-invasion force structure, which numbered around 250,000 active-duty personnel",
+      "why": "This specific figure is not in the source article or scaffold; it appears invented."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Analysts note that such a force would require years of training, infrastructure investment, and sustained foreign aid",
+      "why": "No analysts are cited in the source material; this is added editorial commentary."
+    },
+    {
+      "category": "fabrication",
+      "claim": "officials indicated that the U.S. would likely spearhead an international verification regime involving satellite surveillance, on-the-ground observers, and intelligence sharing",
+      "why": "These specific details (satellite surveillance, on-the-ground observers, intelligence sharing) are fabricated; source only says U.S. would lead ceasefire monitoring."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Though details remain classified",
+      "why": "The source says details were 'not made public' / 'remain unclear,' not that they are 'classified.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "Ukraine's Security Service (SBU) confirmed drone strikes",
+      "why": "Source says an anonymous security official spoke on condition of anonymity; the SBU did not publicly confirm the strikes."
+    },
+    {
+      "category": "fabrication",
+      "claim": "insisting that any settlement must include legally binding guarantees of Ukrainian neutrality and the demilitarization of its western regions",
+      "why": "Source says Russia reaffirmed demands and ruled out NATO troops, but does not specify 'demilitarization of western regions' as a demand."
+    },
+    {
+      "category": "fabrication",
+      "claim": "remarks by former U.S. President Donald Trump",
+      "why": "The source refers to Trump making current remarks (renewed his call on Sunday); calling him 'former' president is inaccurate in context."
+    },
+    {
+      "category": "embellishment",
+      "claim": "\"If Putin believes that even after a ceasefire, Ukraine will be left exposed, he may see value in prolonging the war,\" said one European official",
+      "why": "This quote from an anonymous European official does not appear in the source article; it is fabricated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "With winter conditions slowing major offensives but not halting daily artillery duels and drone warfare, both sides appear entrenched.",
+      "why": "Not supported by source material; added narrative color about battlefield conditions."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "which nations might oversee air defense or naval patrols in the Black Sea",
+      "why": "Source mentions air, land, sea guarantees but does not specifically mention Black Sea naval patrols."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Jared Kushner, former White House advisor",
+      "why": "Source identifies Kushner as 'Trump's son-in-law' who participated; calling him 'former White House advisor' adds an unsourced characterization."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Ukrainian officials have increasingly targeted Russian logistics and energy infrastructure in recent months",
+      "why": "Not stated in the source article, though broadly known; not directly supported by provided materials."
+    }
+  ],
+  "counts": {
+    "fabrication": 9,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 52,
+  "_meta": {
+    "article_id": "UCW_007",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

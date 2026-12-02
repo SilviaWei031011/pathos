@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "In the small southern village of Sint Willebrord...",
+      "why": "The source materials describe Sint Willebrord as a 'rural village' but do not state that it is located in the south."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Many mainstream Dutch parties have ruled out entering a coalition with him, citing his positions on Islam, civil liberties, and international law.",
+      "why": "The sources state mainstream parties ruled out working with him, but do not specify that they cited his positions on Islam, civil liberties, or international law."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Young adults worry they will never be able to afford a home in the cities where they grew up.",
+      "why": "Inferred from the source mentioning residents' concerns about their children being unable to find homes and being priced out of the market."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The council attributes the shortage instead to years of insufficient homebuilding — a structural failure of policy and investment that predates recent migration levels.",
+      "why": "Plausible synthesis of the refugee council citing 'not enough houses being built' and Hamzad blaming 'years of right-leaning ruling coalitions'."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 0
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "SOC_006",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

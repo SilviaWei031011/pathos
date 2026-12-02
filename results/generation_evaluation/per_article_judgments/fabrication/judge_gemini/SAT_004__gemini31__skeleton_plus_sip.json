@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "...they are actively utilized for highly sensitive and classified communications in the United States and beyond.",
+      "why": "The source mentions 'sensitive military information' but does not state the communications are 'classified' or used 'in the United States and beyond.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "...leaving them blind to previously established norms or ongoing jokes.",
+      "why": "The source notes new members cannot see previous posts, but 'ongoing jokes' is an added narrative detail not found in the provided text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "...different symbols can carry vastly different meanings depending on the recipient's age or background.",
+      "why": "The source states different emojis have different meanings (e.g., crying vs. laughing) but does not attribute this to the recipient's age or background."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 0,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "SAT_004",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

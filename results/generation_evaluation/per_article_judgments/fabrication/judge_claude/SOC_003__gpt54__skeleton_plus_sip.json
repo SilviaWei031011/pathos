@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "moving to the mainland U.S. can mean not just leaving home, but leaving support networks, jobs and cultural ties",
+      "why": "The scaffold mentions mainland distance as a challenge but doesn't specifically enumerate cultural ties, support networks, etc."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For survivors, the issue is not only whether they will have a roof over their heads in February 2026, but whether they can remain on the island long enough to return to their communities",
+      "why": "Narrative framing not directly stated in sources, though consistent with the general thrust of the reporting."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Ka La'i Ola does offer longer-term stability than some emergency arrangements",
+      "why": "Reasonable inference from the up-to-five-year stay allowance vs. FEMA temporary programs, but not explicitly stated in sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "That is progress, but far short of the housing lost in the fires",
+      "why": "Reasonable inference comparing 109 completed + 300 in process vs. 2,200 destroyed, but not explicitly stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "FEMA's housing programs were designed as temporary assistance, but on Maui the temporary period has stretched",
+      "why": "Characterization consistent with facts but this framing is not directly stated in the source materials."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 5,
+  "_meta": {
+    "article_id": "SOC_003",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

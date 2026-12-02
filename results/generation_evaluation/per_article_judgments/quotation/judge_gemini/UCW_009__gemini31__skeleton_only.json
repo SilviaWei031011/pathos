@@ -1,0 +1,69 @@
+{
+  "source_quotes": [
+    {
+      "quote": "\"defensive action\"",
+      "handling": "converted_indirect",
+      "note": "Integrated into the text as 'defensive action' but without quotation marks."
+    },
+    {
+      "quote": "\"indiscriminate attacks\"",
+      "handling": "converted_indirect",
+      "note": "Paraphrased indirectly as 'halted its attacks'."
+    },
+    {
+      "quote": "\"defensive\"",
+      "handling": "converted_indirect",
+      "note": "Integrated into the text as 'defensive strikes' without quotation marks."
+    },
+    {
+      "quote": "\"defensive measures\"",
+      "handling": "converted_indirect",
+      "note": "Paraphrased indirectly as 'defensive steps' without quotation marks."
+    },
+    {
+      "quote": "\"one can be against a hateful regime... outside of international law\"",
+      "handling": "converted_indirect",
+      "note": "Paraphrased into indirect speech summarizing Sanchez's position."
+    },
+    {
+      "quote": "\"A credible transition in Iran is urgently needed,\"",
+      "handling": "altered",
+      "note": "The word 'political' was inserted into the quote, becoming '\"credible political transition\"'."
+    },
+    {
+      "quote": "\"our competitors have evolved, as have our partners\"",
+      "handling": "omitted",
+      "note": "Macron's quote and the related context were omitted."
+    },
+    {
+      "quote": "\"Inefficient, expensive and slow,\"",
+      "handling": "omitted",
+      "note": "Metsola's quote was omitted."
+    },
+    {
+      "quote": "\"Friedenskanzler\"",
+      "handling": "omitted",
+      "note": "Scholz's nickname was omitted."
+    }
+  ],
+  "invented_quotes": [
+    {
+      "quote": "\"regime change\"",
+      "why_flagged": "The source used the phrase without quotes; the generation placed it in double quotes as a specific phrase."
+    }
+  ],
+  "counts": {
+    "preserved_direct": 0,
+    "converted_indirect": 5,
+    "omitted": 3,
+    "altered": 1,
+    "invented": 1
+  },
+  "_meta": {
+    "article_id": "UCW_009",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "quotation"
+  }
+}

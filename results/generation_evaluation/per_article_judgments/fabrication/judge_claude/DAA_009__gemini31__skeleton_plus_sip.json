@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The total destruction of the plant has left federal investigators with a challenging scene to analyze.",
+      "why": "Not stated in sources; speculative embellishment about the investigation's difficulty."
+    },
+    {
+      "category": "embellishment",
+      "claim": "painting a picture of a diverse workforce drawn from surrounding towns like Waverly and McEwen",
+      "why": "The word 'diverse' and the characterization of the workforce are not directly supported by sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "how a routine early morning at the explosives plant turned into a catastrophic event",
+      "why": "The characterization of the morning as 'routine' is not stated in any source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "desperately sought information",
+      "why": "Sources say she asked for prayers when she couldn't reach him; 'desperately' is added color."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 0,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "DAA_009",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

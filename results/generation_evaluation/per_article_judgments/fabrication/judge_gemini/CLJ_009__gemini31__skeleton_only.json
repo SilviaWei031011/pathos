@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "In 2005, former Home Secretary Charles Clarke championed a similar initiative.",
+      "why": "The specific year 2005 is not mentioned in the source text or scaffold regarding Charles Clarke's initiative."
+    },
+    {
+      "category": "fabrication",
+      "claim": "proposing a reduction to a similar number of \"strategic forces.\"",
+      "why": "The specific quoted term \"strategic forces\" is not present in the provided text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "inviting feedback from local leaders, police chiefs, and community representatives.",
+      "why": "The source mentions a consultation but does not specify these exact groups being invited for feedback."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The Police Federation, the staff representative body for tens of thousands of officers",
+      "why": "The specific detail 'tens of thousands of officers' is not in the source text, though it is a plausible description."
+    },
+    {
+      "category": "embellishment",
+      "claim": "critics warn that the disruption of a massive reorganization could paralyze forces just when the public needs them most.",
+      "why": "This specific warning about paralyzing forces is a dramatic narration not explicitly stated by critics in the text."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 0,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "CLJ_009",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

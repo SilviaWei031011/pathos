@@ -1,0 +1,39 @@
+{
+  "source_quotes": [
+    {
+      "quote": "one of the easiest materials on the planet to recycle",
+      "handling": "omitted",
+      "note": "Bull's direct quote about paper recyclability is not preserved; paraphrased as 'paper is highly recyclable'"
+    },
+    {
+      "quote": "[reference text withheld: 28 words, sha256 af08f9ab4449ecee0de03e404a7e0c44623fa8eafd9cff8cbb7edd55b322adcd]",
+      "handling": "converted_indirect",
+      "note": "Russel's direct quote is paraphrased indirectly in the final paragraph"
+    },
+    {
+      "quote": "you're not using any sort of logging, it's water that's already coming to your household and it's very little water",
+      "handling": "omitted",
+      "note": "Russel's direct quote about bidets is not present; content is paraphrased without attribution to this quote"
+    },
+    {
+      "quote": "The Issue with Tissue",
+      "handling": "preserved_direct",
+      "note": "Report title preserved in quotes and attributed to NRDC"
+    }
+  ],
+  "invented_quotes": [],
+  "counts": {
+    "preserved_direct": 1,
+    "converted_indirect": 1,
+    "omitted": 2,
+    "altered": 0,
+    "invented": 0
+  },
+  "_meta": {
+    "article_id": "ENV_007",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "quotation"
+  }
+}

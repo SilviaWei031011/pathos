@@ -1,0 +1,74 @@
+{
+  "source_quotes": [
+    {
+      "quote": "put Democrats on the record",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'force Democrats to publicly take a position on the bill' without direct quote"
+    },
+    {
+      "quote": "how it ends remains to be seen",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'the final shape of the process remained uncertain'"
+    },
+    {
+      "quote": "I WILL NEVER (EVER!) ENDORSE ANYONE WHO VOTES AGAINST 'SAVE AMERICA!!!'",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'he would never endorse any Republican who votes against the SAVE America Act'"
+    },
+    {
+      "quote": "It'll guarantee the midterms",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'the bill would secure Republican success in the midterms'"
+    },
+    {
+      "quote": "If you don't get it, big trouble.",
+      "handling": "altered",
+      "note": "Changed to 'warned of serious consequences if it did not pass' — presented in indirect speech but meaning shifted"
+    },
+    {
+      "quote": "[reference text withheld: 29 words, sha256 414ec52e1cab9e5e94b7fcfa04e46dc0a851b8f090a6d216086f005a53803a63].",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as Schumer arguing the bill is about removing large numbers of people from the rolls"
+    },
+    {
+      "quote": "understands that we need to put in an aggressive effort here",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'Republicans needed to make the maximum possible effort'"
+    },
+    {
+      "quote": "And a lot of that is going to have to be determined in real time as we go about it.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'it was unclear exactly how events would unfold'"
+    },
+    {
+      "quote": "will depend on whether, in his view, we gave it everything we have",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'whether Republicans appeared to have done everything possible'"
+    },
+    {
+      "quote": "Once we're on this bill, we must stay on it until it's passed into law.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'urged Trump supporters on X to stay focused on the bill until it becomes law'"
+    }
+  ],
+  "invented_quotes": [
+    {
+      "quote": "never endorse",
+      "why_flagged": "Uses quotes around 'never endorse' but original was full caps statement with different wording; borderline partial quote"
+    }
+  ],
+  "counts": {
+    "preserved_direct": 0,
+    "converted_indirect": 9,
+    "omitted": 0,
+    "altered": 1,
+    "invented": 1
+  },
+  "_meta": {
+    "article_id": "POL_006",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "quotation"
+  }
+}

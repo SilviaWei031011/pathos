@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Kemi Badenoch criticized the decision, calling it a \"disrespect\" to Britain's historical legacy.",
+      "why": "Badenoch called it \"a silly thing to do\" and said it was \"erasing our history.\" The word \"disrespect\" is not in any source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"These animals are intelligent, resilient and deeply woven into Britain's story,\" Edmond said. \"They may not be glamorous, but they've earned their place.\"",
+      "why": "This quote is not found in the human source article or the scaffold. It appears to be fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Nigel Farage said in a statement: \"To swap him for a squirrel or a seagull is not progress—it's trivialization.\"",
+      "why": "This quote is not in the source article. Farage's actual quotes were \"absolutely crackers\" and the beaver comment."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Sir Ed Davey questioned the timing, noting that removing Churchill during an ongoing war in Europe sends the \"wrong message\" about national resolve.",
+      "why": "Davey said \"I can't think of a worse time to do this with a war waging in Europe.\" The phrase \"wrong message\" is fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "rats have been trained to detect tuberculosis",
+      "why": "The source says \"detect disease\" not specifically \"tuberculosis.\" This specificity is not supported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Emma Soames, Churchill's granddaughter and a respected journalist in her own right",
+      "why": "Neither the scaffold nor the source article describes her as a journalist."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Victoria Cleland stated that \"people always have opinions about banknote imagery\"",
+      "why": "Actual quote is \"People will have views on whatever goes on banknotes.\" Close paraphrase but presented as a direct quote."
+    },
+    {
+      "category": "embellishment",
+      "claim": "London, April 17, 2024",
+      "why": "The specific date is not provided in the source materials; only \"Wednesday\" is mentioned."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Farage called it \"absolutely crackers\"",
+      "why": "Wait - this IS in the source article. Not an issue."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a clarification likely aimed at curbing social media speculation",
+      "why": "Speculative editorial inference about the Bank's motivation for the pets clarification."
+    },
+    {
+      "category": "embellishment",
+      "claim": "signaling acceptance of the inevitable evolution of national symbols",
+      "why": "Interpretive narration not directly stated in sources."
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 52,
+  "_meta": {
+    "article_id": "EBF_008",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "falsely claimed he had purchased items with public money",
+      "why": "The source notes the harassers claimed he bought things with public money; adding 'falsely' is a logical inference given the context of harassment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "leaving residents fearful in neighborhoods they have called home for decades",
+      "why": "While the community emerged in the 1990s and residents are fearful, this specific phrasing is a narrative flourish."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the harassment threatens a significant economic engine in the region",
+      "why": "The source notes the community owns 500 businesses, but characterizing it as a 'significant economic engine' is a stylistic embellishment."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "SOC_002",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

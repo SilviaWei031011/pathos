@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Tom Elphinstone spoke of rockfalls that resembled landslides cascading down slopes around them.",
+      "why": "The source attributes the description of rockfalls and mountains falling to Barry Torrens, not Tom Elphinstone."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Charles Malcolm-Brown said that the extent of damage in remote mountain villages was likely to emerge only gradually.",
+      "why": "The source does not contain this statement; Malcolm-Brown actually spoke about a Gurkha team and funding bulldozers or health camps."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Simon Lowe said rescue operations were being complicated by weather and by the sheer number of people who needed to be moved down.",
+      "why": "The source does not include this statement; Lowe only mentioned being unable to contact a group of 13 people."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Saturday's disaster is the deadliest incident in the recorded history of Mount Everest.",
+      "why": "While historically accurate, this specific fact is not mentioned in the provided source text or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Base camp is a tented city at 5,300 metres, and climbers are stranded above 6,000 metres.",
+      "why": "The specific altitudes (5,300m and 6,000m) are external knowledge not provided in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The route down was compromised by fresh snow and ice debris.",
+      "why": "Plausible descriptive detail added for narrative flavor, but not explicitly stated in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 0,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "DAA_008",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

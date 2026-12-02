@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "London, April 2024",
+      "why": "The specific date of April 2024 is not mentioned in the source text or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Victoria Cleland said: 'For more than 50 years, our banknotes have celebrated individuals... redesigning the notes provides an opportunity to incorporate enhanced security features'",
+      "why": "This is a fabricated quote. The source attributes the 50-year history and security features to a Bank spokesman, not Cleland, and uses different wording."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the obverse side of all notes will continue to feature King Charles III",
+      "why": "The source does not mention King Charles III, but it is a widely known fact that he is currently featured on the obverse of UK banknotes."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Kemi Badenoch called the decision 'a symbolic erasure of our national heritage' and said 'removing Churchill... sends the wrong signal'",
+      "why": "These quotes are fabricated. The source quotes her saying 'removing Churchill from banknotes is erasing our history' and 'a silly thing to do'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Nigel Farage described the move as 'woke nonsense' and accused the Bank of prioritizing 'trendy environmentalism over patriotic symbolism.'",
+      "why": "These quotes are fabricated. The source quotes him calling it 'absolutely crackers' and mentioning replacing Churchill with a beaver."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Sir Ed Davey stated 'banknotes are a canvas for our shared history as much as our natural heritage.'",
+      "why": "This quote is fabricated. The source quotes him saying 'I can't think of a worse time to do this with a war waging in Europe.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "Emma Soames said 'My grandfather understood the passage of time and the evolution of national symbols... If the public wishes to see British wildlife honored...'",
+      "why": "This quote is fabricated. The source quotes her saying 'lucky badger or lucky grandpapa' and that a substitute should be a brave animal."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Geoff Edmond said 'Animals like rats, pigeons, foxes, and gulls are as much a part of Britain’s natural fabric as red squirrels or puffins...'",
+      "why": "This quote is fabricated. The source quotes him discussing rats detecting landmines and pigeons carrying messages in world wars."
+    },
+    {
+      "category": "embellishment",
+      "claim": "an expert advisory panel—comprising scientists, conservationists, and design specialists",
+      "why": "The source mentions a 'panel of experts' but does not specify their professions."
+    },
+    {
+      "category": "fabrication",
+      "claim": "A YouGov poll conducted in the days following the announcement found that 52% of respondents supported the wildlife theme, while 38% opposed it",
+      "why": "The poll numbers and timing are fabricated. The source cites a July poll with different percentages broken down by political party."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The UK has committed to halting species decline by 2030 and has recently expanded protections for native habitats.",
+      "why": "This broader context about UK environmental policy is not present in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Cleland said. 'This isn’t about politics or ideology... It’s about listening to what people told us they value...'",
+      "why": "This is a completely fabricated quote not found in the source material."
+    }
+  ],
+  "counts": {
+    "fabrication": 9,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "EBF_008",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

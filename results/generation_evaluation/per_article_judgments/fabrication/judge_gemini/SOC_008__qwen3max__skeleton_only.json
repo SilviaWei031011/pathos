@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "20 May 2021",
+      "why": "The exact publication date was explicitly stated as not provided in the source material; this date is invented."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“These are deeply concerning figures,” said Melanie Simmonds... “Without urgent intervention... we risk condemning another generation of children to hardship.”",
+      "why": "This is a fabricated quote. The source provides a completely different quote from Melanie Simmonds about families cutting back on essentials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "limited economic opportunities in those areas",
+      "why": "A plausible inference drawn from the source's mention of 'stagnating family incomes' in north and west Wales."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The idea that employment is a guaranteed route out of poverty no longer holds true,” said Ellie Harwood... “That’s a systemic failure.”",
+      "why": "This is a fabricated quote. Ellie Harwood's actual quote in the source is entirely different."
+    },
+    {
+      "category": "fabrication",
+      "claim": "according to the Trussell Trust",
+      "why": "The source mentions 54,000 food bank parcels but does not attribute this data to the Trussell Trust."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The £20-a-week uplift introduced during the pandemic has been credited with keeping hundreds of thousands of children above the poverty line",
+      "why": "These specific details and numbers regarding the Universal Credit uplift are external facts not present in the provided sources."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“These figures, while shocking, are unfortunately not surprising,” he said. “We are committed to tackling inequality in our city, but local authorities cannot do this alone...”",
+      "why": "This is a fabricated direct quote attributed to Huw Thomas. The source only paraphrases his remarks."
+    },
+    {
+      "category": "fabrication",
+      "claim": "They propose expanding access to affordable childcare, increasing the real value of benefits, and investing in skills and employment programs",
+      "why": "These specific policy proposals are invented and do not appear in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "As Huw Thomas of Cardiff Council put it: “Poverty isn’t inevitable. It’s a policy choice. And right now, too many children in Wales are paying the price...”",
+      "why": "This is a second fabricated quote attributed to Huw Thomas, completely invented."
+    },
+    {
+      "category": "fabrication",
+      "claim": "With elections looming",
+      "why": "The mention of upcoming elections is an external fact injected into the article, unsupported by the source text."
+    }
+  ],
+  "counts": {
+    "fabrication": 9,
+    "reasonable_inference": 1,
+    "embellishment": 0
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "SOC_008",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

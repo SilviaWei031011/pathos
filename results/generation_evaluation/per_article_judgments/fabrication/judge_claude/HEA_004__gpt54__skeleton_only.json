@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The emergence of health-focused AI tools is unfolding at a moment when many patients are already navigating a fragmented medical environment, long waits for appointments and a flood of online information of varying quality.",
+      "why": "This contextual framing about fragmented medical environment and long waits is not mentioned in the source article or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "wrong or fabricated answers delivered with confidence",
+      "why": "Source mentions hallucination and bad advice but does not specifically describe them as being 'delivered with confidence.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "communicate uncertainty clearly enough, or guide them toward the safest next step",
+      "why": "The source discusses communication problems but doesn't specifically mention communicating uncertainty or guiding toward safest next steps."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The result is a technology that is increasingly present in personal health questions but still searching for a clearly safe role.",
+      "why": "Editorial characterization not directly supported by source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "It may also be more responsive to a person's own data than a generic search engine.",
+      "why": "Source says AI is more personalized than Google search; this is a reasonable restatement but slightly extends the claim."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "HEA_004",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

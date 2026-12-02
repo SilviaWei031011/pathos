@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": true,
+    "where": true,
+    "why": true,
+    "how": false
+  },
+  "matches_human_lead_type": false,
+  "differences_vs_human": "Human lead is a soft/feature lead using vivid trade examples to illustrate economic stakes; generated lead is a hard news lead about USMCA negotiations that may not match the article's actual focus.",
+  "quality_0_to_100": 35,
+  "notes": "Generated lead appears to fabricate specific events (negotiations Monday) not supported by the human lead's context. Mismatches article tone and likely content.",
+  "_meta": {
+    "article_id": "EBF_003",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

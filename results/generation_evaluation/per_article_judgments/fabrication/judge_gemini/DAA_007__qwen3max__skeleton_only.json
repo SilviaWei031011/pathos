@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "The massive 9.0-magnitude earthquake",
+      "why": "The specific magnitude of 9.0 is not mentioned in the provided scaffold or human source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "William Hague confirmed that the UK government was “doing everything possible”... “Our priority is the safety and welfare of British nationals in Japan,” he said",
+      "why": "These specific quotes attributed to Foreign Secretary William Hague are fabricated and do not appear in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The devastation is immense,” Warren said. “Many records have been lost, communication lines are down, and entire neighborhoods have been swept away...\"",
+      "why": "This quote attributed to British Ambassador David Warren is entirely fabricated. The source provides different quotes from him."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We stand ready to provide whatever help Japan needs—whether in search and rescue, medical aid, or nuclear expertise,” he [David Cameron] said",
+      "why": "This quote attributed to Prime Minister David Cameron is fabricated. The source only notes he was due to update MPs."
+    },
+    {
+      "category": "fabrication",
+      "claim": "With winter conditions persisting in northern Japan and many displaced persons living in temporary shelters without adequate heating or sanitation...",
+      "why": "Details about winter conditions, lack of heating/sanitation, and warnings of secondary health crises are not in the provided text."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Airlines reported widespread cancellations and delays, further complicating efforts for foreign nationals to leave the country",
+      "why": "Plausible inference based on the source mentioning embassy teams at airports to 'liaise with airlines' and updated travel advice."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We understand the anxiety families are feeling back home,” said a senior FCO spokesperson. “We are working around the clock...”",
+      "why": "While the source mentions the FCO working 'around the clock', this specific direct quote from a 'senior FCO spokesperson' is fabricated."
+    }
+  ],
+  "counts": {
+    "fabrication": 6,
+    "reasonable_inference": 1,
+    "embellishment": 0
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "DAA_007",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

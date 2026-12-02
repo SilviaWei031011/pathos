@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Rep. Wesley Hunt",
+      "why": "The sources identify Wesley Hunt as a Republican Senate candidate but do not state that he is a Representative."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "an extended runoff can consume money, sharpen divisions and force candidates to keep appealing to primary voters",
+      "why": "This is a plausible political analysis of the typical effects of a runoff election, though not explicitly stated in the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Texas often serves as a proving ground for competing theories about turnout, persuasion, ideological intensity and the limits of party coalitions.",
+      "why": "Adds narrative flavor about Texas's broader role in national political strategy that is not directly supported by the text."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 25,
+  "_meta": {
+    "article_id": "POL_003",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

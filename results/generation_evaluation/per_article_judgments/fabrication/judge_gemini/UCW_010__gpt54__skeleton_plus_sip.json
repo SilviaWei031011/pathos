@@ -1,0 +1,23 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "according to the reporting materials",
+      "why": "The generation awkwardly references the prompt's internal structure ('reporting materials') as if it were a journalistic source or document."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 0,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "UCW_010",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

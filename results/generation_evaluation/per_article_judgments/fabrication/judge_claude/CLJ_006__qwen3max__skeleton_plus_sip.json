@@ -1,0 +1,108 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"I exercised my constitutional authority in response to an urgent threat to national stability,\" Yoon told the court. \"This cannot be construed as rebellion.\"",
+      "why": "This is a fabricated direct quote. The sources paraphrase Yoon's statements but do not provide this exact quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The defendant sought to use the machinery of the state to dismantle democracy itself,\" Cho's team stated in its sentencing recommendation.",
+      "why": "Fabricated direct quote attributed to Cho's team. The sources describe their arguments but not in these exact words."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Such conduct strikes at the very foundation of the Republic of Korea and warrants the harshest penalty under the law.\"",
+      "why": "Another fabricated direct quote attributed to Cho's team not found in any source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "As one protester outside the courthouse put it: \"We stood in the cold that night to defend our democracy. Now the courts must finish the job.\"",
+      "why": "Completely fabricated quote from an unnamed protester. No such quote appears in any source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "His lawyers argue that Article 77 of South Korea's Constitution grants the president broad emergency powers",
+      "why": "Specific reference to Article 77 is not mentioned in any source material; this is an invented detail."
+    },
+    {
+      "category": "fabrication",
+      "claim": "he convened secret meetings with military and intelligence officials months in advance, drafted contingency plans for troop deployments",
+      "why": "Sources say Yoon planned for over a year but do not mention secret meetings or drafted contingency plans specifically."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Chun Doo-hwan in 1996 for his role in the 1980 Gwangju massacre",
+      "why": "The 1980 Gwangju massacre is not mentioned in the source materials; this is added context not provided."
+    },
+    {
+      "category": "embellishment",
+      "claim": "chanting demands for Yoon's resignation",
+      "why": "Sources say protesters demanded resignation but do not specifically mention chanting."
+    },
+    {
+      "category": "embellishment",
+      "claim": "voted overwhelmingly to overturn the decree",
+      "why": "Sources say enough lawmakers voted to overturn it but do not characterize the margin as 'overwhelming.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "Financial markets dipped",
+      "why": "Sources say markets were 'rattled' or 'unsettled' but 'dipped' implies a specific directional movement not stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Within weeks, the National Assembly impeached Yoon",
+      "why": "The timeline of 'within weeks' is not specified in the sources; the impeachment timing is not given precisely."
+    },
+    {
+      "category": "embellishment",
+      "claim": "citing abuse of power and violation of democratic norms",
+      "why": "The specific grounds cited for impeachment are not detailed in the source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "allegedly considered using drone flights over North Korea to fabricate a security pretext",
+      "why": "Sources mention drone flights to 'create a pretext' and 'inflame animosities'; 'fabricate' is a reasonable paraphrase."
+    },
+    {
+      "category": "embellishment",
+      "claim": "defied military cordons to enter the chamber",
+      "why": "Sources say lawmakers 'managed to enter' but do not specifically mention defying military cordons."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "diplomatic engagements were paused",
+      "why": "Sources say high-level diplomacy was 'halted'; 'paused' is a reasonable synonym."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a rare act of bipartisan defiance that effectively nullified the order within hours of its announcement",
+      "why": "'Within hours' and 'rare act of bipartisan defiance' are editorial characterizations not in the sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Yoon faces seven other criminal trials",
+      "why": "Sources say eight trials total; subtracting the rebellion trial gives seven, which is a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For many South Koreans, the trial represents more than a legal proceeding—it is a test of whether the country's hard-won democracy can hold even its highest leaders accountable.",
+      "why": "Editorial commentary not supported by any source material."
+    }
+  ],
+  "counts": {
+    "fabrication": 7,
+    "reasonable_inference": 3,
+    "embellishment": 8
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 55,
+  "_meta": {
+    "article_id": "CLJ_006",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

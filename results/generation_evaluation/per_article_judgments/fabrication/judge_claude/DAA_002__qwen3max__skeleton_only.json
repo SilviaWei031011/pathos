@@ -1,0 +1,103 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "the building situated on Gordon Street just steps from Glasgow Central",
+      "why": "Gordon Street is not mentioned in the source article or scaffold; the specific street name is fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the Category A–listed Central Hotel",
+      "why": "The Central Hotel is not mentioned in the source article or scaffold; this named entity and its listing status are fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the nearby Egyptian Halls on Union Street",
+      "why": "Union Street is not mentioned in the source; the specific street location of the Egyptian Halls is fabricated (or at least unsupported)."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Niall Murphy described the fire as a 'sobering reminder' of the fragility of historic urban fabric... 'ticking time bombs'",
+      "why": "These quotes are fabricated. Murphy's actual quotes in the source are entirely different in content and tone."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Rory Olcayto: 'We've seen too many near-misses in recent years'",
+      "why": "This quote is fabricated; not found in the source article. Olcayto's actual quotes are different."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Prof Rein said 'They can reignite even after appearing to be out, and they burn at extremely high temperatures, which can compromise structural integrity quickly'",
+      "why": "This is a fabricated quote. Rein's actual words in the source are different, though the general idea overlaps partially."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Paul Sweeney: 'This fire didn't result in loss of life, but we can't rely on luck forever... mandatory retrofitting standards for high-risk historic structures'",
+      "why": "This extended quote is fabricated; Sweeney's actual remarks in the source are much more limited and different."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Rory Olcayto observed, 'The absence of tragedy today shouldn't obscure the warning signs. Next time, we might not be so fortunate.'",
+      "why": "This quote is fabricated; not found in the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the authority established a Built Heritage Commission in 2022",
+      "why": "The source says 'two years ago' without specifying 2022; pinning it to 2022 is an unsupported specific claim."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Though not officially listed as a protected heritage site itself",
+      "why": "The source does not state whether the affected building is listed or not; this claim is unsupported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "By evening, the fire was largely contained, though crews remained on-site into the night to dampen hotspots",
+      "why": "No timeline of containment or overnight operations is mentioned in the source article or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the charred facade of the Gordon Street building stands as a stark visual marker... Commuters passing through Central Station on Monday morning glanced upward",
+      "why": "Narrative scene-setting not supported by the source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "critical transport operations at Glasgow Central were unaffected",
+      "why": "The source does not address whether station operations were affected."
+    },
+    {
+      "category": "embellishment",
+      "claim": "specialist fire investigators attended the scene on Sunday evening",
+      "why": "Not mentioned in the source article or scaffold."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the fire has reignited debate over the vulnerability of older buildings, particularly those undergoing redevelopment or left vacant",
+      "why": "Reasonable inference from the source's discussion of heritage vulnerability and vacant buildings."
+    },
+    {
+      "category": "embellishment",
+      "claim": "In a statement issued Monday, a spokesperson highlighted ongoing efforts",
+      "why": "No council statement or spokesperson is mentioned in the source; the format is fabricated but content is sourced."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a flamboyant Alexander Thomson-designed building",
+      "why": "The source calls him Alexander 'Greek' Thomson; 'flamboyant' to describe the building is not in the source, but more importantly the descriptor is minor."
+    }
+  ],
+  "counts": {
+    "fabrication": 11,
+    "reasonable_inference": 1,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 62,
+  "_meta": {
+    "article_id": "DAA_002",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

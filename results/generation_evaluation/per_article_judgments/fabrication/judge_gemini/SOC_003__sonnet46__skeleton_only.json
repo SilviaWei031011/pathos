@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"We're in a really precarious position,\" said Nicole Huguenin",
+      "why": "This quote is entirely invented. The source provides a different quote from Huguenin regarding the impacted rental market."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"These are real neighborhoods now,\" said Kimo Carvalho, CEO of Home Aid Hawaii. \"People have built lives here.\"",
+      "why": "This quote is fabricated. The source only mentions Carvalho discussing a resident calling about housing expiration and a waitlist."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"If this assistance ends and people are pushed into a market with essentially zero vacancies, you are going to see homelessness increase,\" she [Huguenin] said. \"And you are going to see more people leave Maui permanently. Those are the two outcomes.\"",
+      "why": "This is a fabricated quote. While it reflects the general sentiment of advocates in the source, the specific words are invented."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the deadliest American wildfire in more than a century",
+      "why": "While historically accurate, this specific detail is external knowledge not found in the provided scaffold or source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "hampered by the complexity of clearing contaminated debris, navigating permitting processes, resolving title and insurance disputes",
+      "why": "These specific reasons for slow rebuilding are external knowledge. The source only mentions the difficulty of shipping everything in."
+    },
+    {
+      "category": "embellishment",
+      "claim": "President Donald Trump, who took office earlier this month",
+      "why": "The detail that Trump 'took office earlier this month' is external knowledge not mentioned in the source text."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 0,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "SOC_003",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

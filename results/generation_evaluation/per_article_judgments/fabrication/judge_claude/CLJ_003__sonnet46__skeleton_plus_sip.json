@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Oren and Tal Alexander, 39 and 38 respectively",
+      "why": "Ages are swapped. Source says twins Oren and Alon are 38, and Tal is 39. Article assigns 39 to Oren and 38 to Tal."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Espinosa argued, did not hold up against the evidence",
+      "why": "The source doesn't describe Espinosa making this broader argumentative claim; she only noted two accusers had lawsuits and both were wealthy."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "prompted federal authorities to open a criminal investigation",
+      "why": "Source says government 'took notice and opened a criminal case' after lawsuits; calling it an 'investigation' is a minor inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "events that occurred years or even decades ago",
+      "why": "Source says defense questioned memories but doesn't specifically mention 'decades ago' framing."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For the women who testified, Monday's verdict represented the conclusion of a legal process that, for some, had begun years after the alleged assaults",
+      "why": "Narrative framing not directly stated in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "She told jurors she was not seeking the brothers' money but wanted them stopped from continuing to harm others",
+      "why": "Source quote is 'I don't want their money. I just don't want them to have it.' The paraphrase slightly shifts meaning but is a plausible inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 25,
+  "_meta": {
+    "article_id": "CLJ_003",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

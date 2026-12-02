@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "threw improvised explosive devices into a volatile crowd",
+      "why": "The source says thrown 'toward the area where the protesters were gathered,' not 'into a volatile crowd.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "resulting in a fractured and highly combustible environment outside the mayoral residence",
+      "why": "Editorializing language not present in source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Kayumi was also apprehended at the scene without further incident",
+      "why": "The source does not specify the circumstances of Kayumi's arrest or that it was 'without further incident.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "The swift containment of the threat allowed the broader protest to be dispersed without any reported injuries stemming from the explosives",
+      "why": "Source says no injuries reported but doesn't link containment to protest dispersal."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a statutory federal charge frequently applied to viable improvised explosive devices",
+      "why": "This legal characterization is not stated in the source or scaffold; it's an invented editorial claim about legal practice."
+    },
+    {
+      "category": "embellishment",
+      "claim": "due to its destructive yield and the relative accessibility of its precursor ingredients",
+      "why": "Source describes TATP as 'homemade and highly volatile' but doesn't mention precursor accessibility or destructive yield."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "suggesting the two Pennsylvania teenagers may have acted as an isolated cell",
+      "why": "Source says no third suspect identified; 'isolated cell' is a plausible inference but not stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The federal charges carry the potential for decades in prison",
+      "why": "Plausible but not stated in source material; no sentencing details are provided."
+    },
+    {
+      "category": "embellishment",
+      "claim": "executed their attack within an hour of their arrival in Manhattan",
+      "why": "Source says 'arrested within an hour of arriving,' not that they 'executed their attack' within an hour."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The mayor praised the officers involved for their rapid response, noting that their decisive actions in tackling the fleeing suspect and securing the area prevented a tragedy",
+      "why": "Mayor praised 'swift and decisive actions' leading to arrest and safe device removal; 'prevented a tragedy' is added."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Inside the vehicle, investigators spotted a third suspected device",
+      "why": "Source says device was 'found in' the Honda; does not say investigators 'spotted' it inside. Minor but unsupported detail."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the domestic origins of their plot",
+      "why": "Source mentions recent international travel by the pair; calling the plot 'domestic' in origin may be premature."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 8
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "CLJ_001",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

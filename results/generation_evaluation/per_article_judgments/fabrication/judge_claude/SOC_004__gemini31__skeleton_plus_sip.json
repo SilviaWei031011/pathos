@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "This digital architecture is intended to support advanced research",
+      "why": "The term 'digital architecture' is not used in the source; it's an embellishment of 'virtual model of a cell'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Braven and Imagine Worldwide, which focus on education; the reproductive health organization Ipas; environmental groups Plastic Solutions Fund, Pure Earth, Solutions for Our Climate, and The Ocean Cleanup; the Humanitarian OpenStreetMap Team; and the child protection nonprofit Thorn",
+      "why": "The source lists these orgs but does not categorize them by focus area (education, reproductive health, environmental, child protection)."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the massive donor support signaled that funders truly understood the problem as the organization sees it",
+      "why": "Paraphrase of Loving's quote about people 'seeing what you see'; reasonable inference from her words."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the organization was stunned and grateful that the donor families fully met its funding request",
+      "why": "Loving said 'shock and awe'; 'stunned and grateful' is a close paraphrase but 'grateful' is added flavor."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "SOC_004",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"A fertilized egg is a single cell,\" said Jess McLaughlin",
+      "why": "This is a fake quote. The human source states this as a biological fact in the narrative, not as a direct quote from McLaughlin."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Uses \"she noted\", \"she said\", and \"she added\" to refer to Jess McLaughlin.",
+      "why": "The human source explicitly states that Jess McLaughlin uses they/them pronouns, making the use of \"she\" factually incorrect."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Chromosomes are more like a script than a fixed outcome,\" she said",
+      "why": "This is a fake quote. The generation put a paraphrase from the input scaffold into quotation marks; the actual quote in the source is different."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Even people who are not trans should be concerned about what science-based misunderstanding by politicians could mean for their healthcare,\" McCreight said",
+      "why": "This is a fake quote. The generation directly quoted a paraphrase from the input scaffold instead of using McCreight's actual quote from the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The gap between the example offered by a senior federal health official and what researchers say is happening in clinical practice illustrates a broader concern...",
+      "why": "A plausible editorial synthesis of the discrepancy between Oz's claim and McCreight's findings."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "...an apparent byproduct of policy language that ties coverage decisions to narrow definitions of sex.",
+      "why": "A reasonable deduction explaining why cisgender men in the VA system are having trouble getting breast cancer treatment under the new rules."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 2,
+    "embellishment": 0
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "HEA_001",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

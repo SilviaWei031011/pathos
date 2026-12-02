@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "authorities warned on Monday, Sept. 1, 2025",
+      "why": "The specific date 'Sept. 1, 2025' is not provided in the scaffold or human source article and is invented."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a factor that seismologists note typically causes more severe surface-level destruction",
+      "why": "The source says 'shallower quakes tend to cause more damage' but does not attribute this to 'seismologists' specifically."
+    },
+    {
+      "category": "embellishment",
+      "claim": "further terrifying residents in the dark",
+      "why": "Narrative embellishment not directly stated in the source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "families were buried under heavy debris while they slept",
+      "why": "Plausible given the midnight timing but not explicitly stated in the sources as a general description."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Civil defense workers, local residents, and army soldiers are working together to evacuate the injured",
+      "why": "Neither the scaffold nor the human source mentions 'civil defense workers' or 'army soldiers' participating in rescue."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The Nangarhar Media Center released images showing intense preparations at the airport",
+      "why": "No mention of 'Nangarhar Media Center' in the scaffold or human source article; this is fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the Ministry of Public Health circulated images of citizens donating blood at Nangarhar Regional Hospital",
+      "why": "No mention of blood donations or 'Nangarhar Regional Hospital' or 'Ministry of Public Health' images in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "In the chaotic moments that followed",
+      "why": "Narrative embellishment not directly from the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "they hope to find survivors before time runs out",
+      "why": "Narrative embellishment not stated in the source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "As emergency responders continue to dig through the mud and wood",
+      "why": "Sources mention rubble and hand-digging but 'mud and wood' is an embellished detail."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Road blockages and landslides have cut off entire communities",
+      "why": "Sources mention blocked roads but do not specifically mention 'landslides' — though plausible in mountainous terrain."
+    },
+    {
+      "category": "embellishment",
+      "claim": "another room in his home collapsed entirely",
+      "why": "Source says 'the room fell on top of him'; the article adds 'another room' and 'entirely' as embellishment."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 1,
+    "embellishment": 7
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "DAA_004",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

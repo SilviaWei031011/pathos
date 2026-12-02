@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "criticising the construction of \"roads and lodges for the wealthy\" in public reserves",
+      "why": "Bob Brown criticized 'extravagant, private infrastructure, such as lodges' but did not use the phrase 'roads and lodges for the wealthy'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "\"We are seeing private infrastructure going into wild places right around Australia,\" Brown said",
+      "why": "This is a paraphrased/fabricated quote not found in the source article. Brown's actual quotes differ in wording."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a self-guided option on a different track costs $625",
+      "why": "The source says the self-guided walk costs $625 on the same Tasman national park track, not 'a different track'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "and often older, demographic",
+      "why": "No mention of 'older' demographic in the source material or scaffold."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "This divergence in cost and experience lies at the heart of the conflict. Critics see it as the creation of a two-tiered system, privatising the most scenic parts of parks for a wealthy few.",
+      "why": "Reasonable inference from Buckley's and Brown's criticisms, though 'two-tiered system' is not explicitly stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a fierce national debate",
+      "why": "The source describes opposition and debate but doesn't characterize it as 'fierce' or 'national' in those terms."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the plan is a profound betrayal of the area's protected status",
+      "why": "Muir expressed grief and rage but the word 'betrayal' is not in the source; this is editorial characterization."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"They're not bush camps, they're a resort,\" Muir said",
+      "why": "This is presented as a direct quote but these exact words don't appear in the source article. Muir 'describes' it as a resort."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"If you allow it here, you can justify it anywhere.\"",
+      "why": "Presented as a direct quote from Muir but the source paraphrases this idea without this exact wording."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "ENV_003",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

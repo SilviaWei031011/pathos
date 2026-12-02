@@ -1,0 +1,28 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "Opponents of the transgender self-identification bill have seized on the controversy surrounding that previous law to bolster their arguments.",
+      "why": "The source notes the previous law's fallout could cause lawmaker caution, but doesn't explicitly state opponents actively seized on it to bolster arguments."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The draft legislation represents a major overhaul of how Spain handles legal gender recognition.",
+      "why": "The source details the changes the bill would bring but does not explicitly characterize it as a 'major overhaul'."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "CLJ_010",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

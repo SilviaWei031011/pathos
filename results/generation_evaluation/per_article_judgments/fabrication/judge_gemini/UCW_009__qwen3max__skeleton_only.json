@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Chancellor Olaf Scholz’s government emphasized adherence to international law and cautioned against escalation",
+      "why": "The human source explicitly states Friedrich Merz leads the new German government, referring to Olaf Scholz as the 'Then-German Chancellor'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We are all committed to de-escalation and the protection of our citizens,” she said, “but we must also ensure that our actions do not inadvertently fuel further conflict.”",
+      "why": "Invents a direct quote for EU foreign policy chief Kaja Kallas that does not appear in the provided sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "UK officials emphasized that the authorization was strictly limited to defensive purposes and aligned with international law, though critics questioned the distinction",
+      "why": "Adds specific narrative details about UK officials emphasizing international law and critics questioning it, which are not in the sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Food prices, too, are under upward pressure due to potential disruptions in shipping lanes and fertilizer supplies.",
+      "why": "The source mentions food prices rising; attributing this to shipping lanes and fertilizer is a plausible journalistic explanation."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "UCW_009",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "For the first time in years, building a 'robust domestic market' was listed as the top task in the annual plan",
+      "why": "Neither the scaffold nor the human source says this is the first time in years; this is an invented historical claim."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a pointed message as the United States, Europe, Japan and others work to build alternative supply chains",
+      "why": "Europe and Japan are not specifically named in the scaffold or human source; only 'the U.S. and other countries' are mentioned."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the group of metals vital to electric motors, defense systems and advanced electronics",
+      "why": "The human source says 'critical elements for many advanced tech and military products'; 'electric motors' is not specifically mentioned."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Whether that roadmap can deliver both higher-value industries and a healthier balance with domestic demand remains the open question of China's next five years.",
+      "why": "Reasonable editorial summary of the uncertainties described in the source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "stoked fears of a new wave of low-priced exports flooding global markets",
+      "why": "The source mentions alarm about threats to jobs/economies but doesn't use 'new wave' or 'flooding' language specifically."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "including subsidies and state direction of investment",
+      "why": "Capital Economics said 'industrial policy will continue to be deployed'; 'state direction of investment' is a reasonable gloss."
+    },
+    {
+      "category": "fabrication",
+      "claim": "China's domestically produced narrow-body passenger jet",
+      "why": "Neither the scaffold nor the human source describes the C919 as 'narrow-body'; this is an added specification."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 22,
+  "_meta": {
+    "article_id": "EBF_007",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

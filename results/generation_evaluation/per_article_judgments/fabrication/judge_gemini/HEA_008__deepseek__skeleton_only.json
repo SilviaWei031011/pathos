@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "a 31-year-old cardiographer",
+      "why": "The source states she is 29 years old, not 31."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“It was a complete shock,” she said.",
+      "why": "This is a fabricated quote. The source notes she was in shock but does not quote her saying this."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“I was told I could have 10 to 12 years,” she said",
+      "why": "Fabricated quote. The source states she was told this timeframe, but does not provide it as a direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Described by the charity Brain Tumour Research as a “game-changer,”",
+      "why": "The source does not contain this quote or attribute this description to Brain Tumour Research."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“I am lucky I have been able to access this drug, but so many others can’t,” she said. “It shouldn’t be down to whether you can pay for it.”",
+      "why": "This is a completely fabricated quote not found in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The SMC is also still assessing the drug for use in Scotland.",
+      "why": "Contradicts the source, which explicitly states the treatment has already been approved by the Scottish Medicines Consortium."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“I’m trying to turn a negative into a positive by raising awareness,” Ms Macpherson said.",
+      "why": "This is another fabricated quote not present in the source text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "highlighting what patients call a “postcode lottery” of availability.",
+      "why": "The phrase 'postcode lottery' is not in the source, though it is a common journalistic term for regional NHS disparities."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a step necessitated by the medication’s impact on fertility.",
+      "why": "The source says she is undergoing fertility treatment before starting the drug, making this a highly plausible inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 7,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "HEA_008",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

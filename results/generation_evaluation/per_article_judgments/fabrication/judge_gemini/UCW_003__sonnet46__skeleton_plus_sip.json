@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "ended a third round of peace negotiations in Istanbul without agreement late Friday",
+      "why": "The provided text states the talks stalled on the night of Nov. 7 and ended without a result, not late Friday."
+    },
+    {
+      "category": "embellishment",
+      "claim": "which officials and analysts have described as the most serious in years",
+      "why": "The source states the fighting is the deadliest in years, but does not attribute this assessment specifically to 'officials and analysts.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "share deep ideological and personal ties, complicating Afghanistan's willingness to move against TTP",
+      "why": "The source notes they are 'closely allied,' but 'deep ideological and personal ties' and the specific complication of willingness is added flavor."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "though he provided no details about how Washington planned to engage",
+      "why": "The source only mentions Trump's intent to resolve it quickly; it is a plausible inference that he gave no further details."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "UCW_003",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

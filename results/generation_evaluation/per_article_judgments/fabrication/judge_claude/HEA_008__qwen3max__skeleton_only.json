@@ -1,0 +1,98 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Lauren Macpherson, a 30-year-old cardiographer",
+      "why": "The human source article states she is 29 years old, not 30."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"I'd been told it was stress or anxiety,\" Macpherson said in a recent interview. \"No one thought to look inside my head.\"",
+      "why": "This quote is fabricated. The source article says symptoms were attributed to hormones or undiagnosed ADHD, not stress/anxiety."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"It felt like my brain had been rewired,\" she recalled.",
+      "why": "Fabricated quote. The actual quote was about being given 'a new brain' and nothing making sense."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The drug works by inhibiting specific mutations—IDH1 and IDH2—that drive tumour growth in certain brain cancers.",
+      "why": "This technical detail about IDH1/IDH2 mutations is not in the source article or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "vorasidenib received breakthrough therapy designation from the U.S. Food and Drug Administration in 2023 following positive results from the INDIGO trial",
+      "why": "The FDA designation and INDIGO trial are not mentioned in the source article or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "In Scotland, the Scottish Medicines Consortium (SMC) has not yet issued a decision on vorasidenib.",
+      "why": "The source says SMC HAS approved vorasidenib for NHS Scotland. This directly contradicts the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Brain tumours receive just 1.5% of the national spend on cancer research in the UK,\" said a spokesperson.",
+      "why": "The source article says 1%, not 1.5%."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"I got lucky—with my boyfriend's insurance, with the timing, with finding a surgeon who could operate quickly,\" she said.",
+      "why": "This quote is fabricated; not found in the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"This suitcase changed my life—but maybe it can change things for others too,\" she said.",
+      "why": "Fabricated quote not found in the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "A spokesperson for the Welsh Government said: \"We await NICE's final appraisal determination. Until then, vorasidenib is not routinely available in Wales.\"",
+      "why": "This specific quote is fabricated; the actual Welsh Government statement differs."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The government added that individual patient funding requests can be considered in exceptional circumstances, though approval rates for such requests remain low.",
+      "why": "Not mentioned in the source article or scaffold; fabricated detail."
+    },
+    {
+      "category": "embellishment",
+      "claim": "November 2023 dateline",
+      "why": "The scaffold says 'late October' surgery but no specific year or month for reporting is confirmed as November 2023."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Though the scan found no acute trauma",
+      "why": "Source says scan was to check for spinal fracture; 'no acute trauma' finding is not explicitly stated."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "as the drug's effects on reproductive health are not fully understood",
+      "why": "Not stated in source but is a reasonable inference from her undergoing fertility treatment before starting the drug."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Northern Ireland typically aligns with NICE decisions",
+      "why": "Plausible inference from scaffold grouping Wales, England, and Northern Ireland under NICE guidance."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a reality that Macpherson hopes her public campaign can help change",
+      "why": "General narrative embellishment consistent with but not directly stated in source."
+    }
+  ],
+  "counts": {
+    "fabrication": 10,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 72,
+  "_meta": {
+    "article_id": "HEA_008",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

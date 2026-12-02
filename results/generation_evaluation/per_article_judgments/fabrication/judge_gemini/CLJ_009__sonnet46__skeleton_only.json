@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "The Conservative Party, now in opposition after losing last year's general election",
+      "why": "Neither the scaffold nor the source article specifies that the Conservative Party lost the general election 'last year'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "officers who fail to meet the required standards could have their licences revoked, effectively ending their careers... regardless of whether a particular force chose to dismiss them",
+      "why": "The source mentions renewable professional licences like doctors or lawyers, making career-ending revocation a plausible inference of how the system works."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Commissioner Sir Mark Rowley has presided over a period of significant internal reform",
+      "why": "The source notes the Met's scandals and Rowley's support for the changes, but does not mention him presiding over a period of significant internal reform."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The 43-force structure, which divides England and Wales along largely historical lines",
+      "why": "The source mentions the 43-force structure but does not specify that the divisions are based on historical lines."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "CLJ_009",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

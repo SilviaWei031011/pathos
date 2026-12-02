@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": false,
+    "where": true,
+    "why": false,
+    "how": false
+  },
+  "matches_human_lead_type": true,
+  "differences_vs_human": "This is a headline, not a lead paragraph. It lacks detail, context, quotes, and most of the 5Ws. The human lead is a rich, multi-sentence opening with extensive context.",
+  "quality_0_to_100": 8,
+  "notes": "This appears to be a headline rather than a lead paragraph. It contains no sentences, no detail, and fails as a news lead entirely.",
+  "_meta": {
+    "article_id": "POL_001",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

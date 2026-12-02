@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "This sharp increase in energy costs acts as a regressive tax on the economy, siphoning money away from discretionary spending and directing it toward basic transportation needs.",
+      "why": "Analytical framing not present in source; editorializing about the nature of gas price increases as a 'regressive tax'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For families already relying on credit to bridge the gap between stagnant wages and rising expenses, the added burden of $3.63-a-gallon gas threatens to push household finances to the breaking point.",
+      "why": "Dramatic characterization ('breaking point') not supported by source; source mentions increased debt but not this extreme framing."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Financial markets have reacted with predictable anxiety",
+      "why": "Source does not characterize market reaction as 'predictable anxiety'; this is editorial embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "effectively erasing the cautious optimism that had begun to build earlier in the quarter",
+      "why": "Source says gains were 'completely erased' but does not characterize prior sentiment as 'cautious optimism'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Whether the central bank prioritizes combating inflation or stimulating a stalling economy remains one of the most consequential unresolved questions of the year.",
+      "why": "Source mentions Fed may stand pat or hike; framing this as 'most consequential unresolved question of the year' is inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Economists are now grappling with the implications of this dual-front economic challenge.",
+      "why": "General narrative framing not directly stated in source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Analysts like Diane Swonk, chief economist at KPMG, are closely monitoring the fallout from the stalled hiring and the revised growth figures.",
+      "why": "Source quotes Swonk on inflation pressures and potential rate hike, not on 'monitoring fallout from stalled hiring and revised growth figures'."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "EBF_005",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

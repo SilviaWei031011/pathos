@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Europe's self-styled 'Big Three'",
+      "why": "The source refers to them as 'The continent's Big Three', but does not state that they 'self-styled' themselves this way."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Sweden, Germany and Poland have quietly approached France",
+      "why": "The source says they 'directly approached France'; 'quietly' adds a layer of secrecy or discretion not explicitly mentioned."
+    },
+    {
+      "category": "embellishment",
+      "claim": "in the words implicit across European capitals this week",
+      "why": "A stylistic flourish summarizing the mood, not directly stated in the source material."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 0,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 5,
+  "_meta": {
+    "article_id": "UCW_009",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

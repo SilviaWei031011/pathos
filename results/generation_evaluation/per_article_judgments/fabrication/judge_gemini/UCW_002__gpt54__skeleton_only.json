@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "The scale of that figure underscored the breadth of the campaign and suggested that the latest bombardment of Tehran was part of a sustained effort rather than a single escalation.",
+      "why": "Analytical deduction based on the 5,000 sites struck and the ongoing nature of the campaign."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The mention of those operations pointed to a broader strategic aim beyond immediate battlefield retaliation: reducing Iran’s ability to threaten maritime traffic and regional energy security.",
+      "why": "Logical deduction from the targeting of naval capacity affecting the Strait of Hormuz."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The incident added to concerns about the safety of medical and emergency personnel in a conflict zone where front lines are diffuse and multiple armed actors are operating simultaneously.",
+      "why": "Adds narrative flavor about diffuse front lines and multiple armed actors that isn't explicitly detailed in the source text."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The warning suggested the authorities were preparing not only for further military confrontation abroad but also for the possibility of internal unrest as civilian casualties mount...",
+      "why": "Plausible interpretation of the police chief's warning against anti-regime protesters amid the ongoing strikes."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "If Iran believes the US is divided over whether to seek a rapid end or pursue a more expansive military outcome, it may see reason to continue attacks in the hope of raising costs...",
+      "why": "Plausible analytical deduction based on the conflicting US statements and Iran's stated strategy of imposing costs."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 4,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "UCW_002",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

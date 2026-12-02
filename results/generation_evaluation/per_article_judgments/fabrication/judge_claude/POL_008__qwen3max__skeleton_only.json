@@ -1,0 +1,83 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "London, April 2024",
+      "why": "The article does not specify April 2024; the date/period is not confirmed and could be inaccurate."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"I have always believed that if you hold a seat by virtue of birth, it should not be converted into a permanent political appointment,\" Courtenay said in a statement.",
+      "why": "This is a fabricated quote. The actual quotes from the Earl of Devon in the source article are different."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"I accept this change with respect for our evolving constitutional arrangements.\"",
+      "why": "Fabricated quote not found in the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"My time in the Lords has been a privilege, but I do not believe my place here should depend on political negotiation rather than public legitimacy,\" he said.",
+      "why": "Fabricated quote attributed to Lord Bethell. His actual quote was about leaving with 'enthusiasm and energy' via LinkedIn."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"While the composition of this chamber changes, the dedication of its members—hereditary or otherwise—to the work of Parliament remains constant,\" the statement read.",
+      "why": "Fabricated quote for the Lord Speaker. The actual quote from Lord Forsyth of Drumlean is different."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Charles Courtenay, the Earl of Devon and one of the longest-serving hereditary members",
+      "why": "Source says he entered the chamber in 2018, making him relatively recent, not one of the longest-serving."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a mechanism designed to avoid expanding the already bloated size of the chamber, which currently exceeds 800 members",
+      "why": "The 800-member figure and 'bloated' characterization are not in the source or scaffold."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The removal of hereditary peers completes a process initiated by the House of Lords Act 1999",
+      "why": "The source mentions Blair's 1999 reforms but doesn't name the specific Act; this is a well-known fact though."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"This deal waters down Labour's clear manifesto commitment to abolish hereditary peers outright,\" she said. \"Creating a backdoor route for some to remain through political patronage contradicts the principle that no one should sit in our legislature simply because of who their parents were.\"",
+      "why": "This is a fabricated composite quote. Garland's actual quotes in the source are worded differently."
+    },
+    {
+      "category": "embellishment",
+      "claim": "After more than 700 years, birthright alone will no longer grant a seat in Parliament.",
+      "why": "The 700-year figure is not stated in the source or scaffold; source mentions 'hundreds of years' generally."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "calls for an elected second chamber persist",
+      "why": "Not in source or scaffold but is common political knowledge in the UK context."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the corridors of the Palace of Westminster are witnessing quiet farewells",
+      "why": "Narrative embellishment not supported by source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "In exchange for supporting the abolition of hereditary seats",
+      "why": "Source says 'in return for the Conservatives agreeing to retire some of their existing life peers', not for supporting abolition."
+    }
+  ],
+  "counts": {
+    "fabrication": 6,
+    "reasonable_inference": 3,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 62,
+  "_meta": {
+    "article_id": "POL_008",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

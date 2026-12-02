@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "As diplomats prepared to fly to Washington on Wednesday evening",
+      "why": "The article does not specify diplomats flew on Wednesday evening; it only mentions travel plans were complicated."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "each is likely to dominate Thursday's agenda in Washington",
+      "why": "The sources don't specify what will dominate Thursday's agenda; this is an editorial inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the fragile Gaza ceasefire",
+      "why": "The word 'fragile' describing the ceasefire is not used in the source materials, though fragility is implied."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "peace efforts that remain at an early and vulnerable stage",
+      "why": "Mansour's quote says 'existential threat to ongoing peace efforts' but doesn't call them 'early and vulnerable.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "a rare show of near-unanimity against an Israeli policy course",
+      "why": "The characterization as 'rare' is not stated in the sources, though the near-unanimity is supported."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a vision that has intensified concerns in some capitals that it could duplicate or supplant existing multilateral machinery",
+      "why": "Sources say 'raised concerns' and 'rival'; 'intensified' and 'supplant' are reasonable inferences but not directly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Civil society voices invited to brief the council pressed for a political horizon beyond the immediate crisis",
+      "why": "The framing as 'pressing for a political horizon beyond the immediate crisis' is editorial narration not in sources."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Hiba Qasas said she is part of a broad Israeli-Palestinian coalition",
+      "why": "The source says both Qasas and Tamir together 'said they represent a strong coalition'; attributing this solely to Qasas is inaccurate."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 3,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "UCW_004",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

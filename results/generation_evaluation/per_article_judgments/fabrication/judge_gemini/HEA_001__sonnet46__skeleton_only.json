@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The policy push is among the most far-reaching healthcare actions of President Trump's second term",
+      "why": "The source text does not rank or compare the policy's reach relative to other actions in Trump's second term."
+    },
+    {
+      "category": "embellishment",
+      "claim": "typically provided under clinical protocols developed by professional medical associations",
+      "why": "The provided text does not mention clinical protocols or professional medical associations."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Courts have previously found that withholding medically necessary care from prisoners can constitute cruel and unusual punishment, and legal challenges...",
+      "why": "The source does not discuss past court rulings on prisoner healthcare or state that legal challenges are widely anticipated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Programs that took years to build — staffed by clinicians with specialized training, embedded in broader networks of mental health and primary care support...",
+      "why": "The source does not provide these specific details about the history, staffing, or network integration of the pediatric programs."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 0,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "HEA_001",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

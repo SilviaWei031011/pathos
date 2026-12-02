@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "...a patchwork that has remained broadly untouched for more than half a century...",
+      "why": "The source does not specify that the 43-force structure has been untouched for over half a century."
+    },
+    {
+      "category": "embellishment",
+      "claim": "...from organised retail theft to moped-enabled street robbery.",
+      "why": "The source mentions shoplifting and phone theft, but does not specifically mention 'moped-enabled street robbery'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "...scandals that have battered public confidence in policing, particularly in the Metropolitan Police under Commissioner Sir Mark Rowley.",
+      "why": "The source notes the Met had scandals and that Rowley supports the reforms, but does not state the scandals occurred under his leadership."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "...notably the right to strike...",
+      "why": "The source mentions police lack 'industrial rights' compared to doctors and lawyers; specifying the right to strike is a plausible deduction."
+    },
+    {
+      "category": "embellishment",
+      "claim": "...a single national body, Police Scotland, in 2013...",
+      "why": "The source mentions Scotland merged eight forces into one 'years ago' but does not provide the name 'Police Scotland' or the year 2013."
+    },
+    {
+      "category": "embellishment",
+      "claim": "...particularly in large metropolitan areas such as the West Midlands where force identity and local accountability are closely guarded.",
+      "why": "The source mentions mistakes by the West Midlands Force but does not state that its force identity and local accountability are closely guarded."
+    },
+    {
+      "category": "embellishment",
+      "claim": "...turbulence in the House of Lords and among backbenchers with strong local ties.",
+      "why": "The source mentions a 'long journey through Parliament' with 'big fights' but does not specifically name the House of Lords or backbenchers."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "CLJ_009",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

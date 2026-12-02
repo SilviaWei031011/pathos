@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "a move that marked Spain as the only NATO member to explicitly deny such access amid mounting pressure from Washington.",
+      "why": "Conflates Spain being the only NATO member to resist pressure on defense spending with being the only one to deny base access."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“What we are seeing is not just a difference in tactics—it’s a fundamental lack of alignment on principles,” said one senior EU diplomat...",
+      "why": "This is a completely fabricated quote from an invented anonymous source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "...linked to disruptions in global supply chains.",
+      "why": "The source mentions higher energy and food costs, but does not explicitly attribute them to global supply chain disruptions."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Security analysts say the crisis underscores Europe’s enduring reliance on U.S. military power...",
+      "why": "Attributes the analysis to unnamed 'security analysts', which is a journalistic framing device not present in the source material."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 0,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 45,
+  "_meta": {
+    "article_id": "UCW_009",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

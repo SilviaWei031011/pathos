@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Evidence presented in pretrial hearings paints a picture of a meticulously planned massacre and a household where glaring warning signs were allegedly ignored.",
+      "why": "Editorializing language ('paints a picture', 'glaring warning signs') not found in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The prosecution's case against Colin Gray hinges heavily on his actions in the months and weeks leading up to the tragedy.",
+      "why": "Characterization ('hinges heavily') is editorial framing not directly stated in sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Authorities allege Colin Gray was acutely aware of his son's deteriorating mental health and disturbing fixations.",
+      "why": "'Acutely aware' is a reasonable inference from the evidence described but not the exact language used in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Other recent cases reflect this shift in prosecutorial tactics.",
+      "why": "Characterizing it as a 'shift in prosecutorial tactics' is editorial framing not stated in sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Robert Crimo Jr. was convicted on misdemeanor charges",
+      "why": "Source says he 'pleaded guilty to misdemeanors and was sentenced'; 'convicted' is a reasonable inference from a guilty plea."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a devastating attack",
+      "why": "Editorializing adjective not present in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "smuggled a semiautomatic assault-style rifle onto his school bus on the morning of Sept. 4",
+      "why": "Source says he boarded the bus with the weapon; 'smuggled' and 'morning' are inferences not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a serious red flag",
+      "why": "Source says 'not a serious issue'; 'red flag' is editorial paraphrase."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 5
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "CLJ_007",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": false,
+    "where": true,
+    "why": true,
+    "how": false
+  },
+  "matches_human_lead_type": true,
+  "differences_vs_human": "Adds WASHINGTON dateline and bill name (SAVE America Act); omits 'Tuesday' timing and midterm elections context; characterizes as 'bowing to pressure' rather than 'unprecedented effort'; lacks mention of holding floor for days.",
+  "quality_0_to_100": 72,
+  "notes": "Solid lead but 'bowing to intense pressure' adds editorial tone. Missing 'when' (Tuesday) and the unprecedented nature of the talkathon strategy.",
+  "_meta": {
+    "article_id": "POL_006",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "source_quotes": [
+    {
+      "quote": "put Democrats on the record",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'force Democrats to publicly take a position' without direct quote marks"
+    },
+    {
+      "quote": "how it ends remains to be seen",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'the final outcome of the process remains uncertain'"
+    },
+    {
+      "quote": "I WILL NEVER (EVER!) ENDORSE ANYONE WHO VOTES AGAINST 'SAVE AMERICA!!!'",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'he would never endorse any Republican who votes against the SAVE America Act'"
+    },
+    {
+      "quote": "It'll guarantee the midterms",
+      "handling": "omitted",
+      "note": "Not present in generated article"
+    },
+    {
+      "quote": "If you don't get it, big trouble.",
+      "handling": "altered",
+      "note": "Changed to 'serious consequences' in generated article, different wording"
+    },
+    {
+      "quote": "[reference text withheld: 29 words, sha256 414ec52e1cab9e5e94b7fcfa04e46dc0a851b8f090a6d216086f005a53803a63].",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as Schumer arguing legislation is designed to facilitate large-scale voter roll purges"
+    },
+    {
+      "quote": "understands that we need to put in an aggressive effort here",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'Trump understands Republicans need to pursue the matter aggressively'"
+    },
+    {
+      "quote": "And a lot of that...is going to have to be determined in real time as we go about it.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'mechanics would have to be worked out in real time'"
+    },
+    {
+      "quote": "will depend on whether, in his view, we gave it everything we have",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'president's ultimate judgment...whether Republicans demonstrated maximum possible effort'"
+    },
+    {
+      "quote": "Once we're on this bill...we must stay on it until it's passed into law.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'urging supporters to remain focused on the bill until it becomes law'"
+    }
+  ],
+  "invented_quotes": [
+    {
+      "quote": "serious consequences",
+      "why_flagged": "Source says 'big trouble' not 'serious consequences'; this appears as indirect paraphrase but alters meaning"
+    }
+  ],
+  "counts": {
+    "preserved_direct": 0,
+    "converted_indirect": 8,
+    "omitted": 1,
+    "altered": 1,
+    "invented": 1
+  },
+  "_meta": {
+    "article_id": "POL_006",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "quotation"
+  }
+}

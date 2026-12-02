@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "without completing a full term in any of them",
+      "why": "The source materials state Oli was a four-time prime minister but do not mention whether he completed a full term in any of those stints."
+    },
+    {
+      "category": "fabrication",
+      "claim": "emigration of the educated",
+      "why": "The source mentions poverty, unemployment, corruption, and lack of opportunities, but does not specifically mention the emigration of the educated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "entering government through the back door of a transitional arrangement",
+      "why": "Adds narrative flavor to describe Shah's decision to decline the interim prime minister role, which is not explicitly stated but not contradicted."
+    },
+    {
+      "category": "embellishment",
+      "claim": "one of the more unusual political stories in recent South Asian history",
+      "why": "Adds narrative flavor contextualizing Shah's rise within South Asia, which is not in the source but serves as stylistic narration."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 0,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "POL_001",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

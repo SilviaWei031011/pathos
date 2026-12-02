@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "raising unresolved questions about local accountability, police independence, and whether structural change alone can address the crime concerns driving the agenda",
+      "why": "Framing language that synthesizes themes from the source but adds editorial emphasis not directly stated in any single source passage."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "any reorganisation of that function would represent a significant shift in the architecture of national security policing",
+      "why": "Not explicitly stated in source or scaffold, but a reasonable inference from the fact that counter-terror policing is currently led by the Met."
+    },
+    {
+      "category": "embellishment",
+      "claim": "communities protective of their local constabularies",
+      "why": "The source mentions resistance from forces and opposition politicians but doesn't specifically say communities were protective of constabularies."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "local elected officials, and police and crime commissioners who fear their roles could be marginalised by centralisation",
+      "why": "Source mentions PCCs could be scrapped and accusations of power grab, but doesn't specifically say PCCs 'fear their roles could be marginalised.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "faster response times, better detection of theft and burglary, and restored confidence in policing",
+      "why": "These specific outcomes are inferred from the general public concerns described in the source, not explicitly listed as demanded outcomes."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Mahmood's Monday announcement will set out the government's answers to those questions, at least in part",
+      "why": "Editorial framing not directly supported by source material but not contradicted either."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "CLJ_009",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

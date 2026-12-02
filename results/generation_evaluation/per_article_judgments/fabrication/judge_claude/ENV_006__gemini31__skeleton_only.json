@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "From sidewalks in Portland, Oregon, to driveways in Ohio",
+      "why": "Portland, Oregon is not mentioned in the source article or scaffold. This is an invented specific location."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the Nashville Department of Transportation recently took proactive measures by applying salt brine to city roads",
+      "why": "Nashville and its Department of Transportation are not mentioned anywhere in the source material. This is a fabricated event."
+    },
+    {
+      "category": "embellishment",
+      "claim": "As winter storms sweep across the United States this January",
+      "why": "No specific month (January) is mentioned in the source material; the article only discusses winter season generally."
+    },
+    {
+      "category": "embellishment",
+      "claim": "millions of homeowners, business operators, and municipal workers",
+      "why": "The source does not quantify the number of people involved as 'millions'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "they undergo an exothermic reaction—meaning they actively release heat as they dissolve",
+      "why": "Source says they 'release heat that helps the salt work better'; calling it 'exothermic reaction' is a reasonable scientific elaboration."
+    },
+    {
+      "category": "embellishment",
+      "claim": "straining municipal snow-removal budgets and household wallets",
+      "why": "Source says they cost at least twice as much but doesn't specifically mention straining budgets."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Because the damage is cumulative, the full extent of the harm often does not become apparent until the spring thaw",
+      "why": "Source mentions plants drawing in salty water in spring causing dry leaves; cumulative/spring thaw framing is a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "As these materials accumulate in storm drains and local watersheds",
+      "why": "Storm drains are not specifically mentioned in the source; source discusses freshwater bodies and soil."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The goal of deicing products should be to break the bond between the ice and the pavement just enough to allow for mechanical removal with a shovel or plow",
+      "why": "Source says not to use too much and accept surfaces may not be perfectly bare; bond-breaking framing is a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "difficult to source at scale, or cost-prohibitive for widespread municipal use",
+      "why": "Source doesn't specifically say starfish deicer is difficult to source at scale; scaffold says commercial viability is uncertain."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "account for the actual ground temperature, rather than just the air temperature",
+      "why": "Source mentions ground temperature matters but doesn't explicitly contrast it with air temperature."
+    },
+    {
+      "category": "embellishment",
+      "claim": "As January storms continue to test infrastructure and patience across the United States",
+      "why": "January is not specified in the source material."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 4,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "ENV_006",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

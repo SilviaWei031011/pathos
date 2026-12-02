@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Dr. Robert Wachter, chair of the department of medicine at the University of California, San Francisco",
+      "why": "The source identifies Dr. Wachter as a 'medical technology expert,' not the chair of the department of medicine."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“It can help explain test results in plain language, summarize health patterns over time, and prepare a list of questions for a medical visit,” said Dr. Robert Wachter",
+      "why": "This is a fabricated quote. The source attributes these capabilities to the companies' claims, not a direct quote from Dr. Wachter."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“That’s a more individualized service than just typing symptoms into a search engine.”",
+      "why": "This is a fabricated quote attributed to Dr. Wachter that does not appear in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The trigger is clear: people are already doing this. The companies are now formalizing it and trying to build in specific safeguards,” noted Dr. Lloyd Minor",
+      "why": "This is a fabricated quote attributed to Dr. Minor that does not appear in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“When you tell your symptoms to a chatbot, you are not protected by HIPAA,” Dr. Wachter explained. “You are sharing data with a tech company under its terms of service and privacy policy.”",
+      "why": "This is a fabricated quote. The source does not contain this quote from Dr. Wachter."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“You might get a brilliant, accurate summary of your condition, or you might get a confident explanation that is completely wrong,” said Dr. Wachter.",
+      "why": "This is another fabricated quote attributed to Dr. Wachter that is not in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The study suggests a gap between the AI’s diagnostic accuracy in a controlled text prompt and its utility in improving real-world human decision-making,” Mahdi explained.",
+      "why": "This is a fabricated quote. Mahdi's actual quote in the source is different, though the meaning is similar."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The institutional responses from the AI firms have been uniformly cautious in their medical claims, likely anticipating regulatory scrutiny.",
+      "why": "It is a plausible inference that cautious medical claims by AI firms are driven by anticipated regulatory scrutiny."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "This framing positions the chatbots as adjuncts to the healthcare system, not challengers to it.",
+      "why": "A reasonable analytical conclusion based on the companies' disclaimers that their tools are not substitutes for professional care."
+    },
+    {
+      "category": "embellishment",
+      "claim": "In a move that signals artificial intelligence’s deepening foray into daily life...",
+      "why": "Narrative flavor that introduces the topic but is not explicitly stated in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The core promise, as framed by OpenAI and Anthropic, is one of context and synthesis.",
+      "why": "Stylistic phrasing used to summarize the companies' goals, adding flavor without contradicting the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 7,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "HEA_004",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

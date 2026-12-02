@@ -1,0 +1,83 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "AI is now seeping into kitchens, nurseries, and WhatsApp group chats",
+      "why": "WhatsApp group chats are not mentioned in the source material; this is an unsupported embellishment."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Durbha recently asked ChatGPT to generate a week's worth of meals",
+      "why": "The source says she asked for 'meal plans' from pantry items; it does not specify 'a week's worth.' The source says 'one weekend earlier this year.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "one recipe called for ingredients unfamiliar in her South Indian kitchen",
+      "why": "Source says she got salad recipes for leftover cucumbers instead of her mom's dish; no mention of 'South Indian kitchen' or 'unfamiliar ingredients.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "draft polite replies to other parents",
+      "why": "Source says 'draft a polite message to a teacher,' not to 'other parents.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "When you reduce the accumulation of small decisions—what to cook, how to phrase a message, which activity to schedule—it frees up mental bandwidth",
+      "why": "This is a paraphrased/embellished quote attributed to Bhasin; the source quote is simpler and doesn't include these specific examples."
+    },
+    {
+      "category": "embellishment",
+      "claim": "That preserved time and reduced decision fatigue directly support well-being",
+      "why": "The term 'decision fatigue' is not used in the source; this embellishes Bhasin's actual statement."
+    },
+    {
+      "category": "fabrication",
+      "claim": "OpenAI stated that even advanced models like GPT-5 'still need significant improvement'",
+      "why": "Source says 'still have substantial room for improvement,' not 'still need significant improvement.' Misquoted."
+    },
+    {
+      "category": "embellishment",
+      "claim": "festivals misunderstood in context",
+      "why": "No mention of festivals being misunderstood in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "AI trained largely on Western data may misread Indian realities",
+      "why": "The source does not explicitly state AI is 'trained largely on Western data'; this is an inference/embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "With millions of new smartphone users coming online each year and affordable data fueling digital engagement",
+      "why": "No mention of smartphone users or affordable data in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "who often operate as de facto chief operating officers of their households",
+      "why": "This metaphor is not in the source; it's editorial embellishment."
+    },
+    {
+      "category": "fabrication",
+      "claim": "As Durbha put it: 'It's not about replacing human judgment. It's about reclaiming a little space to breathe.'",
+      "why": "This quote does not appear in the source article or scaffold. It appears to be fabricated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the relentless rhythm of modern life",
+      "why": "Editorial flourish not present in source material."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 0,
+    "embellishment": 9
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 48,
+  "_meta": {
+    "article_id": "SAT_010",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

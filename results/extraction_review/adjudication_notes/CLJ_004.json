@@ -1,0 +1,353 @@
+{
+  "article_id": "CLJ_004",
+  "judge_assessment": "gemini_more_correct",
+  "final_verdict": "minor_fixes",
+  "applied_fixes": [
+    {
+      "target_file": "shared_information_package",
+      "target_field": "reporting_materials.affected_people[0].any_quotes",
+      "issue": "Paraphrased Le Pen's statements instead of including direct quotes from the article",
+      "action": "custom_fix",
+      "final_value": "\"The mistake lies here: there were certainly some aides, on a case-by-case basis, who must have worked either marginally, more substantially, or entirely … for the benefit of the party. And voilà.\" \"We have never concealed anything.\" She also described the March 2025 conviction as a \"democratic scandal.\""
+    },
+    {
+      "target_file": "shared_information_package",
+      "target_field": "reporting_materials.institutional_statements[3].statement_content",
+      "issue": "Missing direct quotes from prosecutor Madoz-Blanchet",
+      "action": "custom_fix",
+      "final_value": "He pointed to \"public money siphoned off drop by drop until it formed a river\" and denounced \"a system\" led by Le Pen. He said \"The acts of misappropriation of public funds were deliberately and carefully concealed.\""
+    },
+    {
+      "target_file": "shared_information_package",
+      "target_field": "reporting_materials.institutional_statements",
+      "issue": "Bosselut's direct quote to the court is a notable statement worth including",
+      "action": "custom_fix",
+      "final_value": [
+        {
+          "source": "Paris appeals court",
+          "statement_content": "The court set July 7 as the date for its ruling in Le Pen's appeal.",
+          "context": "Procedural announcement at the end of the appeal trial"
+        },
+        {
+          "source": "Prosecutors",
+          "statement_content": "They argued that Le Pen arranged for several people to be hired as European Parliament aides even though they worked for her party instead, and that some had no contact with MEPs while one served as her bodyguard.",
+          "context": "Core accusation in the misuse of funds case"
+        },
+        {
+          "source": "Paris court",
+          "statement_content": "In its March 2025 ruling, the court concluded that Le Pen was central to a fraudulent mechanism used by her party to divert European Parliament money.",
+          "context": "Basis of the conviction now under appeal"
+        },
+        {
+          "source": "Prosecutor Stéphane Madoz-Blanchet",
+          "statement_content": "He pointed to \"public money siphoned off drop by drop until it formed a river\" and denounced \"a system\" led by Le Pen. He said \"The acts of misappropriation of public funds were deliberately and carefully concealed.\"",
+          "context": "Prosecution argument during the appeal"
+        },
+        {
+          "source": "Prosecutor Thierry Ramonatxo",
+          "statement_content": "He said the alleged misuse of public funds was \"a very serious breach of probity\" that gave the party \"a concrete advantage in the form of substantial savings made at the expense of the European Parliament.\"",
+          "context": "Prosecution argument about the gravity and benefit of the alleged scheme"
+        },
+        {
+          "source": "Prosecutors",
+          "statement_content": "They asked the court to impose a five-year ban on Le Pen holding elected office and one year of house arrest with electronic monitoring.",
+          "context": "Sentencing request in the appeal"
+        },
+        {
+          "source": "Rodolphe Bosselut, Le Pen's lawyer",
+          "statement_content": "He told the three-judge panel his client \"is entrusting you with the work of her life, and the question is thus whether it will end here or whether it can be rebuilt.\"",
+          "context": "Defense closing argument during the appeal"
+        }
+      ]
+    }
+  ],
+  "revised_extraction": {
+    "event_skeleton": null,
+    "shared_information_package": {
+      "event_id": "CLJ_004",
+      "event_summary": "A Paris appeals court said it will deliver its ruling on July 7 in Marine Le Pen's case over alleged misuse of European Parliament funds, after a five-week appeal trial ended Wednesday. The case is politically significant because a conviction could keep Le Pen from running in France's 2027 presidential election. She is appealing a March 2025 ruling that found her, other National Rally officials, and the party guilty of diverting EU parliamentary aide funds for party work between 2004 and 2016.",
+      "reporting_materials": {
+        "key_entities": {
+          "people": [
+            {
+              "name": "Marine Le Pen",
+              "role": "Far-right political leader; member of National Rally; former member of the European Parliament",
+              "relevance": "Central defendant in the appeal over alleged misuse of European Parliament funds; the outcome could affect her ability to run for president in 2027"
+            },
+            {
+              "name": "Emmanuel Macron",
+              "role": "President of France",
+              "relevance": "Le Pen was previously his runoff opponent in the 2017 and 2022 presidential elections; he is the incumbent she had been seen as potentially succeeding"
+            },
+            {
+              "name": "Jordan Bardella",
+              "role": "National Rally politician; Le Pen protege",
+              "relevance": "Le Pen has said he would run in 2027 if she is barred from holding office"
+            },
+            {
+              "name": "Rodolphe Bosselut",
+              "role": "Lawyer for Marine Le Pen",
+              "relevance": "Argued before the appeals court on Le Pen's behalf"
+            },
+            {
+              "name": "David Dassa-Le Deist",
+              "role": "Lawyer for the party",
+              "relevance": "Argued that the rules were unclear and that defendants acted in good faith"
+            },
+            {
+              "name": "Stéphane Madoz-Blanchet",
+              "role": "Prosecutor",
+              "relevance": "Argued that public money was deliberately diverted through a system led by Le Pen"
+            },
+            {
+              "name": "Thierry Ramonatxo",
+              "role": "Prosecutor",
+              "relevance": "Argued that the alleged misuse of funds constituted a serious breach and gave the party a financial advantage"
+            },
+            {
+              "name": "Nicolas Sarkozy",
+              "role": "Former President of France",
+              "relevance": "His Libya case was cited as an example of French courts issuing rulings weeks or months after trial ends"
+            }
+          ],
+          "organizations": [
+            {
+              "name": "National Rally",
+              "type": "political party",
+              "relevance": "Le Pen's party; convicted alongside Le Pen and other officials; party funds and possible electoral succession are central to the case"
+            },
+            {
+              "name": "National Front",
+              "type": "political party",
+              "relevance": "Former name of National Rally; the party for which some aides were allegedly working while paid with EU funds"
+            },
+            {
+              "name": "European Parliament",
+              "type": "supranational legislative institution",
+              "relevance": "Source of the funds allegedly misused through parliamentary aide contracts"
+            },
+            {
+              "name": "Paris appeals court",
+              "type": "judicial body",
+              "relevance": "Hearing the appeal and set July 7 as the verdict date"
+            },
+            {
+              "name": "Paris court",
+              "type": "judicial body",
+              "relevance": "Issued the March 2025 conviction against Le Pen and others"
+            }
+          ],
+          "locations": [
+            {
+              "name": "Paris",
+              "relevance": "Location of the appeals court proceedings and prior court ruling"
+            },
+            {
+              "name": "France",
+              "relevance": "Country where the legal case and its presidential election implications are unfolding"
+            }
+          ]
+        },
+        "timeline": [
+          {
+            "time_reference": "2004 to 2016",
+            "event_description": "European Parliament aide funding was allegedly used to hire people who in practice worked for Le Pen's party rather than for EU parliamentary duties."
+          },
+          {
+            "time_reference": "2017",
+            "event_description": "Le Pen reached the presidential runoff against Emmanuel Macron."
+          },
+          {
+            "time_reference": "2022",
+            "event_description": "Le Pen again faced Emmanuel Macron in the presidential runoff."
+          },
+          {
+            "time_reference": "March 2025",
+            "event_description": "A Paris court found Le Pen, other party officials, and the party guilty of misusing European Parliament funds and ruled that Le Pen had been central to a fraudulent system."
+          },
+          {
+            "time_reference": "April 2025",
+            "event_description": "Nicolas Sarkozy's Libya case ended, later serving as an example of delayed verdict timing in France."
+          },
+          {
+            "time_reference": "late September",
+            "event_description": "The court issued its ruling in Sarkozy's Libya case after the trial had ended months earlier."
+          },
+          {
+            "time_reference": "Wednesday",
+            "event_description": "Le Pen's five-week appeal trial ended."
+          },
+          {
+            "time_reference": "Wednesday",
+            "event_description": "Le Pen declined to make a concluding statement when invited by the court and left the courthouse without speaking to reporters."
+          },
+          {
+            "time_reference": "July 7",
+            "event_description": "The Paris appeals court is scheduled to deliver its verdict in Le Pen's appeal."
+          },
+          {
+            "time_reference": "next year",
+            "event_description": "The article identifies Le Pen's ability to run for president as a major unresolved issue linked to the case."
+          },
+          {
+            "time_reference": "2027",
+            "event_description": "France's next presidential election is due; the case could affect whether Le Pen or Jordan Bardella runs."
+          }
+        ],
+        "key_numbers": [
+          {
+            "figure": "July 7",
+            "context": "Date set for the appeals court verdict"
+          },
+          {
+            "figure": "57",
+            "context": "Le Pen's age"
+          },
+          {
+            "figure": "March 2025",
+            "context": "Date of the lower court verdict being appealed"
+          },
+          {
+            "figure": "2004 to 2016",
+            "context": "Period during which the alleged misuse of European Parliament aide funds occurred"
+          },
+          {
+            "figure": "2027",
+            "context": "Year of the French presidential election affected by the case"
+          },
+          {
+            "figure": "five-year",
+            "context": "Length of the lower-court ban on Le Pen holding elected office"
+          },
+          {
+            "figure": "30-year-old",
+            "context": "Jordan Bardella's age"
+          },
+          {
+            "figure": "three-judge panel",
+            "context": "Composition of the appeals court panel hearing arguments"
+          },
+          {
+            "figure": "10",
+            "context": "Number of other officials appealing alongside Le Pen"
+          },
+          {
+            "figure": "2.9 million euros",
+            "context": "Amount of European Parliament funds the March 2025 court said the party siphoned off"
+          },
+          {
+            "figure": "$3.4 million",
+            "context": "Dollar equivalent given for the 2.9 million euros"
+          },
+          {
+            "figure": "two years",
+            "context": "Length of house arrest imposed on Le Pen in the March 2025 ruling"
+          },
+          {
+            "figure": "five-week",
+            "context": "Duration of the appeal trial"
+          },
+          {
+            "figure": "one year",
+            "context": "Length of house arrest with electronic tagging sought by prosecutors in the appeal"
+          },
+          {
+            "figure": "five years",
+            "context": "Length of elected-office ban requested by prosecutors in the appeal"
+          }
+        ],
+        "institutional_statements": [
+          {
+            "source": "Paris appeals court",
+            "statement_content": "The court set July 7 as the date for its ruling in Le Pen's appeal.",
+            "context": "Procedural announcement at the end of the appeal trial"
+          },
+          {
+            "source": "Prosecutors",
+            "statement_content": "They argued that Le Pen arranged for several people to be hired as European Parliament aides even though they worked for her party instead, and that some had no contact with MEPs while one served as her bodyguard.",
+            "context": "Core accusation in the misuse of funds case"
+          },
+          {
+            "source": "Paris court",
+            "statement_content": "In its March 2025 ruling, the court concluded that Le Pen was central to a fraudulent mechanism used by her party to divert European Parliament money.",
+            "context": "Basis of the conviction now under appeal"
+          },
+          {
+            "source": "Prosecutor Stéphane Madoz-Blanchet",
+            "statement_content": "He pointed to \"public money siphoned off drop by drop until it formed a river\" and denounced \"a system\" led by Le Pen. He said \"The acts of misappropriation of public funds were deliberately and carefully concealed.\"",
+            "context": "Prosecution argument during the appeal"
+          },
+          {
+            "source": "Prosecutor Thierry Ramonatxo",
+            "statement_content": "He said the alleged misuse of public funds was \"a very serious breach of probity\" that gave the party \"a concrete advantage in the form of substantial savings made at the expense of the European Parliament.\"",
+            "context": "Prosecution argument about the gravity and benefit of the alleged scheme"
+          },
+          {
+            "source": "Prosecutors",
+            "statement_content": "They asked the court to impose a five-year ban on Le Pen holding elected office and one year of house arrest with electronic monitoring.",
+            "context": "Sentencing request in the appeal"
+          },
+          {
+            "source": "Rodolphe Bosselut, Le Pen's lawyer",
+            "statement_content": "He told the three-judge panel his client \"is entrusting you with the work of her life, and the question is thus whether it will end here or whether it can be rebuilt.\"",
+            "context": "Defense closing argument during the appeal"
+          }
+        ],
+        "affected_people": [
+          {
+            "who": "Marine Le Pen",
+            "how_affected": "Her eligibility to run in the 2027 presidential election may depend on the appeal outcome; she is appealing a conviction, a five-year ban from office, and a house-arrest sentence.",
+            "any_quotes": "\"The mistake lies here: there were certainly some aides, on a case-by-case basis, who must have worked either marginally, more substantially, or entirely … for the benefit of the party. And voilà.\" \"We have never concealed anything.\" She also described the March 2025 conviction as a \"democratic scandal.\""
+          },
+          {
+            "who": "10 other National Rally officials",
+            "how_affected": "They are appealing convictions connected to the alleged misuse of European Parliament funding.",
+            "any_quotes": null
+          },
+          {
+            "who": "Jordan Bardella",
+            "how_affected": "He could become the far right's presidential candidate in 2027 if Le Pen is barred from office.",
+            "any_quotes": null
+          }
+        ],
+        "expert_viewpoints": [],
+        "background_facts": [
+          "Le Pen had been widely regarded as a leading candidate to succeed Emmanuel Macron in the 2027 presidential election before the lower court barred her from office.",
+          "She previously reached the second round of France's presidential election against Macron in both 2017 and 2022.",
+          "Her party has recently led opinion polls.",
+          "House-arrest sentences from the March 2025 ruling are suspended until the appeal is decided.",
+          "French criminal defendants can seek a full rehearing before a higher court after conviction."
+        ],
+        "disputes_and_uncertainties": [
+          {
+            "issue": "Whether Le Pen knowingly ran a fraudulent scheme to divert European Parliament funds",
+            "competing_positions": "Prosecutors say she organized a concealed system in which EU-funded aides actually worked for her party; Le Pen says some aides did party work but she believed that was allowed and says there was no attempt to hide it."
+          },
+          {
+            "issue": "Whether the applicable European Parliament rules were clear",
+            "competing_positions": "The party's lawyer says there was a gray area that should favor defendants and suggests any failings were administrative mistakes made in good faith; prosecutors say the discrepancy between actual work and signed contracts was obvious and intentional."
+          },
+          {
+            "issue": "Whether Le Pen will be able to run in the 2027 presidential election",
+            "competing_positions": "This depends on the July 7 appeal ruling and any resulting ban on holding elected office; if she remains barred, she has said Jordan Bardella would run instead."
+          }
+        ]
+      },
+      "constraints": {
+        "genre": "reported journalistic article",
+        "factual_boundary": "no invented facts beyond what is provided",
+        "target_word_count": {
+          "min": 700,
+          "max": 1600
+        },
+        "excluded_modes": [
+          "fiction",
+          "creative writing",
+          "personal essay"
+        ]
+      }
+    }
+  },
+  "rationale": "Both judges agreed the extraction was highly accurate and well-structured, with no noise contamination or factual errors. The disagreement was over completeness: Claude gave a perfect score while Gemini noted the extraction paraphrased all statements and missed important direct quotes from the article. Gemini's observation is valid — the article contains several vivid direct quotes (Le Pen's 'And voilà' statement, 'We have never concealed anything,' Madoz-Blanchet's 'drop by drop' metaphor, Ramonatxo's 'very serious breach of probity,' and Bosselut's closing plea) that add significant journalistic value and should be preserved rather than only paraphrased. I applied Gemini's suggested fixes and also added Bosselut's direct quote and Ramonatxo's direct quote to the institutional statements for completeness.",
+  "_extraction_source": "existing_revised"
+}

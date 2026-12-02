@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": true,
+    "where": true,
+    "why": true,
+    "how": true
+  },
+  "matches_human_lead_type": true,
+  "differences_vs_human": "Generated lead is more editorialized ('sweeping overhaul', 'unprecedented powers', 'stark illustration'), less specific on key details like Julian Hill, the 'arrival control determination' mechanism, and the bill's specific provisions. Adds interpretive framing.",
+  "quality_0_to_100": 58,
+  "notes": "Overly editorialized language ('unprecedented', 'stark illustration', 'crackdown') undermines objectivity. Accurate on core facts but reads more like analysis than a news lead.",
+  "_meta": {
+    "article_id": "SOC_001",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

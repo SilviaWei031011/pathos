@@ -1,0 +1,83 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Starmer is set to arrive in Beijing this week",
+      "why": "The scaffold says the visit is 'Upcoming' with no specific week mentioned. 'This week' is invented specificity."
+    },
+    {
+      "category": "embellishment",
+      "claim": "spanning clean energy, education, and financial services",
+      "why": "The scaffold mentions 'dozens of new deals' but does not specify sectors like clean energy, education, or financial services."
+    },
+    {
+      "category": "fabrication",
+      "claim": "According to multiple diplomatic sources",
+      "why": "No 'multiple diplomatic sources' are cited in the scaffold or human source; this attribution is invented."
+    },
+    {
+      "category": "embellishment",
+      "claim": "long stalled over security and planning concerns",
+      "why": "The sources do not describe the embassy project as 'long stalled' or cite specific reasons for delay beyond it being an issue."
+    },
+    {
+      "category": "fabrication",
+      "claim": "former U.S. President Donald Trump",
+      "why": "Both the scaffold and human source describe Trump as 'President of the United States,' not 'former' president."
+    },
+    {
+      "category": "embellishment",
+      "claim": "growing Western scrutiny of China's human rights record, national security fears over Chinese investment in critical infrastructure, and Beijing's increasingly assertive foreign policy",
+      "why": "The sources do not enumerate these specific reasons for the cooling of relations."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "For a post-Brexit UK seeking new trade opportunities, engaging China—even cautiously—is seen as economically necessary",
+      "why": "Brexit is not mentioned in the scaffold or human source, though this is a plausible contextual inference."
+    },
+    {
+      "category": "fabrication",
+      "claim": "President Xi Jinping has personally received each of the recent visiting leaders",
+      "why": "The sources do not state that Xi personally received each visiting leader."
+    },
+    {
+      "category": "embellishment",
+      "claim": "without compromising its Five Eyes intelligence alliance or transatlantic security commitments",
+      "why": "Five Eyes is not mentioned in the scaffold or human source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Wang told reporters recently",
+      "why": "The human source has Wang speaking to the journalist ('Wang tells me'), not to 'reporters' generically."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Eight years have passed since then-Prime Minister David Cameron hosted President Xi Jinping at the Plough Pub in 2015",
+      "why": "The human source says 11 years since that meeting; 2015 was ~10 years ago, not 8. The 8-year gap refers to the last PM visit to China, not the pub meeting."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "how middle powers navigate an increasingly bipolar international order",
+      "why": "The term 'middle powers' and 'bipolar international order' are not used in sources but are reasonable editorial framing."
+    },
+    {
+      "category": "embellishment",
+      "claim": "even if political trust remains low",
+      "why": "Dr Yu Jie is not quoted saying 'even if political trust remains low'; this is added editorial framing."
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 2,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "POL_010",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

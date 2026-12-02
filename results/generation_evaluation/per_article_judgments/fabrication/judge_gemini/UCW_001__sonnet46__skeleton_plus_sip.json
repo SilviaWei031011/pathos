@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "expanded in its stated ambitions... in a matter of weeks",
+      "why": "The exact timeframe of the campaign's expansion is not specified in the source texts, though recent events are mentioned."
+    },
+    {
+      "category": "embellishment",
+      "claim": "network of regional proxies that Tehran has long used to project power across the Middle East",
+      "why": "The source mentions a 'regional proxy network' but does not explicitly state it is used to 'project power across the Middle East.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "the initial blitzkrieg failed",
+      "why": "The source notes the invasion quickly resulted in heavy losses and dragged on, but does not use the term 'blitzkrieg.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "History offers few examples of externally imposed regime change that produced stable, favorable outcomes...",
+      "why": "This is added historical commentary not present in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Unconditional surrender... belongs to the vocabulary of total war between major powers...",
+      "why": "Added analytical commentary regarding the historical context of the term 'unconditional surrender.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a country of far greater size, military capacity, and strategic depth",
+      "why": "The source does not explicitly compare Iran's size, military capacity, or strategic depth to Venezuela's."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "UCW_001",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

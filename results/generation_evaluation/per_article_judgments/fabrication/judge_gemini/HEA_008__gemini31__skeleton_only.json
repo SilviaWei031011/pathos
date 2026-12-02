@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "While still incurable, grade two tumours are generally slower-growing.",
+      "why": "The human source explicitly describes her grade two oligodendroglioma as a \"fast-growing incurable brain tumour,\" contradicting the generated claim."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Clinicians were primarily looking for signs of a concussion or localized injury from the blunt-force trauma.",
+      "why": "The scaffold notes the scan was to \"check for injury\" after a head strike, making concussion a plausible inference, though the source specifies her spine."
+    },
+    {
+      "category": "embellishment",
+      "claim": "...working to raise awareness alongside organizations such as the charity Brain Tumour Research.",
+      "why": "The sources state she is raising awareness and separately quote the charity, but do not indicate she is working directly alongside them."
+    },
+    {
+      "category": "embellishment",
+      "claim": "...unexplained abnormality deep within her brain.",
+      "why": "The sources mention a shadow or abnormality on her brain, but do not specify that it was located \"deep within\" it."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "HEA_008",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

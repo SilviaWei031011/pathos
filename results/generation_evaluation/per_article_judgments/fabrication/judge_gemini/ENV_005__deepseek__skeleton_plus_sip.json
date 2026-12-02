@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“When many people make even modest changes in travel behavior, the resulting climate benefits become very large,” said Dillon Fitch-Polse",
+      "why": "Fabricated quote: The text puts a paraphrase from the scaffold into direct quotation marks instead of using the actual quote from the human source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Beef is widely eaten and has one of the highest emissions footprints per pound, making it one of the most consequential food choices...”",
+      "why": "Fabricated quote: The text puts a paraphrase from the scaffold into direct quotation marks instead of using the actual quote from the human source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“homes function as overlooked points of fossil fuel consumption because gas heating burns fuel on site,”",
+      "why": "Fabricated quote: The text puts a paraphrase from the scaffold into direct quotation marks instead of using the actual quote from the human source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Consumers can reduce impact by keeping clothing out of the trash, repairing garments, extending their usable life, and shopping secondhand,”",
+      "why": "Fabricated quote: The text puts a paraphrase from the scaffold into direct quotation marks instead of using the actual quote from the human source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The findings arrive amid persistent debates over the roles of individual action versus systemic policy in addressing climate change.",
+      "why": "Adds broader thematic context about climate debates that is not present in the provided source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "...purchasing an electric vehicle or installing a heat pump represents a significant financial decision often dependent on affordability, infrastructure...",
+      "why": "Adds commentary on the financial barriers and infrastructure requirements of these choices, which is not supported by the source text."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "6 million homes",
+      "why": "Accurately calculated as 10% of the 60 million U.S. households relying on natural gas furnaces mentioned in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "total over 200 billion pounds of CO2 annually",
+      "why": "Accurately calculated by summing the four emissions reductions provided (13B + 175B + 11B + 1.5B = 200.5 billion)."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 45,
+  "_meta": {
+    "article_id": "ENV_005",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

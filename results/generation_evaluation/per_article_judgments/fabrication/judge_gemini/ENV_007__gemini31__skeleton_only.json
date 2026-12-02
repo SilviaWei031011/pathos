@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "In January 2026, environmental experts and advocacy groups outlined clear strategies",
+      "why": "The provided text specifies the date/period as 2025 based on the NRDC report; January 2026 is invented."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "It requires extensive transportation networks to move the pulp and finished products",
+      "why": "The source mentions moving fibers from Canada and Brazil to North America, making extensive transportation a plausible inference."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The Environmental Paper Network, a nonprofit coalition, has similarly highlighted the importance of these certifications in holding the industry accountable.",
+      "why": "The source attributes the importance of certifications to Gary Bull, while the EPN is only cited for statistics on water and tree savings."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "combined with the emissions associated with shipping the final product across the globe",
+      "why": "The source attributes the higher impact primarily to coal-based electricity, but adding shipping emissions from China to the US is a plausible inference."
+    },
+    {
+      "category": "fabrication",
+      "claim": "involving advocacy and industry groups operating out of hubs like Alexandria and Arlington, Virginia",
+      "why": "Alexandria and Arlington, Virginia are never mentioned in the source text or scaffold."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 2,
+    "embellishment": 0
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 45,
+  "_meta": {
+    "article_id": "ENV_007",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

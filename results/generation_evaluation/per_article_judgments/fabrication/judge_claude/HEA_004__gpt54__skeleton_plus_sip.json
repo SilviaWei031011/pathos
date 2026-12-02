@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "many people already struggle to navigate fragmented medical information, delayed appointments and complex test reports",
+      "why": "Not stated in source materials; editorial color about healthcare system challenges."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The appeal is obvious: a system that can instantly summarize lab results, explain a doctor's note or flag changes in sleep, exercise or heart-rate data from a wearable device",
+      "why": "Specific examples like sleep, exercise, heart-rate data are not mentioned in source; embellishes the general concept."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "That gap between strong performance on structured tasks and weaker results in real interactions has become a recurring theme in research on medical AI",
+      "why": "Source mentions early studies showing this pattern, but calling it a 'recurring theme' is an inference beyond what's stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "It means users are dealing with systems that may sound medical and may draw on medical records, but that sit outside the legal framework many Americans associate with health privacy",
+      "why": "Editorial framing not directly stated in source, though consistent with the facts presented."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the central question is no longer whether consumers will use AI for health advice. It is whether the newest generation of tools can become genuinely helpful",
+      "why": "Editorial conclusion not present in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Experts interviewed in the report said chatbots may help people understand test results, organize questions before an appointment or summarize trends in data from wearables and wellness apps",
+      "why": "Source says companies describe these uses; attributing them broadly to 'experts interviewed' slightly extends the sourcing."
+    },
+    {
+      "category": "embellishment",
+      "claim": "without deepening risks around misinformation, overconfidence and privacy",
+      "why": "'Overconfidence' as a named risk is editorial framing not explicitly stated in source."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 5
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "HEA_004",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

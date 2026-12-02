@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "a detail he took as a sign of heightened military activity",
+      "why": "The source says he bet after seeing pizza delivery reports but doesn't explicitly say he interpreted it as heightened military activity."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Critics say the current environment has allowed companies to move faster than regulators, normalizing markets on war, regime change and political violence before clear boundaries have been set.",
+      "why": "This is a reasonable inference from the overall tenor of the source material but not a direct claim made by any named critic."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Supporters counter that event contracts have legitimate uses and that abuses can be addressed through surveillance and enforcement rather than sweeping bans.",
+      "why": "Paraphrases Selig's and platforms' positions but the specific framing of 'sweeping bans' as the alternative is an editorial inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 5,
+  "_meta": {
+    "article_id": "EBF_009",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

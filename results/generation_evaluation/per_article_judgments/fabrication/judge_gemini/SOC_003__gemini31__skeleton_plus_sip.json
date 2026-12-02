@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "the incoming administration under President Donald Trump",
+      "why": "The sources mention the 'Trump administration' and 'current administration'; specifying 'incoming' is a plausible inference given the January deadline."
+    },
+    {
+      "category": "embellishment",
+      "claim": "contacted by a panicked Kilohana resident",
+      "why": "The source material states the resident was 'worried'; describing them as 'panicked' adds emotional flavor not strictly in the text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "thousands of Maui residents remain in a state of suspended animation",
+      "why": "This is a stylistic, narrative phrase used to describe the uncertainty and waiting period of the residents."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "SOC_003",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

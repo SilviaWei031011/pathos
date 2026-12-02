@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "diVine, a forthcoming short-form video app associated with Jack Dorsey",
+      "why": "The source notes diVine is a reboot of Dorsey's app Vine, but does not explicitly state Dorsey is associated with the new app itself."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a pitch that has drawn attention from users nostalgic for the human-centered short video culture of the original Vine era",
+      "why": "The source mentions unexpectedly high demand for the Vine reboot, but does not explicitly attribute this to nostalgia for the original Vine era."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "partly a response to concerns among artists and rights holders that human musicians are being crowded out — or financially undercut",
+      "why": "The source mentions uploaders seeking revenue from fraudulent streams, but does not explicitly detail the concerns of artists and rights holders."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Labels can be evaded, detectors can be fooled",
+      "why": "The source notes it is incredibly difficult to remove AI slop, but does not specifically mention evading labels or fooling detectors."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Pinterest, long used by people browsing recipes, design inspiration and craft ideas",
+      "why": "The source describes Pinterest as a moodboard for inspirational material, but does not specifically list recipes or craft ideas."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Pixelfed, a decentralized social media platform",
+      "why": "The source describes Pixelfed as having different servers or communities users can join, from which 'decentralized' is a plausible inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "SAT_006",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

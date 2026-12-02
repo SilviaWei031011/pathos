@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The clash in the Gardens of Stone has become a focal point in a wider national argument about the changing role of Australia’s parks and reserves.",
+      "why": "Adds narrative framing that positions the specific local dispute as a 'focal point' for the national debate, which is a stylistic choice."
+    },
+    {
+      "category": "embellishment",
+      "claim": "That disagreement over language — whether the cabins are a “resort” or “bush camps” — reflects a broader conflict over what protected areas are for...",
+      "why": "Uses the dispute over terminology as a narrative transition to discuss the broader philosophical conflict over protected areas."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The proposal... would create a guided walking experience in the Blue Mountains reserve",
+      "why": "The source texts mention a multi-day walk leased to a private operator, but do not explicitly confirm the Gardens of Stone walk itself will be 'guided'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For now, the Gardens of Stone dispute stands as a test case.",
+      "why": "Narrative framing that characterizes the dispute as a 'test case' for the broader national trend."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "ENV_003",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

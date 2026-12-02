@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": false,
+    "where": true,
+    "why": true,
+    "how": true
+  },
+  "matches_human_lead_type": false,
+  "differences_vs_human": "Human lead is a soft, atmospheric opener about Beijing's winter climate. Generated lead is a hard news summary with detailed context about Starmer's visit, diplomatic goals, and Sino-British relations.",
+  "quality_0_to_100": 52,
+  "notes": "Competent hard news lead but mismatches the article's soft, narrative tone. Overly long at 3 sentences. Reads more like a summary than a lead.",
+  "_meta": {
+    "article_id": "POL_010",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

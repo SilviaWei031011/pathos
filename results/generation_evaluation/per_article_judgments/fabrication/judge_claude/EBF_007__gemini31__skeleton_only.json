@@ -1,0 +1,88 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "presenting a dual-focused strategy",
+      "why": "Characterization as 'dual-focused strategy' is editorial framing not explicitly stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a pragmatic pivot: an immediate, near-term emphasis on bolstering domestic demand, paired with an aggressive, long-term drive toward absolute technological self-reliance",
+      "why": "Terms like 'pragmatic pivot,' 'aggressive,' and 'absolute' are editorial embellishments not in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "This marks a notable adjustment",
+      "why": "Editorial characterization; the source simply states the target leaves room for a drop."
+    },
+    {
+      "category": "embellishment",
+      "claim": "To address this domestic malaise",
+      "why": "'Malaise' is an editorial characterization not used in the sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the government aims to insulate the national economy from the volatility of international trade disputes",
+      "why": "Reasonable inference from the source's discussion of expanding domestic demand due to trade tensions."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "framing technological independence as a matter of sustained global competitiveness",
+      "why": "Reasonable inference from Xi's remarks and the source's discussion of contending with the U.S."
+    },
+    {
+      "category": "fabrication",
+      "claim": "reduce reliance on foreign intellectual property and imported components",
+      "why": "Source mentions developing components itself but does not specifically mention 'foreign intellectual property.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "China's answer to Western commercial aviation dominance",
+      "why": "Editorial characterization not stated in the sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "These minerals are essential components in everything from electric vehicle batteries to advanced electronics",
+      "why": "Source says 'critical elements for many advanced tech and military products'; EV batteries is a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "can dictate the fortunes of industries spanning multiple continents",
+      "why": "Dramatic editorial language not directly supported by the source text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a scenario that would likely exacerbate the very trade tensions and tariff threats that the 2026 plan is attempting to navigate",
+      "why": "Editorial extrapolation; source discusses overcapacity risk but doesn't frame it this way explicitly."
+    },
+    {
+      "category": "embellishment",
+      "claim": "under intense global scrutiny",
+      "why": "Editorial characterization not explicitly stated in the sources."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The blueprints call for rapid, measurable progress",
+      "why": "The word 'measurable' is not supported; sources do not describe the progress targets as measurable."
+    },
+    {
+      "category": "embellishment",
+      "claim": "re-engineer its economic model",
+      "why": "Editorial language; source says 'transform from low-cost manufacturing to tech-driven economy' but not 're-engineer.'"
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 3,
+    "embellishment": 9
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "EBF_007",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

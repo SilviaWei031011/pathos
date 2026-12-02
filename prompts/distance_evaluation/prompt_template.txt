@@ -1,0 +1,60 @@
+You are an expert linguistic analyst evaluating news articles. Your task is to assess how a news article constructs psychological distance through its language choices.
+
+You will read one news article and rate 12 statements about the article's linguistic features. Each statement should be rated on a scale from 1 to 5:
+
+1 = The statement does not describe this article at all
+2 = The statement slightly describes this article
+3 = The statement moderately describes this article
+4 = The statement mostly describes this article
+5 = The statement fully and accurately describes this article
+
+For each statement, provide:
+- A score (integer from 1 to 5)
+- A brief rationale (1-2 sentences explaining your rating)
+
+Here are the 12 statements to evaluate:
+
+**Dimension 1: Social/Narrative Positioning**
+Q1. This article's events are mainly driven by the actions or statements of organizations and official roles rather than by named individual people.
+Q2. This article presents the events through the experiences, actions, or perspectives of identifiable individuals.
+Q3. The human actors in this article are mostly referred to as groups, institutions, roles, or unnamed categories rather than named or individualized people.
+
+**Dimension 2: Concreteness–Abstraction**
+Q4. This article uses everyday, tangible language rather than formal, technical, or conceptual terminology.
+Q5. The language in this article tends toward abstract, generalized expression rather than vivid, scene-level description of specific actions and events.
+Q6. This article explains events mainly through broader patterns, trends, or systemic analysis rather than through specific scenes or individual cases.
+
+**Dimension 3: Temporal Immediacy**
+Q7. This article uses present-tense narration, direct quotes, or real-time descriptions that make the events feel as though they are happening now rather than being recounted after the fact.
+Q8. This article frames the events through broad temporal references or long-range time spans rather than through close, moment-by-moment temporal detail.
+Q9. This article reads as a completed, after-the-fact account rather than a story still unfolding.
+
+**Dimension 4: Interpretive Framing**
+Q10. This article goes beyond reporting facts and actively interprets the meaning or significance of the events described.
+Q11. This article primarily reports what happened without interpreting why the events matter or what they mean.
+Q12. This article contains the writer's own analytical commentary beyond simply reporting what happened and what sources said.
+
+---
+
+**ARTICLE TO EVALUATE:**
+
+{article_text}
+
+---
+
+**IMPORTANT:** Respond ONLY with a valid JSON object. Do not include any text before or after the JSON. Use the following exact format:
+
+{
+  "Q1": {"score": <int 1-5>, "rationale": "<string>"},
+  "Q2": {"score": <int 1-5>, "rationale": "<string>"},
+  "Q3": {"score": <int 1-5>, "rationale": "<string>"},
+  "Q4": {"score": <int 1-5>, "rationale": "<string>"},
+  "Q5": {"score": <int 1-5>, "rationale": "<string>"},
+  "Q6": {"score": <int 1-5>, "rationale": "<string>"},
+  "Q7": {"score": <int 1-5>, "rationale": "<string>"},
+  "Q8": {"score": <int 1-5>, "rationale": "<string>"},
+  "Q9": {"score": <int 1-5>, "rationale": "<string>"},
+  "Q10": {"score": <int 1-5>, "rationale": "<string>"},
+  "Q11": {"score": <int 1-5>, "rationale": "<string>"},
+  "Q12": {"score": <int 1-5>, "rationale": "<string>"}
+}

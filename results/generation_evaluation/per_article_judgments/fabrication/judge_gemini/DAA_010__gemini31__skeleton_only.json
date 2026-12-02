@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "As of July 18, 2022",
+      "why": "The source mentions 'Mid-July 2022' and references 'Monday'. July 18, 2022, was indeed a Monday, making this a plausible specific date inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "stretched emergency services to their limits",
+      "why": "Adds dramatic narrative flair about the strain on emergency services that is not explicitly detailed in the source text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a critical agricultural region",
+      "why": "Uses external world knowledge to describe the Po Valley, which is not explicitly stated in the provided text."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "DAA_010",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

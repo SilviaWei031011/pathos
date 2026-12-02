@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "launching a high-stakes legal bid",
+      "why": "Characterization not present in source material; editorial embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "pushed back aggressively against the defense's narrative",
+      "why": "The word 'aggressively' is not supported by the source; editorial characterization."
+    },
+    {
+      "category": "embellishment",
+      "claim": "prosecutors had filed formal court papers arguing that there is no legal basis whatsoever to set aside the murder convictions",
+      "why": "The word 'whatsoever' is an embellishment; source says 'no reason to throw out the guilty verdicts.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "the appellate panel actively questioned Waters on the state's position",
+      "why": "'Actively' is editorial flavor not directly supported by the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "directed heavy scrutiny toward the trial judge's decision",
+      "why": "'Heavy scrutiny' is editorial characterization not in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the prosecution presented voluminous evidence detailing how the former lawyer had systematically stolen millions",
+      "why": "'Voluminous' and 'systematically' are editorial embellishments."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the defense contending that the convictions cannot legally stand",
+      "why": "Reasonable inference from the defense asking for reversal, though not stated in those exact terms."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Kittredge stated unequivocally from the bench",
+      "why": "Source says Kittredge 'observed' it was improper, 'perhaps not to the point of reversal'—not 'unequivocally.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the proceedings on Wednesday focused entirely on the integrity of the murder trial itself",
+      "why": "Plausible inference from the hearing's subject matter, though 'entirely' is a slight overstatement."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a sprawling legal and criminal saga that has spanned Hampton and Colleton counties",
+      "why": "'Sprawling saga' is narrative embellishment not in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "as well as his 40-year federal sentence for the multimillion-dollar thefts that formed the controversial core of the state's case against him",
+      "why": "Calling the financial evidence the 'controversial core' is an inference; the source shows it was central but contested."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 3,
+    "embellishment": 7
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "CLJ_005",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

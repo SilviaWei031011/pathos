@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "...in a state where enthusiasm gaps have often hurt the party.",
+      "why": "The source notes Democrats haven't won statewide in decades, making it a plausible inference that enthusiasm gaps have hurt them, though not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The materials provided do not include a confirming explanation from CBS...",
+      "why": "The text breaks the fourth wall by referring to 'the materials provided' (the prompt) rather than stating the fact in a journalistic voice."
+    },
+    {
+      "category": "embellishment",
+      "claim": "...though the available reporting does not establish that race or gender definitively determined the outcome.",
+      "why": "Another instance of breaking the fourth wall by referencing 'the available reporting' instead of writing from an in-universe journalistic perspective."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "POL_003",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

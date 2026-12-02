@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Chancellor Olaf Scholz's government emphasized adherence to international law",
+      "why": "The source says Germany's new government is led by Friedrich Merz, not Olaf Scholz. Scholz is the former chancellor."
+    },
+    {
+      "category": "fabrication",
+      "claim": "UK officials emphasized that the authorization was strictly limited to defensive purposes and aligned with international law",
+      "why": "No mention in source of UK officials making such statements. The source says the Big Three stopped short of questioning legality."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Paris described as a direct threat to its personnel and interests",
+      "why": "No such quote or characterization from Paris appears in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Kaja Kallas said 'We are all committed to de-escalation and the protection of our citizens... but we must also ensure that our actions do not inadvertently fuel further conflict.'",
+      "why": "This quote is not found in the source article or scaffold. It appears to be fabricated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "At an emergency meeting of EU foreign ministers over the weekend",
+      "why": "The source mentions a statement by foreign ministers but does not specify it was an 'emergency meeting' held 'over the weekend.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Although Europe is less dependent on Middle Eastern oil than in previous decades",
+      "why": "Not stated in source but is a widely known fact that a careful editor might allow."
+    },
+    {
+      "category": "embellishment",
+      "claim": "reigniting fears of supply disruptions reminiscent of the 2022 energy crisis triggered by Russia's invasion of Ukraine",
+      "why": "Source mentions gas prices not seen since 2022 invasion but doesn't frame it as 'reigniting fears of supply disruptions.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Food prices, too, are under upward pressure due to potential disruptions in shipping lanes and fertilizer supplies",
+      "why": "Source mentions food prices but doesn't specify shipping lanes or fertilizer supplies as causes."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Her remarks, while falling short of advocating forced regime change",
+      "why": "Source says von der Leyen 'did just that' (advocated regime change). The article mischaracterizes her position."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the so-called E3 grouping",
+      "why": "The term 'E3 grouping' is not used in the source, though it is a real term used in diplomacy."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the region remains a critical node in global energy flows, and any prolonged instability threatens to drive up costs for consumers and businesses alike",
+      "why": "General inference not directly stated in source but plausible."
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 3,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 52,
+  "_meta": {
+    "article_id": "UCW_009",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

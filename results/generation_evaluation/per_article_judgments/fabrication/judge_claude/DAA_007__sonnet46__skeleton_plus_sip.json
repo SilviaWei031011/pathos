@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "many of whom had lost homes, food and access to clean water",
+      "why": "The scaffold and source mention humanitarian appeals but do not specify loss of food or clean water access."
+    },
+    {
+      "category": "embellishment",
+      "claim": "growing more acute by the day",
+      "why": "Not stated in source materials; editorial embellishment about worsening conditions."
+    },
+    {
+      "category": "embellishment",
+      "claim": "in the space of a single afternoon, reshaped the landscape of Japan's north-east coast",
+      "why": "Dramatic narration not directly supported by source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The guidance reflected both the ongoing search-and-rescue operations and the deepening uncertainty surrounding the Fukushima nuclear plant",
+      "why": "The source doesn't explicitly state the reasons behind the travel advice update; this is a plausible inference."
+    },
+    {
+      "category": "fabrication",
+      "claim": "equipment capable of cutting through reinforced concrete and steel",
+      "why": "Source says 'reinforced concrete and metal', not 'steel' specifically."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a group of seven other international students",
+      "why": "Source says 'a group of seven international students' (including Alice), not seven OTHER students."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "not because of any lack of effort, but because Japanese authorities were simultaneously trying to account for entire devastated communities",
+      "why": "The 'not because of any lack of effort' framing is editorial inference, though consistent with Warren's remarks."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Those figures offered only a partial glimpse of destruction that stretched across an entire coastline",
+      "why": "Editorial narration not directly stated in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a detail that gave rescuers grounds for cautious hope that people could still be alive inside",
+      "why": "Source says team noted buildings still standing 'in which there may be survivors'; 'cautious hope' is inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "picking through the wreckage",
+      "why": "Dramatic phrasing not directly from source; source says they were 'starting work'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Analysts estimated the earthquake could generate insurance claims",
+      "why": "Source mentions estimates but doesn't attribute them to 'analysts' specifically."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 4,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "DAA_007",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

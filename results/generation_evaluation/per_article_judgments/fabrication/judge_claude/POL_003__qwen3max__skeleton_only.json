@@ -1,0 +1,123 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Talarico, a state representative from Round Rock",
+      "why": "Round Rock is not mentioned in either the scaffold or the human source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Crockett, a progressive firebrand representing Dallas",
+      "why": "Dallas is not mentioned as Crockett's district in the scaffold or human source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"This is not about individuals—it's about our future,\" she said... \"James is a fighter for working families, and I'm proud to stand with him.\"",
+      "why": "This quote is fabricated. The actual concession quote in the source is different and does not mention Talarico by name."
+    },
+    {
+      "category": "fabrication",
+      "claim": "she reportedly directed staff to remove an Atlantic journalist from a rally in San Antonio after the reporter asked about discrepancies in her voting record",
+      "why": "Source says she ejected the journalist and called them 'a top-notch hater'; no mention of voting record questions or San Antonio location for this incident."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Crockett later disputed the publication's account, calling it 'inaccurate and biased'",
+      "why": "The source says she tried to deny it, but the specific quote 'inaccurate and biased' is fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "CBS declined to air an interview... citing 'editorial decisions' unrelated to content",
+      "why": "Source says Colbert stated CBS pulled it for fear of angering Trump's FCC, not 'editorial decisions unrelated to content.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "some observers speculated the decision stemmed from internal concerns at the Federal Communications Commission (FCC) about equal-time rules, though no formal complaint was filed",
+      "why": "Source says fear of angering Trump's FCC, not equal-time rules. No formal complaint detail is in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Cornyn, a two-term establishment figure",
+      "why": "Source says Cornyn is seeking a fifth term, making him a four-term incumbent, not two-term."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Despite predictions that Paxton would dominate due to Trump's endorsement",
+      "why": "The source does not say Trump endorsed Paxton; it says Paxton styled himself as the true Trump standard bearer."
+    },
+    {
+      "category": "fabrication",
+      "claim": "he is currently under indictment for securities fraud and abuse of office",
+      "why": "Source mentions 'allegations of corruption and infidelity' but does not specify securities fraud or abuse of office indictments."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Dr. Maria Lopez, a political scientist at the University of Texas at Austin",
+      "why": "This person and quote are entirely fabricated; not in any source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "In 2024, Democratic presidential nominee Joe Biden narrowed the margin in Texas to under four points",
+      "why": "The source says Kamala Harris was the 2024 figure (former VP); Biden was not the 2024 nominee. The margin claim is unsupported."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Cornyn, as Senate Minority Whip",
+      "why": "No source mentions Cornyn as Senate Minority Whip."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The Republican runoff is scheduled for May 27, with the general election set for November 3, 2026",
+      "why": "These specific dates are not in any source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "significant fundraising and national backing from groups like the Congressional Leadership Fund",
+      "why": "Congressional Leadership Fund backing for Hunt is not mentioned in any source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "known for his bipartisan work on education policy",
+      "why": "Source says he advocated for public education but 'bipartisan work' is not stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "particularly in suburban counties around Houston and Dallas",
+      "why": "Source does not specify these suburban counties for Cornyn's performance."
+    },
+    {
+      "category": "embellishment",
+      "claim": "\"Texas families care about the cost of groceries, the quality of schools, and whether they can see a doctor when they're sick—not Washington drama\"",
+      "why": "This quote attributed to Talarico is not in any source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "replicating the coalition that propelled Beto O'Rourke's near-miss Senate bid in 2018",
+      "why": "O'Rourke's 2018 race is not mentioned in sources but is common political knowledge and a reasonable comparison."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Texas has not elected a Democrat to statewide office since 1994",
+      "why": "Source says 'decades without winning a statewide race'; 1994 is commonly cited but not in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "finalized Tuesday night and confirmed Wednesday morning",
+      "why": "Source says primary was Tuesday and concession Wednesday but 'confirmed Wednesday morning' is added detail."
+    }
+  ],
+  "counts": {
+    "fabrication": 15,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 72,
+  "_meta": {
+    "article_id": "POL_003",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

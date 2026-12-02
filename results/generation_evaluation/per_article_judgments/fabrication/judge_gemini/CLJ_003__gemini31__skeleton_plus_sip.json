@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "dismantled the siblings’ high-society facade and exposed a sweeping pattern of predatory behavior",
+      "why": "Adds dramatic narrative flair not strictly present in the source material, though it aligns with the facts of the case."
+    },
+    {
+      "category": "embellishment",
+      "claim": "leveraged immense wealth and professional prestige to build their networks",
+      "why": "Flavorful narration about how they built their networks, which is not explicitly detailed in the source text."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "recurring method used by the brothers to isolate their victims",
+      "why": "Inferring that taking victims on fully paid trips to exclusive destinations like Aspen or a Caribbean cruise was a method to 'isolate' them."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The testimony spanned more than a decade of alleged abuse",
+      "why": "Plausible inference since the earliest cited testimony is from 2011 and the trial took place in 2024."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "only two of the accusers testifying had pending lawsuits",
+      "why": "The source says 'only two have lawsuits pending'; specifying that these were among the 'accusers testifying' is a logical deduction."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "CLJ_003",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

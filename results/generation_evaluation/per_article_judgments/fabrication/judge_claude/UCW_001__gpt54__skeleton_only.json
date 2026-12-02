@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Their inclusion reflects the degree to which the operation is being assessed not only in military terms but also through the lens of strategy, escalation and the likely consequences of expanding aims.",
+      "why": "The article vaguely references McFaul and Citrinowicz without conveying their actual statements or context, adding interpretive narration not in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "were among the figures cited in the article as voices relevant to understanding the stakes and direction of the campaign",
+      "why": "Vague meta-reference that avoids reporting what McFaul and Citrinowicz actually said, which is substantively different from the source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "A campaign with a narrow, clearly defined military purpose can, at least in theory, be contained. A campaign whose public goals evolve...risks becoming harder to conclude",
+      "why": "Analytical inference consistent with Citrinowicz's quoted warning but not directly stated in sources in these terms."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Such a move would represent a significant step beyond the airstrikes that have so far defined the US role and would carry major implications for the scale and risk of the campaign.",
+      "why": "Reasonable editorial inference about deploying troops, not explicitly stated in sources but logically follows."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "If the initial purpose was to prevent Iran from acquiring nuclear weapons, securing nuclear material could be presented as consistent with that goal.",
+      "why": "Analytical inference not stated in sources but logically plausible."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Israel's role in the broader campaign further complicates the picture...the distinction between a limited US role and a broader joint campaign may become harder to sustain politically and strategically.",
+      "why": "Extended analytical narration not present in source material, though not contradicted."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "UCW_001",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

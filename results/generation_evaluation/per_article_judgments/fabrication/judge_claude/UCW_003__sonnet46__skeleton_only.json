@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "two nuclear-armed neighbors",
+      "why": "Afghanistan is not a nuclear-armed state. Only Pakistan is nuclear-armed. This is a factual error."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Qatar's role as a diplomatic broker in the region is well established — the Gulf state has served as a channel for various Afghan-related negotiations since the Taliban's return to power in 2021",
+      "why": "Qatar's broader diplomatic history is not mentioned in the source article or scaffold; added context/narration."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Turkey's willingness to host multiple rounds of talks underscores Ankara's broader ambitions as a diplomatic actor in Muslim-majority conflicts, a role it has pursued in various contexts over the past decade",
+      "why": "Turkey's broader diplomatic ambitions are not discussed in the source or scaffold; editorial narration."
+    },
+    {
+      "category": "embellishment",
+      "claim": "broke up without a joint statement or framework for further engagement",
+      "why": "No mention of a joint statement or framework in the source; the article only says talks ended without a result."
+    },
+    {
+      "category": "fabrication",
+      "claim": "remote and contested nature of much of the border region, which includes rugged terrain in areas like Kandahar and Paktika provinces",
+      "why": "Kandahar is never mentioned in the source article or scaffold as part of the conflict area."
+    },
+    {
+      "category": "embellishment",
+      "claim": "in Paktika, in Kandahar, in communities on both sides of a frontier",
+      "why": "Kandahar is not mentioned in the source or scaffold; fabricated geographic detail."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a proposal Islamabad has rejected as tantamount to legitimizing an organization it designates as a terrorist group responsible for thousands of Pakistani deaths",
+      "why": "Source says Pakistan rejects the idea but doesn't state the reasoning or mention 'thousands of deaths' specifically."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Pakistan is a nuclear-armed state with deep ties to the United States and China; Afghanistan under the Taliban remains diplomatically isolated but geographically central to regional security dynamics",
+      "why": "Geopolitical characterizations not present in source; editorial narration added for context."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the eastern Afghan province of Paktika",
+      "why": "The source article describes Paktika as 'southeastern,' not 'eastern.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Whether a fourth round of talks will be attempted, and under whose auspices, remained unclear as of Friday",
+      "why": "Not stated in source but a reasonable inference from the lack of agreement."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 2,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "UCW_003",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

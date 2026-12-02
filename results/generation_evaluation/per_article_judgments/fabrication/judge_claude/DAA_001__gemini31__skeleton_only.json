@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "A sprawling and destructive weather system... has plunged communities across northern and eastern Australia into a state of emergency",
+      "why": "\"State of emergency\" is not mentioned in the source; evacuation orders and alerts were issued but no formal state of emergency declared."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The dual-front crisis has stretched emergency services",
+      "why": "No mention in source of emergency services being 'stretched'; this is narrative embellishment."
+    },
+    {
+      "category": "fabrication",
+      "claim": "boil all tap water before consumption, brushing teeth, or food preparation to mitigate the risk of waterborne illnesses",
+      "why": "Source says boil water alert and conserve water, but specific instructions about brushing teeth, food prep, and waterborne illnesses are not in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "issued a desperate plea for water conservation, urging residents to drastically reduce their water usage",
+      "why": "Source says residents were urged to conserve water; 'desperate plea' and 'drastically reduce' are embellishments."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Engineers and technicians are currently investigating the operation of backup generators to bypass the flooded electrical systems",
+      "why": "Source says PowerWater is 'investigating operating the dam with generators'; 'bypass the flooded electrical systems' is added detail."
+    },
+    {
+      "category": "fabrication",
+      "claim": "thousands of kilometres to the west, the same tropical low has triggered a severe infrastructure and public health crisis in the Northern Territory",
+      "why": "The NT flooding is from a trough, not the same tropical low 29U. Source distinguishes between the two weather systems."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Residents in Gayndah were directed to evacuate their homes and seek shelter at the local community hall",
+      "why": "Source says residents were 'urged to take shelter' at the community hall, not explicitly told to evacuate homes."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "creating a narrow window for residents to flee to higher ground",
+      "why": "Implied by bridge closures at 3pm and need to decide where to stay, but 'narrow window' and 'flee to higher ground' not stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "though normal operations remain suspended",
+      "why": "Reasonable but not explicitly stated in those terms in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "restore the flow of safe drinking water",
+      "why": "Source says restore pump station; 'safe drinking water' framing is added narrative."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "which could exacerbate the flooding at the Darwin River Dam, complicate PowerWater's efforts to restore the pump station",
+      "why": "Plausible inference from further rain warnings but not explicitly stated in source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Emergency responders have conducted multiple rescues of individuals trapped in vehicles",
+      "why": "Source says 'several people were rescued from inside or on top of their cars' — 'multiple rescues' and 'trapped' adds drama."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 8
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 28,
+  "_meta": {
+    "article_id": "DAA_001",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

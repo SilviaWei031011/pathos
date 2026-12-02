@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"The spread continues to accelerate,\" said Dr. Scott Rivkees",
+      "why": "The source does not attribute this quote to Rivkees. The article describes acceleration generally but this direct quote is fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Spartanburg County is doing what needs to be done,\" Rivkees said",
+      "why": "This exact quote is not in the source. Rivkees praised Spartanburg but the source doesn't use these words as a direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The leadership at the CDC has been concerning,\" Plough said",
+      "why": "This direct quote is not found in the source article. Plough made other critical remarks but not this specific statement."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The surveillance system has been weakened,\" said Jennifer Nuzzo",
+      "why": "This exact direct quote is not in the source. Nuzzo discussed erosion of capacities but these specific words are fabricated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "representing the nation's largest measles outbreak in decades",
+      "why": "Neither the scaffold nor the source article makes this specific claim about it being the largest in decades."
+    },
+    {
+      "category": "embellishment",
+      "claim": "particularly for unvaccinated individuals, those with compromised immune systems, and young children",
+      "why": "The source mentions unvaccinated individuals but does not specifically mention compromised immune systems or young children as categories."
+    },
+    {
+      "category": "embellishment",
+      "claim": "which had been declared eliminated in the U.S. in 2000. Its return and sustained spread signal a significant backslide.",
+      "why": "The elimination in 2000 is not mentioned in the source or scaffold; this is added context not supported by given materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "serious complications such as pneumonia and encephalitis",
+      "why": "Neither the source nor the scaffold mentions these specific complications."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The situation presents a complex challenge for acting CDC Director Jay Bhattacharya",
+      "why": "This editorial framing about Bhattacharya's challenge is not supported by the source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "vaccination coverage has dipped in some communities",
+      "why": "Not explicitly stated in source but reasonably inferred from 94% of cases being unvaccinated/unknown status."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "overcoming a trust deficit amplified by inconsistent messaging",
+      "why": "Not explicitly stated but reasonably inferred from experts' criticism of confusing messaging."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 2,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "HEA_003",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "a catastrophic fire... has paralyzed a vital artery in Scotland's transport network",
+      "why": "Dramatic framing not directly stated in sources, though broadly consistent with facts."
+    },
+    {
+      "category": "embellishment",
+      "claim": "signaling that the fire was feeding on highly volatile materials",
+      "why": "Sources mention lithium batteries but do not describe the explosions as signaling 'highly volatile materials' in this way."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The intensity of the fire overwhelmed the building's structural integrity",
+      "why": "Editorializing language not found in sources; sources say dome collapsed and interior was gutted."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Crews battled through Sunday night to bring the inferno under control",
+      "why": "Sources don't explicitly describe firefighting continuing through Sunday night, though it's plausible."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a miraculous outcome given the density of the area and the suddenness of the explosions",
+      "why": "The word 'miraculous' is editorializing; more importantly, no source uses this characterization."
+    },
+    {
+      "category": "fabrication",
+      "claim": "one of the busiest railway stations in the United Kingdom",
+      "why": "Source says 'busiest railway station in Scotland' (25m passengers/year), not 'in the United Kingdom'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "affecting tens of thousands of commuters, office workers, and travelers",
+      "why": "No specific number of affected travelers is given in sources; 'tens of thousands' is unsubstantiated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "as the network struggles to absorb the displaced traffic",
+      "why": "Editorial characterization not directly stated in sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Swinney's commitment offers a lifeline to the local authority",
+      "why": "Interpretive framing; sources confirm Swinney pledged support and Aitken appealed for help."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Paul Sweeney has also been closely monitoring the situation",
+      "why": "Sources quote Sweeney making strong statements; 'closely monitoring' understates his vocal criticism."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The intense heat and self-sustaining nature of battery fires are well-documented",
+      "why": "General knowledge claim not found in any source material provided."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a vibrant ecosystem of small businesses that relied on the heavy foot traffic",
+      "why": "Descriptive embellishment not directly stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the precarious state of the gutted Forsyth building remains a primary concern for... structural engineers",
+      "why": "Sources mention structural assessments are pending but don't specifically mention structural engineers."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Investigators are preparing to examine whether tightly packed, battery-stored vape devices contributed to the explosions",
+      "why": "Sources say investigation is pending; 'tightly packed' is a reasonable inference but not stated."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 10
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 22,
+  "_meta": {
+    "article_id": "DAA_003",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "synonymous with luxury real estate and wealth in New York and Miami",
+      "why": "Miami is not mentioned in the source or scaffold as a location where the brothers operated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a trial that drew national attention for its scope",
+      "why": "The source does not state that the trial drew national attention, though it is a plausible narrative addition."
+    },
+    {
+      "category": "fabrication",
+      "claim": "drawing on contemporaneous communications, physical evidence",
+      "why": "The source mentions testimony and a video, but does not mention contemporaneous communications or other physical evidence."
+    },
+    {
+      "category": "fabrication",
+      "claim": "signaling challenges that may focus on evidentiary rulings, the admission of uncharged-conduct testimony",
+      "why": "The source notes the brothers will appeal but does not specify any legal grounds or strategies for the appeal."
+    },
+    {
+      "category": "fabrication",
+      "claim": "began, in many cases, years ago with private disclosures, therapy",
+      "why": "The source does not mention that the victims made private disclosures years ago or underwent therapy."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 0,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "CLJ_003",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

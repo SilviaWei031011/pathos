@@ -1,0 +1,23 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "nails dislodged by deteriorating tarmac",
+      "why": "The source mentions nails on the road and potholes, but does not state that nails were dislodged by deteriorating tarmac (tarmac does not contain nails)."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 0,
+    "embellishment": 0
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 25,
+  "_meta": {
+    "article_id": "SOC_009",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

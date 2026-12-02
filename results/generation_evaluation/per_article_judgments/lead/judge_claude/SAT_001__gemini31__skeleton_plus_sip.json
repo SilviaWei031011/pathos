@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": false,
+    "where": true,
+    "why": false,
+    "how": true
+  },
+  "matches_human_lead_type": true,
+  "differences_vs_human": "Human lead is much longer and more detailed, providing specific time, drone type, sequence of events, Iranian claims, and broader context. Generated lead is a concise single-sentence summary omitting timing and motive.",
+  "quality_0_to_100": 72,
+  "notes": "Solid summary capturing key elements but lacks when (Sunday 4:30am), why (Iran's stated rationale), and the historic significance emphasized in human lead.",
+  "_meta": {
+    "article_id": "SAT_001",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

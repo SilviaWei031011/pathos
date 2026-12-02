@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": true,
+    "where": true,
+    "why": true,
+    "how": true
+  },
+  "matches_human_lead_type": false,
+  "differences_vs_human": "Human lead is soft/conversational with a rhetorical question; generated lead is a dense hard news lead. Generated lead adds specifics about tech company responses and tools not in the human lead.",
+  "quality_0_to_100": 52,
+  "notes": "Overly long (3 sentences, 80+ words). Adds unsupported claims like 'user revolt.' Tone mismatch with the human's accessible style.",
+  "_meta": {
+    "article_id": "SAT_006",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

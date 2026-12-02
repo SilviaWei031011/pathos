@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": false,
+    "what": true,
+    "when": true,
+    "where": true,
+    "why": false,
+    "how": false
+  },
+  "matches_human_lead_type": false,
+  "differences_vs_human": "Human lead is soft/narrative, opening with atmospheric scene-setting and weary familiarity. Generated lead is a straightforward hard news summary that lacks the human lead's rich context, expert voices, and cultural depth.",
+  "quality_0_to_100": 38,
+  "notes": "Functional but generic. Misses the article's analytical/feature tone. Too vague—no specifics on heritage issues, no sources, no detail on the fire.",
+  "_meta": {
+    "article_id": "DAA_002",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

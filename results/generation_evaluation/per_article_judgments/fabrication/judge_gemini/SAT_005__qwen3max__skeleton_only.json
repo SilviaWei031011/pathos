@@ -1,0 +1,88 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "June 2024",
+      "why": "The source texts do not specify the month or year of the events or the article's publication."
+    },
+    {
+      "category": "embellishment",
+      "claim": "unsealed this week",
+      "why": "The source mentions a court filing but does not state that it was unsealed this week."
+    },
+    {
+      "category": "fabrication",
+      "claim": "covers education policy",
+      "why": "The source texts do not mention Natanson's specific reporting beat."
+    },
+    {
+      "category": "fabrication",
+      "claim": "told colleagues she had disabled biometric unlocking... as a precaution",
+      "why": "The source says she stated she didn't use biometrics, but does not say she told colleagues or did it as a precaution."
+    },
+    {
+      "category": "fabrication",
+      "claim": "according to people familiar with the matter",
+      "why": "The generation invents anonymous sourcing not present in the provided texts."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Introduced by Apple in 2022",
+      "why": "The source texts do not mention the year Lockdown Mode was introduced."
+    },
+    {
+      "category": "fabrication",
+      "claim": "disabling just-in-time JavaScript compilation in Safari",
+      "why": "This specific technical detail about Safari is not mentioned in the source texts."
+    },
+    {
+      "category": "fabrication",
+      "claim": "preventing wired connections to computers unless recently paired",
+      "why": "The source mentions restrictions on connecting to computers, but does not specify 'unless recently paired'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "NSO Group, whose Pegasus spyware",
+      "why": "These specific entities and products are not mentioned in the source texts."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Syed Rizwan Farook",
+      "why": "The name of the San Bernardino shooter is not provided in the source texts."
+    },
+    {
+      "category": "fabrication",
+      "claim": "iPhone 5c",
+      "why": "The specific iPhone model from the 2016 case is not mentioned in the source texts."
+    },
+    {
+      "category": "fabrication",
+      "claim": "FBI reportedly paid a third party to unlock the device",
+      "why": "The resolution of the 2016 case is not detailed in the source texts."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The Washington Post has not disclosed the nature of Natanson’s reporting... nor has it commented",
+      "why": "The source texts do not contain information about the Post's disclosures or comments."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The Committee to Protect Journalists and other organizations have urged newsrooms...",
+      "why": "The involvement and statements of the CPJ are not in the source texts."
+    }
+  ],
+  "counts": {
+    "fabrication": 13,
+    "reasonable_inference": 0,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "SAT_005",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

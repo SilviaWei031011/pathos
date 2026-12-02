@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Cara, a portfolio-sharing platform that has attracted significant interest from visual artists",
+      "why": "The source does not mention 'significant interest' from visual artists; this is unsupported characterization."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Pixelfed...has gone a step further in structural terms",
+      "why": "Characterizing Pixelfed as going 'a step further' than Cara is editorial judgment not supported by the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "diVine, a short-form video app...whose founder is Jack Dorsey",
+      "why": "The source says diVine is a 'reboot of Twitter founder Jack Dorsey's defunct short form video app Vine,' not that Dorsey founded diVine."
+    },
+    {
+      "category": "embellishment",
+      "claim": "He compared AI slop to the smog generated from the industrial revolution",
+      "why": "This is actually supported by the human source article — Ajder made this analogy. Not an issue."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The sheer volume of such uploads points to an economic incentive that makes the problem self-perpetuating",
+      "why": "Reasonable inference from the source's mention of fraudulent streams motivating uploads, but not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Content can be mislabeled in both directions: AI-generated work may slip through untagged, and human-made work may occasionally be flagged incorrectly",
+      "why": "The source mentions mislabeled/fraudulent uploads but doesn't discuss false positives in detection."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The phrase 'AI slop' has entered the vocabulary of online culture for a reason",
+      "why": "Editorial commentary not directly supported by the source, though the term is used in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Cara and Pixelfed serve communities that, however committed, remain smaller than the major platforms by orders of magnitude",
+      "why": "Plausible inference but not stated in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "When AI-produced images flood a visual platform, human artists compete for attention against content that costs almost nothing to produce at scale",
+      "why": "Editorial elaboration not directly stated in the source, though consistent with its themes."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Deezer, the French music streaming platform",
+      "why": "The scaffold calls Deezer 'a smaller European-based player'; 'French' is not stated in the source or scaffold."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "SAT_006",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

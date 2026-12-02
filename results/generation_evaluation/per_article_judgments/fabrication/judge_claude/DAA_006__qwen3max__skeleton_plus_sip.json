@@ -1,0 +1,88 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"We must ensure that those who have lost everything have a place to stay,\" Tovela said.",
+      "why": "This is a fabricated direct quote. The source only says Tovela 'hinted' at rescheduling; no such direct quote exists."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Transport Minister João Matlombe announced Friday that vehicle traffic has been banned",
+      "why": "The source does not specify that Matlombe's announcement was made on Friday. The day 'Friday' is not attributed to his announcement."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Marracuene is downstream from both natural rainfall and managed infrastructure in South Africa,\" Mayor Sidat explained. \"If there's more rain or if they open the dam gates, we could see even worse flooding.\"",
+      "why": "This is a fabricated direct quote. The mayor's actual quotes differ from this wording."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Every hour counts. We cannot afford to wait.\"",
+      "why": "Fabricated quote attributed to Mayor Sidat. No such quote appears in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Chivindzi now sleeps on a classroom floor at Gwazamutini Secondary School with his nine children",
+      "why": "The source says he is a 'father of nine' but does not say his nine children are with him at the school."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Your things can be replaced. Your life cannot.\"",
+      "why": "Fabricated direct quote attributed to Chivindzi. His actual quote was about valuing life more than goods, worded differently."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"I don't know if I'll ever go back—even if the water recedes, the land may not be safe.\"",
+      "why": "Fabricated direct quote. Mlau's actual quote was 'Even if waters subside, I am not sure I'll go back there.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"It broke my heart.\"",
+      "why": "Fabricated direct quote attributed to Mivinga. Not found in source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Rescue boats cut through murky floodwaters north of Maputo this weekend",
+      "why": "Descriptive embellishment ('murky') not supported by source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "With climate scientists warning of more intense rainfall events in southern Africa, questions about long-term resilience and cross-border water management are gaining urgency.",
+      "why": "No mention of climate scientists or their warnings in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "aid organizations scramble to deliver food, clean water, and medical supplies to overwhelmed shelters",
+      "why": "Source mentions food shortages at shelters but not aid organizations delivering clean water and medical supplies."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "overcrowding strains sanitation and sleeping arrangements",
+      "why": "Source mentions people sleeping on floors with cloth bedding; sanitation strain is inferred but not stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Rescue teams continue daily sorties into flooded zones",
+      "why": "'Daily sorties' is not specified in the source; rescue operations are described as ongoing."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a balance between livelihood and safety that has long eluded vulnerable communities",
+      "why": "Editorial inference not directly supported by source material."
+    }
+  ],
+  "counts": {
+    "fabrication": 8,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 52,
+  "_meta": {
+    "article_id": "DAA_006",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "represents a fraction of what analysts say will ultimately be needed",
+      "why": "The source provides the $70 billion estimate but does not specify who made it; attributing it to 'analysts' is a plausible deduction."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "no legislative pathway was outlined",
+      "why": "The source notes the $10 billion pledge requires congressional authorization and its funding source is unclear, making this a logical inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Critics remained unconvinced.",
+      "why": "Adds narrative flavor regarding the reaction to Trump's defense of the Board of Peace, which is not explicitly stated in the source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "under what rules of engagement?",
+      "why": "Adds a specific military detail to the list of unresolved questions for rhetorical effect, though not mentioned in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "UCW_005",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

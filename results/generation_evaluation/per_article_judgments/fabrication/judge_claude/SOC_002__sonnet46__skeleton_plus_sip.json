@@ -1,0 +1,88 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The men inside parked, got out, and shouted at the Somali American owners.",
+      "why": "Source says men sat in their cars and opened windows to shout; it does not say they got out of the cars."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the harassment continued for hours",
+      "why": "Neither the source article nor the scaffold states the harassment continued for hours."
+    },
+    {
+      "category": "embellishment",
+      "claim": "That episode has come to stand as a marker for what Columbus's Somali community describes as a sustained and worsening campaign of intimidation",
+      "why": "The framing of the episode as a 'marker' and 'worsening campaign' is editorial narration not directly supported by sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "one they trace to the highest levels of the American government and to the networks of online activists who follow its signals",
+      "why": "Editorializing language ('follow its signals') not directly stated in sources, though the connection to Trump is supported."
+    },
+    {
+      "category": "fabrication",
+      "claim": "on Columbus's north side",
+      "why": "The source does not specify the facility is on Columbus's north side; it only says Somali businesses are along Cleveland Ave north of downtown."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a response, critics note, that targets the entire childcare sector based on allegations directed primarily at Somali-run providers",
+      "why": "No 'critics' are quoted making this specific point in the sources, though it is a reasonable inference from the context."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Omar described Ohio's political environment as significantly more hostile",
+      "why": "The source contrasts Minnesota and Ohio but does not directly quote Omar calling Ohio's environment 'significantly more hostile.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "reviewed the camera footage from the late December incident, and filed what reports he could",
+      "why": "The source does not mention Mohammed reviewing camera footage or filing reports."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "contributing to the tax base",
+      "why": "Not explicitly stated in sources but a reasonable inference from owning businesses and working."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The question facing Columbus's Somali community now is not only how to endure the present moment, but what the near future holds.",
+      "why": "Editorial narration not directly from sources."
+    },
+    {
+      "category": "fabrication",
+      "claim": "To a place they haven't seen in decades. To a place the U.S. government itself says is not safe.",
+      "why": "Presented as a direct quote from Omar, but these exact words do not appear in the source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "He employed people.",
+      "why": "Not explicitly stated in the sources, though owning a daycare implies employees."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The measure placed Columbus among a growing number of cities that have moved to limit their entanglement with federal immigration operations under the Trump administration.",
+      "why": "The 'growing number of cities' claim is not in the sources but is plausible general knowledge."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The phones at the Somali Community Association of Ohio still ring with threats.",
+      "why": "Source says Omar received threats 'in recent weeks' but doesn't say they are ongoing at time of writing."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 4,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 28,
+  "_meta": {
+    "article_id": "SOC_002",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

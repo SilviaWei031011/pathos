@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "June 14, 2025",
+      "why": "The specific date of June 14, 2025, is entirely invented and not provided in the source text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "following the breakdown of the 2015 Joint Comprehensive Plan of Action (JCPOA) under prior administrations",
+      "why": "Adds historical context about the JCPOA that is accurate to the real world but not mentioned in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "marked the third such session since early 2025",
+      "why": "The source does not state that this was the third session since early 2025; this is an invented number."
+    },
+    {
+      "category": "fabrication",
+      "claim": "stating that “an agreement remains achievable if all sides demonstrate flexibility.”",
+      "why": "This is a fabricated quote attributed to Oman's Foreign Minister Badr al-Busaidi."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "hosted by the International Atomic Energy Agency (IAEA)",
+      "why": "A plausible inference since the technical discussions are in Vienna, where the IAEA is headquartered."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "warning that gaps in monitoring undermine global nonproliferation efforts",
+      "why": "A plausible paraphrase of Grossi's stance based on his reported exchange on non-proliferation issues and Iran's lack of transparency."
+    },
+    {
+      "category": "fabrication",
+      "claim": "citing “increased threats and unpredictable security conditions.”",
+      "why": "This is a fabricated quote attributed to U.S. Ambassador Mike Huckabee."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Vice President JD Vance, speaking at a national security forum on Thursday, reiterated the administration’s position that “all options remain on the table”",
+      "why": "Invents an event (a national security forum on Thursday) and a fake quote for JD Vance."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Iran continues to demand the lifting of all U.S. sanctions—including those tied to its ballistic missile program and regional proxy activities... The U.S., however, insists on a phased approach",
+      "why": "Invents specific negotiating positions and demands for both Iran and the U.S. not found in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The consequences of miscalculation in this moment would be catastrophic,” Guterres said",
+      "why": "This is a fabricated quote attributed to UN Secretary-General António Guterres."
+    },
+    {
+      "category": "embellishment",
+      "claim": "past cases like that of detained hikers and academics",
+      "why": "Adds historical flavor about specific past detentions not mentioned in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The real test will come in Vienna next week,” said a senior European diplomat... “If technical talks can’t even establish baseline verification protocols, then political negotiations are dead in the water.”",
+      "why": "Invents an unnamed European diplomat and provides a completely fabricated quote."
+    }
+  ],
+  "counts": {
+    "fabrication": 8,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "UCW_006",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

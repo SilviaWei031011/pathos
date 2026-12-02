@@ -1,0 +1,123 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"People are bombarded with advice that sounds scientific but often lacks real data... The basics—like walking daily, eating more fiber from real food, and getting enough sleep—are consistently supported by research and don't require spending extra money.\"",
+      "why": "Fabricated quote attributed to a physician. The source article contains no such quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Adding fiber through supplements can cause bloating or discomfort if done too quickly,\" noted a registered dietitian involved in the review.",
+      "why": "Fabricated quote from a fabricated \"registered dietitian.\" No dietitian is mentioned in the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Elaborate routines don't necessarily lead to better skin... over-cleansing or layering too many active ingredients can damage the skin barrier, leading to irritation or breakouts.\"",
+      "why": "Fabricated quote attributed to a board-certified dermatologist. Not in the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"You don't need a Peloton or a personal trainer to stay fit,\" said a sports medicine physician.",
+      "why": "Fabricated quote and fabricated named role (sports medicine physician). Not in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"These tools aren't inherently bad, but they're often sold with promises far beyond what the science supports,\" said an endocrinologist.",
+      "why": "Fabricated quote from a fabricated endocrinologist. No endocrinologist is mentioned in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Googling symptoms can escalate normal concerns into imagined emergencies—or worse, make people dismiss real warning signs,\" said a primary care physician.",
+      "why": "Fabricated quote attributed to a primary care physician. Not in the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Health isn't built through quick fixes... It's the accumulation of small, sustainable choices over decades,\" said a geriatrician.",
+      "why": "Fabricated quote from a fabricated geriatrician. No geriatrician is mentioned in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Medicine evolves, but it does so through rigorous research, not Instagram reels,\" one physician remarked.",
+      "why": "Fabricated quote. Not in the source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "exotic ingredients like snail mucin, bakuchiol",
+      "why": "Snail mucin and bakuchiol are not mentioned in the source article; added as color."
+    },
+    {
+      "category": "embellishment",
+      "claim": "carries risks like infection or electrolyte imbalances",
+      "why": "Source does not mention specific risks of IV therapy like infection or electrolyte imbalances."
+    },
+    {
+      "category": "embellishment",
+      "claim": "affordable, widely available sunscreens with SPF 30 or higher are sufficient for daily use",
+      "why": "SPF 30 detail not in the source article; added specificity."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Long, hot showers... can strip natural oils and dry out skin. Brief, lukewarm showers followed by immediate moisturizing are recommended",
+      "why": "Source says showers should be simple and short but doesn't mention hot water, natural oils, or moisturizing."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Walking briskly for 30 minutes most days, climbing stairs, gardening, or playing with kids all count",
+      "why": "Source doesn't specify 30 minutes, stairs, gardening, or playing with kids."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the mental health benefits of regular movement, noting that even modest increases in daily steps correlate with reduced anxiety and improved mood",
+      "why": "Source says walking is great for mental health but doesn't specifically mention anxiety or mood correlation with steps."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Americans—and consumers worldwide—are being urged",
+      "why": "Source doesn't specify Americans or worldwide audience, but AP is a US outlet and guidance is general."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The guidance also cautions against extreme dietary trends, such as prolonged fasting or elimination diets promoted without medical supervision.",
+      "why": "Source mentions ditching 'fiber-maxxing' but not prolonged fasting or elimination diets specifically."
+    },
+    {
+      "category": "embellishment",
+      "claim": "or quitting smoking",
+      "why": "Quitting smoking is not mentioned in the source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "With online symptom checkers and AI chatbots increasingly used for self-diagnosis",
+      "why": "Source mentions 'Dr. Google' but not AI chatbots specifically."
+    },
+    {
+      "category": "embellishment",
+      "claim": "stress management techniques like deep breathing",
+      "why": "Deep breathing is not mentioned in the source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "reduced screen time before bed",
+      "why": "Source mentions technology boundaries but not specifically screen time before bed."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "It also encourages patients to ask about the evidence behind any recommended test or treatment.",
+      "why": "Source says don't hesitate to ask for clarification; asking about evidence is a reasonable extension."
+    }
+  ],
+  "counts": {
+    "fabrication": 8,
+    "reasonable_inference": 2,
+    "embellishment": 11
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 62,
+  "_meta": {
+    "article_id": "HEA_007",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

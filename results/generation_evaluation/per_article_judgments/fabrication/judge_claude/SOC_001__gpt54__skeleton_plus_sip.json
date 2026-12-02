@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "put the government's approach to migration control and refugee protection under immediate scrutiny",
+      "why": "Editorial characterization not directly stated in sources, though implied by the debate described."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "She argued that Labor's claimed guard rails were not enough to prevent abuse.",
+      "why": "Steggall said safeguards were insufficient and the bill could be abused; this paraphrase is a reasonable inference from her quotes."
+    },
+    {
+      "category": "embellishment",
+      "claim": "underscoring how quickly the government had moved from internal concern to emergency legislation",
+      "why": "Interpretive narration not explicitly stated in sources, though consistent with the timeline."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "officials argued, sudden geopolitical shocks can have immediate implications for visa integrity and border management",
+      "why": "Paraphrases the general thrust of government arguments but uses specific phrasing ('geopolitical shocks', 'border management') not in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "whether Tuesday is remembered as an example of a government trying to preserve control of a volatile migration system, or as a moment when access to protection was narrowed",
+      "why": "Editorial/analytical framing not present in source materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "described the bill as deeply troubling",
+      "why": "Karapanagiotidis called it 'truly appalling' per the human source; scaffold says 'extremely alarming'. 'Deeply troubling' is not his words."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "SOC_001",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

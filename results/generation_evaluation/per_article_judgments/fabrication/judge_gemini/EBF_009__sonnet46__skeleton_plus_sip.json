@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "prices reflecting the collective probability the market assigns to a given outcome",
+      "why": "The source explains users bet against each other on future events; describing this as reflecting collective probability is a standard, accurate inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "attracted millions of new users",
+      "why": "The source notes the apps 'exploded in popularity' and 'caught fire,' but does not provide the specific metric of 'millions of new users.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "Markets now cover economics, geopolitics, corporate events",
+      "why": "The source mentions elections, interest rates, and the return of Jesus Christ, but does not specifically mention 'corporate events.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "advance knowledge of military operations, diplomatic developments, or political events",
+      "why": "The source mentions military operations and political events, but adding 'diplomatic developments' is an unprompted expansion of the list."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "EBF_009",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "WASHINGTON — April 2025",
+      "why": "The specific date of April 2025 is invented; the provided materials only specify 'November to present'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“This is a very exciting proof of concept,” said Dr. Luke Laffin... “they want something that could be durable, maybe even lifelong.”",
+      "why": "These specific quotes are fabricated. The source only quotes Laffin as saying, 'People want a fix, not a bandage.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "No serious safety issues were reported in the short term",
+      "why": "While not explicitly stated, it is a plausible inference since the trial results were published in a major journal and next-step studies are planned."
+    },
+    {
+      "category": "embellishment",
+      "claim": "consistent with regulatory pathways that often allow first-in-human gene-editing studies outside the U.S.",
+      "why": "This regulatory context is not mentioned in the source materials but adds plausible background flavor."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Liver cells divide slowly, but when they do, they pass on the edited DNA,” Musunuru explained. “In mice, we’ve seen edits last a lifetime...”",
+      "why": "This is a fabricated quote. The source paraphrases Musunuru but does not provide this direct quote."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "People born with nonfunctioning versions of these genes typically have LDL levels well below 70 mg/dL",
+      "why": "The source notes they have 'extremely low LDL' and that 70 is a target for high-risk patients, making this a reasonable deduction."
+    },
+    {
+      "category": "embellishment",
+      "claim": "usually every few weeks—and can be costly.",
+      "why": "The frequency and cost of injected PCSK9 inhibitors are not mentioned in the source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "discontinue treatment due to side effects like muscle pain.",
+      "why": "The source mentions quitting due to side effects; muscle pain is the most widely known side effect of statins, making it a reasonable inference."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "inherited conditions such as familial hypercholesterolemia",
+      "why": "The source mentions people who 'inherit genes that trigger very high cholesterol,' which is the definition of familial hypercholesterolemia."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The appeal of a one-time treatment is obvious,” said Dr. Joseph Wu... “But we have to be cautious. CRISPR is powerful, but it’s not perfect.”",
+      "why": "This is a fabricated quote. Wu is not quoted saying this in the provided materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "potentially triggering cancer or other disorders?",
+      "why": "The source mentions the unknown of whether gene-editing hits unintended targets; cancer is a known theoretical risk of off-target edits."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The fact that people exist with these gene variants and seem healthy is reassuring,” Wu said. “But deliberately editing someone’s genome is different...”",
+      "why": "This is a fabricated quote, and it misattributes sentiments expressed by Musunuru in the source text to Wu."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Genes influence how cholesterol is regulated, but lifestyle and medical management remain the bedrock of heart health,” the AHA stated",
+      "why": "This is a fabricated direct quote. The source paraphrases the AHA's position but does not provide this exact statement."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“People hear ‘one-time treatment’ and they’re desperate to try it,” he said. “That tells you how burdensome lifelong medication can be...”",
+      "why": "This is a fabricated quote attributed to Laffin, who did not say this in the source materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We’re not declaring victory,” Nissen said. “But for the first time, we’re seeing whether we can replicate nature’s own experiment...”",
+      "why": "This is a fabricated quote. Nissen's actual quote in the source was much shorter and different."
+    }
+  ],
+  "counts": {
+    "fabrication": 8,
+    "reasonable_inference": 5,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "HEA_005",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

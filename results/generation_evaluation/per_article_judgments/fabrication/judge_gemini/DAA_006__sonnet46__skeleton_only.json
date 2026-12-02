@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Tete, in central Mozambique",
+      "why": "The source explicitly describes Tete as a \"north-western city\", not in central Mozambique."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The Inkomati River, which flows from South Africa through Eswatini and into Mozambique",
+      "why": "Eswatini is not mentioned in the provided text as a country the river flows through."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The country sits at the downstream end of several major river systems that originate in neighbouring states",
+      "why": "The source only mentions the Inkomati River originating in South Africa, not several major river systems."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The memory of Cyclone Idai in 2019, which killed more than 900 people and left hundreds of thousands homeless, remains vivid.",
+      "why": "Cyclone Idai, the year 2019, and its specific death toll and impact are entirely absent from the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The current flooding, while not cyclone-driven...",
+      "why": "The source does not mention cyclones at all; introducing this comparison is an embellishment."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 0,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "DAA_006",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

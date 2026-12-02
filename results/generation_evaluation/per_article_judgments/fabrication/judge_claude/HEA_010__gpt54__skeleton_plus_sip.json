@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Dr Pandora Frost described the operational response as disorganized",
+      "why": "The source article quotes her calling it a 'shambles', not 'disorganized'. Close paraphrase but not her exact word."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The review Streeting promised is likely to focus on the same points now driving criticism",
+      "why": "Reasonable editorial inference but not explicitly stated in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "That formulation reflects the balance ministers are trying to strike",
+      "why": "Analytical inference about ministerial strategy not stated in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "illustrating how the outbreak picture may have appeared fragmented in its early stages",
+      "why": "Narrative framing not explicitly stated in source, though consistent with facts."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "whether this cluster was recognised only when it was already too advanced",
+      "why": "Inference/framing not directly stated in source but consistent with the criticism described."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "HEA_010",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

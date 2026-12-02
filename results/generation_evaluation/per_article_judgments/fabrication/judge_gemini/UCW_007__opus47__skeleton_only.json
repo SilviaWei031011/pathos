@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"We discussed force levels and command levels,\" the Ukrainian leader said",
+      "why": "The article invents a direct quote for Zelenskyy that differs from his actual quoted words in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "...British Prime Minister Keir Starmer and French President Emmanuel Macron, who co-hosted the gathering.",
+      "why": "The source texts do not state that Starmer and Macron co-hosted the gathering."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Ukrainian officials have increasingly framed such operations as both military necessity and diplomatic leverage...",
+      "why": "The source does not discuss how Ukrainian officials broadly frame these drone operations."
+    },
+    {
+      "category": "embellishment",
+      "claim": "...a concrete step intended both to reassure Kyiv and to signal to Moscow that Western involvement...",
+      "why": "Adds narrative flavor about the strategic intent behind the military hubs that is not explicitly in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "...underscored unease among European leaders about the incoming U.S. administration's posture...",
+      "why": "Plausibly inferred from the source mentioning tension with Europe over Trump's Greenland comments."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "UCW_007",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

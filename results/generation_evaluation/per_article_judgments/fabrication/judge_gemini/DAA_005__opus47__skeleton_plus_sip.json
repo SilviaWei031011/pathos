@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "toppled a seaside hotel",
+      "why": "The source notes Bogo is a coastal city but does not state that the Condor Pension House was a seaside hotel."
+    },
+    {
+      "category": "embellishment",
+      "claim": "San Remigio, a town on Cebu's northern coast",
+      "why": "The source mentions San Remigio is just outside Bogo, but does not specify that it is located on the northern coast."
+    },
+    {
+      "category": "embellishment",
+      "claim": "he said reflectively from the wreckage this week",
+      "why": "The source provides Sinangote's quotes but does not state that he was speaking from the wreckage when he made these remarks."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "trying, in some cases, to reach relatives they have not yet been able to find",
+      "why": "The source mentions residents charging phones; inferring that they were doing so to contact relatives after a disaster is highly plausible."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "DAA_005",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“The market is pricing in a severe and prolonged disruption to physical supply,” said one European oil trader",
+      "why": "This quote and the source ('one European oil trader') are completely invented and do not appear in the provided text."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the major exporters Saudi Arabia, the United Arab Emirates, Iraq, and Qatar... so far have not reported production cuts.",
+      "why": "The source notes their storage is reaching limits and they 'may need to be shut down', making it a fair inference that they haven't cut production yet."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The events of the past week have demonstrated with brutal clarity that the geography of energy... remains the most critical single factor in the global economic equation.",
+      "why": "This is narrative flavor and editorializing that adds dramatic conclusion without contradicting the source material."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "EBF_002",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

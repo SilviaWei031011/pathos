@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The United States is not objecting to Chinese participation in those industries as such",
+      "why": "Adds interpretive framing about the U.S. position that is not explicitly stated in the source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Wang’s remarks... reflected a broader official view in Beijing that foreign criticism... is an attempt to contain successful Chinese industries.",
+      "why": "The source notes Chinese pushback and defense of their success, but the specific 'attempt to contain' geopolitical framing is an analytical leap."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Yellen’s trip may be remembered less as a breakthrough than as a final warning before a more confrontational phase.",
+      "why": "Adds dramatic, speculative narration about how the trip will be remembered and the potential for future confrontation."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For Beijing, the visit appears to have offered both reassurance and risk... elevated it from a technical trade complaint to a central test...",
+      "why": "Adds high-level geopolitical analysis and framing regarding 'reassurance and risk' and 'strategic rivalry' not present in the source text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "It is emerging as one of the most important economic tests between the two governments, with implications for... the global low-carbon transition.",
+      "why": "Adds sweeping concluding analysis about the global low-carbon transition and the broader trajectory of the U.S.-China relationship."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "EBF_010",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

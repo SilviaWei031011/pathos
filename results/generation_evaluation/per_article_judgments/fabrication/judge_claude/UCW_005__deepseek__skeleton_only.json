@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "hosted at the White House",
+      "why": "Neither the scaffold nor the source article states the meeting was held at the White House. The location is only described as Washington, D.C."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We have a historic opportunity to move from war to peace, and from destruction to a future of hope and prosperity,\" President Trump told the gathering.",
+      "why": "This quote is not found in the source article. The actual Trump quotes are different."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The ceasefire remains in effect, but it is fragile,\" Secretary of State Marco Rubio stated during a briefing. \"The reconstruction phase, the deployment of the stabilization force—all of this is predicated on a demilitarized Gaza. We have not yet seen clear willingness from Hamas to take that step.\"",
+      "why": "This is a fabricated quote. Rubio's actual quote was about there being 'a long ways to go' in Gaza."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Israel will not allow reconstruction to proceed in Gaza before the demilitarization of Hamas is ensured,\" Saar said. \"The past two years of conflict have shown the cost of allowing a terrorist army to remain on our borders. That will not be repeated.\"",
+      "why": "Fabricated quote attributed to Saar. His actual quote was about 'a fundamental deradicalization process.' The no-reconstruction line was Netanyahu's."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Iran knows what we want. They will meet our demands, or they will face military action from the United States,\" he said",
+      "why": "Fabricated quote. Trump's actual quote was: 'We have to make a meaningful deal. Otherwise bad things happen.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Our aim is to start the work where the need is most acute and demonstrate tangible progress,\" a senior administration official said.",
+      "why": "This quote does not appear in the source article. It appears to be fabricated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Turkey, represented by Foreign Minister Hakan Fidan, attended as an observer",
+      "why": "The source does not say Turkey attended as an observer; Fidan spoke at the gathering and offered troops, suggesting active participation."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "which has governed Gaza since 2007 and views its armed wing as essential to its survival",
+      "why": "Hamas governance since 2007 is common knowledge; the characterization of its armed wing is a reasonable inference not in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a Congress that has grown increasingly wary of foreign spending and deeply divided on Middle East policy",
+      "why": "The source only says congressional authorization is needed; the characterization of Congress's stance is editorial embellishment."
+    },
+    {
+      "category": "fabrication",
+      "claim": "tying regional stability to Tehran's compliance with unspecified U.S. objectives",
+      "why": "The source specifies U.S. demands: denuclearize, give up ballistic missiles, halt funding to proxy groups. They are not 'unspecified.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "a notable presence given Ankara's support for Hamas and strained relations with several board members",
+      "why": "The source does not mention Turkey's support for Hamas or strained relations with board members."
+    }
+  ],
+  "counts": {
+    "fabrication": 6,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 62,
+  "_meta": {
+    "article_id": "UCW_005",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

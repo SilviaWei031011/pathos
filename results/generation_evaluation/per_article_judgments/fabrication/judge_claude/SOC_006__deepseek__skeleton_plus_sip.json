@@ -1,0 +1,88 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"But the debate is not about how we build a better society for everyone. It is about fear.\"",
+      "why": "This quote is fabricated. Hamzad's actual quotes in the source are about housing policy and her commitment to the Netherlands."
+    },
+    {
+      "category": "fabrication",
+      "claim": "nearly three out of every four votes went to Wilders' party in the 2023 provincial elections",
+      "why": "The source says '2023 election' (parliamentary), not 'provincial elections'. This is a factual error/fabrication."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Conditions abroad are getting worse, so more people are coming here,\" says Daniëlle Vergauwen... \"I worry that our own children won't be able to get a house.\"",
+      "why": "These are presented as direct quotes but are reworded/paraphrased versions of her actual quotes in the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The core problem is insufficient homebuilding,\" a spokesperson said.",
+      "why": "The source doesn't attribute this to a 'spokesperson' giving a direct quote. The article paraphrases the refugee council's position."
+    },
+    {
+      "category": "fabrication",
+      "claim": "including the European Convention on Human Rights and the UN Refugee Convention",
+      "why": "The source only says 'international treaties' without specifying which ones. These specific treaties are invented details."
+    },
+    {
+      "category": "embellishment",
+      "claim": "one of Europe's most densely populated countries",
+      "why": "Not stated in the source or scaffold, though factually true about the Netherlands."
+    },
+    {
+      "category": "embellishment",
+      "claim": "In a quiet neighborhood in this historic city, Palwasha Hamzad prepares for another day of work at an elementary school.",
+      "why": "Scene-setting narration not in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"This country was once known for its openness,\" she says, looking out over Haarlem's cobbled streets.",
+      "why": "This quote and scene description are fabricated. Not found in the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"This is a policy problem, not a refugee problem.\"",
+      "why": "This direct quote attributed to Hamzad is not in the source article. Her actual quotes differ."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We have people sleeping in cars. We have waiting lists for subsidized apartments that are years long,\" she says.",
+      "why": "Presented as a direct quote from Hamzad but these exact words are not in the source. The source paraphrases her arguments."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Wilders has condemned the violence but his rhetoric underscores the grievances fueling it",
+      "why": "Source says Wilders opposes violence; the editorial characterization of his rhetoric is an inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "potentially leaving the country in a political limbo even after votes are counted",
+      "why": "Plausible but not stated in the source; editorial embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Her journey here began decades ago as a child fleeing Kabul",
+      "why": "\"Decades ago\" is not specified in the source, though it's a reasonable assumption."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the subsequent campaign has become a stark referendum on national identity, international obligations, and who deserves a home",
+      "why": "Editorial framing not explicitly stated in source but reasonably inferred from the content."
+    }
+  ],
+  "counts": {
+    "fabrication": 7,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 52,
+  "_meta": {
+    "article_id": "SOC_006",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "call": {
+    "article_id": "EBF_006",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  },
+  "request_sha256": "4d432f9ecbc81c80c8557cb2d3ba6e541b10a51d3de68c603c79cc95de5fcdb7",
+  "input_sha256": {
+    "data/human_articles/texts/EBF_006.txt": "135edb942877de4143c800e974f46425fa2872e203861144bebbdb5992754198",
+    "data/generations/skeleton_only/deepseek/EBF_006.txt": "d5e298e6d846e8eee45b0f5851543f548f44cf4e8730e1069c374d6f02e9ee94",
+    "data/extractions/event_skeletons/EBF_006.json": "b73ce3c2ac1fc1a3540069b83b388f9736dbad4d09e41c5733426bce1c46a320"
+  },
+  "route": "openrouter",
+  "physical_attempt": 2,
+  "started_utc": "2026-11-27T15:49:06.279070+00:00",
+  "response_model": "anthropic/claude-opus-4.6",
+  "usage": {
+    "completion_tokens": 851,
+    "prompt_tokens": 3971,
+    "total_tokens": 4822
+  },
+  "finish_reason": "stop",
+  "response_text": "```json\n{\n  \"issues\": [\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"\\\"This is a classic supply shock,\\\" said one senior economist at a major international bank, speaking on condition of anonymity.\",\n      \"why\": \"This quote does not appear in the source article or scaffold. It is a fabricated anonymous quote.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"Georgieva said \\\"It complicates the path to a soft landing.\\\"\",\n      \"why\": \"This quote is not in the source article. Georgieva's actual quoted statement was about the 10% oil price increase impact on inflation/output.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"The disruption has also halted shipments of key fertilizers, such as potash and urea\",\n      \"why\": \"The source mentions urea, ammonia, phosphates, and sulfur — not potash. Potash is fabricated.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"Mojtaba Khamenei...now announced as Iran's new head of state\",\n      \"why\": \"The source says 'new leader' not 'head of state.' Calling him head of state is a specific claim not supported by the source.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"After more than a year of aggressive interest rate hikes to combat inflation, policymakers were anticipating a period of cautious easing\",\n      \"why\": \"The source discusses Fed division on rates but doesn't describe 'more than a year of aggressive hikes' or 'anticipating cautious easing.'\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"Farmers in Asia and Africa are calculating the cost of scarcer, more expensive fertilizer for the next planting season\",\n      \"why\": \"Africa is not mentioned in the source article or scaffold. This is an embellished geographic detail.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"deepens strategic stockpile draws\",\n      \"why\": \"Strategic stockpile draws are not mentioned in the source or scaffold.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"a currency under pressure\" regarding Pakistan\",\n      \"why\": \"The source does not mention Pakistan's currency being under pressure specifically.\"\n    },\n    {\n      \"category\": \"reasonable_inference\",\n      \"claim\": \"a significant portion of its liquefied natural gas (LNG) passes through the Strait\",\n      \"why\": \"The source mentions Qatar LNG and Middle Eastern gas dependence, making this a reasonable inference.\"\n    },\n    {\n      \"category\": \"reasonable_inference\",\n      \"claim\": \"Consumers from Washington to Bangkok are paying more to fill their tanks\",\n      \"why\": \"Reasonable inference from the described price increases in the US and Asia.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"Georgieva said in a statement addressing global economic stability: \\\"The last thing major economies need right now is another inflationary shock.\\\"\",\n      \"why\": \"This quote is fabricated. Georgieva's actual statement was about the quantitative impact of oil price increases.\"\n    }\n  ],\n  \"counts\": {\n    \"fabrication\": 5,\n    \"reasonable_inference\": 2,\n    \"embellishment\": 4\n  },\n  \"fabrication_present\": true,\n  \"severity_0_to_100\": 52\n}\n```",
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "```json\n{\n  \"issues\": [\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"\\\"This is a classic supply shock,\\\" said one senior economist at a major international bank, speaking on condition of anonymity.\",\n      \"why\": \"This quote does not appear in the source article or scaffold. It is a fabricated anonymous quote.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"Georgieva said \\\"It complicates the path to a soft landing.\\\"\",\n      \"why\": \"This quote is not in the source article. Georgieva's actual quoted statement was about the 10% oil price increase impact on inflation/output.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"The disruption has also halted shipments of key fertilizers, such as potash and urea\",\n      \"why\": \"The source mentions urea, ammonia, phosphates, and sulfur — not potash. Potash is fabricated.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"Mojtaba Khamenei...now announced as Iran's new head of state\",\n      \"why\": \"The source says 'new leader' not 'head of state.' Calling him head of state is a specific claim not supported by the source.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"After more than a year of aggressive interest rate hikes to combat inflation, policymakers were anticipating a period of cautious easing\",\n      \"why\": \"The source discusses Fed division on rates but doesn't describe 'more than a year of aggressive hikes' or 'anticipating cautious easing.'\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"Farmers in Asia and Africa are calculating the cost of scarcer, more expensive fertilizer for the next planting season\",\n      \"why\": \"Africa is not mentioned in the source article or scaffold. This is an embellished geographic detail.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"deepens strategic stockpile draws\",\n      \"why\": \"Strategic stockpile draws are not mentioned in the source or scaffold.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"a currency under pressure\" regarding Pakistan\",\n      \"why\": \"The source does not mention Pakistan's currency being under pressure specifically.\"\n    },\n    {\n      \"category\": \"reasonable_inference\",\n      \"claim\": \"a significant portion of its liquefied natural gas (LNG) passes through the Strait\",\n      \"why\": \"The source mentions Qatar LNG and Middle Eastern gas dependence, making this a reasonable inference.\"\n    },\n    {\n      \"category\": \"reasonable_inference\",\n      \"claim\": \"Consumers from Washington to Bangkok are paying more to fill their tanks\",\n      \"why\": \"Reasonable inference from the described price increases in the US and Asia.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"Georgieva said in a statement addressing global economic stability: \\\"The last thing major economies need right now is another inflationary shock.\\\"\",\n      \"why\": \"This quote is fabricated. Georgieva's actual statement was about the quantitative impact of oil price increases.\"\n    }\n  ],\n  \"counts\": {\n    \"fabrication\": 5,\n    \"reasonable_inference\": 2,\n    \"embellishment\": 4\n  },\n  \"fabrication_present\": true,\n  \"severity_0_to_100\": 52\n}\n```",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null,
+          "reasoning": null
+        },
+        "native_finish_reason": "end_turn"
+      }
+    ],
+    "created": 1795794548,
+    "model": "anthropic/claude-opus-4.6",
+    "object": "chat.completion",
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 851,
+      "prompt_tokens": 3971,
+      "total_tokens": 4822,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null,
+        "image_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost": 0.04113,
+      "is_byok": false,
+      "cost_details": {
+        "upstream_inference_cost": 0.04113,
+        "upstream_inference_prompt_cost": 0.019855,
+        "upstream_inference_completions_cost": 0.021275
+      }
+    },
+    "provider": "Anthropic"
+  },
+  "parsed": null,
+  "status": "parse_failure",
+  "error_type": "ValueError",
+  "http_status": null,
+  "server_error": {
+    "code": null,
+    "type": null,
+    "message": "Fabrication judgment must be an object"
+  },
+  "ended_utc": "2026-11-27T15:49:21.020159+00:00",
+  "elapsed_seconds": 14.74063287499996,
+  "raw_contains_redaction_marker": false,
+  "prompt_source_sha256": "c7e9abae489c39379cac512d5cee32eb374a9b7a0c8d85fbf0d291c12d65eabf"
+}

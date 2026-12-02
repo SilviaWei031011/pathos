@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "The study was early-stage and primarily designed to explore safety and dosing, not to prove clinical benefit such as fewer heart attacks or strokes.",
+      "why": "The sources note it is early-stage research testing different doses and that larger studies are needed, making this a standard and accurate inference."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Unlike conventional drugs that can be stopped if side effects emerge, gene editing is designed to make a lasting change.",
+      "why": "Inferred from the source text stating that gene editing is considered permanent and that patients sometimes quit conventional drugs due to side effects."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Those drugs have established a proof of principle that suppressing these pathways can reduce harmful blood fats.",
+      "why": "Inferred from the fact that existing injected medicines block the same proteins to help the body clear away cholesterol."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 0
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "HEA_005",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

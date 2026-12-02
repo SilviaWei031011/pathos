@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Analysts point to several factors driving the European split. The shadow of the 2003 Iraq invasion... still looms large.",
+      "why": "The 2003 Iraq invasion and analysts citing it as a factor are not mentioned in the provided text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a US-Israeli strike undertaken without prior consultation with European NATO allies",
+      "why": "The source does not state that the strike was undertaken without prior consultation with European allies."
+    },
+    {
+      "category": "embellishment",
+      "claim": "France maintains significant military assets and diplomatic interests across the Middle East and Africa",
+      "why": "Africa is not mentioned in the source text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "potentially influencing post-Brexit security dynamics.",
+      "why": "Brexit is not mentioned in the source text."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "threatening to reignite inflation and cost-of-living crises that had only recently begun to abate.",
+      "why": "Inferred from the source mentioning soaring gas prices and worries about the impact on consumers and food prices."
+    },
+    {
+      "category": "embellishment",
+      "claim": "aware that prolonged instability could tip fragile economies into recession.",
+      "why": "The risk of recession is not mentioned in the source text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "A statement from EU foreign ministers following emergency talks",
+      "why": "The source does not specify that the statement followed 'emergency talks'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "places heavy emphasis on parliamentary mandate",
+      "why": "Germany's parliamentary mandate for combat deployment is not mentioned in the source text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Southern European states like Spain are often more vocal in emphasizing international law and UN-centric diplomacy.",
+      "why": "The source mentions Spain's stance but does not generalize to Southern Europe or mention UN-centric diplomacy."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 1,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 45,
+  "_meta": {
+    "article_id": "UCW_009",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

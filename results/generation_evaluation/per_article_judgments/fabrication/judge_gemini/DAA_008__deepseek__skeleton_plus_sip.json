@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Dan Fredinburg, a 33-year-old Google executive",
+      "why": "The age of 33 for Dan Fredinburg is not provided in the source text or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Sherpa guides in the treacherous Khumbu Icefall",
+      "why": "The source mentions an 'icefall team' but does not specify 'Sherpa guides' or name the 'Khumbu Icefall'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "A spokesperson said he was 'in shock...'",
+      "why": "The source attributes the quote to his Twitter account administered from the UK, which the model inferred as a spokesperson."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "travel by bus to Sikkim, India",
+      "why": "The source mentions Sikkim but does not explicitly state it is in India, though this is factually correct geographic knowledge."
+    },
+    {
+      "category": "embellishment",
+      "claim": "communication sporadic and the threat of further avalanches high",
+      "why": "Adds narrative flavor about communication and avalanche threats that aligns with the context but isn't explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "their dreams of reaching the summit overtaken by a struggle for survival",
+      "why": "Dramatic concluding narration that is not contradicted but not explicitly supported by the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "DAA_008",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

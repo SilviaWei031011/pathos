@@ -1,0 +1,93 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "some in intensive care",
+      "why": "Neither the scaffold nor the human source mentions intensive care specifically."
+    },
+    {
+      "category": "fabrication",
+      "claim": "preventive antibiotics distributed to hundreds deemed at risk",
+      "why": "The sources say preparations were made to distribute antibiotics but do not state 'hundreds' received them."
+    },
+    {
+      "category": "embellishment",
+      "claim": "during the critical early hours of the outbreak",
+      "why": "The source says students complained about lack of communication but doesn't specify 'early hours'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Meningococcal disease can progress with terrifying speed—sometimes killing within hours of symptom onset",
+      "why": "Not stated in the scaffold or human source; added medical background not provided in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "rapid administration of prophylactic antibiotics to close contacts is crucial in preventing secondary cases",
+      "why": "General medical claim not present in source materials, though not contradicted."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Officials have not yet confirmed the specific strain involved, though preliminary indications suggest it may be a vaccine-preventable type",
+      "why": "Entirely invented detail; neither source mentions strain identification or vaccine-preventable type."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Vaccination programs for meningitis exist in the UK for several strains, but coverage varies by age group and region",
+      "why": "Not mentioned in any source material; fabricated background detail."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the number of new suspected cases appears to be declining",
+      "why": "Not stated in any source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the trauma of the past week lingers. In dormitories, classrooms, and family homes across the county",
+      "why": "Narrative color not supported by source materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"There are always lessons to be drawn in these tragic circumstances.\"",
+      "why": "The actual quote is 'there is always more to learn'; 'tragic circumstances' is not in the original quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"People were effectively operating in the dark,\" she said.",
+      "why": "Dr Frost said 'We're totally in the dark'; 'People were effectively operating in the dark' is a fabricated rewording presented as a direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"There was no clear pathway,\" she said. \"Families were calling us in panic, and we didn't have the answers they needed.\"",
+      "why": "These direct quotes are not found in the source article; fabricated quotes attributed to Dr Frost."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We owe it to the families affected—and to the public—to understand exactly what happened,\" he said. \"That review will happen, and its findings will inform future preparedness.\"",
+      "why": "These direct quotes are not in the source; fabricated quotes attributed to Streeting."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "coordinating with hospital staff, local councils, and university officials",
+      "why": "Source mentions hospital staff and local council leaders but not 'university officials' specifically."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "described the operational response as \"disorganized\"",
+      "why": "Scaffold says she 'characterized the response as disorganized' but the human source uses 'shambles' instead."
+    }
+  ],
+  "counts": {
+    "fabrication": 7,
+    "reasonable_inference": 2,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 52,
+  "_meta": {
+    "article_id": "HEA_010",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

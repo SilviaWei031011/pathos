@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "That system, on display Wednesday at Lufka Refillable Zero Waste store...",
+      "why": "The specific day of the week 'Wednesday' is invented; the source materials only mention a 'recent trip'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "customers including Hughes and Aaralyn Holt were refilling items...",
+      "why": "The name 'Aaralyn Holt' is completely invented and does not appear in the provided source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "refilling items such as hand soap, laundry detergent and essential oils",
+      "why": "While soap and cleaning supplies are mentioned, 'essential oils' are not in the source text and add unsupported flavor."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 0,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 45,
+  "_meta": {
+    "article_id": "ENV_004",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

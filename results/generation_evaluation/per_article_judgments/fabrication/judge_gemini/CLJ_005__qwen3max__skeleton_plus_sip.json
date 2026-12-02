@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "at the family’s Moselle estate",
+      "why": "The specific name of the estate ('Moselle') is not mentioned in the provided text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The trial became less about whether Alex Murdaugh committed these murders and more about whether he was a bad person,” Harpootlian told the justices.",
+      "why": "This is a fabricated direct quote attributed to Dick Harpootlian."
+    },
+    {
+      "category": "fabrication",
+      "claim": "no blood, DNA, or gunshot residue was found",
+      "why": "The source text mentions no DNA or blood, but does not mention gunshot residue."
+    },
+    {
+      "category": "fabrication",
+      "claim": "before the 22-year-old stopped using his device",
+      "why": "Paul Murdaugh's age (22) is not provided in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "fatal boat crash involving Paul in 2019",
+      "why": "The specific year of the fatal boat crash (2019) is not mentioned in the source text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Murdaugh saw murder as a way to generate sympathy and delay consequences",
+      "why": "The specific motive of generating sympathy and delaying consequences is not detailed in the source text, though pressure is mentioned."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The financial evidence wasn’t offered to show he was a bad man,” Waters told the court. “It was offered to explain why, at that moment, he would do something so horrific.”",
+      "why": "This is a fabricated direct quote attributed to Creighton Waters."
+    },
+    {
+      "category": "fabrication",
+      "claim": "where Alex and his relatives served as circuit solicitors for decades",
+      "why": "The specific role of 'circuit solicitors for decades' is not mentioned in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“He accepts responsibility for his financial crimes and is serving time for them. But he did not kill his wife and son.”",
+      "why": "This is a fabricated direct quote attributed to Jim Griffin, altering his actual quote from the source text."
+    }
+  ],
+  "counts": {
+    "fabrication": 8,
+    "reasonable_inference": 0,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "CLJ_005",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

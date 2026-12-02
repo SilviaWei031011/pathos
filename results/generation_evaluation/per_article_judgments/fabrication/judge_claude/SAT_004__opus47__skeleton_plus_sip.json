@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "They can be screenshotted.",
+      "why": "The source article mentions messages can be forwarded but does not specifically mention screenshotting."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Publicly ejecting a member, he implied, is rarely the right opening move.",
+      "why": "Wesson said removing is 'a little drastic' but did not specifically characterize it as 'public' ejection."
+    },
+    {
+      "category": "embellishment",
+      "claim": "school runs",
+      "why": "School runs are not mentioned in the source article or scaffold as an example of group chat use."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the casual typography and emoji that surround them",
+      "why": "Descriptive flourish not directly stated in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a flurry of 'thanks' or thumbs-up emoji from dozens of participants quickly becomes its own form of noise",
+      "why": "Source mentions someone replying to every post even just to say 'thanks' and compares it to reply-all storms; thumbs-up emoji is inferred."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a gap that a recent Associated Press report sought to address",
+      "why": "Characterizing it as addressing a 'gap' is editorial framing not in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 5
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "SAT_004",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

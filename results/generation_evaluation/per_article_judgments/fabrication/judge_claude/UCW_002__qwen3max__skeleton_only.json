@@ -1,0 +1,108 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "President Donald Trump declared Tuesday that the conflict 'could be nearly finished'",
+      "why": "Trump's remarks were made on Monday in a CBS call, not Tuesday, and he said 'the war is very complete', not 'could be nearly finished'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Iranian officials report at least 1,245 civilians killed nationwide",
+      "why": "The source says the figure comes from the US-based Human Rights Activists in Iran group, not Iranian officials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We will not negotiate under the sound of bombs,\" Larijani said in a televised address. \"Our response will be measured not by their timelines, but by the depth of our resolve.\"",
+      "why": "This quote is fabricated. Larijani's actual remarks were in a social media post with different wording."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a drone attack sparked a fire near petrochemical plants in Dubai",
+      "why": "The source says the fire was near petrochemical plants in the UAE, not specifically in Dubai."
+    },
+    {
+      "category": "fabrication",
+      "claim": "calling it a 'clear violation of international humanitarian law'",
+      "why": "The Lebanese Red Cross condemned the strike but this specific quote is not in the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Those who seek to exploit national crisis for political gain will be dealt with as enemies of the state,\" he said.",
+      "why": "This is a fabricated quote. Radan's actual words were different per the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Israel's military confirmed it had hit a weapons development facility in Tehran",
+      "why": "The source says Israel hit a weapons development facility 'among a wave of strikes' in Iran, not specifically in Tehran."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Israel described as a 'comprehensive wave' of attacks",
+      "why": "The phrase 'comprehensive wave' does not appear in the source; this is a fabricated quote attribution."
+    },
+    {
+      "category": "fabrication",
+      "claim": "eight critically",
+      "why": "The source says eight 'severely' injured, not 'critically'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Commercial shipping has already been rerouted, contributing to volatility in global energy markets.",
+      "why": "The source mentions economic concerns about oil but does not specifically say shipping has been rerouted."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Power outages left hospitals relying on generators, and mobile networks flickered in and out.",
+      "why": "Hospitals relying on generators is not mentioned in the source; blackouts and comms disruption are, but not this detail."
+    },
+    {
+      "category": "embellishment",
+      "claim": "\"It felt like the sky was collapsing,\" said one resident who asked not to be named.",
+      "why": "This quote does not appear in the source article; it appears to be fabricated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "In Beirut, ambulance sirens wailed through the night as medics raced to treat the wounded.",
+      "why": "Narrative color not supported by the source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The WHO has begun coordinating emergency medical shipments to both Iran and Lebanon but stressed that access remains limited due to ongoing hostilities.",
+      "why": "No mention of WHO medical shipments or access limitations in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Diplomatic channels appear largely frozen. No major peace initiative has gained traction",
+      "why": "Not stated in source but reasonably inferred from the conflicting signals and defiant statements described."
+    },
+    {
+      "category": "embellishment",
+      "claim": "families huddled in basements recounted explosions that shook entire neighborhoods",
+      "why": "Source mentions buildings shaking but 'huddled in basements' is added narrative detail."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "particularly for children, the elderly, and those with preexisting conditions",
+      "why": "WHO said respiratory risks; specifying vulnerable groups is a reasonable inference but not explicitly stated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "stating that operations would continue 'until U.S. objectives are fully met'",
+      "why": "Hegseth said 'until the enemy is totally and decisively defeated'; 'until U.S. objectives are fully met' is a misquote."
+    }
+  ],
+  "counts": {
+    "fabrication": 10,
+    "reasonable_inference": 2,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 55,
+  "_meta": {
+    "article_id": "UCW_002",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

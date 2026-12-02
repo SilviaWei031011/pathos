@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "a sprawling 9,000-acre property in the Cairngorms National Park",
+      "why": "Neither the scaffold nor the source article mentions 9,000 acres. The source gives hectare figures but not this acreage for Kinrara."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The transaction involved the transfer of the PIUs and the underlying projects,\" said Rich Stockdale, founder of Oxygen Conservation.",
+      "why": "This is a fabricated quote. The source article does not contain this statement from Stockdale."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The concern is that this is another example of a corporate model of land ownership,\" Doble said. He highlighted that public grants had supported the peatland and woodland work on Kinrara...",
+      "why": "This is a fabricated quote. Doble's actual quotes in the source article are different from this."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"There's a real risk that the primary driver becomes the carbon revenue, with community benefit and wider public good becoming a secondary consideration, or a tick-box exercise.\"",
+      "why": "Fabricated quote attributed to Doble. His actual quotes in the source are substantially different."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"There is a sense that the gold rush might be slowing,\" said one market analyst",
+      "why": "No such quote or unnamed market analyst appears in the source article or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The unresolved question hanging over the quiet hills of Kinrara is who ultimately benefits from this new economy of carbon.",
+      "why": "Narrative embellishment not supported by source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The deal ensures the ecological projects will likely continue",
+      "why": "Plausible inference given Oxygen Conservation's focus on carbon credits, but not explicitly stated in source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "During a recent peak, prices soared, driven by corporate demand for offsets and speculative investment.",
+      "why": "General characterization not directly stated in source, though implied by the market cooling discussion."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the long-term price of carbon in voluntary compliance markets",
+      "why": "Source doesn't specify voluntary vs compliance markets; this is an inference about market type."
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 55,
+  "_meta": {
+    "article_id": "ENV_002",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

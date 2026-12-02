@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "no household will receive less in benefits as a result and no claimant will lose their status",
+      "why": "The source says amounts/claimant numbers won't change, but 'no claimant will lose their status' is an embellished paraphrase not directly stated."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the announcement has nonetheless drawn scrutiny from charities, economists and think tanks who say the episode raises important questions about the reliability of the statistics",
+      "why": "Reasonable inference from the various expert reactions, though the source doesn't frame it as 'scrutiny' of the announcement per se."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Scrapping the two-child benefit cap...is estimated to result in 550,000 fewer children in poverty by the end of the current parliament, according to the DWP",
+      "why": "The source says 450,000 fewer children by 2029-30 from lifting the cap; 550,000 is from scrapping the two-child limit as part of the broader strategy."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Because benefits make up a significant share of income for low-income households, correcting the undercount of those benefits will push more families above the relative poverty threshold",
+      "why": "Logical inference from the data but not explicitly stated in the source in this way."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the absolute numbers were wrong",
+      "why": "The source says under-reporting was stable and conclusions remain valid; calling numbers 'wrong' is editorial characterization."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the Blair government actually met its 2004-05 child poverty target, which at the time was recorded as a near-miss",
+      "why": "Source says Blair's government 'missed' the target; calling it a 'near-miss' is an inference not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For more than 30 years, governments of all parties have made decisions, set targets, and claimed progress based on a survey that was, by the DWP's own admission, significantly undercounting the income of the poorest households",
+      "why": "Editorial framing; the DWP acknowledged under-reporting but didn't characterize it as 'significantly undercounting income of the poorest.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The DWP spokesperson said the government does not expect the methodology change to significantly alter projections for how its policies will affect child poverty",
+      "why": "Supported by scaffold ('not expected to significantly change projections') but presented as a direct DWP spokesperson quote when it was scaffold language."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the minimum wage increase",
+      "why": "Source mentions 'national living wage' not 'minimum wage increase' — these are related but distinct terms."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Policymakers should focus on root causes of poverty and place more emphasis on material deprivation rather than relative income metrics",
+      "why": "This is presented as a direct Gregg quote but is actually from the expert_viewpoints summary in the scaffold, not a verbatim quote."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 5,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 22,
+  "_meta": {
+    "article_id": "SOC_007",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

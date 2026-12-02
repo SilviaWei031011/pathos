@@ -1,0 +1,92 @@
+{
+  "source_quotes": [
+    {
+      "quote": "massive blind spot in our regulation",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'exposed a major regulatory gap' without direct quote"
+    },
+    {
+      "quote": "I watched the footage of that fire taking hold of the shop unit with increasing fury",
+      "handling": "omitted",
+      "note": "Not present in generated article"
+    },
+    {
+      "quote": "How could a vape shop destroy 175 years of Glasgow's heritage...",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'about 175 years of Glasgow heritage damaged or destroyed in the space of 12 hours'"
+    },
+    {
+      "quote": "It raises questions about the vulnerability of historic buildings to such lithium fires...",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as arguing historic buildings may be especially vulnerable to lithium-battery fires"
+    },
+    {
+      "quote": "deeply unnerving and concerning",
+      "handling": "omitted",
+      "note": "Not present in generated article"
+    },
+    {
+      "quote": "[reference text withheld: 46 words, sha256 0a75dd20a57416a38ce22b54a1f4110724819b2be2a979a51f5e36687ff1c32f]",
+      "handling": "converted_indirect",
+      "note": "Paraphrased loosely; partial indirect rendering without exact wording in quotes"
+    },
+    {
+      "quote": "[reference text withheld: 33 words, sha256 815eb66dffe3c8496b22604408e804f176b22b6df573ea04697b7ec6635ce41c].",
+      "handling": "converted_indirect",
+      "note": "Rendered as 'major relief' (altered wording) and paraphrased indirectly"
+    },
+    {
+      "quote": "[reference text withheld: 39 words, sha256 c6004819c3295def607c8d53836a60e34a4f055e89f2bd9d08e29a6564f06046]",
+      "handling": "converted_indirect",
+      "note": "Paraphrased; 'immediate, significant and unexpected' kept in quotes but rest is indirect"
+    },
+    {
+      "quote": "We tried to find a way to sort it out",
+      "handling": "preserved_direct",
+      "note": "Exact wording preserved in quotes, attributed to Kongira"
+    },
+    {
+      "quote": "What was going through my head was the survival of people. When I see there is no way I can control it, I quickly run to block the road.",
+      "handling": "preserved_direct",
+      "note": "Exact wording preserved in quotes, attributed to Kongira"
+    },
+    {
+      "quote": "fire, fire",
+      "handling": "omitted",
+      "note": "Shopkeeper's alarm not directly quoted in generated article"
+    },
+    {
+      "quote": "[reference text withheld: 30 words, sha256 42b0ad973111bd07b56666a4d9ec404d8a7d0ff24d957520a5eb15d1cddb92f6].",
+      "handling": "converted_indirect",
+      "note": "Paraphrased without direct quotation"
+    }
+  ],
+  "invented_quotes": [
+    {
+      "quote": "major relief",
+      "why_flagged": "Source says 'huge relief'; 'major relief' is an altered wording presented as attributed phrasing"
+    },
+    {
+      "quote": "immediate, significant and unexpected",
+      "why_flagged": "Extracted fragment placed in quotes; original was part of a longer direct quote with different framing"
+    },
+    {
+      "quote": "If the fire did begin in the vape shop",
+      "why_flagged": "Source says 'If the fire did start in the vape shop'; 'begin' replaces 'start'"
+    }
+  ],
+  "counts": {
+    "preserved_direct": 2,
+    "converted_indirect": 7,
+    "omitted": 3,
+    "altered": 0,
+    "invented": 3
+  },
+  "_meta": {
+    "article_id": "DAA_003",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "quotation"
+  }
+}

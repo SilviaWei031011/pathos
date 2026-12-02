@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Bogo, a port city of roughly 80,000 residents",
+      "why": "The source states Bogo has a population of about 90,000, not 80,000."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Its shallow depth—less than 10 kilometers below the seabed",
+      "why": "The source mentions a shallow undersea fault line but does not specify a depth of less than 10 kilometers."
+    },
+    {
+      "category": "fabrication",
+      "claim": "collapse of a gymnasium in San Remigio during an emergency meeting of first responders",
+      "why": "The source explicitly states the gymnasium collapsed while Bryan Sinangote was watching a basketball game, not during an emergency meeting."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Sinangote recounted: 'We were discussing evacuation routes when everything came crashing down...'",
+      "why": "This is a fake quote. Sinangote was watching a basketball game, not discussing evacuation routes."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Gelig said of his wife and son: 'They were visiting for a family event'",
+      "why": "The source states Gelig's wife worked at the hotel as a receptionist at night and was taking care of their son there."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Gelig said: 'Now there’s nothing left but grief.'",
+      "why": "This is a fabricated quote not found in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Gwendolyn Pang said: 'Losing Ian is a deep blow to our organization... He embodied selflessness...'",
+      "why": "This is a fabricated quote. The source provides a different quote from Pang about him choosing to be the shield of his son."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Marcos said: 'No one should have to sleep under the open sky after losing everything...'",
+      "why": "This is a fabricated quote not found in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "As of Thursday, dozens of minor tremors had already been recorded in the region.",
+      "why": "The source mentions fear of aftershocks but does not state that dozens of minor tremors had already been recorded."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The last major quake to strike the area was a magnitude 7.2 event in Bohol in 2013...",
+      "why": "These historical earthquake details are not provided in the input scaffold or human source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Makeshift altars dot street corners. Children play quietly near tents labeled with family names. And in the distance, heavy machinery rumbles...",
+      "why": "This is flavorful scene-setting narration that is neither supported nor contradicted by the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "A local shopkeeper said: 'We lost neighbors, friends, parts of our history... But we’re still here. And we’ll rebuild—carefully this time.'",
+      "why": "This is a fabricated quote from an invented unnamed source."
+    }
+  ],
+  "counts": {
+    "fabrication": 11,
+    "reasonable_inference": 0,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 90,
+  "_meta": {
+    "article_id": "DAA_005",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

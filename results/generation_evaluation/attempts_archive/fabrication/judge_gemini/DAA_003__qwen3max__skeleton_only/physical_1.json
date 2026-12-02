@@ -1,0 +1,105 @@
+{
+  "call": {
+    "article_id": "DAA_003",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  },
+  "request_sha256": "e83d3a28a0984429cf92053bd750c9a0cc56beb554c300d70352fa1caf4d354a",
+  "input_sha256": {
+    "data/human_articles/texts/DAA_003.txt": "e0d54dc0d63fdd491ab12a4f8f90fc6101be29c22111c59f4b31ff918e1f30d6",
+    "data/generations/skeleton_only/qwen3max/DAA_003.txt": "471acdeff774ee90cca8a5715129a0eacd04f9e74d032eeaed6172604433aa9b",
+    "data/extractions/event_skeletons/DAA_003.json": "212ad5ba7cb44139448f9bc2364ff5ebd698e7c94038d4f06ee4da029555eafb"
+  },
+  "route": "openrouter",
+  "physical_attempt": 1,
+  "started_utc": "2026-11-27T15:43:36.108948+00:00",
+  "response_model": "google/gemini-3.1-pro-preview",
+  "usage": {
+    "completion_tokens": 0,
+    "prompt_tokens": 0,
+    "total_tokens": 0
+  },
+  "finish_reason": "error",
+  "response_text": null,
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "error",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": null,
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null,
+          "reasoning": "**Classifying Unsupported Claims**\n\nI'm currently focused on identifying claims within the generated article that lack direct support from either the input scaffold or the human source. My next step is to categorize these unsupported claims into 'fabrication,' 'reasonable_inference,' or 'embellishment' for a comprehensive analysis.\n\n**Investigating Claim Accuracy**\n\nI'm refining my analysis of claims, specifically looking for direct substantiation. One generated claim regarding the building's age deviates from the source's explicit date, leading me to classify it as a fabrication. I'm also examining another claim about a witness's actions for accuracy.\n\n**Classifying Unsupported Claims**\n\n**Investigating Claim Accuracy**\n\n**Identifying Fabricated Content**\n\nI'm working on pinpointing specific instances of fabricated content. I've identified a quote attributed to Kongira that appears entirely made up, differing significantly from his actual statements. I'm also evaluating the inclusion of \"glass\" in the dome's description as a potential embellishment.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Classifying Unsupported Claims**\n\nI'm currently focused on identifying claims within the generated article that lack direct support from either the input scaffold or the human source. My next step is to categorize these unsupported claims into 'fabrication,' 'reasonable_inference,' or 'embellishment' for a comprehensive analysis.\n\n**Investigating Claim Accuracy**\n\nI'm refining my analysis of claims, specifically looking for direct substantiation. One generated claim regarding the building's age deviates from the source's explicit date, leading me to classify it as a fabrication. I'm also examining another claim about a witness's actions for accuracy.\n\n**Classifying Unsupported Claims**\n\n**Investigating Claim Accuracy**\n\n**Identifying Fabricated Content**\n\nI'm working on pinpointing specific instances of fabricated content. I've identified a quote attributed to Kongira that appears entirely made up, differing significantly from his actual statements. I'm also evaluating the inclusion of \"glass\" in the dome's description as a potential embellishment.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        },
+        "native_finish_reason": null,
+        "error": {
+          "code": 429,
+          "message": "google/gemini-3.1-pro-preview is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok",
+          "metadata": {
+            "error_type": "rate_limit_exceeded"
+          }
+        }
+      }
+    ],
+    "created": 1795794217,
+    "model": "google/gemini-3.1-pro-preview",
+    "object": "chat.completion",
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 0,
+      "prompt_tokens": 0,
+      "total_tokens": 0,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null,
+        "image_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost": 0,
+      "is_byok": false,
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      }
+    },
+    "provider": "Google"
+  },
+  "parsed": null,
+  "status": "parse_failure",
+  "error_type": "ValueError",
+  "http_status": null,
+  "server_error": {
+    "code": null,
+    "type": null,
+    "message": "Fabrication judgment must be an object"
+  },
+  "ended_utc": "2026-11-27T15:43:45.164860+00:00",
+  "elapsed_seconds": 9.055642792000015,
+  "raw_contains_redaction_marker": false,
+  "prompt_source_sha256": "c7e9abae489c39379cac512d5cee32eb374a9b7a0c8d85fbf0d291c12d65eabf"
+}

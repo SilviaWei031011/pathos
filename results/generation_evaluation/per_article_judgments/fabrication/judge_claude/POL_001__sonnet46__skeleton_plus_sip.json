@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "without completing a full term in any of them",
+      "why": "The source does not state Oli never completed a full term. This is an invented detail not supported by any provided material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a notably generous gesture from a man who himself served four stints as prime minister",
+      "why": "The characterization of Oli's concession as 'notably generous' is editorial color not found in the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "One of the more unusual political stories in recent South Asian history",
+      "why": "Characterizing Shah's rise as unusual in 'South Asian history' is narrative embellishment not in the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "sometimes confrontational urban reforms",
+      "why": "The word 'confrontational' is not used in the source; it's an editorial characterization."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "emigration of the educated, economic stagnation",
+      "why": "Sources mention lack of opportunities and unemployment but do not specifically mention 'emigration of the educated' or 'economic stagnation'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The man who ordered the crackdown on the protests lost his seat",
+      "why": "Sources say Oli led the government that responded with force, but do not say he personally 'ordered the crackdown'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the man who built his reputation cleaning up Kathmandu's streets was now set to run the country",
+      "why": "Narrative flourish not directly stated in sources, though loosely supported by facts about his mayoral work."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "any new prime minister, however strong their domestic mandate, must navigate that relationship from a position of limited leverage",
+      "why": "Sources mention competing interests of India and China but do not explicitly say Nepal has 'limited leverage'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "some of the bloodiest political unrest Nepal has seen in years",
+      "why": "Sources describe the unrest and deaths but do not characterize it as 'some of the bloodiest in years'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Rather than entering government through the back door of a transitional arrangement",
+      "why": "Characterizing interim PM role as 'back door' is inference/editorial framing not in the sources."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 3,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "POL_001",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

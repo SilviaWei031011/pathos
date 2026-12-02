@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "She urged leaders to exercise restraint and called for serious investigations into hate speech.",
+      "why": "The source quotes Musa saying leaders must not inflame tensions and hate speech should be investigated; this is a reasonable paraphrase."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a significant economic engine in the region",
+      "why": "The source describes 500 businesses and many workers but does not characterize the community as a 'significant economic engine.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "the future of thousands of Somali Americans hangs in a precarious balance",
+      "why": "Dramatic framing not directly stated in the source; TPS affects ~2,500 Somali nationals, not 'thousands of Somali Americans' broadly."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "SOC_002",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

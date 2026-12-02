@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": false,
+    "where": true,
+    "why": true,
+    "how": false
+  },
+  "matches_human_lead_type": true,
+  "differences_vs_human": "Omits specific details like the narco-state warning, anonymous judge's letter, and direct quotes. More general/summary in nature. Lacks the 'when' element and specific context about cocaine smuggling volumes.",
+  "quality_0_to_100": 58,
+  "notes": "Competent but generic summary lead. Lacks the specificity, quotes, and narrative detail of the human lead. Reads more like a topic sentence than a news lead.",
+  "_meta": {
+    "article_id": "CLJ_002",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Photographs released by the Nangarhar Media Center on Monday showed preparations at Nangarhar Airport to receive victims",
+      "why": "No mention of 'Nangarhar Media Center' or specific photographs in the source materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "images from the Ministry of Public Health depicted blood donation drives for the injured",
+      "why": "No mention of blood donation drives or Ministry of Public Health images in the source materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the magnitude 6.3 earthquake that struck western Afghanistan in October 2023",
+      "why": "The source article does not specify 'western Afghanistan'; the scaffold says simply 'Afghanistan'. This geographic detail is invented."
+    },
+    {
+      "category": "fabrication",
+      "claim": "2025 quakes",
+      "why": "Neither the scaffold nor the human source specifies the year 2025 for the current earthquake."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Civil defense workers, army soldiers, and local residents continued to search through rubble by hand",
+      "why": "Source mentions rescuers and people digging with hands, but 'civil defense workers' and 'army soldiers' are not mentioned in the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "as night fell on Monday",
+      "why": "No specific time-of-day detail about Monday evening is provided in the sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Roads were blocked by landslides and damage",
+      "why": "Sources say roads were blocked but do not specifically mention 'landslides' as the cause."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a response system already weakened by international funding cuts",
+      "why": "Ibrahim mentions funding cuts hampering response; 'weakened response system' is a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "A powerful, shallow earthquake struck eastern Afghanistan late Sunday night...flattening villages",
+      "why": "'Flattening villages' is dramatic embellishment; source says 'nearly the entire village was destroyed.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "These returnees have strained resources and heightened vulnerability",
+      "why": "Plausible inference from the context but not explicitly stated in the sources."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 3,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "DAA_004",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Dr Pandora Frost characterised the operational response as \"disorganised\"",
+      "why": "The human source quotes Frost calling it a \"shambles\", not \"disorganised\". The scaffold uses \"disorganized\" but that is a paraphrase, not a direct quote."
+    },
+    {
+      "category": "embellishment",
+      "claim": "\"By then it was clearly unusual and alarming,\" a public health source said",
+      "why": "This is presented as a direct quote from a public health source, but no such exact quote appears in the human source or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "clinicians effectively \"operating without needed information\"",
+      "why": "This phrase is from the scaffold's paraphrase of Frost, not a direct quote from her. The actual quote is \"We're totally in the dark.\""
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Professor Hunter stated that suspected meningitis should be reported immediately, without waiting for laboratory confirmation",
+      "why": "Hunter said \"You don't delay\" and \"Suspected cases should be notified immediately\" — \"without waiting for laboratory confirmation\" is a reasonable inference."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "He noted that while UKHSA receives \"hundreds\" of such notifications annually",
+      "why": "The article attributes this to Hunter, but in the source it is background context, not Hunter's statement. Minor misattribution."
+    },
+    {
+      "category": "embellishment",
+      "claim": "As Kent begins to recover, hundreds of students and contacts have received preventive antibiotics",
+      "why": "The sources say preparations were made to distribute antibiotics; \"hundreds\" receiving them and Kent \"beginning to recover\" are not stated."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "A single suspected case should still be notified immediately",
+      "why": "Presented as a direct quote from Hunter but is a paraphrase; his actual words were slightly different."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The outbreak underscores the challenging nature of managing meningococcal disease",
+      "why": "Editorial commentary/narration not directly supported by source material but not contradicted."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 3,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "HEA_010",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

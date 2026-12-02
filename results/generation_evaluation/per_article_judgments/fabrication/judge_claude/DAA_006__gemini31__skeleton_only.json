@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Reported on Saturday, aerial surveys reveal a region transformed into an inland sea",
+      "why": "The source mentions 'aerial views' but does not specifically call them 'aerial surveys' or describe a 'region transformed into an inland sea'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "If those releases occur, combined with forecasts for continued rain, a new deluge could be sent downstream",
+      "why": "The source mentions concern about dam discharges and heavy rain in South Africa but does not specifically mention 'forecasts for continued rain'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the water rose with devastating speed, catching many off guard",
+      "why": "Source says floodwaters reached unexpected heights but doesn't specifically describe 'devastating speed' catching people 'off guard'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "before the waters crested",
+      "why": "The source does not mention waters 'cresting'; this is an inference about flood dynamics."
+    },
+    {
+      "category": "embellishment",
+      "claim": "navigating submerged neighborhoods",
+      "why": "Source describes rescue boats and flooded areas but doesn't use the phrase 'navigating submerged neighborhoods'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "in the central city of Tete",
+      "why": "The source describes Tete as 'north-western city'; the article calls it 'central city'."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "DAA_006",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

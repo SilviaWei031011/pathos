@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "leaving 92 in place under a compromise arrangement that was always described as temporary",
+      "why": "The source mentions the 1999 compromise but does not state it was 'always described as temporary,' though this is historically accurate flavor."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "keeping the overall size of the party's Lords contingent roughly stable",
+      "why": "Inferred from the detail that Conservatives must retire existing life peers in exchange for keeping hereditary ones."
+    },
+    {
+      "category": "embellishment",
+      "claim": "understood at the time to be a transitional measure pending further reform that never fully arrived",
+      "why": "Adds historical context about the 1999 reform being transitional, which is true but not explicitly stated in the provided text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The current legislation represents the most significant change to the Lords' composition since that 1999 reform.",
+      "why": "Plausible journalistic context and historical framing not explicitly stated in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The broader issue of Lords reform — including questions about the chamber's size, its appointed nature, and its democratic legitimacy — remains unresolved.",
+      "why": "Adds broader political context about Lords reform that goes beyond the provided text."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "POL_008",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

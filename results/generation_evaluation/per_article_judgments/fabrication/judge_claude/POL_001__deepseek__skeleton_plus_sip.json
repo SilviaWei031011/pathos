@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "a seismic political shift",
+      "why": "Editorializing language not present in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "What began as digital dissent quickly escalated",
+      "why": "Characterizing protests as 'digital dissent' is narrative embellishment not in the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "economic stagnation",
+      "why": "Source says 'lack of opportunities'; 'economic stagnation' is an unsupported characterization."
+    },
+    {
+      "category": "embellishment",
+      "claim": "political insurgency",
+      "why": "Characterizing Shah's political rise as an 'insurgency' is narrative embellishment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "they are not anticipated to alter the fundamental outcome",
+      "why": "Sources say RSP has outright majority in direct seats; inference that PR seats won't change outcome is plausible but not stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the jubilant crowds in Kathmandu and Jhapa-5",
+      "why": "Jubilance in Jhapa-5 is mentioned in source; jubilant crowds in Kathmandu is not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a perennial foreign policy tightrope",
+      "why": "Narrative embellishment; sources mention competing interests but not 'perennial tightrope'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Shah is now set to lead the formation of the next government",
+      "why": "Strongly implied by sources but not explicitly stated in those exact terms."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"This victory is not mine alone; it belongs to the public,\" Shah told supporters",
+      "why": "Source says his banner read 'Congratulations to all of you, this is your victory' — the generated quote is a fabricated paraphrase presented as direct speech."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "POL_001",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "mid-2023 strength",
+      "why": "The source article references second and third quarters of 'last year' (2025 context), not mid-2023. No mention of 2023 in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "suggests households were choosing to save or pay down debt rather than spend, a sign of mounting caution",
+      "why": "Source says Americans saved less and lower-income families ran up more debt — the opposite of saving/paying down debt. This is an unsupported inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "released last month",
+      "why": "The source does not specify when the initial 1.4% estimate was released; 'last month' is assumed but not stated."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The prospect of higher rates, or even a prolonged pause, contrasts with earlier market expectations for rate cuts this year.",
+      "why": "The scaffold mentions uncertainty over rate cuts but doesn't explicitly say markets had expected cuts this year."
+    },
+    {
+      "category": "embellishment",
+      "claim": "presents a difficult policy puzzle for the Federal Reserve",
+      "why": "Editorial characterization not directly stated in source materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "near-record number of job openings",
+      "why": "Source says nearly 7 million openings; neither source nor scaffold describes this as 'near-record.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "still above its 2% target",
+      "why": "The Fed's 2% target is widely known but not explicitly mentioned in the source or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "casting a palpable shadow over economic sentiment",
+      "why": "Narrative embellishment not directly from source."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 28,
+  "_meta": {
+    "article_id": "EBF_005",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

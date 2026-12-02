@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Michael McFaul... is among those who have raised questions about the trajectory of stated American aims — a trajectory that moves from the specific to the sweeping",
+      "why": "The source states McFaul disagreed with the decision to go to war, but does not say he questioned the shifting trajectory of American aims."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Deploying special operations forces into a hostile country to locate, secure, and presumably remove or neutralize nuclear material is an extraordinarily complex undertaking",
+      "why": "Plausible inference based on the scaffold's mention of deploying elite troops to secure enriched uranium stockpiles."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Iran's leadership has not been passive in the face of the campaign, though the specific details of Iranian responses were not available in current reporting.",
+      "why": "Neither the scaffold nor the source mentions Iran's response or lack thereof; the text adds this narrative flavor."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "UCW_001",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“These figures are a devastating reminder that child poverty in Wales is not only persistent but growing,”",
+      "why": "This is a fabricated quote attributed to Melanie Simmonds; it does not appear in the source text or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“a stark reminder of the scale of the challenge.”",
+      "why": "This is a fabricated quote attributed to Huw Thomas; the source text does not contain this quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“meaningful change will require support from both the Welsh and UK governments.”",
+      "why": "This is a fabricated quote attributed to Huw Thomas; it paraphrases his actual statement but presents it as a direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“higher welfare spending, the furlough scheme, the Plan for Jobs and a £269 million Covid local support grant.”",
+      "why": "The article places the scaffold's paraphrased summary of the UK government's response into direct quotation marks, creating a fake quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“severe and unacceptable,”",
+      "why": "This is a fabricated quote attributed to Ellie Harwood; she used the word 'unacceptable' in the source, but not this exact phrase."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“While the main social security powers sit in Westminster, Welsh public bodies have many tools at their disposal to reduce costs for families,”",
+      "why": "This alters Ellie Harwood's actual quote from the source text while presenting it in direct quotation marks."
+    },
+    {
+      "category": "fabrication",
+      "claim": "abandon its planned cut to the £20 weekly uplift in Universal Credit, a temporary pandemic measure then under review.",
+      "why": "The specific details about the £20 weekly uplift and it being a temporary pandemic measure under review are external facts not provided in the inputs."
+    }
+  ],
+  "counts": {
+    "fabrication": 7,
+    "reasonable_inference": 0,
+    "embellishment": 0
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "SOC_008",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

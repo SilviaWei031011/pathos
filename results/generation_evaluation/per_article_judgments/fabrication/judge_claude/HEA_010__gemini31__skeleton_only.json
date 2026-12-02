@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "exposed potential fractures in the early warning systems used to detect and communicate infectious disease outbreaks",
+      "why": "Editorializing language not directly supported by sources, though consistent with the criticism described."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The swift onset of the disease generated a wave of fear, particularly among young people in the region, culminating in dozens of emergency calls and a frantic public health mobilization that is now the subject of a government review",
+      "why": "\"Frantic\" and \"wave of fear\" are embellishments; the review is described more narrowly in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the illusion of isolated cases shattered as Saturday progressed",
+      "why": "Dramatic narrative language not in the source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "indicating that the bacterial infection had touched multiple age groups and educational settings in the county",
+      "why": "The source mentions university students and schoolchildren separately; inference about multiple age groups is reasonable."
+    },
+    {
+      "category": "embellishment",
+      "claim": "As rumors of the severe illness spread through the community and student networks, panic set in",
+      "why": "Source says \"panic had set in\" but does not mention rumors spreading through networks specifically."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Investigators are expected to probe exactly when some of the patients were first admitted",
+      "why": "Source notes the trust hasn't answered questions about admission timing; \"investigators\" is an inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a decision that can cost vital hours when dealing with a fast-acting and highly lethal invasive bacterial infection",
+      "why": "Editorial characterization not directly stated in the source, though consistent with expert quotes."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the handling of the response would be subject to a thorough review",
+      "why": "Streeting said he would \"look at the handling\" and ask questions; \"thorough review\" overstates what was said."
+    },
+    {
+      "category": "embellishment",
+      "claim": "under immense pressure",
+      "why": "Not stated in the source; added characterization."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the complex epidemiology of tracking a fast-moving pathogen and the intense pressure placed on primary care and local health infrastructure",
+      "why": "Narrative framing not directly from the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the continued distribution of preventive treatments to vulnerable contacts",
+      "why": "Source mentions preparations to distribute antibiotics; ongoing distribution is a reasonable inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 3,
+    "embellishment": 7
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "HEA_010",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

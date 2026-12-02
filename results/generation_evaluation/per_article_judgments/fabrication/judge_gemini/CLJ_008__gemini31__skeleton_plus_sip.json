@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "bereaved relatives who must navigate the family court system",
+      "why": "The source mentions families campaigning to strip parental rights, making it a reasonable inference that this involves the family court system."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "rather than forcing families into protracted legal battles",
+      "why": "Inferred from the burden on families who currently have to fight to remove parental rights from convicted killers."
+    },
+    {
+      "category": "embellishment",
+      "claim": "she meticulously investigated the details of the 1992 case",
+      "why": "The source says she spent a year and a half finding out what happened; 'meticulously' adds narrative flavor."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "CLJ_008",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

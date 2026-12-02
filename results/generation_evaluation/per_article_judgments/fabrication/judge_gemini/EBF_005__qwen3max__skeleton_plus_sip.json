@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Washington, March 8",
+      "why": "The specific date March 8 is not provided in the source materials, which only mention the day of the week as 'Friday'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the steepest drop since 2013",
+      "why": "The source materials do not mention 2013 or compare the drop in government spending to any historical data from that year."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "which accounts for nearly 70% of economic activity",
+      "why": "While not in the text, it is a widely known economic fact that consumer spending accounts for about 70% of US GDP, making it a plausible addition."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the core personal consumption expenditures (PCE) price index",
+      "why": "The text mentions the 'Federal Reserve's preferred inflation measure,' which is the core PCE index, making this a factual and reasonable insertion."
+    },
+    {
+      "category": "fabrication",
+      "claim": "and up from 2.6% in December",
+      "why": "The December inflation figure of 2.6% is completely invented and not found anywhere in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Higher fuel costs hit everyone, but they’re especially painful for those living paycheck to paycheck,” said Diane Swonk",
+      "why": "This is a fabricated quote. The source provides a different quote from Swonk about underlying inflation pressures."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“There are plenty of openings, but businesses aren’t pulling the trigger,” said one labor market analyst familiar with the data.",
+      "why": "Both the quote and the anonymous 'labor market analyst' source are entirely fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The improvement we saw earlier was completely wiped out,” said Joanne Hsu... “People are reacting to the war, higher gas prices, and the sense that things might get worse.”",
+      "why": "This is a fabricated quote. The source contains a different quote from Hsu, and the second sentence is completely invented."
+    },
+    {
+      "category": "fabrication",
+      "claim": "President Donald Trump’s 2017 tax law",
+      "why": "The source explicitly states the tax cut law was passed 'last year' (relative to the article's timeline), contradicting the 2017 date."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“If the war drags on, we could see a meaningful hit to both spending and investment,” Swonk warned. “Right now, the economy is walking a tightrope.”",
+      "why": "This is another completely fabricated quote attributed to Diane Swonk."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The human toll is becoming increasingly visible.",
+      "why": "Adds narrative flavor to transition into the discussion of household budgets; not explicitly stated but fits the context."
+    }
+  ],
+  "counts": {
+    "fabrication": 8,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "EBF_005",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

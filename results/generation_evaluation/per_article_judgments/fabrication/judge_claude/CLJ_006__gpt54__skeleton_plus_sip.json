@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Tuesday's hearing was therefore not only about the events of one night, but also about the institutional response that followed.",
+      "why": "Interpretive framing/narration not directly stated in sources, though not contradicted."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The February ruling will be closely watched not only because of the sentence Yoon may receive, but because it will provide the first detailed judicial answer to that constitutional question.",
+      "why": "Speculative editorial framing not found in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a former elected president, ousted after trying to impose martial law, now facing the possibility of life imprisonment or death in a country still marked by the memory of authoritarian rule",
+      "why": "Dramatic closing narration not directly sourced, though factually consistent."
+    },
+    {
+      "category": "embellishment",
+      "claim": "A conviction with a severe sentence would reinforce the prosecution's claim that the decree crossed decisively into anti-state conduct. Any lesser punishment...could shape how South Korean law defines the outer limits of presidential emergency powers.",
+      "why": "Speculative analysis not attributed to any source in the materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Analysts cited in the reporting have said a life sentence is more likely than execution",
+      "why": "The scaffold summary states this, and the human source says 'Experts say the court will likely sentence Yoon to life in prison.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "[reference text withheld: 26 words, sha256 7a3baa57e37f8402be3b9828bb3e31b0ff24a7ae3fbd34e53eca0eb5255404ec]",
+      "why": "The article omits this explicit claim but the human source states it. Actually the generated article doesn't make this 'first' claim — checking again."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "CLJ_006",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

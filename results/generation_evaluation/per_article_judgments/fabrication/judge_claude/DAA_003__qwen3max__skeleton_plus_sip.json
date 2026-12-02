@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "located just steps from Glasgow Central",
+      "why": "The scaffold says Union Street; 'just steps' is an embellishment not directly stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "surrounding shops reduced to rubble",
+      "why": "Sources say shops were 'destroyed' or 'gutted' but do not describe them as 'reduced to rubble.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "stranding commuters",
+      "why": "Sources say commuters faced disruption and were unable to reach destinations, but 'stranding' is an embellishment."
+    },
+    {
+      "category": "fabrication",
+      "claim": "citing \"significant and unexpected consequences\" from the blaze",
+      "why": "This phrase is attributed to Susan Aitken, but in the sources it was Swinney who used those words, not Aitken."
+    },
+    {
+      "category": "embellishment",
+      "claim": "experts have long warned about their potential to cause explosive thermal runaway events",
+      "why": "No source material mentions experts warning about thermal runaway; this is added background not in the scaffold or source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"This fire exposed a major vulnerability,\" Sweeney said",
+      "why": "This is presented as a direct quote from Sweeney but does not appear in the source article. His actual quotes differ."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We have vape shops operating in 175-year-old buildings next to critical national infrastructure, with little oversight on how they store volatile battery stock. That's a recipe for disaster—and it happened in just 12 hours.\"",
+      "why": "This is presented as a direct quote from Sweeney but is fabricated; his actual quotes in the source are different."
+    },
+    {
+      "category": "embellishment",
+      "claim": "many of whom lost not just their premises but their sole source of income",
+      "why": "Sources mention lost livelihoods but 'sole source of income' is an assumption not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "artisans who operated tattoo studios and beauty services in the building for years",
+      "why": "Sources do not state how long these businesses had been operating there; 'for years' is unsupported."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "By Sunday evening, the building's iconic dome had collapsed",
+      "why": "Sources say the dome collapsed Sunday but don't specify 'by Sunday evening'; reasonable inference from timeline."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The fire has reignited debates over urban fire safety, heritage preservation, and the regulation of emerging retail sectors",
+      "why": "Sources discuss regulation calls but 'reignited debates' and 'emerging retail sectors' framing is editorial embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "for dozens of small businesses",
+      "why": "Sources mention several specific businesses but do not quantify them as 'dozens.'"
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 1,
+    "embellishment": 8
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 42,
+  "_meta": {
+    "article_id": "DAA_003",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

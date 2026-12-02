@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": true,
+    "where": true,
+    "why": true,
+    "how": true
+  },
+  "matches_human_lead_type": true,
+  "differences_vs_human": "Generated lead adds a specific date ('28 February') and references a 'war' not mentioned in the human lead. It says 'nationwide internet blackout' vs 'internet access restricted' and omits mass text warnings.",
+  "quality_0_to_100": 48,
+  "notes": "Introduces potentially fabricated details ('war that erupted on 28 February'), overstates internet restriction as 'blackout', omits text warnings.",
+  "_meta": {
+    "article_id": "UCW_008",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

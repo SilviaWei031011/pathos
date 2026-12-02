@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": false,
+    "where": true,
+    "why": true,
+    "how": false
+  },
+  "matches_human_lead_type": true,
+  "differences_vs_human": "Generated lead is more condensed, combining Bundaberg evacuation and NT boil-water alerts into one sentence. Lacks specific timing (Tuesday), specific flood levels, and direct quotes. Uses slightly dramatic language ('plunged').",
+  "quality_0_to_100": 62,
+  "notes": "Decent summary but lacks temporal specificity, overly dramatic tone ('plunged'), and 'widespread' boil-water alerts is an overstatement (it was Darwin area only).",
+  "_meta": {
+    "article_id": "DAA_001",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

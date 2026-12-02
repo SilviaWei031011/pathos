@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "a new front in regional conflict opened not on a battlefield, but in the sterile, humming halls of cloud computing",
+      "why": "Narrative flourish not present in source materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "during a four-day Gulf tour by then-President Donald Trump",
+      "why": "The word 'then-President' implies Trump was no longer president at time of the tour; the source does not say this and context suggests he was president."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The attacks, which experts describe as likely the first deliberate wartime targeting of commercial data centres by a state's armed forces",
+      "why": "Source says 'believed to be a first'; attributing this to 'experts' is a slight reframing but the substance matches."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a cascading failure of digital services across the UAE",
+      "why": "Source describes disruption but does not use the term 'cascading failure'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the unglamorous, essential warehouses of the digital age",
+      "why": "Editorializing language not in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "analysts suggest the objectives were broader and more strategic",
+      "why": "Implied by expert quotes in source but not stated as a collective analyst view."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a stark directive highlighting the severity of the breach",
+      "why": "Characterization not in source; source simply reports Amazon's advisory."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a competitive advantage now shadowed by new security overheads",
+      "why": "Reasonable inference from the juxtaposition of cost data and security concerns, but not explicitly stated in source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Now, that scenario has materialised",
+      "why": "Editorial characterization; source presents the Schmidt warning and the attack but doesn't explicitly say the scenario 'materialised'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The immediate economic fallout is already being weighed",
+      "why": "Not explicitly stated in source but reasonably inferred from context."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 4,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "SAT_001",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

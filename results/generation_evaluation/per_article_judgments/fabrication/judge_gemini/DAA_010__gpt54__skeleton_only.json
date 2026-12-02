@@ -1,0 +1,28 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "By 18 July, the full extent of the damage remained unclear.",
+      "why": "The specific date '18 July' is not explicitly in the text, but can be accurately inferred from 'Mid-July 2022' and references to 'Monday' (July 18, 2022)."
+    },
+    {
+      "category": "embellishment",
+      "claim": "...visible in the form of packed roads, emptied campsites and smoke over forests.",
+      "why": "Details like 'packed roads' and 'smoke over forests' specifically in Gironde are added narrative flavor not explicitly described in the source text."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "DAA_010",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

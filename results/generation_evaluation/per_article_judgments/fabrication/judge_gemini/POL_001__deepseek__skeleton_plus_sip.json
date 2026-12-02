@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“This victory is not mine alone; it belongs to the public,” Shah told supporters",
+      "why": "The article puts a paraphrase from the scaffold into direct quotes. The actual quote in the source is: 'Congratulations to all of you, this is your victory.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The result is a public endorsement of hope, change, and the Gen Z movement,” said senior RSP leader Ramesh Paudyal.",
+      "why": "The article turns a paraphrase from the scaffold into a direct quote, combining and altering the actual quotes provided in the human source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Public expectations are exceptionally high but will be hard to satisfy because Nepal’s bureaucracy remains entrenched even if the political leadership changes,” said political analyst Lok Raj Baral.",
+      "why": "The article puts a paraphrase from the scaffold into direct quotes, which differs from the actual quote provided in the human source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Shah would face “immediate and continuous challenges once in office.”",
+      "why": "The article puts a paraphrase from the scaffold into direct quotes. The actual quote in the source is: 'challenges will be waiting for him at every step.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "voters who have grown weary of the country’s long-dominant political dynasties.",
+      "why": "The sources mention veteran parties and an old guard, but do not specifically mention 'political dynasties' (family-based succession)."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The question now hanging over the jubilant crowds in Kathmandu...",
+      "why": "The source mentions jubilance in Jhapa-5, but does not explicitly mention jubilant crowds in Kathmandu."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 0,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "POL_001",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

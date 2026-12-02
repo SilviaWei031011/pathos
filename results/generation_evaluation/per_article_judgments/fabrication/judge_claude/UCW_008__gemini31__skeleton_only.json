@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "According to a March 11 report by the semi-official Fars News Agency",
+      "why": "Fars News Agency is described as 'hardline' in both the scaffold and human source, not 'semi-official'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "to evade further aerial bombardment while maintaining their grip on the city's transit routes",
+      "why": "The source says checkpoints moved after reports of drone strikes; 'evade aerial bombardment' and 'grip on transit routes' is editorializing."
+    },
+    {
+      "category": "embellishment",
+      "claim": "would not be treated as a civilian protester, but rather as an enemy combatant",
+      "why": "The source says 'enemy', not 'enemy combatant'. Adding 'combatant' is an unsupported embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the government has weaponized digital access to control the flow of information",
+      "why": "Editorializing language ('weaponized') not present in source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "operating a sophisticated, multi-province sales network",
+      "why": "The word 'sophisticated' is not in the source; it's an added characterization."
+    },
+    {
+      "category": "embellishment",
+      "claim": "effectively transforming internet access from a public utility into a tool for state-sanctioned information warfare",
+      "why": "Editorial commentary not supported by source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Accounts gathered by the US-based monitoring group Human Rights Activists News Agency (Hrana)... paint a picture of a population deeply on edge",
+      "why": "The article implies Hrana gathered the resident accounts; the source doesn't attribute resident testimony to Hrana specifically."
+    },
+    {
+      "category": "embellishment",
+      "claim": "leaving millions disconnected in the dark shadow of war",
+      "why": "Dramatic flourish not directly supported by source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the atmosphere in the capital is heavily polarized",
+      "why": "Characterization not explicitly stated in source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "daily life is characterized by fear and hyper-vigilance",
+      "why": "While fear is mentioned, 'hyper-vigilance' is an added characterization."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 8
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "UCW_008",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

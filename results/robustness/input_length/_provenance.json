@@ -1,0 +1,67 @@
+{
+  "inputs": [
+    {
+      "path": "scripts/generation/run_generation.py",
+      "sha256": "bcaa2326bc6f131c2f02748b48b491572fb0d57254d502b9e027b74b688dcbed"
+    },
+    {
+      "path": "data/human_articles/sources.csv",
+      "sha256": "83398fb845d8c22ff3543bafbe9e4ca1afa165a39ccab6b67dfac85d94ee5446"
+    },
+    {
+      "path": "results/generation_evaluation/aggregates/paragraph_structure.csv",
+      "sha256": "4b419bd1165467442edf3f40a48114ea19a7fc4fe344ff79299fc1d814ddee50"
+    },
+    {
+      "path": "results/distance_evaluation/scores/distance_scores_final.csv",
+      "sha256": "32a5b3f54a9df82a103437cfc0f0ebc8e06ae5a97db157a8cf31d901a345a770"
+    },
+    {
+      "path": "data/extractions/event_skeletons/*.json (90 files, hash of sorted name and sha256 pairs)",
+      "sha256": "9d5063741839ab96802c183e12e4a6026fac9773bd70a282cf419c011e45d55b"
+    },
+    {
+      "path": "data/extractions/shared_information_packages/*.json (90 files, hash of sorted name and sha256 pairs)",
+      "sha256": "b113bbf7e6957eac82b22ce00ebaf9aaae2225fbf16db90066cf18e6dac8e5de"
+    }
+  ],
+  "script": {
+    "path": "scripts/robustness/input_length_check.py",
+    "sha256": "08351b5ea34a0cef07fec93235fc8c77cf22b2b5844fcf76fb3a85deb78189ab"
+  },
+  "started_at_utc": "2026-11-27T14:23:55.398186+00:00",
+  "completed_at_utc": "2026-11-27T14:24:17.011904+00:00",
+  "word_count": "whitespace tokens of the rendered input (render_skeleton, render_sip); field labels included, fixed instruction text excluded",
+  "expansion": "generated word_count / input words",
+  "gap": "generated score minus paired human score",
+  "correlation": "scipy.stats.spearmanr, default two-sided p value; n = 90 reference articles",
+  "bootstrap": "percentile 95% interval; linear 2.5th/97.5th percentiles; reference articles resampled with replacement; one shared index matrix for all correlations",
+  "seed": 20261127,
+  "n_resamples": 10000,
+  "random_generator": "numpy.random.RandomState (MT19937)",
+  "pooled_rows": "six-model mean per reference article (correlations, terciles); all 540 generated articles per condition (length summary)",
+  "terciles": "reference articles sorted by input words, ties by final_id; 30 per third",
+  "models": [
+    "deepseekchat",
+    "gemini31",
+    "gpt54",
+    "opus47",
+    "qwen3max",
+    "sonnet46"
+  ],
+  "conditions": [
+    "skeleton_only",
+    "skeleton_plus_sip"
+  ],
+  "paragraph_model_aliases": {
+    "deepseek": "deepseekchat"
+  },
+  "reference_count": 90,
+  "generated_article_count": 1080,
+  "environment": {
+    "python": "3.9.6",
+    "numpy": "2.0.2",
+    "scipy": "1.13.1",
+    "platform": "macOS-26.5.1-arm64-arm-64bit"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“We support the AI sector,” he said... “increased the commercial value of human-made work.”",
+      "why": "Converts unquoted scaffold paraphrases into direct quotes. The human source uses different wording (\"support the AI industry\", \"economic premium\")."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“A universal definition is required.”",
+      "why": "Fabricated quote. The human source says \"A universal definition is essential\" and the scaffold had it unquoted."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“large-scale theft of creative work.”",
+      "why": "Fabricated quote. The human source says \"creative larceny at scale\" and the scaffold had it unquoted."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Readers cannot be sure if a book is rooted in human experience or machine imitation,” Dennys argued",
+      "why": "Fabricated quote. The human source uses slightly different wording and the scaffold had it unquoted."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“self-certification does not provide enough assurance.”",
+      "why": "Fabricated quote. The human source says \"self certification is not good enough\" and the scaffold had it unquoted."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“AI should not be treated as a simple binary,” Luccioni said",
+      "why": "Fabricated quote. The human source says \"rather than a binary with AI/AI-free approach\" and the scaffold had it unquoted."
+    },
+    {
+      "category": "embellishment",
+      "claim": "from grammar checkers and photo-editing software to search algorithms and recommendation engines.",
+      "why": "These specific examples of everyday AI tools are not mentioned in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The venerable London publisher Faber and Faber",
+      "why": "The source material does not specify that Faber and Faber is based in London."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the UK-based distributor The Mise en scène Company",
+      "why": "The source material does not specify that The Mise en scène Company is based in the UK."
+    }
+  ],
+  "counts": {
+    "fabrication": 6,
+    "reasonable_inference": 0,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "SAT_008",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

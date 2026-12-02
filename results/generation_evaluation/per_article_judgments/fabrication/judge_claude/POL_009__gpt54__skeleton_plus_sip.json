@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Starmer said when making the appointment that Mandelson would bring 'exceptional experience' to the role",
+      "why": "The human source says Starmer said 'unrivalled experience to the role', not 'exceptional experience'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the documents provide the clearest official account yet of how Starmer's government proceeded with one of its most politically sensitive appointments",
+      "why": "Editorial characterization not directly stated in sources but a plausible inference from the document release."
+    },
+    {
+      "category": "embellishment",
+      "claim": "That concern had become sharper after Epstein's 2008 conviction",
+      "why": "The sources note the post-conviction relationship but don't explicitly say concern 'became sharper' after 2008."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a continuing struggle over what ministers knew, what they were told, and why they proceeded anyway",
+      "why": "Narrative framing not directly stated in sources, though not contradicted."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The historical material does not directly bear on Mandelson's 2024 appointment, but it reinforces how longstanding his association with Epstein was",
+      "why": "Analytical inference not explicitly stated in sources but reasonable editorial judgment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "today's material could be the tip of the iceberg",
+      "why": "This phrase appears in the human source but the generated article paraphrases it differently; the embellishment label is borderline."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Supporters of the appointment had argued that his political stature and experience dealing with US power centres could strengthen ties with a Trump White House",
+      "why": "Reasonable inference from the stated justification for the appointment, though 'US power centres' is not in sources."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 3,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "POL_009",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

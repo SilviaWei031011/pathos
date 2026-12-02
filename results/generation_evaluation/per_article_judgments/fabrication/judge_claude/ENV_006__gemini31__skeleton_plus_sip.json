@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "On Thursday, Jan. 22, 2026, trucks from the Nashville Department of Transportation took to the city's streets to apply salt brine ahead of a winter storm expected to hit Tennessee over the weekend.",
+      "why": "Entirely fabricated specific date, location (Nashville), and event not found in any source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "as seen in a Jan. 11, 2024, file photo showing bags of salt and snow shovels prominently displayed for sale in Portland, Oregon",
+      "why": "Fabricated specific date and location of a file photo not mentioned in any source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "adding that if dogs ingest enough salt while licking their irritated paws, it can cause vomiting and illness",
+      "why": "Source says vomiting; 'illness' is a minor addition but reasonable inference from the context of salt ingestion causing vomiting."
+    },
+    {
+      "category": "embellishment",
+      "claim": "substantially reducing the risk of slipping",
+      "why": "Source says they help with grip so people are 'less likely to slip'; 'substantially' is an unsupported degree qualifier."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "altering soil conditions and hindering plant growth",
+      "why": "Source says sand can 'eventually becoming a problem for plant growth' and form concrete in clay soils; 'altering soil conditions' is a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "which can range from a dusting to several inches or even feet in a big storm",
+      "why": "Source mentions 'several inches or even feet' in the opening but not specifically in context of Tirado's advice on forecasts."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "ENV_006",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

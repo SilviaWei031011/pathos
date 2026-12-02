@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "fragmented election results often require lengthy coalition negotiations",
+      "why": "The source mentions coalitions and the difficulty Wilders will face forming one, but doesn't explicitly state that Dutch elections require lengthy negotiations."
+    },
+    {
+      "category": "embellishment",
+      "claim": "those failures are not easily translated into the kind of immediate, forceful campaign language that has long benefited Wilders",
+      "why": "The specific contrast regarding the difficulty of translating housing policy failures into campaign rhetoric is added analytical flavor not in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "In practice, many voters appear to experience the issue as a zero-sum competition over scarce space.",
+      "why": "A plausible synthesis of the quotes from voters who feel prioritizing refugees means their own children cannot find homes."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "SOC_006",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

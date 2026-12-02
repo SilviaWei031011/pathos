@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Washington, D.C., April 7, 2025",
+      "why": "The specific date April 7, 2025 is not provided in the source texts, which only mention 'Monday in 2025'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Mexico’s immediate goal is to maintain free trade with the United States,” said a spokesperson... “We are committed to constructive dialogue but will not accept changes that undermine our sovereignty or economic stability.”",
+      "why": "This is a fabricated quote attributed to a spokesperson. The source only paraphrases Mexico's objective and does not contain the second sentence."
+    },
+    {
+      "category": "fabrication",
+      "claim": "exports of commodities like corn, soybeans, and pork",
+      "why": "The source texts mention agricultural products but do not specify corn, soybeans, and pork."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The USMCA was sold as a modernized NAFTA with stronger labor and environmental provisions... triggers economic instability across the continent.”",
+      "why": "This is a completely fabricated quote attributed to Lori Wallach, replacing her actual quote from the source text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Mexico expects Canada to join the talks in the coming weeks.",
+      "why": "The source says Canada is expected to join 'later'; 'in the coming weeks' adds an unsupported specific timeframe."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the Sheinbaum administration—newly in office following the 2024 election",
+      "why": "The source mentions Sheinbaum's administration; adding that she is newly in office after the 2024 election is accurate external knowledge."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "assess the pact’s terms six years after implementation",
+      "why": "The USMCA has a 6-year review clause, which is accurate external knowledge explaining the renewal process."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "operates under a supply management system that limits imports and guarantees prices for producers",
+      "why": "Accurate external knowledge explaining the mechanics of Canada's 'protected dairy market' mentioned in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 3,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "EBF_003",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

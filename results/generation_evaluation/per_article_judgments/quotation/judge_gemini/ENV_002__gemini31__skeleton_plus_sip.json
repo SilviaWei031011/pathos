@@ -1,0 +1,64 @@
+{
+  "source_quotes": [
+    {
+      "quote": "punk",
+      "handling": "omitted",
+      "note": "The descriptor was omitted entirely from the generated article."
+    },
+    {
+      "quote": "biggest ever forest",
+      "handling": "converted_indirect",
+      "note": "Integrated into the text without quotation marks."
+    },
+    {
+      "quote": "staggering area",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'very large area' without quotation marks."
+    },
+    {
+      "quote": "regenerative capitalist",
+      "handling": "omitted",
+      "note": "The descriptor was omitted entirely."
+    },
+    {
+      "quote": "pending issuance units",
+      "handling": "converted_indirect",
+      "note": "Integrated into the text without quotation marks."
+    },
+    {
+      "quote": "We provide Registers of Scotland with all information required to complete title registration...",
+      "handling": "converted_indirect",
+      "note": "The spokesperson's statement was paraphrased into indirect speech."
+    },
+    {
+      "quote": "green lairds",
+      "handling": "omitted",
+      "note": "The term was omitted entirely."
+    },
+    {
+      "quote": "Once these projects are monetised through carbon credits, the profits are kept by corporate landowners...",
+      "handling": "converted_indirect",
+      "note": "Josh Doble's multi-paragraph quote was heavily paraphrased into indirect speech."
+    }
+  ],
+  "invented_quotes": [
+    {
+      "quote": "Lost Forest",
+      "why_flagged": "The generation places this project name in double quotes, whereas the human source uses it without quotation marks."
+    }
+  ],
+  "counts": {
+    "preserved_direct": 0,
+    "converted_indirect": 5,
+    "omitted": 3,
+    "altered": 0,
+    "invented": 1
+  },
+  "_meta": {
+    "article_id": "ENV_002",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "quotation"
+  }
+}

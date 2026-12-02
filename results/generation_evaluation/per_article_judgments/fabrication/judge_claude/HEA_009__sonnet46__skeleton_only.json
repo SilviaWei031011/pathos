@@ -1,0 +1,83 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "meningitis B is caused by the bacterium Neisseria meningitidis serogroup B",
+      "why": "While factually correct, this specific bacterium name is not mentioned in the scaffold or human source article — however this is common knowledge."
+    },
+    {
+      "category": "embellishment",
+      "claim": "it is the most common cause of bacterial meningitis in the United Kingdom",
+      "why": "Not stated in the scaffold or human source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "in some cases from the first symptoms to death within 24 hours",
+      "why": "Not mentioned in the scaffold or human source; added dramatic detail."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a distinctive rash that does not fade under pressure",
+      "why": "The glass test detail is not in the source article or scaffold, though it is common medical knowledge."
+    },
+    {
+      "category": "fabrication",
+      "claim": "known as Bexsero",
+      "why": "The brand name Bexsero is not mentioned in the scaffold or human source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "typically at a cost of around £100 to £150 per dose",
+      "why": "The human source says a full course of two doses costs around £220, not £100-£150 per dose."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Meg Draper's death, and the deaths of others in similar circumstances over the years",
+      "why": "The article implies Meg Draper died in the Canterbury outbreak; the source says she died 'last October' separately from the 2025 outbreak."
+    },
+    {
+      "category": "embellishment",
+      "claim": "where hours — sometimes minutes — can determine survival",
+      "why": "Not stated in source materials; dramatic embellishment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The JCVI has previously considered the question of extending MenB vaccination to older age groups, but cost-effectiveness assessments have historically complicated efforts to expand the programme",
+      "why": "Source says JCVI determined MenB vaccine was not cost-effective for teens, so this is a reasonable restatement."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the underlying inequity of a system in which protection from a potentially fatal disease is available to those who can afford it, but not universally provided",
+      "why": "Editorial commentary not present in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The introduction of the MenB vaccine into the infant schedule in 2015 was itself partly the result of sustained campaigning by families and advocacy groups following deaths that might have been prevented",
+      "why": "Not stated in the source article or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "alarmed families, university communities and public health experts alike",
+      "why": "Narrative embellishment not directly supported by sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "particularly those living in close quarters such as university halls of residence",
+      "why": "Implied by the outbreak context and vaccination targeting halls, though not explicitly stated as a risk factor in source."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 2,
+    "embellishment": 7
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 38,
+  "_meta": {
+    "article_id": "HEA_009",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

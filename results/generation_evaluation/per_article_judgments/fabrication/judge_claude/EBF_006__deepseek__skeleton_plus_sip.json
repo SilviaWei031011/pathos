@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "\"This is the worst-case scenario that people worried about for a long time, and that's why an attack on Iran was always seen as something to be deterred\"",
+      "why": "Paraphrased quote attributed to Obstfeld; actual quote differs in wording though conveys similar meaning. Not a direct quote from source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "\"You have to reopen the Strait of Hormuz...There is no spare capacity in the world that can replace that.\"",
+      "why": "Minor rewording of Johnson's actual quotes but meaning preserved; slight paraphrase presented as direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"It's not clear what the United States is trying to achieve, and it's not clear when President Trump might declare victory.\"",
+      "why": "Combines two separate Johnson quotes into one. Original: \"This is all about President Trump\" and \"It's not clear when he's going to declare victory.\""
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "With oil prices having surged over 50% at their peak, the threat is substantial.",
+      "why": "The article calculates ~70% surge ($70 to $120), not 50%. From $70 to $120 is roughly 71%, so \"over 50%\" is technically true but understates it."
+    },
+    {
+      "category": "embellishment",
+      "claim": "\"The world economy has shown it can absorb major shocks\"",
+      "why": "Prasad's actual quote was more specific: mentioning \"broad U.S. tariffs\" and \"room for optimism.\" This is a simplified paraphrase presented as quote."
+    },
+    {
+      "category": "embellishment",
+      "claim": "\"When the cost of an essential like gasoline goes up, households tend to cut back on optional purchases\"",
+      "why": "Paraphrased version of Mathews' actual quote: \"If I have to pay more for an essential, then I would reduce a discretionary item.\""
+    },
+    {
+      "category": "fabrication",
+      "claim": "Only the top 30% of earners would see a net benefit",
+      "why": "Source says \"top 30%\" of Americans, not specifically \"top 30% of earners.\" Adding \"of earners\" is a specification not in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "\"This is going to deepen the debate inside the Fed\"",
+      "why": "Johnson's actual quote was \"going to massively intensify the debate inside the Fed\" — \"deepen\" is a softer paraphrase presented as direct quote."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The Strait of Hormuz, a narrow passage of water, has once again proven its outsize power to hold the global economy hostage.",
+      "why": "Editorial/narrative flourish not supported by any source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the world economy waits on a knife's edge",
+      "why": "Dramatic editorial language not from any source."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 1,
+    "embellishment": 8
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "EBF_006",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

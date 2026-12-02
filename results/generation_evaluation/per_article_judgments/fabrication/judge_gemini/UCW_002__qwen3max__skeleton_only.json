@@ -1,0 +1,83 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Iranian officials report at least 1,245 civilians killed nationwide",
+      "why": "The source attributes this death toll to the US-based Human Rights Activists in Iran group, not Iranian officials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a drone attack sparked a fire near petrochemical plants in Dubai",
+      "why": "The source states the petrochemical plants were in the UAE, but does not specify Dubai; it notes life in Dubai was continuing much as normal."
+    },
+    {
+      "category": "fabrication",
+      "claim": "President Donald Trump declared Tuesday that the conflict 'could be nearly finished'",
+      "why": "The source states Trump made this remark on Monday, not Tuesday."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Larijani said in a televised address: 'We will not negotiate under the sound of bombs... Our response will be measured not by their timelines...'",
+      "why": "Invented quotes and medium. The source says Larijani made a social media post with entirely different wording."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The humanitarian organization condemned the attack, calling it a 'clear violation of international humanitarian law.'",
+      "why": "Invented quote. The source notes the Lebanese Red Cross condemned the strike but does not provide this specific quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Radan cautioned... 'Those who seek to exploit national crisis for political gain will be dealt with as enemies of the state,' he said.",
+      "why": "Invented quote. The source provides a different quote from Radan on state TV."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The WHO has begun coordinating emergency medical shipments to both Iran and Lebanon but stressed that access remains limited",
+      "why": "Invented fact. Neither the scaffold nor the source mentions the WHO coordinating medical shipments."
+    },
+    {
+      "category": "fabrication",
+      "claim": "'It felt like the sky was collapsing,' said one resident who asked not to be named.",
+      "why": "Invented quote. The source provides quotes from residents, but not this specific one."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Power outages left hospitals relying on generators",
+      "why": "Plausible inference from the reported rolling blackouts across the city."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "risks to respiratory health, particularly for children, the elderly, and those with preexisting conditions.",
+      "why": "Plausible medical inference regarding the WHO's warning about respiratory dangers from 'black rain'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Commercial shipping has already been rerouted",
+      "why": "Plausible inference from the reported disruption to shipping out of the Strait of Hormuz."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Bahrain’s government expressed outrage over the deadly strike in Manama.",
+      "why": "Plausible inference that a government would express outrage over a deadly strike on its capital."
+    },
+    {
+      "category": "embellishment",
+      "claim": "In Beirut, ambulance sirens wailed through the night as medics raced to treat the wounded.",
+      "why": "Narrative flavor added to describe the aftermath of strikes in Beirut, not explicitly detailed in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 8,
+    "reasonable_inference": 4,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "UCW_002",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

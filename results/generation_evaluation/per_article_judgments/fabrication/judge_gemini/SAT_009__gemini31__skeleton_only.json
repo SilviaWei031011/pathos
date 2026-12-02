@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "Moving at a crawl to ensure the structural integrity of the fully stacked launch vehicle and its payload",
+      "why": "The source mentions the slow speed but does not explicitly state it was to ensure structural integrity, though this is a logical aerospace inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the arrival of the rocket at the pad represents the physical manifestation of years of rigorous training and preparation",
+      "why": "Adds narrative flavor about the crew's feelings and training that isn't explicitly in the source text."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "These extended windows provide necessary operational flexibility should engineers require more time to evaluate data from the wet dress rehearsal.",
+      "why": "Infers the purpose of the extended launch windows is for operational flexibility and data evaluation, which is highly plausible."
+    },
+    {
+      "category": "embellishment",
+      "claim": "face the task of managing these final preparations under intense public scrutiny",
+      "why": "Adds dramatic flavor about 'intense public scrutiny' which is not mentioned in the source or scaffold."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "This initial phase will allow the crew to perform vital checkouts of Orion’s operational systems before committing to the deep-space transit.",
+      "why": "Infers that the 2 days in Earth orbit are for system checkouts before deep-space transit, which is a standard and logical aerospace procedure."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "SAT_009",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "That mismatch suggested employers may still be looking for workers on paper while remaining reluctant to bring on staff in significant numbers.",
+      "why": "The source mentions reluctance possibly due to AI uncertainty, but the generated article's framing is an editorial embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "A labor market that is no longer generating strong job growth can weigh on confidence even before layoffs rise materially.",
+      "why": "Editorializing not directly stated in the source, though not contradicted."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Consumer spending is the largest driver of U.S. economic activity",
+      "why": "Common economic knowledge but not stated in the source article or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "sentiment often influences whether households feel comfortable making discretionary purchases, taking on loans or planning bigger-ticket spending",
+      "why": "General economic commentary not in the source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the Federal Reserve may have less room to respond to slowing growth by easing interest rates",
+      "why": "Source mentions Swonk said some Fed officials could push for a hike; this inference about less room to ease is plausible."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Diane Swonk...has pointed to the strain that higher costs and weaker hiring can place on consumers, particularly lower-income families whose finances have grown more stretched",
+      "why": "Swonk's actual quote was about inflation pressures and a possible rate hike; this paraphrase attributes broader claims to her."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 5
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "EBF_005",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

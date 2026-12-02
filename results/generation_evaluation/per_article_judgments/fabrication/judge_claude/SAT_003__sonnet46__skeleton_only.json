@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"The pace of change has outrun a lot of traditional philanthropic thinking,\" Kubzansky said",
+      "why": "This quote is not found in the human source article. Kubzansky's actual quotes are different."
+    },
+    {
+      "category": "embellishment",
+      "claim": "its effects on workers, communities, and democratic institutions",
+      "why": "\"Democratic institutions\" is not mentioned in the source article or scaffold."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Under his leadership, the organization moved away from a broader portfolio of issues to concentrate more tightly on technology",
+      "why": "The source says the org \"refined its focus\" but doesn't attribute this broader strategic shift specifically to Kubzansky's tenure."
+    },
+    {
+      "category": "embellishment",
+      "claim": "In her first public comments following the announcement",
+      "why": "The source doesn't specify these were her \"first public comments\" following the announcement."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Fallon Wilson...said the appointment reflects a growing recognition within philanthropy that the communities most vulnerable to AI's disruptive effects have largely been absent from the conversations shaping how the technology is governed",
+      "why": "Wilson is mentioned in the source but never quoted or attributed any statement about the appointment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "sometimes contentiously",
+      "why": "Editorial characterization not directly stated in source, though implied by the Anthropic episode."
+    },
+    {
+      "category": "embellishment",
+      "claim": "where the technology's potential benefits remain largely unrealized for lower-income and underserved populations",
+      "why": "Source mentions funding AI health care research but doesn't specifically say benefits are \"unrealized for lower-income\" populations."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "which also wield enormous influence over the regulatory environment through lobbying and direct relationships with government officials",
+      "why": "Source mentions companies' political clout and favorable policies under Trump but doesn't specifically mention lobbying."
+    },
+    {
+      "category": "embellishment",
+      "claim": "she intends to push the organization's work in a more explicitly advocacy-oriented direction",
+      "why": "This characterization of a shift toward \"more explicitly advocacy-oriented\" is editorial interpretation not in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 3,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 28,
+  "_meta": {
+    "article_id": "SAT_003",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

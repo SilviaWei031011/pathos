@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "\"We're picking it up more,\" said Dr. T. Jared Bunch",
+      "why": "This direct quote is not found in the source article or scaffold; Bunch's actual quotes differ."
+    },
+    {
+      "category": "embellishment",
+      "claim": "\"Treatment has improved,\" Bunch said",
+      "why": "Paraphrased as a direct quote; source quote is \"Even though we see more of the disease, we're better at treating it.\""
+    },
+    {
+      "category": "embellishment",
+      "claim": "\"The technology for treating A-fib has advanced markedly,\" he said",
+      "why": "Epstein's actual quote is \"We're miles beyond where we used to be\" and \"The technology has really evolved.\" This is a fabricated quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"It went above 150 beats per minute,\" she recalled.",
+      "why": "This direct quote is fabricated; the source says her heart raced to more than 150 bpm but doesn't attribute this exact quote to her."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"If you feel something unusual, get it checked.\"",
+      "why": "Stahley's actual quote is \"If you're feeling a little off, get it checked out.\" This is a misquote."
+    },
+    {
+      "category": "embellishment",
+      "claim": "\"It's expected to become more common,\" Bunch said of A-fib.",
+      "why": "This is presented as a direct Bunch quote but the source article states this as general narration, not a Bunch quote."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "For Moore, the radiologist patient, management has involved medications and procedures over the years",
+      "why": "Source doesn't specify Moore's treatment history with medications and procedures; it's inferred from general treatment discussion."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Amy Stahley...was one of them [unfamiliar with A-fib before diagnosis]",
+      "why": "Source doesn't explicitly say Stahley was unfamiliar with A-fib before diagnosis; she's a nurse, so this is uncertain."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a concurrent story is unfolding: significant advancements in treatment are transforming patient outlooks",
+      "why": "Narrative embellishment not directly stated in source, though consistent with expert quotes."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 25,
+  "_meta": {
+    "article_id": "HEA_006",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

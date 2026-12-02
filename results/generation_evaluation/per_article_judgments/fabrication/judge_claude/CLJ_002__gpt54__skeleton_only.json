@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "one of Belgium's starkest warnings yet",
+      "why": "Superlative characterization not stated in source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "one of the continent's largest ports",
+      "why": "Source describes it as 'vast' but doesn't rank it among continent's largest explicitly."
+    },
+    {
+      "category": "embellishment",
+      "claim": "an extraordinary step for a profession more accustomed to speaking through rulings and formal statements than public demonstrations",
+      "why": "Editorial commentary not found in source article or scaffold."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "enforcement victories have not prevented the corrosive effects of the cocaine trade from spreading through institutions and neighborhoods",
+      "why": "Reasonable synthesis of the source's themes but not a direct quote or stated conclusion."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The port is a strategic chokepoint, and access to containers, customs information and transport chains creates opportunities for corruption",
+      "why": "Analytical framing not directly stated in source, though consistent with described facts."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The challenge is whether resources will arrive quickly enough, and in forms practical enough",
+      "why": "Source mentions doubts about adequate resources and waiting two years for scanners; this is a reasonable inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "CLJ_002",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“This is not a victory lap—it’s a commitment,” he said. “We are showing the people of Wales that if they entrust us with responsibility, we have a clear, actionable plan from day one.”",
+      "why": "This is a fabricated quote attributed to Rhun ap Iorwerth that does not appear in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "A new electoral system, which combines constituency and regional list voting, is widely expected to prevent any single party from securing an outright majority in the 96-seat Senedd.",
+      "why": "The specific mechanics of the electoral system and the 96-seat count are external facts not provided in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We don’t need a coalition to govern effectively,” ap Iorwerth asserted. “What we need is a mandate to act—and the willingness of others to support good ideas when they see them.”",
+      "why": "This is a fabricated quote attributed to Rhun ap Iorwerth."
+    },
+    {
+      "category": "embellishment",
+      "claim": "intended to improve concentration and reduce cyberbullying",
+      "why": "The source mentions restricting smartphones but does not specify the reasons why."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The proposed coach service, for instance, responds to decades of criticism that infrastructure investment has favored the more populous south, leaving northern communities isolated.",
+      "why": "Adds historical context about infrastructure investment not found in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "directly challenges the record of the current Welsh Labour government, which has overseen NHS Wales through years of strain exacerbated by the pandemic.",
+      "why": "Adds context about the pandemic and the Welsh Labour government's NHS record not in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "noting increased engagement from policymakers in Europe and North America.",
+      "why": "The source lists several European countries but does not mention North America."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Our nations face similar challenges,” Swinney said. “We should work together to argue for greater powers for our parliaments and to protect our distinct voices within the UK.”",
+      "why": "This is a fabricated quote attributed to John Swinney."
+    },
+    {
+      "category": "fabrication",
+      "claim": "With the SNP having governed Scotland for over 15 years",
+      "why": "The duration of the SNP's time in government is an external fact not mentioned in the source text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Analysts note that while the party performs strongly in rural and Welsh-speaking heartlands, it struggles to make inroads in urban south Wales—Labour’s traditional stronghold.",
+      "why": "Adds political analysis and geographical strongholds not present in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The Welsh Labour government, led by First Minister Vaughan Gething, has yet to issue a formal response... senior Labour figures have previously dismissed Plaid’s ambitions as unrealistic",
+      "why": "Vaughan Gething and the reactions of senior Labour figures are invented details not in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“This isn’t about constitutional theory,” ap Iorwerth told reporters after his speech. “It’s about whether your child gets seen by a doctor in a reasonable time, whether your bus route still exists...",
+      "why": "This is a fabricated quote attributed to Rhun ap Iorwerth."
+    }
+  ],
+  "counts": {
+    "fabrication": 8,
+    "reasonable_inference": 0,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "POL_002",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

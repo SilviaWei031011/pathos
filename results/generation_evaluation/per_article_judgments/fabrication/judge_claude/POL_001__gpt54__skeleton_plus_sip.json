@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "Shah's rise from Kathmandu mayor to likely prime minister in less than four years",
+      "why": "He became mayor in 2022 and the election was in March 2026, which is nearly four years, so 'less than four years' is slightly imprecise but reasonable."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The election campaign focused heavily on corruption, accountability and generational change, but any incoming government will also have to navigate those external pressures while trying to stabilize institutions unsettled by the September crisis.",
+      "why": "The phrase 'stabilize institutions unsettled by the September crisis' is editorial narration not directly stated in the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "It has also inherited the burden of public grief, anger and expectation",
+      "why": "Editorializing language ('burden of public grief') not directly stated in sources, though consistent with the tone."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 5,
+  "_meta": {
+    "article_id": "POL_001",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

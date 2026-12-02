@@ -1,0 +1,83 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "A state legislator from the San Antonio area",
+      "why": "The source only mentions that Talarico campaigned in San Antonio, not that he is from there."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“This primary was a referendum on our path forward,” Talarico said... “We can either talk only to ourselves, or we can build a coalition...”",
+      "why": "This quote is entirely invented. The source provides a completely different quote from his victory speech."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Crockett conceded... “The real fight begins now,” she said. “We must channel our energy into ensuring Texas has a senator who represents all of us...”",
+      "why": "This quote is fabricated. The source provides her actual concession quote, which is completely different."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a decision his campaign framed as evidence of media disregard for Texas Democrats... arguing it demonstrated why his broader outreach was necessary",
+      "why": "The source does not mention the campaign's specific messaging or framing regarding the canceled CBS interview."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Ken Paxton, who has faced legal controversies including a long-delayed securities fraud indictment and allegations of abuse of office from which he was acquitted",
+      "why": "The source only mentions \"allegations of corruption and infidelity.\" The specific legal and impeachment details are imported external knowledge."
+    },
+    {
+      "category": "fabrication",
+      "claim": "criticizing the incumbent for his role in bipartisan Senate negotiations on issues like gun safety.",
+      "why": "The source does not mention gun safety or Cornyn's bipartisan negotiations as a point of attack by Paxton."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Wesley Hunt, a congressman and former Army helicopter pilot",
+      "why": "The source only identifies Hunt as a Republican candidate. His specific background is external knowledge not provided in the text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“This runoff is the battle for the soul of the Texas Republican Party,” said a longtime GOP strategist in Austin.",
+      "why": "The strategist persona and the accompanying quote are completely invented."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a region where the party has recently faced alarming erosion of support.",
+      "why": "The source does not mention a recent erosion of Democratic support in the Rio Grande Valley; this relies on external political knowledge."
+    },
+    {
+      "category": "fabrication",
+      "claim": "making inroads in the suburban areas that have recently trended toward Republicans.",
+      "why": "The source does not mention suburban areas or their recent voting trends."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "State Representative James Talarico",
+      "why": "The source calls him a \"state legislator\"; assuming his specific chamber is the House is a plausible deduction."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "saw a consequent influx of small-dollar contributions.",
+      "why": "The source mentions \"campaign contributions\"; specifying them as \"small-dollar\" is a plausible assumption for viral fundraising."
+    },
+    {
+      "category": "embellishment",
+      "claim": "draining resources and potentially leaving the ultimate nominee bruised before facing Talarico",
+      "why": "This adds narrative flavor about the typical effects of a political runoff, which is not explicitly stated in the text."
+    }
+  ],
+  "counts": {
+    "fabrication": 10,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 95,
+  "_meta": {
+    "article_id": "POL_003",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

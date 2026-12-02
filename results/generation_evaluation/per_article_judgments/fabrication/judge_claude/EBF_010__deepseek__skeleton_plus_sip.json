@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Yellen concluded a high-stakes, four-day visit to China on Tuesday",
+      "why": "No source mentions Tuesday as the day the visit concluded. The scaffold and source do not specify the end day as Tuesday."
+    },
+    {
+      "category": "embellishment",
+      "claim": "setting the stage for potential U.S. trade actions in the coming months",
+      "why": "\"In the coming months\" is not specified in any source; the timeline for action is left open."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"China's buildup of factory capacity in clean-energy goods exceeds demand and is damaging producers in the United States and elsewhere,\" Yellen stated, according to a U.S. official familiar with the discussions.",
+      "why": "No source attributes this as a direct quote from Yellen via a U.S. official. The scaffold describes it as a summary, not a quote."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "analysts immediately questioned its potential to alter China's economic trajectory",
+      "why": "Supported by Kennedy's skepticism and historical precedent, but 'immediately' is an inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Chinese officials uniformly and firmly rejected Yellen's characterization",
+      "why": "\"Uniformly\" is an embellishment; the sources mention specific officials and state media but don't characterize it as uniform."
+    },
+    {
+      "category": "embellishment",
+      "claim": "framing the U.S. concerns as an attempt to suppress China's legitimate industrial advancement",
+      "why": "This framing is not explicitly stated in any source; it is an editorial characterization of the Chinese position."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Chinese EV makers, meanwhile, find themselves at the heart of a geopolitical storm",
+      "why": "Editorializing language not found in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The political context is inescapable",
+      "why": "Editorial/narrative embellishment not in sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "For China, the U.S. focus represents an unwelcome challenge to a key pillar of its economic and climate strategy",
+      "why": "Plausible inference but not explicitly stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "both sides see value in managing the relationship and preventing a free-fall",
+      "why": "Not explicitly stated in sources; editorial characterization."
+    },
+    {
+      "category": "embellishment",
+      "claim": "their core positions on industrial policy remain diametrically opposed",
+      "why": "Reasonable but editorializing language not in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "merely a brief interlude before a new chapter of economic confrontation",
+      "why": "Narrative embellishment not supported by specific source language."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 8
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 28,
+  "_meta": {
+    "article_id": "EBF_010",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

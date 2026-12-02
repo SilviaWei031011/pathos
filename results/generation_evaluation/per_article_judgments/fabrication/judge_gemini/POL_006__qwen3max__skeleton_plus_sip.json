@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "March 10, 2026",
+      "why": "The specific date of March 10, 2026, is invented; the source materials only mention 'Tuesday' ahead of November midterm elections."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“This is about forcing our colleagues across the aisle to take a public position on election integrity,” Thune told reporters after a closed-door GOP lunch at the Capitol.",
+      "why": "The quote attributed to Thune is fabricated, and the setting of speaking to reporters after a closed-door GOP lunch is invented."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The day before, during an appearance in the Oval Office, Trump claimed...",
+      "why": "The setting of Trump making these claims during an appearance in the Oval Office is invented."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“This isn’t about election security—it’s about making it harder for eligible citizens to participate,” she said in a brief statement following the vote.",
+      "why": "The quote attributed to Senator Lisa Murkowski and the detail of her releasing a brief statement following the vote are entirely fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“They’re not trying to stop fraud—they’re trying to stop voters,” Schumer said on the Senate floor. “Young people, married women who’ve changed their names, elderly citizens who can’t travel to present documents—they’ll all be caught in a bureaucratic trap.”",
+      "why": "These specific quotes attributed to Senator Chuck Schumer are fabricated. The source provides a different quote from him."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Election officials in multiple states have also warned that new penalties for registration errors could deter civic volunteers and overburden already strained local offices.",
+      "why": "The claim that election officials in multiple states have issued warnings about deterring civic volunteers and overburdening local offices is invented."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "could disproportionately affect rural residents, low-income individuals",
+      "why": "Adding rural residents and low-income individuals to the list of those disproportionately affected by in-person document requirements is a plausible inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "after the 2020 election, which Trump falsely claimed was stolen",
+      "why": "Adding context about the 2020 election and Trump's false claims is standard journalistic background, though not explicitly in the source text."
+    }
+  ],
+  "counts": {
+    "fabrication": 6,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "POL_006",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

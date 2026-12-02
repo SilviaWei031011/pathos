@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "warned of 'serious consequences' if it did not pass",
+      "why": "Trump said 'big trouble' not 'serious consequences'. The scaffold also says 'serious consequences' but the actual quote is 'big trouble'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "That approach reflects both the Senate's procedural limits and the party's internal calculations.",
+      "why": "Reasonable editorial inference from the reported facts about GOP rejecting talking filibuster and lacking votes."
+    },
+    {
+      "category": "embellishment",
+      "claim": "That unresolved question hovered over the Capitol on Tuesday",
+      "why": "Narrative color/scene-setting not directly supported by source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "putting Senate Republicans in the politically awkward position of trying to satisfy a president demanding action on a bill that leaders openly concede is expected to fail",
+      "why": "Reasonable characterization inferred from the reported facts, though 'politically awkward' is editorial framing."
+    },
+    {
+      "category": "embellishment",
+      "claim": "turning the debate into a logistical and political grind",
+      "why": "Narrative embellishment not directly stated in sources but consistent with described procedural tactics."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Nor is there evidence they have the votes within their own conference for more drastic procedural maneuvers",
+      "why": "Reasonable inference from Thune saying he lacks votes to scrap filibuster."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the central contradiction driving it: Republicans are devoting days of floor time to a bill they say is urgent, a president says is essential, and nearly everyone involved acknowledges is unlikely to pass",
+      "why": "Editorial framing/narration not contradicted but adds interpretive color beyond source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Lee urged Trump supporters on X to stay focused on the bill 'until it becomes law'",
+      "why": "Slight paraphrase; source says 'until it's passed into law' — minor wording difference but meaning preserved."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 4,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "POL_006",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

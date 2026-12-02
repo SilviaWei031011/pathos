@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "a mechanism that has attracted growing criticism from land reform campaigners",
+      "why": "The source notes the loophole is 'controversial' and quotes land reform campaigners criticizing the broader model, making this a plausible connection."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The Lost Forest has, in effect, been quietly severed from the brand that built its image around it.",
+      "why": "Narrative flavor summarizing the sale of the estate and BrewDog's departure from the project."
+    },
+    {
+      "category": "embellishment",
+      "claim": "prompted questions about whether carbon-credit expectations are still capable of underwriting the valuations that drove the buying spree of the early 2020s",
+      "why": "Stylistic phrasing that captures the source's point about the market potentially stalling, adding narrative flair about a 'buying spree'."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "ENV_002",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

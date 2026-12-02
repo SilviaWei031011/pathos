@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "one of the most closely watched criminal cases to emerge from the attack",
+      "why": "Not stated in sources but a plausible editorial characterization given the case's nature."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Those allegations are likely to be central to the prosecution's effort to show that the father was aware of warning signs",
+      "why": "Speculative narration about trial strategy not explicitly stated in sources, though reasonable."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the shooting reverberated through the local community, where victims, families, students, teachers and first responders remain closely tied to the case",
+      "why": "Narrative color not directly stated in sources, though not contradicted."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Complex and emotionally charged cases often require extended questioning of prospective jurors",
+      "why": "General editorial commentary not found in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "That arrangement underscores the balance courts often try to strike in high-profile criminal cases",
+      "why": "Editorial analysis/narration not present in source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For the families of those killed and wounded, the opening of jury selection is another milestone in a case that has remained painfully current since the attack",
+      "why": "Narrative embellishment about families' perspective not sourced."
+    },
+    {
+      "category": "embellishment",
+      "claim": "In many criminal cases, jury selection occurs in the same county where the alleged crime took place",
+      "why": "General legal commentary added by the article, not from sources."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 6
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "CLJ_007",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

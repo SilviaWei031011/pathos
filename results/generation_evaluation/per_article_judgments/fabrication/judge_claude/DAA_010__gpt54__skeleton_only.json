@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "packed roads, emptied campsites and smoke over forests",
+      "why": "Descriptive embellishment not directly stated in sources, though loosely implied by evacuation details."
+    },
+    {
+      "category": "fabrication",
+      "claim": "By 18 July, the full extent of the damage remained unclear.",
+      "why": "The specific date '18 July' is not mentioned in either the scaffold or the human source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Teste-de-Buch and Landiras became symbols of the strain placed on local communities",
+      "why": "Characterizing them as 'symbols' is editorial narration not supported by sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The evacuation of campsite guards after tourists had departed showed how even areas already cleared of visitors could not be considered safe",
+      "why": "Reasonable inference from the fact that guards were evacuated after tourists left."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the fact that some evacuees from the Mijas hills were allowed home pointed to uneven progress in the battle against the flames",
+      "why": "Plausible editorial inference from the source stating some were permitted to return."
+    },
+    {
+      "category": "embellishment",
+      "claim": "officials were left hoping that containment would come before the weather made the situation worse",
+      "why": "Narrative embellishment attributing hopes to officials without source support."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "DAA_010",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

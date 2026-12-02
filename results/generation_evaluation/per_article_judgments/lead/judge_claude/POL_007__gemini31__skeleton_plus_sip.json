@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": true,
+    "where": false,
+    "why": true,
+    "how": false
+  },
+  "matches_human_lead_type": false,
+  "differences_vs_human": "Human lead is softer/feature-style, generated lead is hard news with specific timing (Wednesday) and detailed enumeration of challenges. Generated lead is more informative but less stylistically matched.",
+  "quality_0_to_100": 78,
+  "notes": "Strong informative lead with good detail, but packs many issues into one sentence making it dense. Accurately captures key themes.",
+  "_meta": {
+    "article_id": "POL_007",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

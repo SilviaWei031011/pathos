@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "In a statement Sunday",
+      "why": "The source materials do not specify that Mayor Mamdani's statement was made on Sunday."
+    },
+    {
+      "category": "fabrication",
+      "claim": "including the 2015 Paris attacks and the 2017 Manchester Arena bombing",
+      "why": "These specific historical terrorist attacks are not mentioned in the provided source materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Although I find this protest deeply offensive, I still believe it should be permitted. What we will not tolerate is violence...”",
+      "why": "This is a fabricated quote. It paraphrases Mamdani's actual words but incorrectly places them in quotation marks."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“They acted swiftly and professionally to protect our city,” he said.",
+      "why": "This is an invented quote attributed to Mayor Mamdani."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We had already elevated our terrorism posture because of those developments,” Tisch said, “but at this time, there is no information connecting this incident to Iran...”",
+      "why": "This is a fabricated quote attributed to Commissioner Tisch, altering her actual words."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“There’s no indication they signaled their intentions beforehand,” Tisch said.",
+      "why": "This is an invented quote attributed to Commissioner Tisch."
+    },
+    {
+      "category": "fabrication",
+      "claim": "malicious damage by means of an explosive; possession of an unregistered destructive device; receipt of a firearm or destructive device by a prohibited person",
+      "why": "These specific federal charges are invented and differ from the five charges explicitly listed in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "If convicted, the charges carry potential sentences ranging from decades in prison to life.",
+      "why": "Potential sentences are not mentioned anywhere in the source materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“This could have ended very differently,” Tisch said. “We were fortunate. But fortune is not a strategy. That’s why we investigate every lead...”",
+      "why": "This is a fabricated quote that heavily alters and invents parts of Commissioner Tisch's actual statement."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "could have resulted in mass casualties",
+      "why": "A plausible inference given the devices were weapons of mass destruction and the suspect wanted to exceed the Boston Marathon bombing's casualty count."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "investigators probe the suspects’ backgrounds, digital footprints",
+      "why": "A plausible inference since the source mentions checking social media for threats."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the persistent challenge of lone-actor terrorism",
+      "why": "Adds narrative flavor about the type of terrorism, though slightly inaccurate for a pair of suspects, it is not strictly supported by the text."
+    }
+  ],
+  "counts": {
+    "fabrication": 9,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "CLJ_001",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

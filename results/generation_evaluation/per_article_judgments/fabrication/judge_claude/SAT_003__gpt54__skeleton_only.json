@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The issue has become one of the clearest examples of how generative AI is colliding with labor rights and personal control over digital identity.",
+      "why": "Editorial characterization not stated in source or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a step that complicates efforts by state lawmakers and local advocates to set their own rules for the technology",
+      "why": "Interpretive elaboration not explicitly stated in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The idea, echoed by other nonprofit leaders",
+      "why": "Source only quotes Shannon Farley; no other nonprofit leaders are quoted or referenced as echoing the idea."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Her appointment places a longtime internal leader at the helm",
+      "why": "Source says she is current president but doesn't specify how long she has been at Omidyar Network; 'longtime' is an inference."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The event information surrounding Omidyar Network's announcement notes that the Trump administration retaliated against Anthropic",
+      "why": "The article awkwardly references its own scaffold/input as 'event information,' but the underlying claim is supported by the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "SAT_003",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

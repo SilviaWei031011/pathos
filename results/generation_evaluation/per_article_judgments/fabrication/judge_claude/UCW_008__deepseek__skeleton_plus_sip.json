@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Fars News Agency described as 'semi-official'",
+      "why": "Fars News Agency is described as 'hardline' in both the scaffold and human source, not 'semi-official'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The government has not officially confirmed these casualties",
+      "why": "Neither the scaffold nor the human source article states whether the government confirmed or denied the casualties."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a familiar tactic used during the January protests to stifle organization and communication",
+      "why": "The source doesn't explicitly say internet was shut down during January protests, though it's a plausible inference from context."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The January protests, triggered by socio-economic grievances and political discontent, revealed profound fissures in Iranian society",
+      "why": "The source does not describe the specific triggers or characterize the protests as revealing 'profound fissures'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Iranian authorities have long accused foreign adversaries, including Israel, of fomenting internal dissent",
+      "why": "The source mentions authorities describing destabilization from within but doesn't explicitly state a long history of such accusations."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The current conflict has added a layer of national crisis",
+      "why": "Editorial characterization not directly supported by source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "even as they fight a war abroad",
+      "why": "The source describes a war but doesn't explicitly characterize it as being fought 'abroad'; reasonable inference from context."
+    },
+    {
+      "category": "embellishment",
+      "claim": "navigating a landscape of checkpoints, silence, and fear",
+      "why": "Narrative flourish; 'silence' is not specifically described in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "privileging voices aligned with the state",
+      "why": "Plausible inference from Mohajerani's statement about restoring access for those who can 'project the country's message abroad'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Netanyahu urged Iranians to 'rise up against the establishment'",
+      "why": "The source says 'stand up against the establishment' not 'rise up against the establishment'. The scaffold says 'rise against'."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 3,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "UCW_008",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "marked the most significant escalation yet in the fragmentation of the British hard right since Nigel Farage's Reform UK emerged as a major political force",
+      "why": "Editorializing not supported by sources; neither scaffold nor article make this superlative claim."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The choice of Great Yarmouth...appeared deliberately provocative, signalling an intention to compete directly with his former party on its own electoral ground",
+      "why": "Interpretive framing not explicitly stated in sources, though loosely implied."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "though neither was reported to have attended the Great Yarmouth rally in person",
+      "why": "Sources say they gave 'approving signals' but don't confirm or deny attendance; the article infers non-attendance."
+    },
+    {
+      "category": "embellishment",
+      "claim": "he has cultivated a public profile as a critic of Farage's leadership style and political direction",
+      "why": "Sources mention a 'bitter falling out' but don't specifically describe Lowe as cultivating a critic profile."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the history of attempted consolidation on the British far and hard right is littered with failed negotiations",
+      "why": "Sources mention 'electoral battlefield littered with failed startups' but not specifically failed merger negotiations."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the party's 2024 general election performance suggested it could absorb or outlast competitors",
+      "why": "Not stated in sources; this is editorial interpretation of Reform's 2024 performance."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "contest elections across England and beyond",
+      "why": "Sources say 'national party' but don't specify 'beyond England'; scaffold mentions Scotland as a secondary location."
+    },
+    {
+      "category": "embellishment",
+      "claim": "while positioning himself as an alternative vehicle for voters who want a harder or different brand of right-wing politics",
+      "why": "Reasonable but not explicitly stated in sources; editorial characterization."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 5
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "POL_004",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Dan Fredinburg, a 33-year-old Google executive",
+      "why": "The age '33' is not mentioned in either the scaffold or the human source article. This is an invented detail."
+    },
+    {
+      "category": "embellishment",
+      "claim": "with the route to base camp destroyed",
+      "why": "Neither source says the route was 'destroyed'; they say the couple were 'cut off' from base camp."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Rescue helicopters, operating in challenging conditions",
+      "why": "Sources mention helicopter rescues but do not describe 'challenging conditions' explicitly, though it is a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "with communication sporadic and the threat of further avalanches high",
+      "why": "Not directly stated in sources; inferred from context but adds unsupported narrative detail."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the treacherous Khumbu Icefall below the camp",
+      "why": "Sources mention 'icefall team below' but do not name it 'Khumbu Icefall'; this is common knowledge but not in the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "A spokesperson said he was 'in shock'",
+      "why": "Source says his Twitter account was 'being administered from the UK'; calling this a 'spokesperson' is an embellishment."
+    },
+    {
+      "category": "fabrication",
+      "claim": "David Cameron pledged the UK would 'do everything possible to help'",
+      "why": "The actual quote is 'do all it could to help' — 'everything possible' is a misquote."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "They later managed to travel by bus to Sikkim, India",
+      "why": "Sources say 'made it to Sikkim by bus' but do not specify 'India'; Sikkim is in India, so this is a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "As night fell on Sunday, the scale of the tragedy was still unfolding... their dreams of reaching the summit overtaken by a struggle for survival",
+      "why": "Narrative embellishment not supported by specific source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a desperate need for information about friends and colleagues still missing in the ice and snow",
+      "why": "Dramatic narrative flourish not directly supported by the sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "all team members had been accounted for as of Saturday night",
+      "why": "Source says 'last night'; article specifies 'Saturday night' which is a reasonable inference from the timeline."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 4,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 25,
+  "_meta": {
+    "article_id": "DAA_008",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

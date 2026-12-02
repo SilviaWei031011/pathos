@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“There are always lessons to be drawn in these tragic circumstances.”",
+      "why": "Fabricated quote attributed to Wes Streeting; the source actually says 'since there is always more to learn.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "“People were effectively operating in the dark,” she said.",
+      "why": "Fabricated quote attributed to Dr. Frost; the source actually says 'We're totally in the dark.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Two or more cases should automatically raise a red flag,” he said. “I have not seen an outbreak like this in 40 years.”",
+      "why": "Fabricated quotes attributed to Paul Hunter; they are altered from his actual quotes in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Our teams worked rapidly and continuously over the weekend,” she said. “When patients are critically unwell, gathering detailed exposure histories becomes a significant challenge.”",
+      "why": "Fabricated quotes attributed to Dr. Amirthalingam; they are altered from her actual statements in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "13 others required hospital treatment, some in intensive care.",
+      "why": "The source material does not mention any patients being placed in intensive care."
+    },
+    {
+      "category": "fabrication",
+      "claim": "preventive antibiotics distributed to hundreds deemed at risk.",
+      "why": "The source does not specify that 'hundreds' of people received preventive antibiotics."
+    },
+    {
+      "category": "embellishment",
+      "claim": "sometimes killing within hours of symptom onset",
+      "why": "Medical detail added for dramatic effect that is not present in the provided source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“There was no clear pathway,” she said. “Families were calling us in panic, and we didn’t have the answers they needed.”",
+      "why": "Completely fabricated quotes attributed to Dr. Frost."
+    },
+    {
+      "category": "fabrication",
+      "claim": "preliminary indications suggest it may be a vaccine-preventable type. Vaccination programs for meningitis exist in the UK for several strains...",
+      "why": "Invented facts about the specific strain and UK vaccination programs that are not found in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We owe it to the families affected—and to the public—to understand exactly what happened,” he said. “That review will happen, and its findings will inform future preparedness.”",
+      "why": "Completely fabricated quotes attributed to Wes Streeting."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the number of new suspected cases appears to be declining",
+      "why": "Invented fact; the source does not state the current trajectory or decline of suspected cases."
+    }
+  ],
+  "counts": {
+    "fabrication": 10,
+    "reasonable_inference": 0,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "HEA_010",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

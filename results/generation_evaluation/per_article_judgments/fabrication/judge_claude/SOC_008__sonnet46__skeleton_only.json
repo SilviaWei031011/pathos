@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "findings published by Save the Children on 20 May 2021",
+      "why": "The specific date '20 May 2021' is not stated in either the scaffold or the human source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The publication has prompted urgent calls...and has drawn a sharp response from local leaders, charities and child poverty campaigners who say the figures represent a failure that was years in the making.",
+      "why": "While calls for action are supported, 'a failure that was years in the making' is editorializing not directly in the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Communities that were already economically marginalised appear to have been hardest hit.",
+      "why": "The sources say north/west Wales saw sharpest rises linked to stagnant incomes but don't describe them as 'economically marginalised'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We want to reduce inequality,\" Thomas said, \"but we need support from both governments to do so.\"",
+      "why": "This is presented as a direct quote but the source says he was 'determined to fight inequality' and 'needed help', not these exact words."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The figures published this week, she noted, capture only the situation before the first lockdown",
+      "why": "Simmonds is not quoted saying this specific statement in the sources; the temporal framing is attributed to her without support."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "rising living costs and the inadequacy of in-work support as the underlying drivers of the problem",
+      "why": "Sources mention stagnant incomes but don't explicitly cite 'rising living costs' or 'inadequacy of in-work support' as drivers."
+    },
+    {
+      "category": "embellishment",
+      "claim": "push unemployment higher, shutter businesses and drive millions of people onto emergency government support",
+      "why": "General pandemic effects not specifically discussed in the source articles."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a benefit that many low-income working families depend on as their primary financial safety net",
+      "why": "Universal Credit's role as 'primary financial safety net' is not described in the sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "neither acknowledged that those measures had proved sufficient to reverse the trend",
+      "why": "Plausible editorial inference but not explicitly stated in the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "It is measured in meals skipped, heating turned down and opportunities quietly foreclosed.",
+      "why": "Poetic closing line not directly supported by source material, though it echoes reported hardships."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 28,
+  "_meta": {
+    "article_id": "SOC_008",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

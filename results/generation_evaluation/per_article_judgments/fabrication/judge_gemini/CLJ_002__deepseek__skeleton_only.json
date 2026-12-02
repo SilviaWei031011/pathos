@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“The scale has become so large, the violence so extreme, and the intimidation so pervasive that we are at a tipping point,” said Willocx",
+      "why": "This is a fabricated quote attributed to Bart Willocx that does not appear in the provided source text or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "A spate of shootings in Brussels, including assassinations in broad daylight",
+      "why": "The source mentions a spate of shootings in Brussels, but the specific detail of \"assassinations in broad daylight\" is added flavor not supported by the text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the anonymous judge’s letter posed a haunting, unresolved question: has intimidation already begun to subconsciously influence judicial decisions",
+      "why": "The source attributes the concern about unconscious influence on judges to Prosecutor General Guido Vermeiren, not the anonymous judge's letter."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“This is not a Belgian problem alone; it is a European one,” said Vermeiren. “The port is our geography, but the criminal enterprises are borderless. Their corruption and violence infect our entire society.”",
+      "why": "This is a completely fabricated quote attributed to Guido Vermeiren that is not found in the source material."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 0,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "CLJ_002",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

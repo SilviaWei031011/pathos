@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "A full plenary debate requires more extensive parliamentary time, allowing for broader speeches, procedural hurdles, and heightened public scrutiny.",
+      "why": "The source says the plenary debate will slow progress but does not detail specific procedural elements like broader speeches or heightened scrutiny."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the opposition effectively pulled the legislation off its fast-track committee route",
+      "why": "Source says the request was made and vote occurred, but 'effectively pulled' implies finality not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "highly organized opposition from certain women's rights groups",
+      "why": "The source mentions opposition from The Alliance Against the Erasure of Women but does not describe it as 'highly organized'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "raised the minimum age for self-determination without parental consent or medical oversight from 12 to 14",
+      "why": "Source says the age of self-determination was raised from 12 to 14, but does not specify it was 'without parental consent or medical oversight'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "any crimes committed before a legal gender change is formalized would still be prosecuted under the gender status the individual held at the time of the offense",
+      "why": "The bill says a registry change doesn't alter the prior legal framework, but the article's specific interpretation about prosecution timing is not in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Following the Thursday evening vote, the Equality Ministry stated that it was actively pushing to have the bill debated in a single plenary session",
+      "why": "Source says the Ministry pushed for one session but doesn't specify the statement came 'following' the Thursday vote."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the ministry hopes to mitigate the opposition's delay tactics",
+      "why": "Source does not characterize the People's Party request as 'delay tactics'; this is editorial framing."
+    },
+    {
+      "category": "embellishment",
+      "claim": "has injected significant uncertainty into whether the landmark bill can secure approval",
+      "why": "Source says it 'could jeopardise its chances' but 'significant uncertainty' and 'landmark' are embellishments."
+    },
+    {
+      "category": "fabrication",
+      "claim": "two years of continuous hormone treatment",
+      "why": "Source says 'two years of hormone therapy' — the word 'continuous' is added and not in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "where lawmakers have also been embroiled in deeply polarizing debates over the removal of medical requirements for legal gender changes",
+      "why": "Source only mentions Scotland has a similar bill being debated; it doesn't describe the debate as 'deeply polarizing' or specify details."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "theoretically preventing abusers from using a gender transition to bypass gender-violence laws",
+      "why": "This is a reasonable inference from the bill's safeguard language, though not explicitly stated in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "their hopes for a demedicalized path to legal recognition caught in the crossfire of Spain's deeply divided political arena",
+      "why": "Dramatic narrative framing not present in the source article."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 1,
+    "embellishment": 8
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 22,
+  "_meta": {
+    "article_id": "CLJ_010",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

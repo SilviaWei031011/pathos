@@ -1,0 +1,93 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "September 1, 2025",
+      "why": "The date of the article is invented; the source text does not specify this date."
+    },
+    {
+      "category": "fabrication",
+      "claim": "approximately 40 kilometers southeast of Jalalabad",
+      "why": "Contradicts the source, which states the epicenter was 27 kilometers east-northeast of Jalalabad."
+    },
+    {
+      "category": "fabrication",
+      "claim": "civil defense workers, army soldiers, and local volunteers were working together",
+      "why": "The source does not mention these specific groups participating in the rescue efforts."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Grandi said in a statement from Geneva",
+      "why": "The source explicitly states that Grandi wrote his comments on X (formerly Twitter), not in a statement from Geneva."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Islamabad, located just over 100 kilometers east of the epicenter",
+      "why": "The distance provided is invented and not supported by the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "6.1-magnitude quake in June 2022 that killed more than 1,000 people in Paktika and Khost provinces",
+      "why": "This specific historical earthquake is not mentioned in the source text, which only references an October 2023 quake."
+    },
+    {
+      "category": "fabrication",
+      "claim": "I pulled my nephew out alive, but my sister and her children are still under the stones",
+      "why": "This is a completely fabricated quote not found in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Medical tents have been erected in open fields near Jalalabad, and field hospitals are being set up",
+      "why": "The source mentions transporting injured to hospitals via the airport, but does not mention medical tents or field hospitals."
+    },
+    {
+      "category": "fabrication",
+      "claim": "with winter approaching",
+      "why": "The source does not mention the season or approaching winter."
+    },
+    {
+      "category": "embellishment",
+      "claim": "cut off by landslides",
+      "why": "While plausible for a mountainous earthquake, landslides are not specifically mentioned in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Indian tectonic plate collides with the Eurasian plate",
+      "why": "Geological context added for flavor, but not present in the source text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "sanctions, banking restrictions, and concerns over governance",
+      "why": "External political and economic context added that is not supported by the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "working under flashlights and headlamps",
+      "why": "Narrative flavor added to describe the night rescue operations, not in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "shortages of beds, surgical supplies, and trained personnel",
+      "why": "A plausible inference given the mass casualties and the IFRC's call for emergency healthcare and medical supplies."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Taliban government, which has controlled Afghanistan since August 2021",
+      "why": "A widely known fact that provides accurate context for the Taliban government mentioned in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 9,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "DAA_004",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

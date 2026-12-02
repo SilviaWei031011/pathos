@@ -1,0 +1,113 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "the first known instance of a nation-state deliberately targeting commercial cloud infrastructure during peacetime",
+      "why": "The source article describes this as occurring 'during wartime,' not 'during peacetime.' This directly contradicts the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Within minutes, a second AWS data centre in the UAE was hit",
+      "why": "The source says 'soon after,' not 'within minutes.' 'Within minutes' is a specific time claim not supported by the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Later that day, a third facility in Bahrain was reported to be compromised",
+      "why": "Source says 'Then' (implying shortly after), not 'Later that day.' The timing is fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Amazon...acknowledged 'significant disruptions' to its Middle East (Bahrain) and UAE regions",
+      "why": "The quoted phrase 'significant disruptions' and the specific acknowledgment are not in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Amazon responded swiftly, advising customers to 'secure or move their data outside the region.'",
+      "why": "The exact quote 'secure or move their data outside the region' is fabricated; source says 'secure their data away from the region.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "making it relatively expensive compared to traditional hubs",
+      "why": "Ranking 44th out of 52 in MOST EXPENSIVE means it's relatively cheap, not expensive. The article inverts the meaning."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Eric Schmidt warned years ago",
+      "why": "Source says Schmidt made the suggestion 'last year,' not 'years ago.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "former U.S. President Donald Trump",
+      "why": "Source material indicates Trump is the current president (his administration is active), not 'former.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "As of midweek, AWS had not restored full operations in the affected regions",
+      "why": "No information in the source about restoration status midweek. This is invented."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the Biden administration faces pressure to reassure Gulf allies amid escalating regional tensions",
+      "why": "Source indicates Biden is the former president; Trump is current. This claim is invented and contradictory."
+    },
+    {
+      "category": "fabrication",
+      "claim": "U.S. officials have not commented publicly on possible retaliatory measures",
+      "why": "No information about U.S. officials' comments on retaliatory measures in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Iran knows exactly where these cables run...Disrupting data centres is one thing; cutting physical connectivity would be far worse",
+      "why": "This quote is attributed to Gorman but the cable/Strait of Hormuz analysis was from Lehdonvirta in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Ride-share apps failed to load, food delivery platforms displayed error messages, and mobile banking transactions timed out",
+      "why": "Source says people couldn't use these services but doesn't specify error messages or timeouts."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The incident has sent shockwaves through the global tech and investment communities",
+      "why": "Dramatic characterization not directly stated in source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "AWS operates critical cloud infrastructure for governments, enterprises, and startups across the Gulf",
+      "why": "Not explicitly stated but reasonably inferred from the scale of disruption described."
+    },
+    {
+      "category": "embellishment",
+      "claim": "concerns linger about potential follow-up strikes",
+      "why": "Source discusses future threat possibility but 'concerns linger' is editorial embellishment."
+    },
+    {
+      "category": "fabrication",
+      "claim": "specializing in infrastructure risk",
+      "why": "Source describes Zephr.xyz as 'a technology firm that is a contractor to the US air force,' not as specializing in infrastructure risk."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The ambition isn't dead...But Tehran just demonstrated it can reach into the heart of Gulf digital life with off-the-shelf drones",
+      "why": "This is a fabricated quote attributed to Gorman; not found in source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "secondary damage to sensitive equipment",
+      "why": "Source says water caused 'additional damage' but doesn't specify 'sensitive equipment.'"
+    }
+  ],
+  "counts": {
+    "fabrication": 13,
+    "reasonable_inference": 1,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 72,
+  "_meta": {
+    "article_id": "SAT_001",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Unidas Podemos, the junior coalition partner",
+      "why": "The source text identifies Unidas Podemos as a coalition partner but does not specify that it is the 'junior' partner."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Supporters point to that provision as evidence that the law is not designed to let defendants escape accountability for earlier acts.",
+      "why": "The source notes the bill includes this provision to address the issue, making it a reasonable inference that supporters use it as a counterargument."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "while supporters say those warnings are overstated and are being used to block basic civil recognition for transgender people.",
+      "why": "The source does not explicitly quote supporters saying the warnings are overstated to block recognition, but it is a plausible summary of their stance."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "CLJ_010",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

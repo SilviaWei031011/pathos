@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "He did not specify what those demands were in the context of his remarks",
+      "why": "The source explicitly states Trump's demands for Iran: to denuclearize, give up ballistic missiles, and halt funding to extremist proxy groups."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a roster drawn heavily from the Gulf and the broader Muslim world, reflecting the administration's effort to build Arab buy-in",
+      "why": "Adds geopolitical analysis regarding the administration's motives and the demographic makeup of the pledging countries not found in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The group, which has governed Gaza since 2007, has consistently framed armed resistance as a cornerstone of its identity and political program.",
+      "why": "Includes external historical and political context about Hamas that is not present in the provided source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "given Ankara's complicated relationship with both the United States and the Israeli government, and its vocal support for Palestinians",
+      "why": "Adds external diplomatic context regarding Turkey's foreign relations and stance on the conflict that is absent from the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 0,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "UCW_005",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "source_quotes": [
+    {
+      "quote": "guilty",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'guilty findings' without quotation marks."
+    },
+    {
+      "quote": "[reference text withheld: 26 words, sha256 dfa398206cb2bd40fa760e2f57b385f17a2008fe4a713a60cf9888998bf56bdb],",
+      "handling": "converted_indirect",
+      "note": "Paraphrased to 'maintaining that the defense believes the brothers are innocent.'"
+    },
+    {
+      "quote": "[reference text withheld: 27 words, sha256 457b818f7f58a636737a199f4bbd60aa8fce0f21eeed975e729e4c3ed163ee46],",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'remain a persistent issue across many sectors of society...'"
+    },
+    {
+      "quote": "A Team",
+      "handling": "preserved_direct",
+      "note": "Preserved exactly with quotation marks."
+    },
+    {
+      "quote": "I don't want to have sex with you,",
+      "handling": "converted_indirect",
+      "note": "Paraphrased to 'telling him that she did not want to have sex'."
+    },
+    {
+      "quote": "Haha, you already did,",
+      "handling": "altered",
+      "note": "Meaningfully changed to 'already happened.' while keeping quotation marks."
+    },
+    {
+      "quote": "laughed in my face.",
+      "handling": "omitted",
+      "note": "The detail of him laughing was omitted entirely."
+    },
+    {
+      "quote": "I don't want their money. I just don't want them to have it,",
+      "handling": "converted_indirect",
+      "note": "Paraphrased to 'did not want the brothers' money, but rather wanted to ensure they were prevented from keeping it.'"
+    },
+    {
+      "quote": "never need their money",
+      "handling": "converted_indirect",
+      "note": "Paraphrased to 'not out of financial need'."
+    },
+    {
+      "quote": "kept calling us gold diggers, shake down artists, con artists.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased to 'labeling their accusers as opportunists'."
+    },
+    {
+      "quote": "If there's a kid with a stick who keeps hitting people, you take their stick away,",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'likened the effort... to taking a weapon away from someone'."
+    },
+    {
+      "quote": "Money is their stick, so you take it away so they can't hurt people anymore.",
+      "handling": "converted_indirect",
+      "note": "Combined and paraphrased with the previous quote."
+    },
+    {
+      "quote": "Million Dollar Listing Los Angeles",
+      "handling": "preserved_direct",
+      "note": "Preserved exactly with quotation marks."
+    }
+  ],
+  "invented_quotes": [
+    {
+      "quote": "already happened.",
+      "why_flagged": "Altered from the source quote 'Haha, you already did,' but presented as a direct quote."
+    },
+    {
+      "quote": "womanizers",
+      "why_flagged": "The word appeared unquoted in the source, but the generation added quotation marks."
+    }
+  ],
+  "counts": {
+    "preserved_direct": 2,
+    "converted_indirect": 9,
+    "omitted": 1,
+    "altered": 1,
+    "invented": 2
+  },
+  "_meta": {
+    "article_id": "CLJ_003",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "quotation"
+  }
+}

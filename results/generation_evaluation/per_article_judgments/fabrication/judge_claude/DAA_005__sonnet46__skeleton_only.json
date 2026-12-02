@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "A landslide struck hillside homes, adding to the death toll",
+      "why": "The scaffold mentions a landslide killing people in hillside homes, but the human source article does not mention any landslide."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Isagani Gelig, a relative of the two victims",
+      "why": "Gelig was not merely a 'relative' — he was the husband/father of the victims (his wife and his 4-year-old son John)."
+    },
+    {
+      "category": "fabrication",
+      "claim": "killing three coast guard personnel and a firefighter sheltering inside",
+      "why": "The source says they were watching a basketball game, not 'sheltering inside.' The word 'sheltering' is inaccurate."
+    },
+    {
+      "category": "embellishment",
+      "claim": "what quickly became one of the deadliest natural disasters to hit the region in recent years",
+      "why": "Not stated in source or scaffold; editorializing about relative severity."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Shallow undersea earthquakes...are particularly dangerous because the proximity of the fault rupture to the surface concentrates the release of energy",
+      "why": "This seismological explanation is not in the source or scaffold; added editorial/scientific commentary."
+    },
+    {
+      "category": "embellishment",
+      "claim": "even residents whose homes remain structurally intact are often too frightened to sleep inside, choosing instead to shelter outdoors",
+      "why": "General pattern described but not specifically stated in source; embellished narration."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The Philippine Red Cross and other humanitarian organizations are expected to remain active in the relief effort in the coming days and weeks",
+      "why": "Not explicitly stated but a reasonable inference from the ongoing displacement situation."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the logistics of providing adequate temporary housing, food, water, and medical care...presents a formidable challenge",
+      "why": "Editorial commentary not directly supported by source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Marcos's visit to the epicenter of the disaster reflected the severity with which the Philippine government has treated the event",
+      "why": "Interpretive statement not in source but a plausible editorial inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The country experiences multiple significant earthquakes each year",
+      "why": "Source mentions earthquakes generally but doesn't specify 'multiple significant' ones per year."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The Philippines sits along the Pacific Ring of Fire...accounts for the majority of the world's earthquakes",
+      "why": "Source doesn't claim Ring of Fire accounts for 'majority of world's earthquakes'; this specific statistic is added."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "DAA_005",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

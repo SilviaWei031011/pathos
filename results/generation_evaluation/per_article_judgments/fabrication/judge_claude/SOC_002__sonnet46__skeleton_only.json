@@ -1,0 +1,103 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"People are scared,\" he said. \"They don't want to bring their children somewhere they don't feel is safe.\"",
+      "why": "This quote attributed to Mohammed is not found in the source article. His actual quotes are different."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"They want us to feel like we don't belong here,\" Omar said. \"That is the message being sent.\"",
+      "why": "This quote attributed to Hassan Omar is fabricated; not found in the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The city is trying to send a message that Columbus is a place where everyone can feel safe,\" Musa said.",
+      "why": "This quote attributed to Kawther Musa is fabricated; her actual quotes in the source are different."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"People are coming to us every day asking what will happen to them,\" he said. \"We don't always have answers.\"",
+      "why": "This quote attributed to Omar is fabricated; not found in the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We built something here,\" he said of his community and his business. \"We are not going anywhere. But right now, people are afraid, and that is real.\"",
+      "why": "This quote attributed to Mohammed is fabricated; not found in the source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Abukar Mohammed had operated his business for years serving the city's large Somali American community",
+      "why": "Source says he was struggling financially to open the daycare; it was not yet open when intimidation started."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The men who circled his building have not returned in recent weeks",
+      "why": "The source does not state whether the men stopped returning or not."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The break-in on New Year's Day remains unresolved",
+      "why": "The source does not mention whether the break-in investigation was resolved or not."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Columbus has long been considered a center of Somali American life in the Midwest",
+      "why": "Source mentions ~60,000 Somali community and ~500 businesses but doesn't explicitly call it a 'center of Somali American life in the Midwest'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the community has built businesses, mosques, schools, and civic organizations",
+      "why": "Mosques are not mentioned in the source article."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Somalia, despite some political progress in recent years",
+      "why": "Source does not mention political progress; this is added editorial context."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Human rights organizations have consistently argued that conditions there do not support the safe return of refugees",
+      "why": "Source doesn't mention human rights organizations making this argument, though it's a plausible inference from the context given."
+    },
+    {
+      "category": "embellishment",
+      "claim": "amplifying the sense among residents that the harassment carried an organized character",
+      "why": "Source doesn't explicitly describe residents perceiving the harassment as 'organized' in character."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Somali-owned shops and restaurants saw customer numbers drop sharply",
+      "why": "Source mentions Somali-owned businesses struggling but does not specifically mention 'shops and restaurants'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "operating was impractical",
+      "why": "Source says schools closed due to low attendance but doesn't characterize it as 'impractical to operate'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "measures that immigrant advocacy groups have strongly opposed",
+      "why": "Source does not mention immigrant advocacy groups opposing these measures, though it's a plausible inference."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "which aligns Columbus with other so-called sanctuary city policies adopted in urban centers across the country",
+      "why": "Source does not mention sanctuary city policies or comparisons to other cities."
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 5,
+    "embellishment": 7
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 52,
+  "_meta": {
+    "article_id": "SOC_002",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

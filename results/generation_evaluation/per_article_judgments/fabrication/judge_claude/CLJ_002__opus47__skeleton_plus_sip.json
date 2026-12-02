@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "one of their starkest warnings yet",
+      "why": "Superlative characterization not directly supported by source materials, though not contradicted."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Europe's second-largest port",
+      "why": "Neither the scaffold nor the human source article specifies Antwerp's ranking among European ports."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a striking acknowledgement from a senior prosecutor",
+      "why": "Editorial characterization not present in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the anonymous investigative judge whose October letter jolted public debate",
+      "why": "The letter's impact on public debate is a plausible inference but not explicitly stated in the sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "When bribery and intimidation of adult workers fails, gangs turn to children",
+      "why": "The source describes both tactics but does not frame child recruitment as a fallback when adult coercion fails."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "CLJ_002",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

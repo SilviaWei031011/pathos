@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The spread of those effects shows how a localised flood emergency can quickly become a national logistical problem in a country where one main road carries much of the north-south movement of goods.",
+      "why": "Editorial analysis/commentary not directly stated in source materials, though it is a reasonable inference from the facts provided."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Marracuene has become a stark example of the compound pressures disasters can bring",
+      "why": "Editorializing/narrative framing not present in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "no final count has been given for how many people still need evacuation",
+      "why": "Not explicitly stated but reasonably inferred from the provisional nature of data and ongoing rescue operations."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 5,
+  "_meta": {
+    "article_id": "DAA_006",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

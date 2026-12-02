@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The initiative, named to signify that time is running out",
+      "why": "The explanation of the campaign name's meaning is not stated in the source or scaffold, though it is a plausible interpretation."
+    },
+    {
+      "category": "embellishment",
+      "claim": "frequently coordinated by cartel figures operating out of safe havens such as Dubai",
+      "why": "The source mentions Dubai as part of the criminal network but does not specifically say 'cartel figures operating out of safe havens such as Dubai'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the hack provided police with an unprecedented, unfiltered look into the communications of criminal networks",
+      "why": "Source says it gave 'real-time insight' but 'unfiltered' is an inference not directly supported."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Processing thousands of complex, high-security organized crime cases has pushed the Antwerp and Limburg courts to the breaking point",
+      "why": "Source says courts are at 'breaking point' due to underfunding; linking it specifically to Sky ECC caseload is an inference."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the intelligence windfall from the Sky ECC breach led to a historic wave of arrests, but it also flooded the Belgian justice system with a staggering caseload",
+      "why": "The source doesn't explicitly say the Sky ECC case 'flooded' the system, though it's a plausible inference from the numbers."
+    },
+    {
+      "category": "embellishment",
+      "claim": "placing the nation's courts and law enforcement agencies under intolerable pressure",
+      "why": "The word 'intolerable' is editorializing not directly supported by the source language."
+    },
+    {
+      "category": "embellishment",
+      "claim": "an epidemic of kidnappings, torture, and massive money laundering operations",
+      "why": "'Epidemic' and 'massive' are embellishments; source mentions these crimes but without such characterization."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Ironically, the current crisis within the Belgian judiciary is partly the result of a massive law enforcement triumph",
+      "why": "The characterization of irony and framing the crisis as a result of the Sky ECC success is editorial narration."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 5
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "CLJ_002",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "It also reflects a market calculation: that some consumers may now want reassurance that what they are buying, reading or watching was created by people",
+      "why": "Infers consumer demand for reassurance as a market driver, which is a logical extension of the source's mention of consumer confusion and trust."
+    },
+    {
+      "category": "embellishment",
+      "claim": "at a time when AI tools are increasingly discussed for script development, image generation and other production tasks.",
+      "why": "Adds specific examples of AI use in film production (script development, image generation) not explicitly detailed in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "leaving unanswered questions about whether it is based on author declaration, editorial review, technical analysis or some combination of methods.",
+      "why": "Expands on Faber and Faber's lack of explanation by listing hypothetical verification methods."
+    },
+    {
+      "category": "embellishment",
+      "claim": "If it relies on technical detection tools, it may run into the well-known limits of AI detection, especially as models improve",
+      "why": "Introduces the concept of the 'well-known limits of AI detection' and improving models, which adds analytical flavor not in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Does it also exclude AI-assisted editing, spellchecking, transcription or design tools? Does a work remain “human written” if an author used AI for research",
+      "why": "Poses rhetorical questions about specific AI tools (spellchecking, transcription, research) to illustrate the complexity of defining 'AI-free'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Just as earlier eras produced labels around organic food, fair trade or sustainability",
+      "why": "The source only mentions 'Fair Trade'; the generation adds 'organic food' and 'sustainability' as parallel examples."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 5
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "SAT_008",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

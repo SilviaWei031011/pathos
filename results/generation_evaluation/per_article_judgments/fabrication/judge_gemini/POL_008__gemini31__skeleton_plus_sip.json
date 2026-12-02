@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "the Conservatives have agreed to retire a corresponding number of their existing life peers",
+      "why": "The source materials state the Conservatives agreed to retire 'some' existing life peers, not a 'corresponding number' (which implies exactly 15)."
+    },
+    {
+      "category": "embellishment",
+      "claim": "behind closed doors, Labour and the Conservative Party have brokered a transitional deal",
+      "why": "The source does not specify that the deal was brokered 'behind closed doors', adding dramatic flair to the negotiation process."
+    },
+    {
+      "category": "embellishment",
+      "claim": "sparking both quiet relief and fierce criticism",
+      "why": "The phrase 'quiet relief' adds narrative flavor that is not explicitly supported by the text, though it is a plausible description of the reaction."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 0,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 20,
+  "_meta": {
+    "article_id": "POL_008",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

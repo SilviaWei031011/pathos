@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Oxygen Conservation paid £8.85 million for the 6,080-hectare estate",
+      "why": "The article conflates Kinrara with Dorback. Dorback is 6,080 hectares; Kinrara's size is not stated as 6,080 hectares in the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "\"The danger with this model is that once you've monetised the carbon, the profits are captured by the corporate owner, who may then look to sell the asset on quickly,\" Doble said.",
+      "why": "This is a paraphrased/reworded version of Doble's actual quote, presented as a direct quotation. The exact wording differs from the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The Kinrara deal closed just months before BrewDog's separate, controversial sale of brewery assets",
+      "why": "The sale was in October last year and the brewery deal emerged on Monday; 'just months before' is a plausible inference but not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the project was quietly shelved",
+      "why": "The word 'quietly' is not supported by the sources; it adds narrative color without evidence."
+    },
+    {
+      "category": "embellishment",
+      "claim": "As one chapter of the Lost Forest ends, the future of Kinrara—and the landscape of carbon-driven land use—remains firmly rooted in this uncertain ground.",
+      "why": "Narrative flourish not supported by source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The core value for Oxygen, however, appears to lie not in the land alone but in the transferred carbon assets",
+      "why": "Plausible editorial inference from the numbers but not explicitly stated in sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the initial investor fervour may be waning",
+      "why": "Reasonable inference from the evidence presented but not a direct claim in the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a niche market that saw investors flock to Highland estates for carbon credit generation",
+      "why": "The characterization of investors 'flocking' is narrative embellishment not directly stated in sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "He contends that future liabilities, such as long-term maintenance of woodlands, fall to subsequent owners",
+      "why": "Doble's quote mentions liability shifting to next owner; 'long-term maintenance of woodlands' is a reasonable but specific inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 4,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "ENV_002",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

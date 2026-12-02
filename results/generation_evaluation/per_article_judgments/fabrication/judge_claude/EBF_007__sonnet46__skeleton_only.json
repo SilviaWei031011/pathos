@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "the plans represent Beijing's most explicit acknowledgment yet that the country's traditional reliance on export-led growth carries mounting risks",
+      "why": "Neither the scaffold nor the source article characterize these plans as the 'most explicit acknowledgment yet.' This is editorializing."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the leadership of President Xi Jinping is preparing for a prolonged period of friction with the United States and other trading partners",
+      "why": "The source discusses trade tensions but does not state the leadership is 'preparing for a prolonged period of friction.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "efforts have accelerated in the United States, Australia, Canada, and elsewhere to develop domestic rare earth industries",
+      "why": "The source mentions 'the U.S. and other countries' but does not specifically name Australia or Canada."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "China's continued dependence on foreign-made engines for many of its aircraft has been a source of strategic discomfort for the leadership",
+      "why": "The source mentions the U.S. temporarily cut off Western-supplied engines for the C919, making this a plausible inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Beijing appears determined to maintain its lead during that transition and to treat its rare earth dominance as a form of economic and geopolitical leverage",
+      "why": "The source says China should 'maintain its competitive edge' but does not frame it as 'geopolitical leverage.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "Capital Economics has noted that China's economic decisions affect jobs around the world",
+      "why": "The source attributes the 'jobs around the world' observation to the article's own narrative, not to Capital Economics specifically."
+    },
+    {
+      "category": "embellishment",
+      "claim": "language that suggests a dissatisfaction with incremental progress and an appetite for more fundamental advances",
+      "why": "This interpretation of Xi's language is not supported by the source; it is editorial characterization."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "introduced and expanded over recent years by successive American administrations",
+      "why": "The source mentions U.S. restrictions on Chinese access to advanced tech but doesn't explicitly say 'successive administrations.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "consumer confidence has been weakened by years of property market stress and pandemic-era disruption",
+      "why": "The source mentions 'prolonged economic weakness' depressing confidence but does not specifically cite property market stress or pandemic disruption."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a component that has long remained a weak point in China's aerospace program",
+      "why": "The source discusses jet engine development goals but does not characterize engines as a 'long weak point.'"
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 25,
+  "_meta": {
+    "article_id": "EBF_007",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

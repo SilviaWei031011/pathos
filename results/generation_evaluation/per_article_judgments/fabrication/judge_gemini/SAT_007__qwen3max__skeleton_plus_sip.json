@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "April 2024",
+      "why": "The specific month and year of publication are not provided in the source texts."
+    },
+    {
+      "category": "embellishment",
+      "claim": "LONDON —",
+      "why": "A standard journalistic dateline added for flavor, not explicitly supported by the text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We are in a position where we have overcommitted,\" she said",
+      "why": "This is a fabricated direct quote; the source only quotes her referring to \"an overabundance of ambition\"."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Labour MP Chi Onwurah",
+      "why": "The source texts do not mention her political party affiliation."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"unable to track whether curiosity-driven work in fields like particle or nuclear physics is being reduced.\"",
+      "why": "This is a paraphrased statement presented as a direct quote; the exact wording differs in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "High-Luminosity LHC upgrade",
+      "why": "The specific name of the LHC upgrade is not mentioned in the source texts, which only say \"one of the Large Hadron Collider's next major upgrades.\""
+    },
+    {
+      "category": "fabrication",
+      "claim": "trillion-dollar industries",
+      "why": "The source explicitly states \"multi-billion pound industries\", making this an exaggerated and incorrect figure."
+    },
+    {
+      "category": "fabrication",
+      "claim": "from medical imaging to data analytics",
+      "why": "These specific examples of industries relying on the research are invented and not found in the source material."
+    }
+  ],
+  "counts": {
+    "fabrication": 7,
+    "reasonable_inference": 0,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "SAT_007",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

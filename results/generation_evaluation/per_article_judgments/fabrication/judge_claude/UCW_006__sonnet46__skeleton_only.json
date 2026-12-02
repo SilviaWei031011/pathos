@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"We want them to continue,\" Oman's Foreign Minister Badr al-Busaidi... said publicly",
+      "why": "This is a fabricated quote. Al-Busaidi's actual quotes in the source article are different from this."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Rubio would discuss Iran and other regional issues with Israeli officials, including Prime Minister Benjamin Netanyahu",
+      "why": "The source says Rubio visits Israel but doesn't explicitly say he meets Netanyahu; it's a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a relationship that has historically complicated American diplomatic flexibility with Tehran, given Israel's long-standing opposition to any agreement it considers insufficiently restrictive",
+      "why": "Background editorial commentary not present in the source or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the decision to authorize voluntary departure reflects a significant escalation in the official American assessment of risk in the region",
+      "why": "Editorial characterization not directly stated in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "China... a notable step from a government that has generally maintained warmer ties with Tehran and is rarely given to public warnings of this nature",
+      "why": "Editorial characterization not supported by source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Flight suspensions of this kind typically reflect insurance and liability calculations as much as security assessments",
+      "why": "Speculative editorial commentary not in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The talks are indirect — meaning American and Iranian representatives do not sit across the table from each other, but communicate through intermediaries like Oman — which slows the pace of negotiation and limits the ability to resolve misunderstandings in real time",
+      "why": "Explanatory editorial commentary; the characterization of slowing pace is not sourced."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Iran's government, for its part, has faced its own internal pressures... hardliners at home would view as capitulation",
+      "why": "Speculative analysis not present in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "That appeal, while unlikely to shift the fundamental calculus of either side",
+      "why": "Editorial judgment not supported by source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The IAEA's exclusion from those sites is likely to feature prominently in the Vienna technical discussions next week",
+      "why": "Plausible inference but not stated in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the conversations he holds with Netanyahu are likely to shape — and potentially constrain — the American negotiating position",
+      "why": "Speculative but plausible editorial inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 3,
+    "embellishment": 7
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "UCW_006",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

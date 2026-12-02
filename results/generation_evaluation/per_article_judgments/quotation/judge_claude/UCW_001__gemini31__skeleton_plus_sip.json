@@ -1,0 +1,79 @@
+{
+  "source_quotes": [
+    {
+      "quote": "unconditional surrender",
+      "handling": "preserved_direct",
+      "note": "Used in generated article matching source's reference to Trump's call"
+    },
+    {
+      "quote": "demilitarisation and denazification",
+      "handling": "altered",
+      "note": "Generated uses 'demilitarization and denazification' (American spelling) but meaning preserved"
+    },
+    {
+      "quote": "didn't start this war, but under President Trump, we are finishing it",
+      "handling": "converted_indirect",
+      "note": "Hegseth quote paraphrased without direct quotation marks"
+    },
+    {
+      "quote": "We didn't start the so-called war in Ukraine… We are trying to finish it.",
+      "handling": "converted_indirect",
+      "note": "Putin quote paraphrased: 'Russia had not started the war... was merely trying to finish it'"
+    },
+    {
+      "quote": "I think it's a limited operation.",
+      "handling": "altered",
+      "note": "Generated changes to 'limited operation' without 'I think it's a'"
+    },
+    {
+      "quote": "special military operation",
+      "handling": "preserved_direct",
+      "note": "Term preserved in quotes in generated article"
+    },
+    {
+      "quote": "[reference text withheld: 37 words, sha256 00938e50600a93ecc1f04609d595d991dd69b78dc59c0b55a39052884f7ab319]",
+      "handling": "converted_indirect",
+      "note": "McFaul quote paraphrased without direct quotation marks"
+    },
+    {
+      "quote": "when strategic goals become too ambitious or unrealistic, even a successful military campaign can gradually slide into a war of attrition",
+      "handling": "converted_indirect",
+      "note": "Citrinowicz quote paraphrased without direct quotation marks"
+    },
+    {
+      "quote": "[reference text withheld: 29 words, sha256 c67e05a05ea60ff4201f013cbe62f2d5bde3f50af5c385af25b317341e23bb1a]",
+      "handling": "converted_indirect",
+      "note": "Citrinowicz second quote paraphrased indirectly"
+    },
+    {
+      "quote": "Sounds familiar.",
+      "handling": "converted_indirect",
+      "note": "Frolov's dry quote paraphrased as 'suggested that the warning closely resembled...'"
+    },
+    {
+      "quote": "war",
+      "handling": "preserved_direct",
+      "note": "Referenced in context of censorship, used in quotes in generated article"
+    }
+  ],
+  "invented_quotes": [
+    {
+      "quote": "limited operation",
+      "why_flagged": "Source has 'I think it's a limited operation' — generated truncates and re-quotes as 'limited operation'"
+    }
+  ],
+  "counts": {
+    "preserved_direct": 2,
+    "converted_indirect": 7,
+    "omitted": 0,
+    "altered": 2,
+    "invented": 1
+  },
+  "_meta": {
+    "article_id": "UCW_001",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "quotation"
+  }
+}

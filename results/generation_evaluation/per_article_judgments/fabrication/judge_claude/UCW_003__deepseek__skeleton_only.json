@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"The Afghan interim government should hand over TTP members and leaders in Afghanistan to Pakistan, or prevent them from carrying out attacks in Pakistan,\" Sharif said",
+      "why": "This demand was attributed to Defense Minister Khawaja Muhammad Asif in the source, not to Lt. Gen. Ahmad Sharif. The quote is fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We will not hand over anyone,\" Mujahid stated",
+      "why": "This is presented as a direct quote from Mujahid, but no such direct quote appears in the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Islamic State-Khorasan (IS-K), which claimed the October 9 attacks in Kabul",
+      "why": "The source says Afghanistan blamed Pakistan for the Oct. 9 explosions. There is no mention of IS-K claiming them."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Pakistan has long sought 'strategic depth' in Afghanistan and for years supported the Taliban insurgency against the U.S.-backed government, viewing it as a counter to Indian influence",
+      "why": "This geopolitical background is not mentioned in the source article or scaffold, though it is widely known context."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The Taliban's victory emboldened the TTP... ending a previous ceasefire and carrying out near-daily attacks",
+      "why": "The source mentions increased militant attacks but does not describe them as 'near-daily' or reference a previous TTP ceasefire ending."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Pakistan now finds itself pleading with the very government it helped nurture to crack down on its allies",
+      "why": "Reasonable inference from widely known geopolitical context, though not stated in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For the Taliban, confronting the TTP is politically perilous. It would mean turning on fellow Pashtun militants and violating their interpretation of Islamic hospitality",
+      "why": "Editorial analysis not present in the source article, though not directly contradicted."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the Afghan Taliban, consolidating power amid economic crisis, cannot afford to appear weak by capitulating to foreign demands",
+      "why": "No mention of economic crisis or this political calculus in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Their suggestion that Pakistan negotiate mirrors their own successful strategy against the United States",
+      "why": "Editorial commentary not found in the source article."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Khawaja Muhammad Asif, has hinted at more forceful military action if diplomacy fails",
+      "why": "Source quotes Asif warning of 'open war' — 'hinted at more forceful military action' is a reasonable paraphrase."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 2,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 55,
+  "_meta": {
+    "article_id": "UCW_003",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

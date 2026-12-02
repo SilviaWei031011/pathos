@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“Ending this assistance would send hundreds of households into a rental market that is already strained beyond capacity,”",
+      "why": "The quote attributed to Nicole Huguenin is fabricated; the source provides a different direct quote with a similar meaning."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Everything has to be shipped to the island,”",
+      "why": "The quote attributed to James Barros is fabricated; the source quote is \"everything needs to be shipped in.\""
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The county is coordinating with the state and FEMA to secure an extension and believes approval is likely,”",
+      "why": "The quote attributed to Laksmi Abraham is fabricated; the source only provides a partial quote that uses different wording."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“It may require the state to meet additional benchmarks to accelerate recovery progress,”",
+      "why": "The article turns a paraphrased statement from the scaffold into a direct quote attributed to James Barros."
+    },
+    {
+      "category": "fabrication",
+      "claim": "According to data from the Hawaii Emergency Management Agency (HIEMA), if the program ends, roughly 190 households... 470... and 280...",
+      "why": "The source does not attribute the specific numbers of households in FEMA programs to HIEMA data."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Former President Donald Trump, who is running for office again...",
+      "why": "The detail that Trump is running for office again is external knowledge not found in the provided source or scaffold."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the Maui County Council passed a bill",
+      "why": "The source says \"the county passed a bill\"; inferring it was the County Council is a reasonable assumption."
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 60,
+  "_meta": {
+    "article_id": "SOC_003",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

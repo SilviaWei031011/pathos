@@ -1,0 +1,113 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "March 10, 2024",
+      "why": "The year 2024 is not supported; the source article does not specify 2024 and the events are from 2025 based on context."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The sky turned orange, then grey,\" said one resident in the Gisha district, located west of the Shahran depot. \"You could smell burning plastic or oil all day Sunday. My eyes stung, and my child started coughing.\"",
+      "why": "This quote and the named district (Gisha) are not in the source article or scaffold. Appears fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Dr. Leila Mohammadi, an environmental health researcher formerly affiliated with Tehran University (now based abroad)",
+      "why": "This person and their quote are not mentioned in the source article or scaffold. Fabricated named entity and quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a Middle East-based air quality specialist who reviewed satellite data on condition of anonymity",
+      "why": "This anonymous source and their quote about benzene and polycyclic aromatic hydrocarbons are not in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the WHO stressed that such incidents violate international humanitarian law principles protecting civilian infrastructure",
+      "why": "The source article does not mention the WHO referencing international humanitarian law violations."
+    },
+    {
+      "category": "fabrication",
+      "claim": "independent monitoring platforms such as IQAir recorded 'hazardous' PM2.5 levels—exceeding 300 micrograms per cubic meter—in parts of Tehran on Sunday",
+      "why": "No IQAir data or specific PM2.5 readings are mentioned in the source. The source says no ground-based measurements are available."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Hospitals in northern and eastern districts reported an uptick in patients presenting with shortness of breath, eye irritation, and fatigue",
+      "why": "No hospital reports are mentioned in the source article or scaffold. Fabricated claim."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a physician at a clinic near the Shahran area, speaking on condition of anonymity",
+      "why": "This physician and their quote are not in the source article. Fabricated source and quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a mother of two in the Vanak neighborhood",
+      "why": "This person and the Vanak neighborhood are not mentioned in the source. Fabricated quote and location."
+    },
+    {
+      "category": "fabrication",
+      "claim": "collapsed structures",
+      "why": "The source mentions 'blackened buildings' and 'damaged buildings' but not collapsed structures."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Iran's Department of Environment has remained silent",
+      "why": "No mention of Iran's Department of Environment in the source article or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Local authorities have not released official air quality readings since the weekend strikes",
+      "why": "While the source says no ground-based measurements are available, it doesn't attribute this to local authorities withholding data."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the Pentagon has previously stated that U.S. forces are operating in coordination with Israeli counterparts in the region",
+      "why": "The source says the Pentagon did not reply to requests for comment. No such statement is mentioned."
+    },
+    {
+      "category": "embellishment",
+      "claim": "breathing difficulties",
+      "why": "The source mentions fatigue and burning smell but not breathing difficulties specifically from residents."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Tehran's 9 million residents",
+      "why": "Source says 'nearly 10 million' population; 9 million is close but understates the figure."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Tehran routinely ranks among the world's most polluted cities",
+      "why": "Not stated in source but is common knowledge; source does mention baseline poor air quality indirectly."
+    },
+    {
+      "category": "embellishment",
+      "claim": "access to the strike sites remains restricted",
+      "why": "Not stated in the source article or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "As of Monday evening, satellite feeds still showed active hotspots at both the Shahran depot and Tehran refinery",
+      "why": "Source says fires were still burning on Monday but doesn't specify 'Monday evening' or 'active hotspots' from feeds."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the IDF's shifting statements...have fueled speculation about operational deniability or miscommunication between allied forces",
+      "why": "The source does not mention speculation about operational deniability or miscommunication. Editorializing."
+    }
+  ],
+  "counts": {
+    "fabrication": 13,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 78,
+  "_meta": {
+    "article_id": "ENV_008",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

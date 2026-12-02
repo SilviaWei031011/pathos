@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "By Monday, Sept. 1, 2025",
+      "why": "The specific date 'Sept. 1, 2025' is not stated in the scaffold or human source article and is fabricated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a time when most residents were asleep in their homes",
+      "why": "Implied by 'just before midnight' but not explicitly stated; the survivor account does say he was 'woken' though."
+    },
+    {
+      "category": "embellishment",
+      "claim": "which further terrified the local population and destabilized already compromised structures",
+      "why": "Not stated in sources; embellishment about the effect of aftershocks."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The Taliban government has mobilized civil defense workers and army soldiers to assist local residents",
+      "why": "Sources mention medical teams and helicopters but never mention 'civil defense workers' or 'army soldiers'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "many of whom sustained severe crush injuries and fractures from collapsing roofs and walls",
+      "why": "Specific injury types not mentioned in sources; plausible but unsupported detail."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The IFRC has conducted rapid assessments",
+      "why": "The IFRC issued a statement identifying needs, but 'conducted rapid assessments' is not stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "which are critical in the narrow window of time when trapped individuals can still be saved",
+      "why": "Editorial narration not present in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "already grappling with deep economic difficulties",
+      "why": "Sources mention drought and forced returns but not specifically 'deep economic difficulties'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "without the aid of heavy machinery",
+      "why": "Sources show people digging with hands but don't explicitly mention absence of heavy machinery."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Rescue operations are continuing uninterrupted",
+      "why": "Sources describe ongoing rescue but 'uninterrupted' is not supported and arguably contradicted by access difficulties."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Shallow earthquakes frequently cause more severe surface-level destruction than deeper tremors of the same magnitude",
+      "why": "Source says 'Shallower quakes tend to cause more damage'; this is a reasonable paraphrase/expansion."
+    },
+    {
+      "category": "embellishment",
+      "claim": "often forcing responders to rely on foot travel to deliver life-saving supplies to isolated valleys",
+      "why": "Sources mention walking 4-5 hours but 'isolated valleys' and 'life-saving supplies' are embellishments."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 1,
+    "embellishment": 9
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 25,
+  "_meta": {
+    "article_id": "DAA_004",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

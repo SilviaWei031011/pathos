@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "it is typically a slower-growing tumour",
+      "why": "Contradicts the human source article, which explicitly describes the grade two oligodendroglioma as a 'fast-growing' tumour."
+    },
+    {
+      "category": "fabrication",
+      "claim": "vorasidenib, a targeted therapy",
+      "why": "The provided texts do not describe vorasidenib as a 'targeted therapy'; this is external medical knowledge not found in the source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "concerns from staff about a potential spinal injury",
+      "why": "The texts mention concern about a spinal injury; attributing this concern to train or medical staff is a plausible inference."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "monitor the remaining 20% of the tumour",
+      "why": "The texts state that about 80% of the tumour was removed, making the remaining 20% a logical mathematical deduction."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "justify its cost to the taxpayer",
+      "why": "The texts mention justifying the cost of NHS treatments; referencing 'the taxpayer' is a reasonable inference for a publicly funded health system."
+    },
+    {
+      "category": "embellishment",
+      "claim": "acute injuries resulting from the blunt force of the luggage",
+      "why": "The phrase 'blunt force' is a descriptive addition not explicitly used in the source texts."
+    },
+    {
+      "category": "embellishment",
+      "claim": "undergo an emergency CT scan",
+      "why": "The texts mention she was taken off the train for a CT scan, but adding the word 'emergency' is a narrative embellishment."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 3,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "HEA_008",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

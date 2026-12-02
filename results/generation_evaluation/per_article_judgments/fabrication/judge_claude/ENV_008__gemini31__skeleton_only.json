@@ -1,0 +1,98 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "towering plumes of black smoke have drifted relentlessly across the city",
+      "why": "\"Towering\" and \"relentlessly\" are embellishments not found in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The sheer scale of the blazes overwhelmed initial containment efforts",
+      "why": "No mention of containment efforts being overwhelmed in the source or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "still burning out of control",
+      "why": "Source says \"still on fire\" / \"still burning\" but does not characterize them as \"out of control.\""
+    },
+    {
+      "category": "embellishment",
+      "claim": "effectively trapping the city's inhabitants beneath a hazardous canopy of airborne pollutants",
+      "why": "Dramatic framing not supported by source; source describes smoke drifting across the city."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The most recent and visually dramatic bombardments",
+      "why": "\"Visually dramatic\" is editorializing not present in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "plunging the densely populated metropolis into a severe environmental and public health crisis",
+      "why": "Characterization as a full \"crisis\" is embellishment beyond what the sources state."
+    },
+    {
+      "category": "embellishment",
+      "claim": "allowing vast quantities of combustion byproducts to escape into the atmosphere",
+      "why": "Reasonable but embellished narration not directly stated in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The resulting fallout threatens to contaminate local water supplies and agricultural food sources",
+      "why": "WHO said \"food, water and air\" risks; \"agricultural food sources\" and \"local water supplies\" are reasonable inferences."
+    },
+    {
+      "category": "embellishment",
+      "claim": "creating a complex public health emergency that extends far beyond the immediate blast zones",
+      "why": "Source discusses contamination risks but doesn't use \"public health emergency\" or \"blast zones\" framing."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "who are now breathing heavily compromised air",
+      "why": "Reasonable inference from the pollution descriptions but not a direct quote or claim from the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "As emergency crews continue to battle the blazes",
+      "why": "Source shows emergency workers inspecting damage; no mention of actively \"battling\" blazes."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the sprawling Tehran oil refinery",
+      "why": "\"Sprawling\" is an invented descriptor not found in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the environmental and health consequences of the strikes are expected to persist, leaving a lasting mark on the city long after the flames are eventually extinguished",
+      "why": "Source discusses long-term risks but this specific dramatic framing is embellishment."
+    },
+    {
+      "category": "fabrication",
+      "claim": "its earlier admission of targeting fuel depots near the capital and its denial of involvement in the specific strikes on the Shahran and south-east Tehran facilities",
+      "why": "Source doesn't say IDF denied involvement specifically at Shahran and the refinery; IDF denied strikes at coordinates BBC Verify provided."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "severe irritation of the lungs and respiratory tracts",
+      "why": "Source says \"immediate impacts on the lungs\"; \"respiratory tracts\" and \"severe irritation\" are reasonable inferences."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "carcinogenic particulates",
+      "why": "Source mentions \"increasing cancer risk\" but doesn't specifically call the particulates \"carcinogenic.\""
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 4,
+    "embellishment": 10
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "ENV_008",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

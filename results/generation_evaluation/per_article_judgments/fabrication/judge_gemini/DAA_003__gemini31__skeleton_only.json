@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "signaling that the fire was feeding on highly volatile materials",
+      "why": "The sources mention explosions and lithium batteries, but the specific narration that the explosions 'signaled' highly volatile materials is added flavor."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "From the ground floor of the Union Street shop",
+      "why": "The sources do not explicitly state the shop was on the ground floor, but it is a highly plausible inference for a retail shop on a street."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Crews battled through Sunday night to bring the inferno under control.",
+      "why": "The fire started Sunday afternoon and smoke was still rising Monday, making it a reasonable inference that crews worked through the night."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "affecting tens of thousands of commuters",
+      "why": "The station serves 25 million passengers a year, so inferring that tens of thousands were affected during a multi-day closure is reasonable."
+    },
+    {
+      "category": "embellishment",
+      "claim": "tightly packed, battery-stored vape devices",
+      "why": "The sources mention stored vape devices with lithium batteries, but 'tightly packed' is an added descriptive detail not found in the text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The intense heat and self-sustaining nature of battery fires are well-documented",
+      "why": "While factually true in the real world, this specific contextual explanation about battery fires is not present in the provided sources."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "DAA_003",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

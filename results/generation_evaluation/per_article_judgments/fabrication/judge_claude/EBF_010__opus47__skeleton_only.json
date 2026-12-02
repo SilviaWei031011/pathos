@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "European policymakers have voiced similar concerns, and Yellen's trip was in part an effort to press the case directly in Beijing before the dispute escalates into open trade conflict.",
+      "why": "Neither the scaffold nor the human source mentions European policymakers or their concerns as a motivation for Yellen's trip."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "President Biden has made domestic clean-energy manufacturing...a central pillar of his industrial policy, backed by hundreds of billions of dollars in federal incentives.",
+      "why": "Not stated in scaffold or source article, though it is widely known public policy context a careful editor might allow."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Tariffs risk inviting Chinese retaliation and raising prices for American consumers and manufacturers that rely on imported inputs.",
+      "why": "This analysis of tariff consequences is not stated in the scaffold or source article, though it is general economic reasoning."
+    },
+    {
+      "category": "embellishment",
+      "claim": "A WTO complaint would place the dispute inside a multilateral framework but would move slowly and has historically offered limited leverage over Chinese industrial subsidies.",
+      "why": "This editorial analysis of WTO effectiveness is not in the scaffold or source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "A Section 301 investigation...would be a significant escalation and would signal that the administration views Chinese industrial policy as a systemic problem rather than a negotiable one.",
+      "why": "This characterization/analysis is not in the scaffold or source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Yellen has returned to Washington",
+      "why": "The source says the visit ended and attention shifted, but does not confirm she has already returned to Washington."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "EBF_010",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

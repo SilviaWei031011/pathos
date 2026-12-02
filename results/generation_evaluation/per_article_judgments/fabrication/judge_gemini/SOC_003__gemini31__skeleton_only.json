@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "The extension request directly impacts approximately 940 households still reliant on federal support.",
+      "why": "Calculated by adding the 190, 470, and 280 households mentioned in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "exacerbating a post-disaster exodus that threatens the cultural and social fabric of Lahaina.",
+      "why": "The source mentions departures from the island, but the threat to the cultural and social fabric is added narrative flavor."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the unresolved status of the extension compounds the trauma of the disaster.",
+      "why": "Added emotional flavor not explicitly stated in the source, though it aligns with the anxiety mentioned."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "While the legislation is designed to eventually return thousands of units to the local residential market...",
+      "why": "Infers the intent and scale of the short-term rental ban based on its goal to address the housing supply."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "SOC_003",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

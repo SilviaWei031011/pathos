@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“This is the worst-case scenario that people worried about for a long time, and that’s why an attack on Iran was always seen as something to be deterred,”",
+      "why": "The author fabricated a direct quote by altering Maurice Obstfeld's original words and turning a scaffold paraphrase into a quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The consequences will be most severe in poorer countries and could lead to major food shortages.”",
+      "why": "The author fabricated a direct quote by putting a scaffold paraphrase of Maurice Obstfeld's views into quotation marks."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“You have to reopen the Strait of Hormuz,” Johnson said. “...There is no spare capacity in the world that can replace that.”",
+      "why": "The author fabricated a direct quote by altering the exact wording of Simon Johnson's quote from the human source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“It’s not clear what the United States is trying to achieve, and it’s not clear when President Trump might declare victory.”",
+      "why": "The author fabricated a direct quote by putting a scaffold paraphrase of Simon Johnson's views into quotation marks."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The world economy has shown it can absorb major shocks,” he said.",
+      "why": "The author fabricated a direct quote by altering Eswar Prasad's actual words from the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“When the cost of an essential like gasoline goes up, households tend to cut back on optional purchases,” Mathews said.",
+      "why": "The author fabricated a direct quote by putting a scaffold paraphrase of Mark Mathews's views into quotation marks."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“This is going to deepen the debate inside the Fed,” he said.",
+      "why": "The author fabricated a direct quote by altering Simon Johnson's actual words from the source text."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Iran’s supreme leader",
+      "why": "The source text refers to him as 'Iranian leader,' but 'supreme leader' is his actual title, making this a factually correct and reasonable inference."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "With oil prices having surged over 50% at their peak",
+      "why": "The text states prices rose from under $70 to nearly $120, which is mathematically an increase of over 50%, making this a valid inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The Strait of Hormuz, a narrow passage of water, has once again proven its outsize power to hold the global economy hostage.",
+      "why": "This is a dramatic concluding flourish that adds narrative flavor without contradicting the provided facts."
+    }
+  ],
+  "counts": {
+    "fabrication": 7,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "EBF_006",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

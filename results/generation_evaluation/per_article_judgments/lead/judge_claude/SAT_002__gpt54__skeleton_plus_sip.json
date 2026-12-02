@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": false,
+    "where": false,
+    "why": false,
+    "how": false
+  },
+  "matches_human_lead_type": false,
+  "differences_vs_human": "Human lead is a soft, narrative opening set in 1953; generated lead is a hard obituary lead announcing death at 97. Generated lead fabricates Watson's death—as of training data, Watson had not died.",
+  "quality_0_to_100": 15,
+  "notes": "Major factual error: fabricates Watson's death. Completely different tone and structure from the human lead's narrative approach.",
+  "_meta": {
+    "article_id": "SAT_002",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

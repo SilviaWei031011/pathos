@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Senate Majority Leader John Thune of South Dakota",
+      "why": "The source text does not mention that John Thune represents South Dakota."
+    },
+    {
+      "category": "fabrication",
+      "claim": "acknowledged following a Republican luncheon at the Capitol",
+      "why": "The source material does not state that Thune made his remarks following a Republican luncheon."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Appearing in the Oval Office on Monday, March 16, 2026",
+      "why": "The specific date of March 16, 2026, and the detail of Trump appearing in the Oval Office are completely invented."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Thune told reporters at the Capitol",
+      "why": "The source text provides Thune's quotes but does not specify that he was speaking to reporters at the Capitol."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 0,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "POL_006",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

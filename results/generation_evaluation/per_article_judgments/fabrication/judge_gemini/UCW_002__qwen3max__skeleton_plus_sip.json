@@ -1,0 +1,93 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "entering its fifth day",
+      "why": "The conflict began on February 28 and the current day is Tuesday, making 'fifth day' a plausible calculation."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We will end this war on our timetable—not theirs,” Hegseth said",
+      "why": "Invented direct quote; the source only states he said the war would end on 'our timeline'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "roughly one-fifth of the world’s seaborne oil passes",
+      "why": "The source says 'a fifth of the world's oil transit'; adding 'seaborne' is a plausible inference for a strait."
+    },
+    {
+      "category": "fabrication",
+      "claim": "according to local sources",
+      "why": "The source does not attribute the Lebanese death toll to 'local sources'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“It felt like the final stop before hell,” said one resident using the pseudonym Niloufar.",
+      "why": "Misattribution; the source attributes this quote to a different, unnamed Tehran resident, not Niloufar."
+    },
+    {
+      "category": "embellishment",
+      "claim": "blanketed neighborhoods in smoke and ash",
+      "why": "The source mentions smoke and pollution, but 'ash' is added for narrative flavor."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Exposure to this rainfall poses significant respiratory risks,” said WHO spokesperson Christian Lindmeier",
+      "why": "Invented direct quote; the original quote from Lindmeier is worded completely differently."
+    },
+    {
+      "category": "embellishment",
+      "claim": "an often-overlooked casualty group in the broader toll",
+      "why": "Added narrative commentary regarding the migrant workers killed in the UAE."
+    },
+    {
+      "category": "fabrication",
+      "claim": "while they were responding to earlier attacks",
+      "why": "Invented detail; the source does not state what the Lebanese Red Cross workers were doing when their ambulance was struck."
+    },
+    {
+      "category": "fabrication",
+      "claim": "where 11 civilians have been killed",
+      "why": "The source states 11 people were killed in Israel, but does not specify that they were all civilians."
+    },
+    {
+      "category": "fabrication",
+      "claim": "treated not as demonstrators but as “enemies of the state.”",
+      "why": "Invented direct quote; the source says Radan warned they would be treated as 'the enemy'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Security forces, he said, were “prepared to act forcefully in defense of the revolution.”",
+      "why": "Invented direct quote; the source quote is 'ready to defend the [Iranian revolution]'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Iran will not be intimidated,” Larijani said, adding pointedly: “Mr. Trump should be careful—sometimes those who issue threats become targets themselves.”",
+      "why": "Invented direct quote; Larijani's original quote is substantially different in wording."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "weighing a broader ground offensive",
+      "why": "The source mentions a 'widened offensive'; inferring it might be a ground offensive is plausible but unsupported."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The first missile warning was terrifying,” he said. “But after more than a week, it feels like we’re living in a bubble—protected, but not safe.”",
+      "why": "Invented direct quote for Nader Farid; the original quote is completely different."
+    }
+  ],
+  "counts": {
+    "fabrication": 10,
+    "reasonable_inference": 3,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 75,
+  "_meta": {
+    "article_id": "UCW_002",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

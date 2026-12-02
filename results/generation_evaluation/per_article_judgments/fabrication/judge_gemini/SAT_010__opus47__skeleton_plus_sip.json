@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Within seconds, the chatbot returned a neat table",
+      "why": "The specific speed of the chatbot's response ('within seconds') is a narrative flourish not mentioned in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the technology is travelling well beyond the office — into kitchens, school bags, pediatricians' waiting rooms",
+      "why": "While health and school tasks are mentioned, 'school bags' and 'pediatricians' waiting rooms' are added narrative flavor."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The benefit, she suggested, lies less in any single answer the chatbot produces than in the mental space it clears.",
+      "why": "This specific phrasing is a narrative interpretation of the psychologist's point about reducing stress and freeing up time."
+    },
+    {
+      "category": "embellishment",
+      "claim": "photographs of school letters",
+      "why": "The sources mention summarizing school circulars, but specifically uploading 'photographs' of them is an added detail."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 0,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "SAT_010",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

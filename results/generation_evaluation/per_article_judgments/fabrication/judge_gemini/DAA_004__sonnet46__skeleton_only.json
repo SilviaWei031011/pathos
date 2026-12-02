@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "By Monday, September 1",
+      "why": "The specific date 'September 1' is not mentioned in the input scaffold or human source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Civil defense workers, army soldiers, and ordinary residents worked alongside one another",
+      "why": "The source mentions rescuers and medical teams, but does not specifically identify civil defense workers or army soldiers."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The terrain of Kunar province — steep, forested, and crossed by rivers",
+      "why": "The source describes the area as mountainous and remote, but does not mention forests or rivers."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The Taliban government, which seized power in 2021, has faced international isolation and sanctions",
+      "why": "External historical and political context regarding the Taliban's 2021 takeover and sanctions is not present in the source text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The country lies near the collision zone of the Indian and Eurasian tectonic plates... The Hindu Kush mountain range",
+      "why": "Geological details about tectonic plates and the Hindu Kush mountains are added background knowledge not included in the source text."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 0,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "DAA_004",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

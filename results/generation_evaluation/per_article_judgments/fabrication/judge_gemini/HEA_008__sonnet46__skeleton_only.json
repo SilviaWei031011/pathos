@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "with a median survival measured in months rather than years",
+      "why": "The source states doctors warned she could have 'just two years to live', not a median survival measured in months."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The drug works by inhibiting specific genetic mutations associated with this type of tumour",
+      "why": "The specific medical mechanism of action for vorasidenib is external knowledge not provided in the source texts."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a disparity that the charity Brain Tumour Research has highlighted as a systemic problem in how brain tumour treatments are funded and approved",
+      "why": "The source only mentions the charity stating the disease received 1% of UK cancer research spending, not highlighting funding disparities."
+    },
+    {
+      "category": "fabrication",
+      "claim": "'People Shouldn't Have to Fight for This'",
+      "why": "This is a fabricated quote used as a section heading; it does not appear anywhere in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Brain Tumour Research and other patient organisations have long argued that awareness of brain tumour symptoms needs to be improved",
+      "why": "The source does not mention the charity or other organizations arguing for improved symptom awareness."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The remaining 20% of the tumour that could not be safely removed during surgery remains in her brain.",
+      "why": "The source states that 80% of the tumour was successfully removed, making it a logical deduction that 20% remains."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The cost and complexity of this path is not one all patients can navigate.",
+      "why": "Adds narrative flavor regarding the difficulty of private treatment, which is plausible but not explicitly stated."
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "HEA_008",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

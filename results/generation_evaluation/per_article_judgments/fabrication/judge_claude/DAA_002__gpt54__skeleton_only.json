@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "beside one of Scotland's busiest railway hubs",
+      "why": "The source does not describe Glasgow Central as 'one of Scotland's busiest railway hubs' — this is added flavor."
+    },
+    {
+      "category": "embellishment",
+      "claim": "close to transport links and commercial premises",
+      "why": "Generic descriptive detail not explicitly stated in the source article or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The commission was intended to provide a more systematic response to the deterioration of important buildings and to tackle the backlog of sites that have fallen into disrepair.",
+      "why": "The source says it was for 'managing and restoring vacant and derelict properties'; 'systematic response' and 'backlog' are embellishments."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For residents, commuters and visitors, the sight of smoke near the station served as a stark reminder",
+      "why": "Narrative embellishment not directly supported by source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Buildings designed in an earlier era may now contain retail units, electrical systems and stored goods that introduce risks not envisaged when they were built.",
+      "why": "Reasonable inference from the source's discussion of pre-1919 buildings lacking compartmentalisation and modern retail risks."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Sunday's fire is now likely to intensify interest in whether those efforts are moving quickly enough",
+      "why": "Plausible editorial inference from the tone and content of the source article."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Questions are also likely to persist over how responsibility is shared between property owners, developers, public authorities and safety regulators",
+      "why": "Reasonable inference from Murphy's comments about owners being responsible for maintenance."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the blaze beside Central station has become both an emergency incident and a symbol",
+      "why": "Interpretive framing not explicitly stated in the source, though consistent with its tone."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 5
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "DAA_002",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

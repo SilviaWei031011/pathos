@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "For some patients, the diagnosis comes after a frightening episode.",
+      "why": "Adds narrative flavor ('frightening') to the patient accounts, which is plausible but not explicitly stated in the source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Moore’s account underscores how symptoms can shift from a sensation of pounding in the chest to a broader loss of stamina and stability.",
+      "why": "Infers a progression or shift in symptoms based on Moore's description of his initial episode versus his current lack of exercise tolerance."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Those recommendations are especially relevant because many of the drivers of A-fib overlap with broader cardiovascular risks.",
+      "why": "Plausibly connects the listed A-fib risk factors (high blood pressure, diabetes, smoking) to general cardiovascular health."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Smartwatches cannot replace clinical evaluation, but they can alert users to irregular rhythms that might otherwise go unnoticed...",
+      "why": "A logical deduction about the role and limitations of consumer wearable devices in detecting A-fib."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "HEA_006",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

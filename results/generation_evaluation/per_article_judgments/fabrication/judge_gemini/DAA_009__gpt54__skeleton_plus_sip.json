@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "His death reverberated across both the workplace and the wider public service and church communities he served.",
+      "why": "The source material notes his roles in these communities but does not explicitly state that his death reverberated across them."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The involvement of the ATF reflects the nature of the site and the complexity of examining a destroyed explosives facility.",
+      "why": "The source notes the ATF is investigating, and it is a plausible inference that their involvement is due to the site's nature and complexity."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Accurate Energetic Systems’ destruction has also focused attention on the risks associated with facilities that manufacture and handle explosives.",
+      "why": "The source material does not mention that the incident focused broader attention on the risks of such facilities."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "DAA_009",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

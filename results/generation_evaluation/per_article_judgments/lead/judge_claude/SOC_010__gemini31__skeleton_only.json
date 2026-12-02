@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": true,
+    "where": false,
+    "why": true,
+    "how": true
+  },
+  "matches_human_lead_type": false,
+  "differences_vs_human": "Human lead is a soft, reflective opening that eases into the topic; generated lead is a dense, hard-news-style summary that front-loads conclusions and frames it as a news event with 'a coalition of researchers.'",
+  "quality_0_to_100": 42,
+  "notes": "Overly dense and formal for a feature piece. Fabricates a 'coalition' framing not in the original. Mismatches the essay's reflective tone.",
+  "_meta": {
+    "article_id": "SOC_010",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

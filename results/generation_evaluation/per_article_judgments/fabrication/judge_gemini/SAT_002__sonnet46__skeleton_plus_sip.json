@@ -1,0 +1,83 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The comparison is one scientists have made for decades",
+      "why": "Adds unverified historical context to Stillman's comparison, which the source only attributes to Stillman himself."
+    },
+    {
+      "category": "fabrication",
+      "claim": "working in London with his collaborator Francis Crick",
+      "why": "The source does not state Watson was working in London in 1953; London is only mentioned as the location of the Sunday Times Magazine."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The model, published that year",
+      "why": "The source notes the discovery was made in 1953 but does not explicitly state it was published that same year."
+    },
+    {
+      "category": "embellishment",
+      "claim": "genealogical tracing that has since become a consumer industry",
+      "why": "The source mentions genealogy tracing but does not describe it as a consumer industry."
+    },
+    {
+      "category": "embellishment",
+      "claim": "building it into a leading center of the discipline",
+      "why": "Adds unverified praise regarding the status of Harvard's molecular biology program."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a small institution on Long Island",
+      "why": "The source does not mention Long Island or describe Cold Spring Harbor Laboratory as a small institution."
+    },
+    {
+      "category": "embellishment",
+      "claim": "an unusual tenure even by academic standards",
+      "why": "Adds unverified commentary on the length of his leadership tenure."
+    },
+    {
+      "category": "embellishment",
+      "claim": "an acknowledgment, at least in institutional form, that the science of heredity carried moral weight",
+      "why": "Adds interpretive commentary on the establishment of the ethics-research component."
+    },
+    {
+      "category": "fabrication",
+      "claim": "shared the 1962 Nobel Prize in Physiology or Medicine",
+      "why": "The source mentions he won the Nobel Prize but does not provide the year 1962 or the specific category."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a chemist whose X-ray imaging work",
+      "why": "The source identifies Franklin as a 'scientist,' not specifically a chemist."
+    },
+    {
+      "category": "fabrication",
+      "claim": "four years before the Nobel was awarded, and the prize is not given posthumously",
+      "why": "The source does not state when the Nobel was awarded relative to Franklin's death, nor does it mention the rule against posthumous awards."
+    },
+    {
+      "category": "embellishment",
+      "claim": "one that institutions in science have increasingly been pressed to draw",
+      "why": "Adds broader societal commentary about scientific institutions that is not present in the source text."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The double helix he described more than 70 years ago",
+      "why": "A mathematically sound inference since 1953 is more than 70 years prior to the current date."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 1,
+    "embellishment": 8
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 45,
+  "_meta": {
+    "article_id": "SAT_002",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

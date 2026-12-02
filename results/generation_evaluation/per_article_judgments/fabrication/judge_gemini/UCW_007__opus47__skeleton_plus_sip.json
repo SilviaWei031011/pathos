@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The infrastructure is intended to... reassure Kyiv that Western support would not evaporate after a truce.",
+      "why": "The source states the facilities are to support Ukraine's defensive needs, but does not explicitly mention reassuring Kyiv about evaporating support."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a proposal whose feasibility is tied to the wider transatlantic relationship.",
+      "why": "Infers that the U.S.-led ceasefire monitoring role depends on transatlantic relations, which is plausible given the mentioned tensions over Greenland."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "it did not, on its own, make peace any likelier.",
+      "why": "A plausible interpretation of Kushner's quote that the milestone 'does not mean we will make peace,' though he also said peace wouldn't be possible without it."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "UCW_007",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

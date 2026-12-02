@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "the New York-based organization",
+      "why": "The provided text states that New York is the dateline of the AP report, not the headquarters or base of Omidyar Network."
+    },
+    {
+      "category": "embellishment",
+      "claim": "especially in industries where image, likeness and digital manipulation carry obvious economic stakes",
+      "why": "Adds narrative flavor about the economic stakes of digital manipulation in fashion, which is plausible but not explicitly stated in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "private companies command vastly greater capital, technical talent and political access",
+      "why": "The source mentions financial heft and political clout; adding 'technical talent' is a logical extension of big tech's advantages."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 25,
+  "_meta": {
+    "article_id": "SAT_003",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

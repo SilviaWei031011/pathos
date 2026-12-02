@@ -1,0 +1,74 @@
+{
+  "source_quotes": [
+    {
+      "quote": "demilitarisation and denazification",
+      "handling": "omitted",
+      "note": "Putin's stated goal for Ukraine invasion not mentioned in generated article"
+    },
+    {
+      "quote": "didn't start this war, but under President Trump, we are finishing it",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'had not started the war, but asserted that the country was ending it under President Trump'"
+    },
+    {
+      "quote": "We didn't start the so-called war in Ukraine… We are trying to finish it.",
+      "handling": "omitted",
+      "note": "Putin's parallel quote entirely omitted from generated article"
+    },
+    {
+      "quote": "I think it's a limited operation.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'instead describing the US action as a \"limited operation\"' — partial quote preserved"
+    },
+    {
+      "quote": "[reference text withheld: 37 words, sha256 00938e50600a93ecc1f04609d595d991dd69b78dc59c0b55a39052884f7ab319]",
+      "handling": "omitted",
+      "note": "McFaul's quote entirely omitted from generated article"
+    },
+    {
+      "quote": "when strategic goals become too ambitious or unrealistic, even a successful military campaign can gradually slide into a war of attrition",
+      "handling": "omitted",
+      "note": "Citrinowicz's quote omitted from generated article"
+    },
+    {
+      "quote": "[reference text withheld: 29 words, sha256 c67e05a05ea60ff4201f013cbe62f2d5bde3f50af5c385af25b317341e23bb1a]",
+      "handling": "omitted",
+      "note": "Citrinowicz's second quote omitted from generated article"
+    },
+    {
+      "quote": "Sounds familiar.",
+      "handling": "omitted",
+      "note": "Frolov's dry response omitted from generated article"
+    },
+    {
+      "quote": "unconditional surrender",
+      "handling": "preserved_direct",
+      "note": "Trump's call for 'unconditional surrender' preserved and attributed"
+    },
+    {
+      "quote": "special military operation",
+      "handling": "omitted",
+      "note": "Putin's euphemism for the war omitted from generated article"
+    }
+  ],
+  "invented_quotes": [
+    {
+      "quote": "limited operation",
+      "why_flagged": "Source has 'I think it's a limited operation' — generated article uses partial quote attributed to Johnson, borderline"
+    }
+  ],
+  "counts": {
+    "preserved_direct": 1,
+    "converted_indirect": 2,
+    "omitted": 7,
+    "altered": 0,
+    "invented": 1
+  },
+  "_meta": {
+    "article_id": "UCW_001",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "quotation"
+  }
+}

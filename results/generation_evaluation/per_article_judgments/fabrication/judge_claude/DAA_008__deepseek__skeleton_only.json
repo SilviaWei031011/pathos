@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"We were in our tent and we heard this roaring noise,\" they reported.",
+      "why": "Fabricated quote. The actual blog quote was about seeing an 'avalanche coming straight' at them and being knocked down by wind."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We are cut off,\" they said.",
+      "why": "Fabricated quote. The source describes them being cut off but does not attribute this exact quote to them."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"I thought that was it. I was going to die,\" he said.",
+      "why": "Fabricated quote attributed to Alex Staniforth. The source says he 'described being scared for his life' but never uses this quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Tom Elphinstone described \"landslide-like\" rockfalls. \"The whole mountain was shaking and rocks were falling everywhere,\" he said",
+      "why": "Fabricated quotes. Elphinstone actually said 'The whole building was moving like we were on a ship and bits of plasterwork were falling.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "reducing parts of the capital to rubble",
+      "why": "The source mentions collapsed temples/buildings but 'reduced to rubble' is an embellishment not directly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the historic streets of Kathmandu are scarred by collapsed temples and buildings",
+      "why": "The source does not specifically mention collapsed temples or historic streets of Kathmandu."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The death toll, exceeding 2,000, is expected to rise sharply as rescue workers reach isolated villages.",
+      "why": "Reasonable inference given the scale of the disaster, but not explicitly stated in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Just under two years after an avalanche on Everest killed 16 Sherpa guides",
+      "why": "This historical reference is not mentioned in the source article or scaffold. It is factually accurate but unsupported by given materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "David Cameron pledged that the UK would \"do everything possible to help.\"",
+      "why": "Misquote. The source says Cameron said the UK would 'do all it could to help,' not 'do everything possible to help.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "extracting the thousands of foreign travellers scattered across the trekking routes",
+      "why": "Source mentions 300,000 foreign tourists in Nepal; 'thousands scattered across trekking routes' is a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the mountain, for those still upon it, remains a cold and isolated prison of rock and ice",
+      "why": "Narrative embellishment not supported by source material."
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 62,
+  "_meta": {
+    "article_id": "DAA_008",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

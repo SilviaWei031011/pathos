@@ -1,0 +1,66 @@
+{
+  "source_quotes": [
+    {
+      "quote": "building a robust domestic market.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'building a stronger domestic market' without quotes."
+    },
+    {
+      "quote": "seizing the strategic high ground of science and technology,",
+      "handling": "altered",
+      "note": "Altered to 'strategic advantage' in quotes."
+    },
+    {
+      "quote": "target the frontiers of science and technology,",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'focus on leading-edge fields' without quotes."
+    },
+    {
+      "quote": "fight the battle for key core technologies,",
+      "handling": "altered",
+      "note": "Shortened to just 'core technologies' in quotes."
+    },
+    {
+      "quote": "Facing a complex and challenging international environment, we must remain committed to the strategy of expanding domestic demand,",
+      "handling": "altered",
+      "note": "Paraphrased with an invented quote 'difficult and uncertain'."
+    },
+    {
+      "quote": "Technological development and self-sufficiency remain central priorities, and industrial policy will continue to be deployed as an essential tool to achieve them,",
+      "handling": "converted_indirect",
+      "note": "Paraphrased without quotes."
+    }
+  ],
+  "invented_quotes": [
+    {
+      "quote": "difficult and uncertain.",
+      "why_flagged": "Replaces the source's 'complex and challenging' but uses quotes."
+    },
+    {
+      "quote": "new breakthroughs,",
+      "why_flagged": "Appears in the source text but without quotation marks."
+    },
+    {
+      "quote": "original innovation",
+      "why_flagged": "Appears in the source text but without quotation marks."
+    },
+    {
+      "quote": "strategic advantage",
+      "why_flagged": "Replaces the source's 'strategic high ground' but uses quotes."
+    }
+  ],
+  "counts": {
+    "preserved_direct": 0,
+    "converted_indirect": 3,
+    "omitted": 0,
+    "altered": 3,
+    "invented": 4
+  },
+  "_meta": {
+    "article_id": "EBF_007",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "quotation"
+  }
+}

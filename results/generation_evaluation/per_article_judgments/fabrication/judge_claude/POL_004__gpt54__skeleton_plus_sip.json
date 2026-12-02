@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "His intervention gave the fledgling movement visibility far beyond the pier theatre where it was launched.",
+      "why": "Editorializing about the reach of Musk's repost; not directly stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "What began as the unveiling of a local slate on a seaside pier has become an attempt to build a national party — and a fresh test of how fragmented, and how competitive, the British hard right may become.",
+      "why": "Narrative flourish/editorializing not directly from source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Lowe's decision to launch there signals a direct attempt to challenge his former political home on symbolic and electoral territory that matters to both men.",
+      "why": "Plausible inference from the facts but the source doesn't explicitly say it matters to 'both men' in those terms."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "That activity has helped him maintain a distinct political identity since his split from Reform",
+      "why": "Reasonable inference but not explicitly stated in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "whether the wider fragmentation now visible around Lowe can produce votes as well as noise",
+      "why": "Editorial characterization not directly from source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "leaving the local project in a holding pattern even as the national one is being announced",
+      "why": "Narrative framing not directly stated in sources."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "POL_004",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

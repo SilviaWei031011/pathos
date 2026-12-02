@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“Voters are asking whether their phone will be stolen, whether they will be burgled, and whether the police will answer if they call,” a government insider told the BBC",
+      "why": "The quote is altered from the source's first-person quote and misattributed to a 'government insider' instead of a former Home Office minister."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Scotland merged its eight regional forces into a single national service, Police Scotland.",
+      "why": "The specific name 'Police Scotland' is not mentioned in the provided text and represents external knowledge."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Policing is already under severe strain,” a Federation statement said. “Officers are exhausted rather than ready for tougher standards...",
+      "why": "The article places the scaffold's paraphrase of the Police Federation's position into direct quotation marks, creating a fake quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“There is no guarantee that having fewer forces would produce stronger policing for communities,” it argued.",
+      "why": "The article places the scaffold's paraphrase into direct quotation marks, creating a fake quote."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "consolidated into approximately a dozen larger regional entities",
+      "why": "The source mentions reducing 43 forces to a dozen or so; inferring they would be 'regional entities' is logical."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "brought notable operational problems, including strained resources and concerns over the loss of local focus.",
+      "why": "The source mentions 'high-profile problems' and 'losing their links to local communities', making this a plausible inference."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "stating that the current system was not fit to tackle modern crime.",
+      "why": "The source says Rowley 'argued for these changes'; inferring he stated the current system wasn't fit for modern crime is reasonable."
+    },
+    {
+      "category": "embellishment",
+      "claim": "A spokesperson questioned the core premise",
+      "why": "The source attributes the questioning to 'The Conservatives' generally, not specifically to a 'spokesperson'."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 3,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 45,
+  "_meta": {
+    "article_id": "CLJ_009",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

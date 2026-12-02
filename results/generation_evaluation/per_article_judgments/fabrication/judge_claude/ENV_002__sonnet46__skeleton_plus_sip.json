@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "an 8,500-acre estate in the Cairngorms national park",
+      "why": "The scaffold gives Kinrara's size implicitly via per-hectare pricing (£8.85m / £2,351 = ~3,764 hectares ≈ 9,300 acres). '8,500 acres' is not stated anywhere in the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the Lost Forest exists largely on paper",
+      "why": "Sources say BrewDog abandoned the project and woodland/peatland projects were developed, but 'exists largely on paper' is editorializing not directly supported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "\"This is a pattern,\" Doble said, describing what he characterised as short-term, extractive corporate landownership",
+      "why": "Doble's actual quotes don't include 'This is a pattern.' This appears to be a fabricated direct quote, though the sentiment matches his views."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"This is a pattern,\" Doble said",
+      "why": "This direct quote is not found in the human source article or scaffold. Doble's actual quotes are different."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the small investors who backed the company during its crowdfunding years",
+      "why": "The source mentions 'small investors' being dismayed but does not specify 'crowdfunding years' as the context for their investment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the Kinrara sale looks less like a strategic pivot and more like a necessary liquidation",
+      "why": "This is editorial interpretation, but it is a plausible inference from BrewDog's £37m losses and asset sales."
+    },
+    {
+      "category": "embellishment",
+      "claim": "with minimal transparency",
+      "why": "The sources note the price was hidden via a registration loophole, but 'minimal transparency' is an editorial characterization."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the carbon-credit market has faced growing scrutiny over the integrity of offset schemes",
+      "why": "The sources discuss suspicions about the market being in difficulty but don't specifically mention 'integrity of offset schemes.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "whether the lower Kinrara price reflects a softening market, the specific circumstances of a distressed seller, or simply a shrewd negotiation",
+      "why": "Reasonable editorial analysis consistent with the facts presented."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 28,
+  "_meta": {
+    "article_id": "ENV_002",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

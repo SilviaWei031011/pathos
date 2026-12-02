@@ -1,0 +1,129 @@
+{
+  "offline_analysis_inputs": [
+    "data/human_articles/sources.csv",
+    "results/emotion_dynamics/llm_judge/consensus_vad_K8.csv",
+    "results/emotion_dynamics/llm_judge/consensus_ekman7_K8.csv",
+    "results/emotion_dynamics/llm_judge/by_source_headline_K8.csv",
+    "results/emotion_dynamics/cross_method/article_metrics/K8_full_corpus/emotion_dynamics_article_level_K8.csv",
+    "results/emotion_dynamics/cross_method/article_metrics/K8_human_corpus/emotion_dynamics_article_level_K8.csv",
+    "results/distance_evaluation/scores/combined_dimensions.csv",
+    "results/distance_evaluation/scores/distance_scores_final.csv",
+    "results/generation_evaluation/aggregates/paragraph_structure.csv",
+    "results/robustness/subset_18/subset_ids.csv",
+    "results/robustness/generation_stability/scoring/metrics/article_metrics.csv",
+    "results/emotion_dynamics/llm_judge/gpt54_vad_K8.csv",
+    "results/emotion_dynamics/llm_judge/gpt54_ekman7_K8.csv",
+    "results/distance_evaluation/scores/gpt54_dimensions.csv",
+    "results/distance_evaluation/scores/gpt54_items_median.csv",
+    "results/emotion_dynamics/llm_judge/sonnet46_vad_K8.csv",
+    "results/emotion_dynamics/llm_judge/sonnet46_ekman7_K8.csv",
+    "results/distance_evaluation/scores/sonnet46_dimensions.csv",
+    "results/distance_evaluation/scores/sonnet46_items_median.csv",
+    "results/emotion_dynamics/llm_judge/deepseek_v4_pro_vad_K8.csv",
+    "results/emotion_dynamics/llm_judge/deepseek_v4_pro_ekman7_K8.csv",
+    "results/distance_evaluation/scores/deepseek_v4_pro_dimensions.csv",
+    "results/distance_evaluation/scores/deepseek_v4_pro_items_median.csv"
+  ],
+  "optional_generation_inputs": [
+    "data/human_articles/sources.csv",
+    "data/extractions/event_skeletons/*.json",
+    "data/extractions/shared_information_packages/*.json"
+  ],
+  "additional_offline_inputs": [
+    "results/emotion_dynamics/bert_inference/K8_full_corpus/emotion_dynamics_segment_level_K8.csv",
+    "results/emotion_dynamics/bert_inference/K8_human_corpus/emotion_dynamics_segment_level_K8.csv",
+    "results/generation_evaluation/per_article_judgments/{info_usage,fabrication,quotation}/judge_{claude,gemini}/*.json",
+    "results/generation_evaluation/per_article_judgments/lead/judge_claude/*.json"
+  ],
+  "robustness_analysis_inputs": {
+    "cross_track_fdr": [
+      "results/cross_track_correlation.csv"
+    ],
+    "emotion_metric_checks": [
+      "results/emotion_dynamics/llm_judge/consensus_ekman7_K8.csv",
+      "results/emotion_dynamics/llm_judge/consensus_vad_K8.csv",
+      "results/emotion_dynamics/llm_judge/by_source_headline_K8.csv",
+      "results/emotion_dynamics/cross_method/article_metrics/K8_full_corpus/emotion_dynamics_article_level_K8.csv",
+      "results/emotion_dynamics/cross_method/article_metrics/K8_human_corpus/emotion_dynamics_article_level_K8.csv"
+    ],
+    "human_validation_annotator_groups": [
+      "human_validation/responses_P01-P07.csv",
+      "human_validation/task_mapping.csv",
+      "human_validation/recomputed/summary_by_study_recomputed.csv"
+    ],
+    "human_validation_clustered": [
+      "human_validation/responses_P01-P07.csv",
+      "human_validation/task_mapping.csv",
+      "human_validation/recomputed/summary_by_study_recomputed.csv"
+    ],
+    "input_length": [
+      "scripts/generation/run_generation.py",
+      "data/human_articles/sources.csv",
+      "results/generation_evaluation/aggregates/paragraph_structure.csv",
+      "results/distance_evaluation/scores/distance_scores_final.csv",
+      "data/extractions/event_skeletons/*.json",
+      "data/extractions/shared_information_packages/*.json"
+    ],
+    "paired_by_outlet": [
+      "data/human_articles/sources.csv",
+      "results/emotion_dynamics/cross_method/article_metrics/K8_full_corpus/emotion_dynamics_article_level_K8.csv",
+      "results/emotion_dynamics/cross_method/article_metrics/K8_human_corpus/emotion_dynamics_article_level_K8.csv",
+      "results/emotion_dynamics/llm_judge/by_source_headline_K8.csv",
+      "results/distance_evaluation/scores/distance_scores_final.csv",
+      "results/robustness/by_outlet/by_outlet_means.csv"
+    ],
+    "paired_tests": [
+      "results/emotion_dynamics/cross_method/article_metrics/K8_full_corpus/emotion_dynamics_article_level_K8.csv",
+      "results/emotion_dynamics/cross_method/article_metrics/K8_human_corpus/emotion_dynamics_article_level_K8.csv",
+      "results/emotion_dynamics/llm_judge/by_source_headline_K8.csv",
+      "results/emotion_dynamics/llm_judge/consensus_ekman7_K8.csv",
+      "results/distance_evaluation/scores/gpt54_dimensions.csv",
+      "results/distance_evaluation/scores/sonnet46_dimensions.csv",
+      "results/distance_evaluation/scores/deepseek_v4_pro_dimensions.csv",
+      "results/emotion_dynamics/condition_comparisons/human_vs_llm_SO_only.csv",
+      "results/distance_evaluation/condition_comparisons/human_vs_llm_SO_only.csv",
+      "results/distance_evaluation/condition_comparisons/SO_vs_SIP_paired.csv"
+    ],
+    "quotation_sensitivity": [
+      "results/robustness/quote_audit/generated_quote_fragments.csv",
+      "results/distance_evaluation/scores/distance_scores_final.csv",
+      "results/generation_evaluation/aggregates/paragraph_structure.csv",
+      "results/distance_evaluation/scores/gpt54_items_median.csv",
+      "results/distance_evaluation/scores/sonnet46_items_median.csv",
+      "results/distance_evaluation/scores/deepseek_v4_pro_items_median.csv"
+    ],
+    "rater_family_exclusion": [
+      "results/distance_evaluation/scores/combined_dimensions.csv",
+      "results/distance_evaluation/scores/distance_scores_final.csv",
+      "results/emotion_dynamics/llm_judge/by_source_headline_K8.csv",
+      "results/emotion_dynamics/cross_method/article_metrics/K8_full_corpus/emotion_dynamics_article_level_K8.csv",
+      "results/emotion_dynamics/cross_method/article_metrics/K8_human_corpus/emotion_dynamics_article_level_K8.csv",
+      "results/emotion_dynamics/llm_judge/gpt54_ekman7_K8.csv",
+      "results/emotion_dynamics/llm_judge/gpt54_vad_K8.csv",
+      "results/emotion_dynamics/llm_judge/sonnet46_ekman7_K8.csv",
+      "results/emotion_dynamics/llm_judge/sonnet46_vad_K8.csv",
+      "results/emotion_dynamics/llm_judge/deepseek_v4_pro_ekman7_K8.csv",
+      "results/emotion_dynamics/llm_judge/deepseek_v4_pro_vad_K8.csv"
+    ],
+    "representative_case": [
+      "results/emotion_dynamics/llm_judge/consensus_vad_K8.csv",
+      "results/emotion_dynamics/llm_judge/consensus_ekman7_K8.csv",
+      "data/human_articles/sources.csv"
+    ],
+    "same_event_paired": [
+      "results/emotion_dynamics/cross_method/article_metrics/K8_full_corpus/emotion_dynamics_article_level_K8.csv",
+      "results/emotion_dynamics/cross_method/article_metrics/K8_human_corpus/emotion_dynamics_article_level_K8.csv",
+      "results/emotion_dynamics/llm_judge/by_source_headline_K8.csv",
+      "results/emotion_dynamics/llm_judge/consensus_ekman7_K8.csv",
+      "results/distance_evaluation/scores/gpt54_dimensions.csv",
+      "results/distance_evaluation/scores/sonnet46_dimensions.csv",
+      "results/distance_evaluation/scores/deepseek_v4_pro_dimensions.csv",
+      "results/emotion_dynamics/condition_comparisons/human_vs_llm_SO_only.csv",
+      "results/distance_evaluation/condition_comparisons/human_vs_llm_SO_only.csv",
+      "results/distance_evaluation/condition_comparisons/SO_vs_SIP_paired.csv",
+      "results/robustness/paired_tests/emotion_dynamics.csv",
+      "results/robustness/paired_tests/distance_by_model.csv",
+      "results/robustness/paired_tests/distance_by_rater.csv"
+    ]
+  }
+}

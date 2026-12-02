@@ -1,0 +1,83 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Mamdani, who took office earlier this year",
+      "why": "The source does not specify when Mamdani took office; this is not supported by the scaffold or human source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the historic official residence of the mayor",
+      "why": "Describing Gracie Mansion as 'historic' is not stated in the sources, though it is common knowledge and not contradicted."
+    },
+    {
+      "category": "embellishment",
+      "claim": "charges that carry severe potential penalties under federal law",
+      "why": "The sources do not discuss potential penalties; this is added editorial commentary."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The arrival of Balat and Kayumi from Pennsylvania — and their arrest within an hour — suggests investigators acted quickly once the devices were deployed and the men were identified on the scene.",
+      "why": "This is editorial inference; the source simply states they were arrested within an hour of arriving."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The speed of the arrests, and the recovery of a third suspected device from their vehicle, indicate that law enforcement had a relatively clear picture of the suspects' actions in a short period of time.",
+      "why": "Speculative editorial analysis not present in the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The filing of federal charges, rather than state charges, reflects the gravity with which authorities are treating the incident.",
+      "why": "Editorial commentary not in the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Establishing the precise composition and functional capacity of the devices will bear directly on the severity of the charges and the strength of the evidence against both men.",
+      "why": "Speculative legal analysis not in the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The task force's involvement signals that federal authorities view the alleged statements of support for the Islamic State as a serious element of the case, not merely an aggravating factor.",
+      "why": "Editorial interpretation not supported by the sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "no attorney information for either defendant had been made public",
+      "why": "Not stated in the sources; plausible inference but not confirmed."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a volatile peroxide-based explosive that has been used in a number of high-profile terrorist attacks internationally",
+      "why": "The source mentions TATP as 'mother of Satan' but does not describe its international use in attacks."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Investigators said they were still working to determine whether both contained TATP",
+      "why": "The source says one was confirmed to contain TATP; the article implies neither was confirmed, misrepresenting the facts."
+    },
+    {
+      "category": "embellishment",
+      "claim": "targeting a mayor who has spoken openly about his Muslim faith",
+      "why": "The source says he is the first Muslim mayor but does not say the protest targeted him for his faith specifically."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The Joint Terrorism Task Force...has handled a range of ISIS-inspired cases in recent years",
+      "why": "Not stated in the sources; general knowledge but not supported by provided materials."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 3,
+    "embellishment": 9
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "CLJ_001",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

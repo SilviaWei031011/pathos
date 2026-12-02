@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "efforts have accelerated in the United States, Australia, Canada, and elsewhere to develop domestic rare earth industries.",
+      "why": "The source mentions the U.S. and 'other countries,' but specifically naming Australia and Canada is an invention not found in the provided text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Economics research firm Capital Economics has noted that China's economic decisions affect jobs around the world",
+      "why": "The source states the article itself notes China's choices affect global jobs; Capital Economics is quoted on a different topic (tech self-sufficiency)."
+    },
+    {
+      "category": "fabrication",
+      "claim": "consumer confidence has been weakened by years of property market stress and pandemic-era disruption",
+      "why": "The source attributes weak confidence to a 'prolonged period of sluggishness,' but does not mention property market stress or pandemic-era disruption."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Those restrictions, introduced and expanded over recent years by successive American administrations",
+      "why": "The source mentions U.S. tech restrictions and Trump's tariffs, making it a plausible inference that successive administrations were involved."
+    },
+    {
+      "category": "embellishment",
+      "claim": "pursuing a decades-long drive toward technological independence",
+      "why": "The source mentions long-term plans and a five-year plan, but 'decades-long' is added narrative flavor not strictly supported by the text."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 45,
+  "_meta": {
+    "article_id": "EBF_007",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

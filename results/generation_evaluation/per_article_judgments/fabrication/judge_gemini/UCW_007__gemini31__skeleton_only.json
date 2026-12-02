@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "ensuring that a ceasefire does not merely serve as a tactical pause for Russian President Vladimir Putin to reconstitute his forces",
+      "why": "The sources mention deterring Moscow from attacking again; inferring that a ceasefire could otherwise be a tactical pause to reconstitute forces is reasonable."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "facilitating rapid resupply, equipment maintenance, and training",
+      "why": "The sources mention establishing military hubs and protected storage sites; inferring these would facilitate resupply, maintenance, and training is plausible."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a process that could face domestic political obstacles in various capitals",
+      "why": "The sources state commitments need to be ratified by each country; noting that this process could face domestic political obstacles is a standard inference."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the sustained secondary explosions suggest significant destruction of stored munitions",
+      "why": "The sources report explosions lasting for hours at a military arsenal; inferring this suggests significant destruction of munitions is a logical deduction."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 4,
+    "embellishment": 0
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "UCW_007",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

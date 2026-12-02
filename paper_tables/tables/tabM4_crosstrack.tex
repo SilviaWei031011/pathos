@@ -1,0 +1,26 @@
+\begin{table*}[t]
+\centering
+\footnotesize
+\ifdefined\hlw\else\newlength{\hlw}\fi
+\settowidth{\hlw}{\textbf{$-$0.27}}\settowidth{\dimen0}{\textbf{$-$0.38}}\ifdim\dimen0>\hlw\setlength{\hlw}{\dimen0}\fi\settowidth{\dimen0}{\textbf{$-$0.37}}\ifdim\dimen0>\hlw\setlength{\hlw}{\dimen0}\fi\settowidth{\dimen0}{\textbf{$-$0.31}}\ifdim\dimen0>\hlw\setlength{\hlw}{\dimen0}\fi\settowidth{\dimen0}{\textbf{$-$0.30}}\ifdim\dimen0>\hlw\setlength{\hlw}{\dimen0}\fi\settowidth{\dimen0}{\textbf{$-$0.39}}\ifdim\dimen0>\hlw\setlength{\hlw}{\dimen0}\fi\settowidth{\dimen0}{\textbf{$-$0.24}}\ifdim\dimen0>\hlw\setlength{\hlw}{\dimen0}\fi\settowidth{\dimen0}{\textbf{$-$0.32}}\ifdim\dimen0>\hlw\setlength{\hlw}{\dimen0}\fi\settowidth{\dimen0}{\textbf{$-$0.23}}\ifdim\dimen0>\hlw\setlength{\hlw}{\dimen0}\fi\settowidth{\dimen0}{\textbf{$-$0.36}}\ifdim\dimen0>\hlw\setlength{\hlw}{\dimen0}\fi\addtolength{\hlw}{1pt}
+\def\hlall{\textbf{$-$0.27}\textbf{8}\textbf{$-$0.38}\textbf{$-$0.37}\textbf{7}\textbf{$-$0.31}\textbf{$-$0.30}\textbf{$-$0.39}\textbf{$-$0.24}\textbf{4}\textbf{$-$0.32}\textbf{$-$0.23}\textbf{$-$0.36}}
+\setlength{\fboxsep}{0.5pt}
+\setlength{\tabcolsep}{3pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrr}
+\toprule
+Source & Significant pairs (of 28) & Largest $\rho$ (abs.) & Entropy $\times$ temporal immediacy & Entropy $\times$ concreteness–abstraction \\
+\midrule
+Human & 3 & 0.29 & \smash{\colorbox{gray!20}{\makebox[\hlw][c]{\textbf{$-$0.27}\vphantom{\hlall}}}} & $-$0.12 \\
+\midrule
+GPT-5.4 & \smash{\colorbox{gray!20}{\makebox[\hlw][c]{\textbf{8}\vphantom{\hlall}}}} & 0.38 & \smash{\colorbox{gray!20}{\makebox[\hlw][c]{\textbf{$-$0.38}\vphantom{\hlall}}}} & \smash{\colorbox{gray!20}{\makebox[\hlw][c]{\textbf{$-$0.37}\vphantom{\hlall}}}} \\
+Opus 4.7 & \smash{\colorbox{gray!20}{\makebox[\hlw][c]{\textbf{7}\vphantom{\hlall}}}} & 0.32 & \smash{\colorbox{gray!20}{\makebox[\hlw][c]{\textbf{$-$0.31}\vphantom{\hlall}}}} & \smash{\colorbox{gray!20}{\makebox[\hlw][c]{\textbf{$-$0.30}\vphantom{\hlall}}}} \\
+Sonnet 4.6 & \smash{\colorbox{gray!20}{\makebox[\hlw][c]{\textbf{7}\vphantom{\hlall}}}} & 0.39 & \smash{\colorbox{gray!20}{\makebox[\hlw][c]{\textbf{$-$0.39}\vphantom{\hlall}}}} & \smash{\colorbox{gray!20}{\makebox[\hlw][c]{\textbf{$-$0.24}\vphantom{\hlall}}}} \\
+Gemini 3.1 Pro & \smash{\colorbox{gray!20}{\makebox[\hlw][c]{\textbf{4}\vphantom{\hlall}}}} & 0.32 & \smash{\colorbox{gray!20}{\makebox[\hlw][c]{\textbf{$-$0.32}\vphantom{\hlall}}}} & $-$0.18 \\
+DeepSeek-V3.2 & \smash{\colorbox{gray!20}{\makebox[\hlw][c]{\textbf{4}\vphantom{\hlall}}}} & 0.35 & \smash{\colorbox{gray!20}{\makebox[\hlw][c]{\textbf{$-$0.23}\vphantom{\hlall}}}} & $-$0.15 \\
+Qwen3-Max & \smash{\colorbox{gray!20}{\makebox[\hlw][c]{\textbf{8}\vphantom{\hlall}}}} & 0.39 & \smash{\colorbox{gray!20}{\makebox[\hlw][c]{\textbf{$-$0.36}\vphantom{\hlall}}}} & \smash{\colorbox{gray!20}{\makebox[\hlw][c]{\textbf{$-$0.39}\vphantom{\hlall}}}} \\
+\bottomrule
+\end{tabular}}
+\caption{Cross-track correlations by source. Spearman correlations between the seven Emotion Dynamics metrics and the four distance dimensions over 90 articles per source (Skeleton-Only for LLMs), significant at p $<$ 0.05 within the source (Appendix G.3). Shaded: at least four significant pairs or a significant entropy correlation. Full matrix in Table H6.}
+\label{tab:main-crosstrack}
+\end{table*}

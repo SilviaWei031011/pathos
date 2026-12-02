@@ -1,0 +1,83 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"This is a huge milestone,\" said NASA astronaut Christina Koch... \"We've trained for this moment for years, and seeing the rocket roll out brings it all into focus.\"",
+      "why": "This quote is fabricated. Koch's actual quotes in the source are different, about astronauts being calm on launch day and mission details."
+    },
+    {
+      "category": "embellishment",
+      "claim": "completed over nearly 12 hours on Wednesday",
+      "why": "The day of the week ('Wednesday') is not stated in the source or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Cleaver described the module as \"indispensable\" for the mission's success",
+      "why": "Cleaver never used the word 'indispensable.' She said 'we basically can't get to the Moon without it.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"It provides everything the crew needs to survive and operate in deep space—oxygen, water, electrical power, and the thrust to get them to the Moon and back,\" Cleaver said.",
+      "why": "This is a fabricated composite quote. Cleaver's actual quotes were split across multiple statements and worded differently."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"I hope people look up at the Moon after this mission and see it differently—not just as a destination, but as a place where humanity can come together,\" he said.",
+      "why": "This Hansen quote is fabricated. His actual quote was about staring at the Moon more and humans flying around the far side."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the first non-American on a NASA lunar mission",
+      "why": "Not explicitly stated in source/scaffold, but reasonably inferred from Hansen being identified as a Canadian astronaut on a NASA Moon mission."
+    },
+    {
+      "category": "embellishment",
+      "claim": "budget overruns since its inception",
+      "why": "The source mentions 'years of delays' but does not mention budget overruns."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the same launch complex used for Apollo and Space Shuttle missions",
+      "why": "Not mentioned in the source or scaffold, though historically accurate."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Reid Wiseman (mission commander), Victor Glover (pilot), Koch (mission specialist), and Hansen (mission specialist)",
+      "why": "Specific crew roles (commander, pilot, mission specialist) are not provided in the source or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"This mission will demonstrate that we can safely send crews to deep space and bring them home,\" Honeycutt said. \"It's the foundation for everything that comes after.\"",
+      "why": "This Honeycutt quote is fabricated. His actual quote was about safe return of the four astronauts and flying when ready."
+    },
+    {
+      "category": "embellishment",
+      "claim": "technical challenges",
+      "why": "Source mentions 'years of delays' but does not specifically mention 'technical challenges.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "given the complexity of developing new lunar landing systems and spacesuits",
+      "why": "Not in source but is a reasonable inference about why experts think 2028 is more realistic for Artemis III."
+    },
+    {
+      "category": "embellishment",
+      "claim": "beneath Florida's coastal sky",
+      "why": "Atmospheric/narrative embellishment not in source."
+    }
+  ],
+  "counts": {
+    "fabrication": 6,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 55,
+  "_meta": {
+    "article_id": "SAT_009",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

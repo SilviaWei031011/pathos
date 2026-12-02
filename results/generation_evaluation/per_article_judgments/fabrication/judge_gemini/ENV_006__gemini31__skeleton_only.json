@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "As winter storms sweep across the United States this January",
+      "why": "The scaffold explicitly states 'no specific date given in article,' making the specification of January an invented detail."
+    },
+    {
+      "category": "fabrication",
+      "claim": "From sidewalks in Portland, Oregon",
+      "why": "Portland, Oregon is a fabricated location not mentioned in the provided scaffold or source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the Nashville Department of Transportation recently took proactive measures by applying salt brine to city roads.",
+      "why": "The Nashville Department of Transportation and its application of salt brine are completely invented entities and events."
+    },
+    {
+      "category": "fabrication",
+      "claim": "calcium magnesium acetate",
+      "why": "The source text specifically names 'Calcium manganese acetate'; changing it to magnesium is a factual deviation from the provided text."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The goal of deicing products should be to break the bond between the ice and the pavement just enough to allow for mechanical removal",
+      "why": "A plausible inference explaining how deicers work in conjunction with the source's advice to accept surfaces that aren't perfectly bare."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 1,
+    "embellishment": 0
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "ENV_006",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "introduced to the nearly 3,000 delegates of the legislature",
+      "why": "The specific number of delegates (nearly 3,000) is not mentioned in the provided scaffold or human source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The emphasis on domestic demand is a clear recognition that the old export-led model faces severe challenges,” said an analyst from the research firm Capital Economics",
+      "why": "This is a fabricated quote. The source provides a completely different quote from Capital Economics regarding technological development."
+    },
+    {
+      "category": "fabrication",
+      "claim": "amid a property sector slump and uncertain income growth",
+      "why": "The source mentions depressed confidence due to economic sluggishness, but does not attribute it to a property sector slump or uncertain income growth."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The administration of U.S. President Donald Trump has... employ[ed] tariffs and export controls",
+      "why": "The source mentions Trump imposing tariffs and the U.S. restricting tech access, making it a plausible inference to group these under his administration."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a sustained weakness in Chinese demand would ripple through commodity markets",
+      "why": "The source notes China's choices affect global economies; specifying commodity markets is a plausible inference for a major manufacturing economy."
+    },
+    {
+      "category": "embellishment",
+      "claim": "crucial minerals for everything from EVs to fighter jets",
+      "why": "The source states rare earths are for advanced tech and military products; specifying EVs and fighter jets adds narrative flavor."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "EBF_007",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“The defendant spent more than a year preparing to impose martial law in order to remove political opponents and consolidate power,” the prosecution stated",
+      "why": "The generation converts an indirect paraphrase of the independent counsel's findings from the scaffold into a direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“A president’s emergency powers should not be treated as rebellion,” Yoon told the court.",
+      "why": "The generation converts an indirect paraphrase of Yoon's defense from the scaffold into a direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Using direct quotes for phrases like “distorted and manipulative”, “alert the public”, “eliminate rivals and concentrate power”, and “out of political motives”.",
+      "why": "The generation places indirect paraphrases from the scaffold into direct quotation marks, fabricating quotes."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "South Korea... is considered a de facto abolitionist country",
+      "why": "A plausible inference drawn from the provided fact that South Korea hasn't executed anyone since 1997."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The rebellion charge carries a minimum penalty of 10 years in prison",
+      "why": "A reasonable legal paraphrase of the source stating that judges can commute the sentence to as little as 10 years."
+    },
+    {
+      "category": "embellishment",
+      "claim": "As the court adjourned to deliberate...",
+      "why": "Adds procedural narrative flavor that is standard for trials but not explicitly stated in the source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "In an unprecedented legal move that has gripped the nation...",
+      "why": "Adds dramatic flavor about the nation's reaction that is not explicitly detailed in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The events of December 2024 unfolded with a speed and intensity that shocked South Korea...",
+      "why": "Adds narrative flavor about the speed and intensity of the events."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "CLJ_006",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "public health agencies can lose valuable time that would otherwise be used for vaccination campaigns, contact tracing and community outreach.",
+      "why": "Contact tracing is not explicitly mentioned in the source texts, but it is a standard public health response to measles outbreaks."
+    },
+    {
+      "category": "embellishment",
+      "claim": "That contrast — between local action in affected communities and what critics see as a muted federal posture — has become a central theme in the debate",
+      "why": "Adds narrative framing about the 'central theme' of the debate, which is not explicitly stated in the source but fits the overall tone."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The criticism has focused not only on the size of the outbreak, but on what public health specialists described as a fragmented federal approach",
+      "why": "The phrase 'fragmented federal approach' is a stylistic summary of the experts' criticisms rather than a direct quote or stated fact."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "HEA_003",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "June 2024",
+      "why": "The date is invented. The source implies a timeline around 2026 by noting it is 'four years into' Russia's 2022 invasion of Ukraine."
+    },
+    {
+      "category": "fabrication",
+      "claim": "public statements from the Biden administration",
+      "why": "The source and scaffold only mention Donald Trump as the US President overseeing the campaign; the Biden administration is not mentioned."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "proxies, including Hezbollah in Lebanon, the Houthis in Yemen, and various militias in Iraq and Syria",
+      "why": "The source mentions Iran's 'regional proxy network,' making the specific naming of these well-known proxy groups a plausible inference."
+    },
+    {
+      "category": "fabrication",
+      "claim": "during a press briefing at Mar-a-Lago. 'They’ve been a thorn in our side for decades,' Trump said... 'It’s time for new leadership in Tehran...'",
+      "why": "The location and the direct quotes attributed to Donald Trump are completely invented and not present in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Michael McFaul, a senior fellow at Stanford University, said 'What began as a counter-proliferation mission is now flirting with regime change rhetoric...'",
+      "why": "The Stanford affiliation and the direct quote are fabricated. The source provides a completely different quote from McFaul posted on X."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Danny Citrinowicz, former head of Israel’s National Security Council intelligence desk, said 'Once you declare that your goal is to replace a regime...'",
+      "why": "The specific former title and the direct quote are fabricated. The source provides a different quote from Citrinowicz."
+    },
+    {
+      "category": "fabrication",
+      "claim": "State media reported that air defenses intercepted several incoming missiles",
+      "why": "The source explicitly states that the human impact is not reported and does not contain any details about Iranian air defenses intercepting missiles."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Under the War Powers Resolution, the president is required to notify Congress within 48 hours... and to withdraw them after 60 days",
+      "why": "Adding specific details about the War Powers Resolution provides factual flavor but is not supported by the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "China and Russia, both longstanding partners of Iran, have condemned the strikes as violations of sovereignty",
+      "why": "The international response from China and Russia is entirely invented and not mentioned in the source text."
+    }
+  ],
+  "counts": {
+    "fabrication": 7,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "UCW_001",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

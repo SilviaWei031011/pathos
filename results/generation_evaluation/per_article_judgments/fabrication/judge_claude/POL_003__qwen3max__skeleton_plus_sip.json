@@ -1,0 +1,88 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "This isn't just about winning an election—it's about reimagining what's possible.",
+      "why": "The actual quote was 'We are trying to fundamentally change our politics, and it's working.' The second sentence is fabricated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "AUSTIN—In the opening salvo",
+      "why": "Austin as dateline is not mentioned in source materials; no reporting is placed there specifically."
+    },
+    {
+      "category": "embellishment",
+      "claim": "particularly young voters and communities of color",
+      "why": "Source says Crockett aimed to increase turnout among 'core Democratic voters' but doesn't specify young voters or communities of color."
+    },
+    {
+      "category": "fabrication",
+      "claim": "This is about more than any one of us... It's about whether 30 million Texans get a voice in the direction of this country.",
+      "why": "Actual quote was different: 'this is bigger than any one person. This is about the future of all 30 million Texans and getting America back on track.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "Talarico's campaign reported a spike in donations",
+      "why": "Source says he got 'campaign contributions' but doesn't say the campaign itself 'reported a spike.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "framing the episode as evidence of corporate timidity in the face of political intimidation",
+      "why": "This editorial framing is not attributed to anyone in the source materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "notably breaking with Trump after the January 6 Capitol riot",
+      "why": "Source says Cornyn broke with Trump 'when the president tried to overthrow the 2020 election result'—not specifically 'after the January 6 Capitol riot.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "outpacing predictions in urban and suburban counties",
+      "why": "Source says Cornyn had an 'unexpectedly strong showing' but doesn't specify urban and suburban counties."
+    },
+    {
+      "category": "embellishment",
+      "claim": "buoyed by his base of rural and far-right voters",
+      "why": "Source does not specify Paxton's support as coming from 'rural and far-right voters' specifically."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The Republican runoff between Cornyn and Paxton—scheduled for May",
+      "why": "No date for the runoff is provided in the source materials; 'May' is invented."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Analysts note that while Cornyn may be more palatable to moderates, Paxton's base could deliver higher turnout in a general election",
+      "why": "No analysts are quoted in source materials; this is a plausible inference but attributed to unnamed analysts."
+    },
+    {
+      "category": "embellishment",
+      "claim": "though neither campaign explicitly centered race or gender",
+      "why": "Source doesn't say whether campaigns explicitly centered race/gender; it says history 'suggests' these factors may have played a part."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "in a state that has not elected a Democrat to statewide office in nearly three decades",
+      "why": "Source says 'decades' without specifying 'nearly three decades'; this is a plausible but unconfirmed specification."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The real divide in this country isn't between red and blue",
+      "why": "Source paraphrases this as 'not partisan but top versus bottom'; the 'red and blue' phrasing is embellished."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 2,
+    "embellishment": 7
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "POL_003",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The U.S. Treasury Department argues that this dynamic threatens to flood international markets with low-priced clean-energy exports.",
+      "why": "The scaffold attributes the overcapacity concern to Yellen/U.S. officials broadly, not specifically to the Treasury Department making this argument."
+    },
+    {
+      "category": "embellishment",
+      "claim": "By establishing a dedicated channel for these discussions, the Treasury Department aims to keep the issue of overcapacity at the forefront of the bilateral economic relationship",
+      "why": "This specific strategic framing of the Treasury Department's aims is not stated in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Chinese officials and state-linked voices systematically rejected Yellen's core argument",
+      "why": "The word 'systematically' adds unsupported characterization; sources say they rejected it but don't describe it as systematic."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The Chinese government pushed back aggressively against the narrative",
+      "why": "The word 'aggressively' is editorial embellishment not supported by the source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the relationship between the world's two largest economies",
+      "why": "Not stated in sources but is common knowledge and a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "projecting a softer diplomatic touch amidst the hardline economic messaging",
+      "why": "This characterization of diplomatic strategy is not explicitly stated in the sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "suggesting a substantive and complex exchange of views",
+      "why": "The source says the meeting lasted nearly three times the scheduled 30 minutes; this is a plausible inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "signaling a mutual desire to maintain open lines of communication despite profound economic disagreements",
+      "why": "This interpretation of Li's remarks goes beyond what the source states about his comments on netizens."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The influx of heavily subsidized Chinese goods",
+      "why": "The source does not describe the goods as 'heavily subsidized'; China explicitly denied subsidies were the driver."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a comprehensive review of existing Trump-era tariffs",
+      "why": "The word 'comprehensive' is not used in the sources; they say 'lengthy review.'"
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 7
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "EBF_010",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

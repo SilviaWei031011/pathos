@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“Women are using AI as more than a convenience tool; it is becoming a practical and emotional support mechanism...\"",
+      "why": "The generation turns a paraphrase from the scaffold into a direct quote, which does not match the actual quote in the human source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“There is no public data yet tracking women’s use of AI at home in India,” Arora noted",
+      "why": "The generation fabricates a direct quote by putting quotation marks around a paraphrased statement from the scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Offloading low-stakes cognitive tasks to AI can reduce accumulated stress and preserve time, which supports better well-being,” Bhasin explained.",
+      "why": "The generation fabricates a direct quote by putting quotation marks around a paraphrased statement from the scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“still need significant improvement on tasks requiring knowledge of India’s languages and cultural practices, including food traditions.”",
+      "why": "The generation fabricates a direct quote by putting quotation marks around a paraphrased statement from the scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Once users enter identifiable details such as a child’s name, school schedule, or health issue… the domestic-use exemption is no longer applicable,”",
+      "why": "The generation fabricates a direct quote by putting quotation marks around a paraphrased statement from the scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“extracting information from a trained model may be difficult in practice.”",
+      "why": "The generation fabricates a direct quote by putting quotation marks around a paraphrased statement from the scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The main challenge is balancing caution with openness to AI’s value,” she said",
+      "why": "The generation fabricates a direct quote by putting quotation marks around a paraphrased statement from the scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“focusing too heavily on risks could obscure the meaningful benefits these tools provide to women.”",
+      "why": "The generation fabricates a direct quote by putting quotation marks around a paraphrased statement from the scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Within moments, the artificial intelligence tool generated a detailed table...",
+      "why": "The speed of the AI's response ('within moments') is a narrative embellishment not specified in the source material."
+    }
+  ],
+  "counts": {
+    "fabrication": 8,
+    "reasonable_inference": 0,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "SAT_010",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

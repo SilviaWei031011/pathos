@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "a juxtaposition that drew immediate scrutiny from crossbenchers, Greens senators and refugee advocates, who questioned whether the government was simultaneously opening a door for some while preparing to close it for others",
+      "why": "The framing of 'opening a door/closing it for others' is editorial narration not directly stated in sources, though critics did object."
+    },
+    {
+      "category": "embellishment",
+      "claim": "an unusually compressed timeline that itself became a point of contention",
+      "why": "Sources note the timeline was revealed at the hearing but don't explicitly say it 'became a point of contention'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "questioning how the government could guarantee it would not be applied in ways that unfairly targeted people based on nationality or region of origin",
+      "why": "Steggall called it 'racist' and 'targeted at one group' but the specific phrasing about 'guarantees' is embellished narration."
+    },
+    {
+      "category": "embellishment",
+      "claim": "arguing the legislation was being rushed through without adequate scrutiny and could cause serious harm to people with legitimate claims to protection",
+      "why": "Shoebridge's actual quotes focused on war parties and cruelty to refugees; 'rushed without adequate scrutiny' is not directly attributed."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Kon Karapanagiotidis warned that the proposal could undermine access to protection for people fleeing genuine danger",
+      "why": "He called it 'truly appalling' and said it sent a 'disturbing message about who is worthy of protection'; this is a reasonable paraphrase."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "blocking people from travelling to Australia before they have any opportunity to make a protection claim raised serious questions about Australia's obligations under international refugee law",
+      "why": "Power said it was 'subverting Australian values and international law' — this paraphrase is a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The central tension in those criticisms is a real one: under Australia's migration system, people generally need to be physically present in the country to lodge an asylum claim",
+      "why": "This contextual explanation is not stated in sources, though it is generally accurate background information."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the crossbench's opposition meant the government would need to make its case beyond the Coalition's supportive but non-binding endorsement",
+      "why": "This political analysis is not stated in sources; it's editorial commentary."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Angus Taylor indicated in-principle support",
+      "why": "Taylor praised the footballers and discussed their situation but the source says O'Brien (not Taylor) expressed in-principle support for the bill."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "SOC_001",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

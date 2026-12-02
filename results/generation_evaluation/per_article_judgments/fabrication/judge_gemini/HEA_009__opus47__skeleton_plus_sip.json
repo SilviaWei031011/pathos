@@ -1,0 +1,28 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Their case has become a touchstone for campaigners",
+      "why": "While campaigners are mentioned, describing the Drapers' case specifically as a 'touchstone' for them is a narrative flourish not explicitly in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "students now queueing at pharmacies across Kent",
+      "why": "The source mentions a surge in demand and stock shortages at pharmacies, but 'queueing' is a narrative embellishment."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 0,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "HEA_009",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

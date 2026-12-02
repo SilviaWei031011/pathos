@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "many of whom had lost homes, food and access to clean water",
+      "why": "The source texts mention devastated communities and evacuations, but do not specifically detail the loss of food and clean water."
+    },
+    {
+      "category": "embellishment",
+      "claim": "in the space of a single afternoon",
+      "why": "The source texts state the earthquake and tsunami occurred on Friday, but do not specify that the destruction happened 'in the space of a single afternoon'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "travelled from Tokyo to Sendai",
+      "why": "The source texts say the ambassador travelled to Sendai; it is a reasonable inference that he travelled from his base at the embassy in Tokyo."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "DAA_007",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

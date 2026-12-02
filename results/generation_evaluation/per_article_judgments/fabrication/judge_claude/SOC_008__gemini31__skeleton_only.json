@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Published on 20 May 2021",
+      "why": "Neither the scaffold nor the human source article states a specific publication date of 20 May 2021."
+    },
+    {
+      "category": "embellishment",
+      "claim": "functioning instead as a trap of low wages and stagnant family incomes",
+      "why": "The source mentions stagnating family incomes but does not characterize employment as a 'trap'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "which advocates warn will plunge thousands more families into severe financial distress",
+      "why": "The source does not include this specific warning language from advocates about Universal Credit cuts."
+    },
+    {
+      "category": "embellishment",
+      "claim": "lifting families out of destitution",
+      "why": "The word 'destitution' is not used in the source; Thomas said they needed help from governments."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "there are widespread concerns regarding how far child poverty in Wales has worsened following the economic shocks of Covid-19",
+      "why": "The source implies this concern but does not explicitly call it 'widespread'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "triggering urgent calls for systemic intervention",
+      "why": "The source calls for 'urgent action' but does not use the phrase 'systemic intervention'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "specific, targeted measures designed to raise family incomes",
+      "why": "The source says 'practical actions' not 'specific, targeted measures'."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "SOC_008",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "A mark declaring a book, film or website 'human-made' is partly a commercial message, but it is also a statement about cultural value: that human labor, judgment and originality remain worth identifying in their own right.",
+      "why": "Editorial commentary not directly supported by sources, though not contradicted."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Just as earlier eras produced labels around organic food, fair trade or sustainability, the AI era is beginning to produce marks meant to certify the human hand.",
+      "why": "The Fair Trade analogy is in the source, but organic food and sustainability comparisons are added embellishment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "AI tools are increasingly discussed for script development, image generation and other production tasks",
+      "why": "Plausible inference about AI in film production, not explicitly stated in sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "generative AI can potentially enter the writing process in many ways, from drafting and editing to brainstorming and style imitation",
+      "why": "Reasonable inference about AI capabilities, not explicitly stated in sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "If it relies on technical detection tools, it may run into the well-known limits of AI detection",
+      "why": "Plausible inference about AI detection limitations, not stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the labeling movement suggests that for some organizations, disclosure is becoming a branding tool as much as an ethical commitment",
+      "why": "Editorial interpretation not directly supported by sources, though Paul Yates's quote hints at commercial motivation."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the organizations now entering this space are, in effect, making policy decisions through branding, often before regulators or international bodies have established shared definitions",
+      "why": "Editorial commentary not directly stated in sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Does it exclude only generative AI used in the final product? Does it also exclude AI-assisted editing, spellchecking, transcription or design tools?",
+      "why": "Reasonable elaboration on the complexity noted by Sasha Luccioni in the source article."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 4,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "SAT_008",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

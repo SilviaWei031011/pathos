@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "the deadliest school shooting in the state's history",
+      "why": "Neither the scaffold nor the human source article describes this as the deadliest school shooting in Georgia's history."
+    },
+    {
+      "category": "fabrication",
+      "claim": "who killed 17 people at Marjory Stoneman Douglas High School",
+      "why": "The number 17 killed at Parkland is not stated in the scaffold or human source article. It is a real-world fact but not provided."
+    },
+    {
+      "category": "embellishment",
+      "claim": "after being warned repeatedly that the teenager could hurt others",
+      "why": "The source says 'receiving sufficient warning' — 'repeatedly' is an unsupported intensifier."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The judge selected Hall County anyway, reasoning it struck the right balance",
+      "why": "The source says the judge selected Hall County despite defense objections but does not state the judge's reasoning as 'striking the right balance.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "one of the case's most contested procedural issues",
+      "why": "The source does not characterize the venue dispute as 'most contested'; this is editorial embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "saturating local publicity",
+      "why": "The source mentions 'publicity' but not 'saturating' — this is an unsupported intensifier."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a small but growing group of American parents charged",
+      "why": "The source says 'handful' and lists several cases but does not explicitly say the group is 'growing.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "Other recent cases have followed a similar logic",
+      "why": "The source lists other cases but does not explicitly characterize them as following 'similar logic.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "could help define how far American law stretches the responsibility of parents for the violence of their children",
+      "why": "Editorial commentary not present in the source materials."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "CLJ_007",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

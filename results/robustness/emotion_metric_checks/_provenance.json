@@ -1,0 +1,65 @@
+{
+  "inputs": [
+    {
+      "path": "results/emotion_dynamics/llm_judge/consensus_ekman7_K8.csv",
+      "sha256": "d519c62c405c9f0f3407fff39272538ace318d58c9aa56bbad497a92e05459b0"
+    },
+    {
+      "path": "results/emotion_dynamics/llm_judge/consensus_vad_K8.csv",
+      "sha256": "49151cd20d2cf179fa07296027cde3bb752a5fdbdbc21fc7b5126aab75e971c8"
+    },
+    {
+      "path": "results/emotion_dynamics/llm_judge/by_source_headline_K8.csv",
+      "sha256": "17cd23126bb5a7fb735ce4242cbc2fa2d7ba8733afe3ee42696eed4e7a7086f0"
+    },
+    {
+      "path": "results/emotion_dynamics/cross_method/article_metrics/K8_full_corpus/emotion_dynamics_article_level_K8.csv",
+      "sha256": "559123ee8a472b8092fca054635c6c363d0281bd433e8277f9ef59c164ba4b98"
+    },
+    {
+      "path": "results/emotion_dynamics/cross_method/article_metrics/K8_human_corpus/emotion_dynamics_article_level_K8.csv",
+      "sha256": "33ad2905df83d39bcc189b0dea21f9c06c0739d192fa590810acd0bc0a84ea0c"
+    }
+  ],
+  "script": {
+    "path": "scripts/robustness/emotion_metric_checks.py",
+    "sha256": "e4b135ed9b18313ee42746d38ba465c8933ea5e20f96df3225cfc0e7438267d5"
+  },
+  "started_at_utc": "2026-11-27T20:22:05.050777+00:00",
+  "completed_at_utc": "2026-11-27T20:22:05.606560+00:00",
+  "verification": {
+    "max_abs_difference_entropy_vs_saved": 4.4319959635608086e-07,
+    "max_abs_difference_arousal_peak_position_vs_saved": 0.0
+  },
+  "margin_rule": "a segment whose top-two margin is below the threshold takes the most frequent dominant category among the article's segments at or above the threshold; if none is, the article's most frequent dominant category",
+  "thresholds": [
+    0.02,
+    0.05,
+    0.1
+  ],
+  "arousal_measures": "peak = first segment with the highest arousal; prominence = peak minus the mean of the other seven; slope = OLS slope on segment index 1..8, in integer arithmetic from the four-decimal scores; centre of mass = sum(k * w_k) / sum(w_k) / 8 with w = arousal or arousal minus the article minimum",
+  "tests": "scipy.stats.ttest_rel and scipy.stats.wilcoxon(zero_method='wilcox') on per-reference differences; scipy.stats.false_discovery_control(method='bh') over the six LLMs of a measure and condition; scipy.stats.chisquare of peak counts against uniform",
+  "bootstrap": "percentile 95% interval of the mean difference; reference articles resampled with replacement; one shared index matrix",
+  "seed": 20261128,
+  "n_resamples": 10000,
+  "random_generator": "numpy.random.RandomState (MT19937)",
+  "models": [
+    "gpt54",
+    "opus47",
+    "sonnet46",
+    "gemini31",
+    "deepseek",
+    "qwen3max"
+  ],
+  "conditions": [
+    "skeleton_only",
+    "skeleton_plus_sip"
+  ],
+  "reference_count": 90,
+  "environment": {
+    "python": "3.9.6",
+    "numpy": "2.0.2",
+    "scipy": "1.13.1",
+    "platform": "macOS-26.5.1-arm64-arm-64bit"
+  }
+}

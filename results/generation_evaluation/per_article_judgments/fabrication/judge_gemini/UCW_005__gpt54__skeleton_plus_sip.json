@@ -1,0 +1,28 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "Trump's 20-point Gaza plan is aimed at ending Hamas' rule in Gaza",
+      "why": "The provided text mentions disarming Hamas and demilitarization, but does not explicitly state the plan aims to end their rule, making this a plausible inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Attributing facts to 'The reporting materials' and 'what the materials described as'",
+      "why": "The article breaks the fourth wall by citing the AI's prompt ('reporting materials') as a source, rather than attributing the facts to real-world entities."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "UCW_005",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

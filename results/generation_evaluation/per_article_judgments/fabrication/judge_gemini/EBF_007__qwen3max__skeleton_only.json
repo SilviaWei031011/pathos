@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "The government aims to stimulate consumption through targeted fiscal support, improved social safety nets, and reforms to boost urbanization and income growth.",
+      "why": "Invents specific policy measures not mentioned in the source or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The plan stops short of announcing large-scale stimulus packages, reflecting concerns about debt sustainability and structural imbalances.",
+      "why": "Invents details about what the plan omits and the government's specific concerns regarding debt."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Capital Economics noted that “the real test will be whether households feel secure enough to spend more, especially amid property sector uncertainty...\"",
+      "why": "Fabricates a quote and attributes it to Capital Economics, while inventing context about the property sector and youth unemployment."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The firm added that efforts may only “prevent further weakening rather than drive robust recovery.”",
+      "why": "Fabricates another quote attributed to Capital Economics, repurposing an unresolved point from the scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Rare earths are a group of 17 elements essential for everything from smartphones to wind turbines and defense systems.",
+      "why": "Adds factual flavor about what rare earths are and their uses, which is not in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Western nations and allies like Australia...",
+      "why": "Adds Australia as a specific example of an ally, which is not in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“China is operating under the assumption that access to advanced Western technology cannot be guaranteed,” said one Beijing-based economist...",
+      "why": "Completely fabricates a quote and an anonymous source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Economists warn about needing deeper structural reforms such as shifting national income toward households, liberalizing service sectors, and curbing local government-driven investment.",
+      "why": "Invents specific structural reforms warned about by economists."
+    },
+    {
+      "category": "fabrication",
+      "claim": "China's semiconductor industry remains years behind global leaders despite hundreds of billions in subsidies.",
+      "why": "Invents specific facts and numbers about the semiconductor industry's status and subsidy amounts."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Its demand drives markets for iron ore, copper, soybeans... hurt exporting nations from Brazil to Germany.",
+      "why": "Adds specific commodities and countries as narrative flavor."
+    },
+    {
+      "category": "fabrication",
+      "claim": "With Donald Trump campaigning on promises to impose steep tariffs on Chinese goods if re-elected...",
+      "why": "Invents context about Trump campaigning for re-election, contradicting the source which only mentions tariffs already imposed by him."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "This modest adjustment provides policymakers room to maneuver without signaling alarm...",
+      "why": "Plausible inference drawn from the growth target dropping slightly from 5% to 4.5-5%."
+    }
+  ],
+  "counts": {
+    "fabrication": 8,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "EBF_007",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Scrutiny of federal messaging peaked around the brief tenure of Dr. Ralph Abraham",
+      "why": "The characterization that scrutiny 'peaked' around Abraham's tenure is editorial framing not directly supported by sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "There have been recent shifts in the agency's public posture",
+      "why": "Characterizing the Bhattacharya video as a 'shift in public posture' is editorial interpretation not stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Experts warn that mixed signals leave Americans without a clear understanding of the outbreak's severity or how to protect themselves",
+      "why": "While experts discuss confusion, the specific framing about 'mixed signals' leaving people unable to protect themselves is embellished."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the public is left facing a fragmented response",
+      "why": "Editorial characterization not directly stated in sources, though consistent with expert criticism."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "an ongoing outbreak stretching from 2025 into early 2026",
+      "why": "The scaffold's date range is '2025 to early 2026'; calling it a single 'ongoing outbreak stretching' across that period is a reasonable inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "HEA_003",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

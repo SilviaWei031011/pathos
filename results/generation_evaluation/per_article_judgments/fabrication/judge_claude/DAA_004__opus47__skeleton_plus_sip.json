@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Images released by the Nangarhar Media Center showed preparations at Nangarhar Airport to receive the wounded",
+      "why": "No mention of 'Nangarhar Media Center' in the scaffold or human source article. This entity appears fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the Ministry of Public Health circulated photos of blood donations at Nangarhar Regional Hospital",
+      "why": "No mention of blood donations or 'Nangarhar Regional Hospital' or Ministry of Public Health circulating photos in source materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "civil defense workers, army soldiers and local residents worked alongside medical teams to evacuate survivors",
+      "why": "No mention of 'civil defense workers' or 'army soldiers' in the scaffold or human source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the country's west",
+      "why": "The 2023 earthquake location is not specified as 'the country's west' in the scaffold or human source. The source says 'Afghanistan' without specifying west."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Sherine Ibrahim, country director for an aid agency working in the country",
+      "why": "Source identifies her as IRC country director; calling it 'an aid agency' is vague but not wrong. However, the 2,000 casualties quote is attributed correctly."
+    },
+    {
+      "category": "embellishment",
+      "claim": "survivors dug through rubble with their hands to find missing relatives",
+      "why": "Human source says 'frantically dug through rubble with their hands' but doesn't specify 'missing relatives' — minor embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "as his house began to come apart around him",
+      "why": "The source says he heard a boom like a storm; the house 'coming apart around him' is narrative embellishment not directly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "others on hillsides above ruined villages, listening for voices beneath the stones",
+      "why": "Purely literary embellishment with no basis in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a system, she noted, weakened by global funding cuts",
+      "why": "Ibrahim mentioned funding cuts but didn't characterize the whole 'system' as 'weakened' — slight narrative framing."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "How Sunday's earthquake will ultimately compare remains uncertain",
+      "why": "Reasonable editorial inference from the stated uncertainty about final toll and IRC's comparison to 2023."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "DAA_004",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

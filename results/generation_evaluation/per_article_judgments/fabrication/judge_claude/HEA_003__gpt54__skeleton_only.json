@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "clear communication and rapid detection are central to limiting further transmission",
+      "why": "Editorial framing not directly stated in source, though implied by expert quotes."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the episode raised broader questions about whether national health officials had conveyed the seriousness of the outbreak with enough urgency",
+      "why": "Interpretive narration not directly stated in source, though consistent with expert criticism."
+    },
+    {
+      "category": "embellishment",
+      "claim": "That contrast — between local action in affected communities and what critics see as a muted federal posture — has become a central theme in the debate",
+      "why": "Narrative framing added by the article; not explicitly stated in source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "cases can be missed, outbreaks can appear smaller than they are, and public health agencies can lose valuable time that would otherwise be used for vaccination campaigns, contact tracing and community outreach",
+      "why": "Elaboration on consequences of weakened surveillance not explicitly detailed in source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "whether the nation's public health capacity can be rebuilt quickly enough to affect the current outbreak",
+      "why": "Source discusses disagreement on whether restored funding will restore capacity; 'quickly enough' is a reasonable inference."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Some experts questioned whether restored appropriations would translate into practical improvements in surveillance, staffing and local response",
+      "why": "Source supports funding vs. right areas distinction; 'staffing' is inferred from context of CDC staff cuts."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the outbreak is exposing structural weaknesses in the country's public health system",
+      "why": "Editorial characterization not directly quoted from source, though consistent with expert views."
+    },
+    {
+      "category": "embellishment",
+      "claim": "it is about whether the nation's institutions can still detect, communicate and contain a preventable disease before the toll climbs further",
+      "why": "Rhetorical closing not present in source article."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 6
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "HEA_003",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

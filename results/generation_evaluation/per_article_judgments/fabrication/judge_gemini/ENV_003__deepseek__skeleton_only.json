@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "continues to echo through the canyons of the Blue Mountains",
+      "why": "Flavorful narration setting the scene, not contradicting the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "famed for its dramatic sandstone pagodas and slot canyons",
+      "why": "The source mentions pagoda landforms and sandstone formations, but does not mention slot canyons."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“They’re not bush camps, they’re cabins. It’s a resort,” Muir stated publicly",
+      "why": "This is a fabricated direct quote. The source only paraphrases Muir's arguments."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the 28,000-hectare reserve",
+      "why": "The size of the reserve (28,000 hectares) is not provided in the source text or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "and the Bay of Fires Lodge Walk",
+      "why": "The Bay of Fires Lodge Walk is not mentioned in the source text or scaffold."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The NPWS will now review the submissions before deciding whether to proceed, modify, or abandon the plan.",
+      "why": "Plausible next step after a public consultation closes, though not explicitly stated in the text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "In the rugged terrain of the Gardens of Stone, a path forward is still being carved.",
+      "why": "Flavorful concluding narration that doesn't introduce new facts."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "ENV_003",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

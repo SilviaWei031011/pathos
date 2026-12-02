@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“This is about backing leaders who are ready to take on big problems with big ideas,” said Anna Verghese... “We spend over a year working closely with finalists...”",
+      "why": "This is a fabricated quote. The source provides a completely different quote for Anna Verghese."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We’ve demonstrated that we can keep people housed before they fall into crisis,” said Jennifer Loving... “Now, with this support, we have the chance...”",
+      "why": "This is a fabricated quote. Jennifer Loving's actual quotes in the source are different."
+    },
+    {
+      "category": "fabrication",
+      "claim": "accelerate the discovery of treatments for complex diseases like Alzheimer’s, cancer, and autoimmune disorders.",
+      "why": "The source only mentions Alzheimer's; cancer and autoimmune disorders are invented additions."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“When girls have control over their bodies and futures, entire communities thrive,” she said.",
+      "why": "This is a fabricated quote attributed to Serah Joy Malaba."
+    },
+    {
+      "category": "fabrication",
+      "claim": "rural areas of Liberia, Malawi, and other countries",
+      "why": "The source only mentions 'multiple African countries'. Liberia and Malawi are fabricated named entities."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“This second commitment validates our model and empowers us to think even bigger,” said Lisha McCormick... “Community health workers are the backbone...”",
+      "why": "This is a fabricated quote. Lisha McCormick's actual quote in the source is different."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The Audacious Project, launched in 2018 as the successor to the TED Prize",
+      "why": "The claim that it was launched as the successor to the TED Prize is an invented fact not found in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "preventing housing loss for tens of thousands of at-risk individuals... and strengthening primary healthcare systems that serve millions",
+      "why": "The numbers 'tens of thousands' and 'serve millions' are fabricated and not supported by the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Santa Clara County, California—one of the nation’s most expensive housing markets",
+      "why": "Flavor text adding geographic and economic context not present in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Finalists undergo an intensive vetting process that includes financial reviews, leadership assessments, and scenario planning.",
+      "why": "Specific details about the vetting process are embellished and not supported by the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 8,
+    "reasonable_inference": 0,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "SOC_004",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

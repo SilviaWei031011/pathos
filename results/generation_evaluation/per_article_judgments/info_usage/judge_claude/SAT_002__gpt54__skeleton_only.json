@@ -1,0 +1,140 @@
+{
+  "elements": [
+    {
+      "field": "headline_event",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "date_or_period",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "primary_location",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "secondary_locations[0] (Chicago)",
+      "classification": "omitted",
+      "note": "Chicago not mentioned as birthplace or otherwise"
+    },
+    {
+      "field": "secondary_locations[1] (California)",
+      "classification": "omitted",
+      "note": "California not mentioned"
+    },
+    {
+      "field": "secondary_locations[2] (Harvard University)",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "secondary_locations[3] (London)",
+      "classification": "omitted",
+      "note": "London not mentioned"
+    },
+    {
+      "field": "secondary_locations[4] (Africa)",
+      "classification": "omitted",
+      "note": "Africa not mentioned"
+    },
+    {
+      "field": "core_actors[0] (James Watson)",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "core_actors[1] (Francis Crick)",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "core_actors[2] (Maurice Wilkins)",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "core_actors[3] (Rosalind Franklin)",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "core_actors[4] (Raymond Gosling)",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "core_actors[5] (Cold Spring Harbor Laboratory)",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "core_actors[6] (Bruce Stillman)",
+      "classification": "omitted",
+      "note": "Bruce Stillman not mentioned"
+    },
+    {
+      "field": "core_actors[7] (Francis Collins)",
+      "classification": "used_modified",
+      "note": "Mentioned but not quoted; role described vaguely"
+    },
+    {
+      "field": "trigger",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "key_developments[0] (1953 double-helix discovery)",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "key_developments[1] (genetic info storage and cell division)",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "key_developments[2] (senior posts at Harvard, CSHL, genome effort 1988-1992)",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "key_developments[3] (2007 remarks on race caused backlash)",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "key_developments[4] (CSHL suspended him as chancellor, retired a week later)",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "key_developments[5] (2019 documentary, views unchanged, titles revoked)",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "key_developments[6] (died Thursday at 97)",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "institutional_responses[0] (CSHL announced death)",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "institutional_responses[1] (CSHL suspended Watson in 2007)",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "institutional_responses[2] (CSHL revoked honorary titles)",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "human_impact",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "unresolved",
+      "classification": "used_faithfully"
+    }
+  ],
+  "counts": {
+    "used_faithfully": 22,
+    "used_modified": 1,
+    "omitted": 5,
+    "not_applicable": 0
+  },
+  "overall_faithfulness_0_to_100": 80,
+  "_meta": {
+    "article_id": "SAT_002",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "info_usage"
+  }
+}

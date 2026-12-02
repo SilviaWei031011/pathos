@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": false,
+    "where": true,
+    "why": false,
+    "how": false
+  },
+  "matches_human_lead_type": true,
+  "differences_vs_human": "Generated lead adds specific details (company name, county), mentions ongoing investigation and family waiting for formal ID. Slightly longer but more informative. Both lack explicit 'when'.",
+  "quality_0_to_100": 78,
+  "notes": "Good lead with more specifics than human version, but slightly wordy. The added context about ongoing investigation is useful.",
+  "_meta": {
+    "article_id": "DAA_009",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

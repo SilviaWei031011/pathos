@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The meeting, originally scheduled for Thursday, was accelerated to accommodate diplomats also traveling to Washington for President Donald Trump's inaugural 'Board of Peace' gathering",
+      "why": "The word 'inaugural' is not explicitly stated in the sources, though it is the first such gathering, making it a minor embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "delivering sweeping condemnation",
+      "why": "Characterizing the condemnation as 'sweeping' is editorial flavor not directly supported by the source language."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Saar asserted... 'The world's attention tomorrow will be on the Board of Peace meeting in Washington, not on this meeting'",
+      "why": "This is presented as a direct quote but is a paraphrase/fabricated quote. The source says he 'said attention was not on the U.N. session' without this exact wording."
+    },
+    {
+      "category": "fabrication",
+      "claim": "accused the Security Council of maintaining an 'excessive bias against Israel'",
+      "why": "The source says Saar accused the council of being 'infected with an anti-Israeli obsession,' not 'excessive bias against Israel.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "Waltz said... 'Criticism of its unconventional design ignores that prior approaches have failed'",
+      "why": "This is presented as a direct quote from Waltz but appears to be paraphrased from the scaffold, not an actual quote from the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Pakistan's Foreign Minister stated... 'Israel's settlement project in the West Bank has no legal validity and clearly violates international law'",
+      "why": "The source attributes 'null and void' and 'clear violation of international law' to Pakistan but not as a direct quote from Dar specifically."
+    },
+    {
+      "category": "embellishment",
+      "claim": "for the besieged population",
+      "why": "The word 'besieged' is not used in the source materials to describe Gaza's population in this context."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "asserting that 'Israelis and Palestinians have interconnected futures'",
+      "why": "The source quote is 'Our futures are interdependent' — this is a close paraphrase presented as a quote, slightly altered."
+    },
+    {
+      "category": "embellishment",
+      "claim": "As diplomats departed New York for Washington, the unresolved questions hung in the air",
+      "why": "Narrative flourish not directly supported by source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "His warning was echoed by Israeli Energy Minister Eli Cohen, who, in comments reported during the meeting",
+      "why": "The source doesn't say Cohen's comments were 'reported during the meeting' — it just describes his statements without specifying when/where."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "UCW_004",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

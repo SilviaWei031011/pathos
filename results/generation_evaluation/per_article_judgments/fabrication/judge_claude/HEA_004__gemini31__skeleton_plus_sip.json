@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "including prescriptions, age, and doctors' notes",
+      "why": "The source mentions medical records and app metrics but does not specifically list prescriptions, age, or doctors' notes as examples."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the rapid deployment of AI in healthcare has prompted medical experts and researchers to outline significant privacy risks",
+      "why": "Reasonable framing of the experts' concerns described in the source, though 'rapid deployment' is editorial characterization."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the companies suggest the chatbots can serve as administrative and educational aides",
+      "why": "The terms 'administrative and educational aides' are not used in the source; this is an editorial characterization of the described functions."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a phenomenon often described in the tech industry as hallucination",
+      "why": "The source says they 'can sometimes hallucinate' but doesn't frame it as 'often described in the tech industry' terminology."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Whether latest iterations like ChatGPT Health will improve real-world decision-making and better gather necessary information from users remains uncertain",
+      "why": "Reasonable inference from the scaffold's 'unresolved' section about unclear performance of newer models."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "HEA_004",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

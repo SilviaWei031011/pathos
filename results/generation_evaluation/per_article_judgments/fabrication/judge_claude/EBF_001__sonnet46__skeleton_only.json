@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "it moved into the United States for the first time by acquiring Compass Coffee",
+      "why": "The source says Caffè Nero already had US outlets; Compass Coffee takes the total to 60, so this was not its first US entry."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a market that is both enormous and notoriously difficult for foreign coffee brands to crack",
+      "why": "Not stated in source or scaffold; editorial color about the US market difficulty."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The purchase of 200 Degrees...gave the company a foothold in the growing specialty and independent-style coffee segment, which has attracted younger consumers who might otherwise avoid the larger chains",
+      "why": "No mention in source of younger consumers or independent-style segment positioning for 200 Degrees."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Staffing costs have increased, partly as a result of rises in the national minimum wage",
+      "why": "Source mentions 'increases in the cost of employing people' but does not specifically cite the national minimum wage."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Energy prices, already elevated since the disruption caused by Russia's invasion of Ukraine",
+      "why": "Source does not mention Russia's invasion of Ukraine; this is added context not in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Coffee shop visits have proven relatively resilient even during periods of economic stress, but there are limits to consumers' willingness to absorb repeated price increases",
+      "why": "General commentary not supported by source or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "built largely around an Italian-style café aesthetic",
+      "why": "Source says 'Italian-influenced brand' but 'café aesthetic' is an embellishment of the description."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "in an environment of persistently higher interest rates, the cost of servicing that debt is unlikely to diminish quickly",
+      "why": "Source mentions higher interest rates drove finance costs up; the inference about persistence is editorial."
+    },
+    {
+      "category": "embellishment",
+      "claim": "buying coffee, milk, cups and equipment in larger volumes",
+      "why": "Source mentions 'buying ingredients and back-office operations' but does not specifically list milk, cups, and equipment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "shared back-office functions such as payroll, finance and IT",
+      "why": "Source says 'back-office operations' without specifying payroll, finance, or IT."
+    },
+    {
+      "category": "fabrication",
+      "claim": "among them Turkey, Poland, Brazil and Colombia",
+      "why": "Brazil and Colombia are mentioned as coffee-growing regions, not as countries where Caffè Nero operates stores."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Caffè Nero's message to investors, staff and customers is one of cautious confidence",
+      "why": "Editorial characterization not directly supported by source material."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 8
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "EBF_001",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

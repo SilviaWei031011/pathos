@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "published by Save the Children on Thursday",
+      "why": "The scaffold explicitly states that the exact publication date is not stated in the article; 'Thursday' is an invented detail."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Families are having to cut back on essentials — food, heating, clothing for their children — and are sinking deeper into debt,\"",
+      "why": "This is a fake quote. It alters the original direct quote from Melanie Simmonds, which began with 'We've repeatedly heard from families...'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Most of these children have parents who are going out to work,\" she said. \"Poverty damages children's development and has long-term consequences for society.\"",
+      "why": "This is a fake quote. It paraphrases Ellie Harwood's original statement but incorrectly presents it as a direct quotation."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We are committed to tackling inequality,\" he said, \"but we need support from both the Welsh and UK governments to do it.\"",
+      "why": "This is a fake quote. The source material only provides indirect speech and short quoted fragments ('determined to fight inequality') for Huw Thomas."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "prompting urgent calls for action from both Cardiff Bay and Westminster",
+      "why": "Using 'Cardiff Bay' as a metonym for the Welsh Government is a standard journalistic convention and a reasonable inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 1,
+    "embellishment": 0
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "SOC_008",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

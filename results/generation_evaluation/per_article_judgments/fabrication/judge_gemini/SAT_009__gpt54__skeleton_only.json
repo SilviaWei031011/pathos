@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "Inside the Vehicle Assembly Building, the rocket had been stacked and prepared in a controlled environment.",
+      "why": "The source mentions the Vehicle Assembly Building but does not explicitly detail the stacking process or the controlled environment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Kennedy Space Center’s launch infrastructure has long served as the departure point for major US human spaceflight efforts...",
+      "why": "The source mentions Apollo 17 and KSC, but the broader historical context of KSC as the long-time departure point is added narrative flavor."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Unlike an uncrewed test, this mission will carry people...",
+      "why": "The source notes Artemis II is the first crewed mission to the Moon in 50 years, implying previous Artemis tests were uncrewed."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "SAT_009",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

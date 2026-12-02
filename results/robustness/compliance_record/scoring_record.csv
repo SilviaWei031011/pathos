@@ -1,0 +1,65 @@
+track,ledger_path,judge,task,logical_calls,success,terminal_failures,failure_types,attempt_level_failures,attempt_failure_types,parse_failures,later_completed,final_records,missing_fields
+emotion/emotion_current/stage1,results/emotion_dynamics/llm_judge/judge_ledger/api_call_ledger.jsonl,gpt54,ekman7,100,100,0,{},,,0,0,100,0
+emotion/emotion_current/stage1,results/emotion_dynamics/llm_judge/judge_ledger/api_call_ledger.jsonl,gpt54,vad,100,100,0,{},,,0,0,100,0
+emotion/emotion_current/stage1,results/emotion_dynamics/llm_judge/judge_ledger/api_call_ledger.jsonl,sonnet46,ekman7,100,100,0,{},,,0,0,100,0
+emotion/emotion_current/stage1,results/emotion_dynamics/llm_judge/judge_ledger/api_call_ledger.jsonl,sonnet46,vad,100,100,0,{},,,0,0,100,0
+emotion/emotion_current/stage1_extended,results/emotion_dynamics/llm_judge/judge_ledger/api_call_ledger.jsonl,gpt54,ekman7,150,150,0,{},,,0,0,150,0
+emotion/emotion_current/stage1_extended,results/emotion_dynamics/llm_judge/judge_ledger/api_call_ledger.jsonl,gpt54,vad,150,150,0,{},,,0,0,150,0
+emotion/emotion_current/stage1_extended,results/emotion_dynamics/llm_judge/judge_ledger/api_call_ledger.jsonl,sonnet46,ekman7,150,150,0,{},,,0,0,150,0
+emotion/emotion_current/stage1_extended,results/emotion_dynamics/llm_judge/judge_ledger/api_call_ledger.jsonl,sonnet46,vad,150,150,0,{},,,0,0,150,0
+emotion/emotion_current/stage2_K8,results/emotion_dynamics/llm_judge/judge_ledger/api_call_ledger.jsonl,deepseek_v4_pro,ekman7,360,360,0,{},,,0,0,360,0
+emotion/emotion_current/stage2_K8,results/emotion_dynamics/llm_judge/judge_ledger/api_call_ledger.jsonl,deepseek_v4_pro,vad,360,360,0,{},,,0,0,360,0
+emotion/emotion_current/stage2_K8,results/emotion_dynamics/llm_judge/judge_ledger/api_call_ledger.jsonl,gpt54,ekman7,9360,9360,0,{},,,0,0,9360,0
+emotion/emotion_current/stage2_K8,results/emotion_dynamics/llm_judge/judge_ledger/api_call_ledger.jsonl,gpt54,vad,9360,9360,0,{},,,0,0,9360,0
+emotion/emotion_current/stage2_K8,results/emotion_dynamics/llm_judge/judge_ledger/api_call_ledger.jsonl,sonnet46,ekman7,9360,9360,63,"{""BadRequestError (HTTP 400)"": 63}",,,0,63,9360,0
+emotion/emotion_current/stage2_K8,results/emotion_dynamics/llm_judge/judge_ledger/api_call_ledger.jsonl,sonnet46,vad,9360,9360,63,"{""BadRequestError (HTTP 400)"": 63}",,,0,63,9360,0
+emotion/emotion_current/stage3_K16,results/emotion_dynamics/llm_judge/judge_ledger/api_call_ledger.jsonl,gpt54,ekman7,1248,1248,0,{},,,0,0,1248,0
+emotion/emotion_current/stage3_K16,results/emotion_dynamics/llm_judge/judge_ledger/api_call_ledger.jsonl,gpt54,vad,1248,1248,0,{},,,0,0,1248,0
+emotion/emotion_current/stage3_K16,results/emotion_dynamics/llm_judge/judge_ledger/api_call_ledger.jsonl,sonnet46,ekman7,1248,1248,0,{},,,0,0,1248,0
+emotion/emotion_current/stage3_K16,results/emotion_dynamics/llm_judge/judge_ledger/api_call_ledger.jsonl,sonnet46,vad,1248,1248,0,{},,,0,0,1248,0
+emotion/emotion_deepseek_july/all,archive_working/deepseek_v4_judge_experiment_project/_runtime_deepseek_v4_judge/logs/api_call_ledger.jsonl,deepseek_v4_pro,ekman7,9360,9360,66,"{""APIStatusError (HTTP 402)"": 64, ""ValidationError"": 2}",355,"{""APIConnectionError"": 9, ""APIStatusError (HTTP 402)"": 324, ""APITimeoutError"": 12, ""ValidationError"": 10}",2,66,9360,0
+emotion/emotion_deepseek_july/all,archive_working/deepseek_v4_judge_experiment_project/_runtime_deepseek_v4_judge/logs/api_call_ledger.jsonl,deepseek_v4_pro,vad,9360,9360,461,"{""APIStatusError (HTTP 402)"": 461}",740,"{""APIConnectionError"": 6, ""APIStatusError (HTTP 402)"": 721, ""APITimeoutError"": 12, ""ValidationError"": 1}",0,461,9360,0
+emotion/emotion_may/all,archive_early/emotion_dynamics_llm_judge_v2/logs/api_call_ledger.jsonl,gpt54,ekman7,10858,10858,0,{},0,{},0,0,10858,0
+emotion/emotion_may/all,archive_early/emotion_dynamics_llm_judge_v2/logs/api_call_ledger.jsonl,gpt54,vad,10858,10858,0,{},0,{},0,0,10858,0
+emotion/emotion_may/all,archive_early/emotion_dynamics_llm_judge_v2/logs/api_call_ledger.jsonl,sonnet46,ekman7,10858,10858,71,"{""BadRequestError (HTTP 400)"": 71}",390,"{""BadRequestError (HTTP 400)"": 387, ""InternalServerError (HTTP 500)"": 3}",0,71,10858,0
+emotion/emotion_may/all,archive_early/emotion_dynamics_llm_judge_v2/logs/api_call_ledger.jsonl,sonnet46,vad,10858,10858,63,"{""BadRequestError (HTTP 400)"": 63}",356,"{""BadRequestError (HTTP 400)"": 351, ""InternalServerError (HTTP 500)"": 5}",0,63,10858,0
+emotion/K16_september_attempts,results/emotion_dynamics/llm_judge/judge_ledger/K16_scoring_attempts_2026-09.jsonl,gpt54,ekman7,64,64,0,{},0,{},0,0,64,0
+emotion/K16_september_attempts,results/emotion_dynamics/llm_judge/judge_ledger/K16_scoring_attempts_2026-09.jsonl,gpt54,vad,64,64,0,{},0,{},0,0,64,0
+emotion/K16_september_attempts,results/emotion_dynamics/llm_judge/judge_ledger/K16_scoring_attempts_2026-09.jsonl,sonnet46,ekman7,64,64,0,{},0,{},0,0,64,0
+emotion/K16_september_attempts,results/emotion_dynamics/llm_judge/judge_ledger/K16_scoring_attempts_2026-09.jsonl,sonnet46,vad,64,64,0,{},0,{},0,0,64,0
+distance/distance_may,archive_early/distance_evaluation/logs/api_call_log.csv,gpt54,run1,1170,1170,2,"{""APIConnectionError"": 2}",,,0,2,,0
+distance/distance_may,archive_early/distance_evaluation/logs/api_call_log.csv,gpt54,run2,1170,1170,0,{},,,0,0,,0
+distance/distance_may,archive_early/distance_evaluation/logs/api_call_log.csv,gpt54,run3,1170,1170,2,"{""APIConnectionError"": 2}",,,0,2,,0
+distance/distance_may,archive_early/distance_evaluation/logs/api_call_log.csv,sonnet46,run1,1170,1169,3,"{""APIConnectionError"": 2, ""JSONDecodeError"": 1}",,,1,2,,0
+distance/distance_may,archive_early/distance_evaluation/logs/api_call_log.csv,sonnet46,run2,1170,1169,2,"{""APIConnectionError"": 1, ""JSONDecodeError"": 1}",,,1,1,,0
+distance/distance_may,archive_early/distance_evaluation/logs/api_call_log.csv,sonnet46,run3,1170,1169,4,"{""APIConnectionError"": 3, ""JSONDecodeError"": 1}",,,1,3,,0
+distance/distance_deepseek_july,results/distance_evaluation/deepseek_v4_judge/logs/api_call_log.csv,deepseek_v4_pro,run1,1170,1170,10,"{""APIConnectionError"": 2, ""APIStatusError (HTTP 402)"": 8}",,,0,10,,0
+distance/distance_deepseek_july,results/distance_evaluation/deepseek_v4_judge/logs/api_call_log.csv,deepseek_v4_pro,run2,1170,1170,8,"{""APIStatusError (HTTP 402)"": 8}",,,0,8,,0
+distance/distance_deepseek_july,results/distance_evaluation/deepseek_v4_judge/logs/api_call_log.csv,deepseek_v4_pro,run3,1170,1170,8,"{""APIStatusError (HTTP 402)"": 8}",,,0,8,,0
+distance/september_success_ledger,results/distance_evaluation/logs/distance_scoring_ledger_2026-09.jsonl,deepseek_v4_pro,run1,45,45,0,{},,,,0,45,0
+distance/september_success_ledger,results/distance_evaluation/logs/distance_scoring_ledger_2026-09.jsonl,deepseek_v4_pro,run2,45,45,0,{},,,,0,45,0
+distance/september_success_ledger,results/distance_evaluation/logs/distance_scoring_ledger_2026-09.jsonl,deepseek_v4_pro,run3,45,45,0,{},,,,0,45,0
+distance/september_success_ledger,results/distance_evaluation/logs/distance_scoring_ledger_2026-09.jsonl,gpt54,run1,45,45,0,{},,,,0,45,0
+distance/september_success_ledger,results/distance_evaluation/logs/distance_scoring_ledger_2026-09.jsonl,gpt54,run2,45,45,0,{},,,,0,45,0
+distance/september_success_ledger,results/distance_evaluation/logs/distance_scoring_ledger_2026-09.jsonl,gpt54,run3,45,45,0,{},,,,0,45,0
+distance/september_success_ledger,results/distance_evaluation/logs/distance_scoring_ledger_2026-09.jsonl,sonnet46,run1,45,45,0,{},,,,0,45,0
+distance/september_success_ledger,results/distance_evaluation/logs/distance_scoring_ledger_2026-09.jsonl,sonnet46,run2,45,45,0,{},,,,0,45,0
+distance/september_success_ledger,results/distance_evaluation/logs/distance_scoring_ledger_2026-09.jsonl,sonnet46,run3,45,45,0,{},,,,0,45,0
+distance/final_retained_raw,results/distance_evaluation/raw_judgments/deepseek_v4_pro,deepseek_v4_pro,run1,1170,,,,,,,,1170,0
+distance/final_retained_raw,results/distance_evaluation/raw_judgments/deepseek_v4_pro,deepseek_v4_pro,run2,1170,,,,,,,,1170,0
+distance/final_retained_raw,results/distance_evaluation/raw_judgments/deepseek_v4_pro,deepseek_v4_pro,run3,1170,,,,,,,,1170,0
+distance/final_retained_raw,results/distance_evaluation/raw_judgments/gpt54,gpt54,run1,1170,,,,,,,,1170,0
+distance/final_retained_raw,results/distance_evaluation/raw_judgments/gpt54,gpt54,run2,1170,,,,,,,,1170,0
+distance/final_retained_raw,results/distance_evaluation/raw_judgments/gpt54,gpt54,run3,1170,,,,,,,,1170,0
+distance/final_retained_raw,results/distance_evaluation/raw_judgments/sonnet46,sonnet46,run1,1170,,,,,,,,1170,0
+distance/final_retained_raw,results/distance_evaluation/raw_judgments/sonnet46,sonnet46,run2,1170,,,,,,,,1170,0
+distance/final_retained_raw,results/distance_evaluation/raw_judgments/sonnet46,sonnet46,run3,1170,,,,,,,,1170,0
+generation_quality/recorded_attempts,results/generation_evaluation/judge_ledger/api_call_ledger.jsonl,claude,fabrication,756,753,31,"{""ValueError"": 31}",31,"{""ValueError"": 31}",31,16,1080,0
+generation_quality/september_attempts,results/generation_evaluation/judge_ledger/api_call_ledger.jsonl,claude,info_usage,36,36,0,{},0,{},0,0,360,0
+generation_quality/september_attempts,results/generation_evaluation/judge_ledger/api_call_ledger.jsonl,claude,lead,36,36,0,{},0,{},0,0,360,0
+generation_quality/september_attempts,results/generation_evaluation/judge_ledger/api_call_ledger.jsonl,claude,quotation,36,36,0,{},0,{},0,0,360,0
+generation_quality/recorded_attempts,results/generation_evaluation/judge_ledger/api_call_ledger.jsonl,gemini,fabrication,756,756,9,"{""ValueError"": 9}",11,"{""TooManyRequests (HTTP 429)"": 2, ""ValueError"": 9}",9,11,1080,0
+generation_quality/september_attempts,results/generation_evaluation/judge_ledger/api_call_ledger.jsonl,gemini,info_usage,36,36,0,{},3,"{""TooManyRequests (HTTP 429)"": 3}",0,3,360,0
+generation_quality/september_attempts,results/generation_evaluation/judge_ledger/api_call_ledger.jsonl,gemini,quotation,36,36,0,{},1,"{""TooManyRequests (HTTP 429)"": 1}",0,1,360,0
+extraction_review/september_attempts,results/extraction_review/judge_ledger/api_call_ledger.jsonl,claude,five_dimension_review,9,9,0,{},0,{},0,0,9,0
+extraction_review/september_attempts,results/extraction_review/judge_ledger/api_call_ledger.jsonl,gemini,five_dimension_review,9,9,0,{},0,{},0,0,9,0

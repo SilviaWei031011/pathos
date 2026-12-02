@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "the Nashville Department of Transportation deployed trucks to apply salt brine to roadways ahead of an expected weekend storm",
+      "why": "Invented event and named entity not present in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Rock salt is the least expensive and most commonly used,” said Martin Tirado... “But it has its limitations.”",
+      "why": "Fake quote. The source text states this as a fact, not a direct quote from Tirado."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Salt can affect plants through the soil, where roots absorb it, and also from salt spray that kicks up from roads,” she said.",
+      "why": "Fake quote attributed to Pamela Bennett."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“They’ll often stop and lift a paw, then chew at it because that’s how they try to relieve the discomfort,” she said.",
+      "why": "Fake quote attributed to Alison Manchester."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Calcium magnesium acetate (CMA)",
+      "why": "The source specifies 'Calcium manganese acetate', not magnesium."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“You want to apply the right amount, spread properly,” Orr advised.",
+      "why": "Fake quote attributed to David Orr."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“If you’re getting 3, 4 or more inches, you should be going out a couple of times during the storm,” he said.",
+      "why": "Fake quote attributed to Martin Tirado."
+    },
+    {
+      "category": "fabrication",
+      "claim": "like a file photo from Ankeny Hardware in Portland, Oregon, from two winters prior",
+      "why": "Invented named entity and specific detail not found in the source text."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Starting early and clearing in phases reduces the packed, icy base that requires more chemical treatment later.",
+      "why": "Plausible inference based on the advice to shovel multiple times during a storm to keep surfaces clear."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The conversation among experts, however, is shifting from a search for a silver bullet to a plea for informed, restrained use...",
+      "why": "Narrative flavor summarizing the article's theme, not strictly supported but not contradicted."
+    }
+  ],
+  "counts": {
+    "fabrication": 8,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "ENV_006",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

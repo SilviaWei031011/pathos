@@ -1,0 +1,93 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "He enrolled at the University of Chicago at 15, and his academic path eventually took him to Indiana University",
+      "why": "Neither the scaffold nor the human source mentions University of Chicago enrollment at 15 or Indiana University."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Watson was born in Chicago in 1928",
+      "why": "The human source says he was Chicago-born but does not state 1928. Given he was 24 in early 1953, 1928 is plausible but unconfirmed."
+    },
+    {
+      "category": "fabrication",
+      "claim": "He was just 25 years old when the double-helix paper was published in the journal Nature in April 1953",
+      "why": "The human source says Watson was 24 on the Saturday morning in 1953 when he made the discovery. Age 25 and 'April 1953' are not stated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a photograph known as Photo 51, which Gosling helped produce",
+      "why": "Photo 51 is not mentioned in either the scaffold or the human source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Franklin died of cancer in 1958 at the age of 37",
+      "why": "The source says Franklin died in 1958 but does not mention cancer or her age of 37."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The Nobel Prize is not awarded posthumously",
+      "why": "Not stated in the scaffold or human source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Working with the British scientist Francis Crick in Cambridge in 1953",
+      "why": "Cambridge is not mentioned in the scaffold or human source article as the location of their work."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Nobel Prize in Physiology or Medicine in 1962",
+      "why": "The year 1962 and the specific Nobel category are not stated in the scaffold or human source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Francis Collins...calling them unsupported by science",
+      "why": "The source quotes Collins saying he wished Jim's views matched his insights; 'unsupported by science' was Cold Spring Harbor's statement, not Collins's."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the explosion of consumer ancestry services that allow ordinary people to trace their family histories across continents",
+      "why": "The source mentions tracing family trees but not 'consumer ancestry services' or 'across continents' specifically."
+    },
+    {
+      "category": "embellishment",
+      "claim": "exonerate the wrongly convicted",
+      "why": "Not mentioned in the scaffold or human source; only identifying suspects and remains is mentioned."
+    },
+    {
+      "category": "embellishment",
+      "claim": "introduced the drama of scientific competition to a general audience",
+      "why": "The source says it was a best-selling memoir but doesn't characterize it as introducing 'drama of scientific competition.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the laboratory became one of the world's preeminent centers for biological research under his direction",
+      "why": "Plausible inference from Watson's long leadership tenure, but not explicitly stated in the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "in a competitive and sometimes ethically murky environment in postwar Cambridge",
+      "why": "Narrative embellishment; 'postwar Cambridge' and 'ethically murky environment' not stated in sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The remarks were made in the context of a newspaper interview ahead of a book tour",
+      "why": "The source says Sunday Times Magazine of London quoted him, but 'ahead of a book tour' is not stated."
+    }
+  ],
+  "counts": {
+    "fabrication": 9,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 42,
+  "_meta": {
+    "article_id": "SAT_002",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

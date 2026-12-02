@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "persistent property-sector troubles",
+      "why": "Neither the scaffold nor the source article mentions property-sector troubles specifically."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Capital Economics, the London-based research firm",
+      "why": "The source does not identify Capital Economics as 'London-based'; this detail is not in the scaffold or source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "stimulus and demand-side measures translate into durable momentum or function primarily as a cushion against further slippage",
+      "why": "The source says efforts appear aimed at keeping economy afloat, but 'stimulus and demand-side measures' and 'durable momentum' are embellished framing."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The language — with its stress on 'original' innovation — hints at long-standing frustrations in Beijing that Chinese industry has too often followed rather than led",
+      "why": "This interpretive narrative about frustrations over imitation is not stated in the source or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the contest for global economic primacy will increasingly be fought in laboratories and chip fabs rather than on factory floors",
+      "why": "Colorful editorial framing not found in source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the European Union and others scramble to build alternative supply chains",
+      "why": "Source mentions 'the U.S. and other countries' but does not specifically name the European Union in the rare earths context."
+    },
+    {
+      "category": "embellishment",
+      "claim": "retaliate with its own leverage — of which rare earths are among the most potent",
+      "why": "Source discusses maintaining competitive edge in rare earths but does not frame it as retaliation leverage."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Jobs in automobile plants in Europe, semiconductor foundries in East Asia, and mining towns in Africa and Latin America are all affected",
+      "why": "Source says choices affect countries and jobs worldwide but does not specify these particular locations/industries."
+    },
+    {
+      "category": "embellishment",
+      "claim": "A major breakthrough on a Chinese commercial jet engine, for instance, would rattle an aerospace sector long dominated by a handful of American and European companies",
+      "why": "Speculative editorial commentary not in the source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "China's domestically developed narrow-body passenger jet",
+      "why": "Source calls C919 a 'homegrown passenger jet' but does not specify it as 'narrow-body'; though factually true, it's not in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a more hostile global trade environment has made that model increasingly precarious",
+      "why": "Reasonable inference from source discussion of tariffs and trade tensions, but not directly stated."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 8
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "EBF_007",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

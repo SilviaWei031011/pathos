@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Force majeure declarations by oil producers are rare and carry significant implications for buyers who depend on contracted deliveries.",
+      "why": "Editorial commentary not stated in source or scaffold, though not contradicted."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a tool last deployed in coordination during previous oil supply emergencies",
+      "why": "No source mentions when G7 strategic reserve releases were last deployed; this implies specific prior events not referenced."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The prospect of that coordinated action was credited by analysts with helping pull Brent crude back from its intraday high",
+      "why": "Source says reports of G7 discussion helped reduce prices, but does not attribute this to 'analysts' specifically."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "South Korea imports the vast majority of its crude oil from the Gulf",
+      "why": "Source says SK is 'highly dependent on global trade and energy imports from the Middle East' but doesn't say 'vast majority'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a sustained closure of the strait would pose severe challenges to its energy-intensive industrial economy",
+      "why": "Plausible but not explicitly stated in source; editorial elaboration."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The government's announcement of the price cap was intended in part to prevent the global price spike from immediately passing through to consumers and businesses.",
+      "why": "Reasonable interpretation but not explicitly stated in source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The moves reflect the particular vulnerability of lower-income countries with limited strategic reserves and tight foreign exchange positions",
+      "why": "Editorial commentary not in source or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "while wealthier nations debate reserve releases and rerouting options, the economic consequences of the Hormuz disruption are already reshaping daily life in countries with fewer buffers",
+      "why": "Narrative framing not present in source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Rerouting Saudi crude via the Red Sea, for instance, would itself require passage through waters that have seen their own security challenges in recent years.",
+      "why": "Allusion to Red Sea security issues (likely Houthi attacks) not mentioned in source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The Gulf Cooperation Council states collectively account for a substantial share of global oil exports",
+      "why": "Not stated in source but widely known and reasonably inferred from context."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the region's energy infrastructure, long considered resilient, is now visibly exposed to the conflict's reach",
+      "why": "Editorial characterization not in source."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 8
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "EBF_002",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

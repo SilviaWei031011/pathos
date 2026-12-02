@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The change represents the most significant structural reform to the upper chamber in a generation",
+      "why": "Evaluative characterization not stated in source or scaffold."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "keeping the overall size of the Conservative benches broadly stable",
+      "why": "The source says life peers retire in exchange but doesn't explicitly state the goal is keeping bench size stable."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Their willingness to depart without seeking accommodation...reflects what some observers see as a dignified acceptance",
+      "why": "No 'observers' are quoted or referenced in the source making this characterization."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "selected by their own peers in a series of internal elections",
+      "why": "The source doesn't describe the 1999 selection mechanism; this is historically accurate but not in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "There is a structural irony in the arrangement that critics have been quick to point out",
+      "why": "No specific critics making this irony argument are cited in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Supporters of the reform argue that this misses the point...the perfect should not be the enemy of the good",
+      "why": "No supporters are quoted making this argument in the source or scaffold."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "as it navigates what is likely to be a long period in opposition",
+      "why": "Not stated in source; plausible inference given Labour's large majority but not supported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The Lord Speaker issued a formal statement",
+      "why": "The word 'formal' is not in the source; minor embellishment."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Lord Bethell will remain Lord Bethell",
+      "why": "Lord Bethell is a hereditary peer; the source says outgoing hereditaries keep their titles, but 'Lord Bethell' as a title is correct. However, the article implies he keeps the style 'Lord' automatically — this is actually accurate, so borderline. Reclassifying."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 5
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "POL_008",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

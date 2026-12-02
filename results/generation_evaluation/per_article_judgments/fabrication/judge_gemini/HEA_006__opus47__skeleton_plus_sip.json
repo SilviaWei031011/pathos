@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Amy Stahley... was among them [people who had not been familiar with the condition beforehand].",
+      "why": "The source does not state Stahley was unfamiliar with A-fib before her diagnosis, which is highly unlikely given her profession as a nurse."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "patients who averaged about one cup of coffee a day",
+      "why": "The source mentions 'one cup a day' in the context of caffeine; specifying coffee is a plausible inference."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "catheter ablation / ablation catheters",
+      "why": "The source mentions 'ablation' but does not specify 'catheter', though it is the standard medical method for this procedure."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "cardioversion, which uses an electrical shock or medication",
+      "why": "The source only mentions electric shock for cardioversion, though it mentions medications to control rhythm elsewhere."
+    },
+    {
+      "category": "embellishment",
+      "claim": "he came home after a long, hot and stressful day",
+      "why": "The source notes it was at the end of a long, hot, stressful day, but does not specify that he came home."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 3,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 45,
+  "_meta": {
+    "article_id": "HEA_006",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

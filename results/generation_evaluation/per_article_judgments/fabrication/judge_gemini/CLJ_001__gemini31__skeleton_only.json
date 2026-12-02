@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "a statutory federal charge frequently applied to viable improvised explosive devices",
+      "why": "Adds legal background context about the WMD charge that is not explicitly stated in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Kayumi was also apprehended at the scene without further incident.",
+      "why": "The source notes both were arrested within an hour, but does not specify the exact manner or location of Kayumi's apprehension."
+    },
+    {
+      "category": "embellishment",
+      "claim": "frequently utilized in improvised devices by terrorist organizations due to its destructive yield and the relative accessibility of its precursor ingredients.",
+      "why": "Adds factual background knowledge about TATP's precursors and usage by terrorist groups not included in the source text."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The federal charges carry the potential for decades in prison",
+      "why": "It is a safe and accurate inference that federal terrorism and WMD charges carry potential sentences of decades in prison."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "CLJ_001",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "the deadliest American wildfire in a century",
+      "why": "The source texts do not state that the Maui wildfire was the deadliest American wildfire in a century; this is an external fact."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The largest of those is Kilohana",
+      "why": "The text states Kilohana has 167 units while Ka La'i Ola has 450, contradicting the claim that Kilohana is the largest."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the stakes are measured in sleepless nights",
+      "why": "Adds narrative flavor about Keahi experiencing sleepless nights, which is not mentioned in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Maui County Council passed a bill",
+      "why": "Infers the specific legislative body (County Council) from the source's statement that 'the county passed a bill'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a demographic especially vulnerable to permanent displacement",
+      "why": "A plausible deduction given that 89% of the displaced were renters facing a near-zero vacancy rate and high costs."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 55,
+  "_meta": {
+    "article_id": "SOC_003",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

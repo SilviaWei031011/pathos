@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“I exercised my constitutional authority in response to an urgent threat to national stability,” Yoon told the court. “This cannot be construed as rebellion.”",
+      "why": "The article invents a direct quote for Yoon Suk Yeol that does not appear in the provided source materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The defendant sought to use the machinery of the state to dismantle democracy itself,” Cho’s team stated... “Such conduct strikes at the very foundation...”",
+      "why": "The article invents a direct quote for the independent counsel's team that is not supported by the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "His lawyers argue that Article 77 of South Korea’s Constitution grants the president broad emergency powers...",
+      "why": "The specific reference to 'Article 77 of South Korea's Constitution' is external knowledge not provided in the source materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Chun Doo-hwan in 1996 for his role in the 1980 Gwangju massacre...",
+      "why": "The source mentions Chun Doo-hwan was sentenced for 'various crimes,' but the '1980 Gwangju massacre' is an invented detail not in the provided text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "he convened secret meetings with military and intelligence officials months in advance, drafted contingency plans for troop deployments",
+      "why": "The source says Yoon plotted for over a year, but the specific details about secret meetings and drafting contingency plans are fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "As one protester outside the courthouse put it: “We stood in the cold that night to defend our democracy. Now the courts must finish the job.”",
+      "why": "The article invents a protester and a direct quote that are entirely absent from the source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Lawmakers... defied military cordons to enter the chamber",
+      "why": "The source notes troops encircled the assembly and lawmakers managed to enter, making 'defied military cordons' a plausible narrative embellishment."
+    }
+  ],
+  "counts": {
+    "fabrication": 6,
+    "reasonable_inference": 0,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 75,
+  "_meta": {
+    "article_id": "CLJ_006",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

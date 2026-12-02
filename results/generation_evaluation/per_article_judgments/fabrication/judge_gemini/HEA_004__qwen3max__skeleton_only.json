@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“These tools are meant to support—not supplant—conversations with your physician,” an OpenAI spokesperson said.",
+      "why": "The article invents a direct quote from an OpenAI spokesperson that does not appear in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The danger isn’t just getting wrong advice—it’s getting plausible-sounding wrong advice that feels authoritative,” Dr. Wachter said.",
+      "why": "This direct quote attributed to Dr. Wachter is entirely fabricated and not found in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“AI can be a useful adjunct for health literacy, but it lacks the contextual understanding... It’s critical that patients understand these limitations.”",
+      "why": "The article invents direct quotes for Dr. Lloyd Minor that are not present in the provided text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "hypothetical health scenarios—such as interpreting abnormal lab results or deciding whether to seek care for persistent fatigue",
+      "why": "The specific hypothetical health scenarios used in the Oxford study are not mentioned in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Recognition of a condition doesn’t automatically translate into sound decision-making,” Mahdi explained.",
+      "why": "This direct quote attributed to Adam Mahdi is fabricated; the source contains different quotes from him."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Many patients leave clinic visits confused or overwhelmed,” Dr. Minor said.",
+      "why": "Another fabricated direct quote attributed to Dr. Minor that does not exist in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "OpenAI has reportedly consulted clinicians during the development of ChatGPT Health, and Anthropic has emphasized iterative testing...",
+      "why": "These specific details about the companies' development and testing processes are not in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "While the U.S. Food and Drug Administration (FDA) oversees certain clinical decision-support software...",
+      "why": "The source text does not mention the FDA or its regulatory purview over clinical software or chatbots."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Think of these tools as a starting point, not a destination,” advised Dr. Wachter.",
+      "why": "The article invents another direct quote for Dr. Wachter that is not supported by the source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Neither company has disclosed detailed performance metrics or error rates for their health-specific functions.",
+      "why": "A plausible inference given the text notes independent testing is in its infancy and mentions no company metrics."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "privacy advocates note that without HIPAA oversight, enforcement mechanisms are limited, and corporate privacy policies can change.",
+      "why": "A plausible inference based on the source stating that HIPAA doesn't apply and users must rely on company policies."
+    }
+  ],
+  "counts": {
+    "fabrication": 9,
+    "reasonable_inference": 2,
+    "embellishment": 0
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "HEA_004",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

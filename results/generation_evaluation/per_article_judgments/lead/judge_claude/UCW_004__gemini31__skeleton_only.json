@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": true,
+    "where": true,
+    "why": true,
+    "how": false
+  },
+  "matches_human_lead_type": true,
+  "differences_vs_human": "Split into two sentences; adds location details (New York, Washington); uses 'fatally undermine' instead of 'threat'; doesn't name Trump or 'Board of Peace' specifically.",
+  "quality_0_to_100": 78,
+  "notes": "Covers key facts well but split lead loses punch. Missing Trump's name and 'Board of Peace' label reduces specificity. Slightly editorializes with 'high-stakes'.",
+  "_meta": {
+    "article_id": "UCW_004",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

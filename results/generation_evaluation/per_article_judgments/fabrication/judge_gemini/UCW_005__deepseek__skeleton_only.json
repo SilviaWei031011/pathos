@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "hosted at the White House ... From the White House podium",
+      "why": "The source texts state the meeting took place in Washington, D.C., but do not specify it was hosted at the White House."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We have a historic opportunity to move from war to peace, and from destruction to a future of hope and prosperity,\" President Trump told the gathering.",
+      "why": "This is a fabricated quote. The source provides different quotes from Trump regarding the Board of Peace."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Our aim is to start the work where the need is most acute and demonstrate tangible progress,\" a senior administration official said.",
+      "why": "This is a completely fabricated quote not found in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "statements from Israeli officials in Jerusalem",
+      "why": "The source explicitly states that Israeli Prime Minister Benjamin Netanyahu spoke at an army base in southern Israel, not Jerusalem."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The ceasefire remains in effect, but it is fragile,\" Secretary of State Marco Rubio stated... \"We have not yet seen clear willingness from Hamas to take that step.\"",
+      "why": "This is a fabricated quote. Rubio's actual quote in the source was about there being a \"long ways to go\" and a lot of work remaining."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Israel will not allow reconstruction to proceed in Gaza before the demilitarization of Hamas is ensured,\" Saar said. \"The past two years of conflict...\"",
+      "why": "This is a fabricated quote. Saar's actual quote in the source was \"there must be a fundamental deradicalization process.\""
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Iran knows what we want. They will meet our demands, or they will face military action from the United States,\" he [Trump] said",
+      "why": "This is a fabricated quote. Trump's actual quote regarding Iran was \"We have to make a meaningful deal. Otherwise bad things happen.\""
+    },
+    {
+      "category": "fabrication",
+      "claim": "Turkey... attended as an observer, a notable presence given Ankara’s support for Hamas and strained relations with several board members.",
+      "why": "The source does not state Turkey was an observer, nor does it mention Ankara's support for Hamas or strained relations with board members."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Hamas, which has governed Gaza since 2007 and views its armed wing as essential to its survival",
+      "why": "This adds historical and political context about Hamas that is not present in the provided source text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "requiring approval from a Congress that has grown increasingly wary of foreign spending and deeply divided on Middle East policy.",
+      "why": "This adds political commentary about Congress's current mood regarding foreign spending and the Middle East, which is unsupported by the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 8,
+    "reasonable_inference": 0,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "UCW_005",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

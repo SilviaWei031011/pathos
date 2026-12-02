@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "hit a digital wall",
+      "why": "Flavor text used to narratively describe the FBI's inability to access the device."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "numeric or alphanumeric passcodes",
+      "why": "The source materials only say 'passcodes', but specifying them as numeric or alphanumeric is a standard and accurate description of device passcodes."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Today, that same corporate philosophy is embedded in the architecture of Lockdown Mode",
+      "why": "Narrative synthesis connecting Apple's 2016 stance on backdoors to the design philosophy of Lockdown Mode."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "SAT_005",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

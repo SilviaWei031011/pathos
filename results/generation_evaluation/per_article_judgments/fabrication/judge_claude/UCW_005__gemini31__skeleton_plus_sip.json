@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Hungarian President Viktor Orbán",
+      "why": "The human source article identifies Orbán as Hungarian President, but his actual title is Prime Minister. The scaffold correctly says Prime Minister."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the ambitious reconstruction and security framework remains tethered to a fragile ceasefire",
+      "why": "Metaphorical language ('tethered') not in sources but not contradicted; editorial embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the diplomatic maneuvering in Washington aims to address a staggering humanitarian and infrastructural crisis",
+      "why": "Characterization as 'staggering' and 'diplomatic maneuvering' is editorial color not directly from sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "addressing the security vacuum in Gaza following two years of war",
+      "why": "The term 'security vacuum' is not used in sources but is a reasonable inference from the described situation."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the militant group whose rule in Gaza the Trump administration aims to end",
+      "why": "Sources don't explicitly state the administration aims to end Hamas's rule, though demilitarization implies this."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the summit served as a showcase for Trump's expanded ambitions",
+      "why": "Editorial characterization not directly stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "has attracted institutional friction",
+      "why": "Editorial characterization; sources describe specific criticisms but don't use this phrase."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Whether those financial and military contributions can be effectively deployed remains entirely contingent on the disarmament of Hamas and the stabilization of a fractured region",
+      "why": "Editorial conclusion that is a reasonable inference from the reported facts."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 3,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "UCW_005",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

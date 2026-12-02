@@ -1,0 +1,83 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "including the 2015 Paris attacks and the 2017 Manchester Arena bombing",
+      "why": "Neither the scaffold nor the human source mentions TATP being used in the Paris attacks or Manchester Arena bombing. This is added context."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Federal prosecutors have charged each defendant with five counts: use of a weapon of mass destruction; malicious damage by means of an explosive; possession of an unregistered destructive device; receipt of a firearm or destructive device by a prohibited person; and providing material support to ISIS",
+      "why": "The actual five charges listed in the human source are different: material support, WMD, transportation of explosives, interstate transport/receipt, unlawful possession."
+    },
+    {
+      "category": "fabrication",
+      "claim": "If convicted, the charges carry potential sentences ranging from decades in prison to life.",
+      "why": "No sentencing information is provided in the scaffold or human source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "In a statement Sunday, he condemned the violence",
+      "why": "The timing of Mamdani's statement as 'Sunday' is not specified in the scaffold or human source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Although I find this protest deeply offensive, I still believe it should be permitted. What we will not tolerate is violence—whether from protesters, counter-protesters, or anyone else.",
+      "why": "This is a paraphrased/reworded version of Mamdani's quotes, not his exact words. The original says 'appalling' not 'deeply offensive'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "They acted swiftly and professionally to protect our city",
+      "why": "The actual quote uses 'swift and decisive actions'; 'professionally to protect our city' is fabricated phrasing presented as a quote."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a rare and alarming escalation in a city long considered a prime target for terrorism",
+      "why": "Editorial characterization not found in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the persistent challenge of lone-actor terrorism inspired by extremist ideologies—a threat that can emerge without warning, even from individuals with no prior record",
+      "why": "Editorial commentary not present in source materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "There's no indication they signaled their intentions beforehand",
+      "why": "Presented as a direct quote from Tisch but this exact quote does not appear in the source; it's a paraphrase presented in quotation marks."
+    },
+    {
+      "category": "fabrication",
+      "claim": "This could have ended very differently... But fortune is not a strategy. That's why we investigate every lead, every device, every word these suspects uttered—with urgency and precision.",
+      "why": "Fabricated direct quote. The actual quote says 'luck is never a strategy' and different wording about urgency and care."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a pipe bomb partially detonated in a Manhattan subway station",
+      "why": "The source says 'improvised explosive device' not 'pipe bomb' and does not say it 'partially detonated'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "what law enforcement described as an Islamic State-inspired attack that could have resulted in mass casualties",
+      "why": "'Mass casualties' is not a phrase used in the sources; they say 'serious injury or death'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "speaking at two press conferences on Saturday",
+      "why": "The source mentions an earlier and later press conference but doesn't explicitly say both were on Saturday (the later one's day is implied)."
+    }
+  ],
+  "counts": {
+    "fabrication": 6,
+    "reasonable_inference": 1,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 55,
+  "_meta": {
+    "article_id": "CLJ_001",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

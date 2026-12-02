@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "private walking experiences have been established in locations such as the Tasman National Park, the Tasman peninsula, and the Liffey Valley",
+      "why": "The Liffey Valley is mentioned only as Bob Brown's former home donated to Bush Heritage Australia, not as a site of private walking experiences."
+    },
+    {
+      "category": "embellishment",
+      "claim": "just two years after securing this protected status",
+      "why": "The scaffold says declared in 2022; 'two years' is inferred from assumed current year but not stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the reserve has become the latest flashpoint in a contentious national debate",
+      "why": "Characterizing it as a 'national debate' and 'flashpoint' is editorial framing not directly stated in sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the decision in New South Wales is likely to serve as a significant indicator of how far Australian park authorities are willing to go",
+      "why": "Plausible editorial inference from the broader trend discussed, but not explicitly stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the localized opposition in New South Wales remains fierce",
+      "why": "The word 'fierce' is editorial characterization not directly supported by the source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "be modified in response to community feedback, or be scrapped entirely",
+      "why": "These are plausible outcomes but not mentioned in the source; the source only says it's unclear whether it will proceed."
+    },
+    {
+      "category": "fabrication",
+      "claim": "In the Main Range, tourism company Spicers Retreats is involved in the Scenic Rim Trail, a multi-day walk featuring private eco-camps",
+      "why": "The source says 'luxury cabin sites', not 'eco-camps'. The term 'eco-camps' is fabricated terminology."
+    },
+    {
+      "category": "embellishment",
+      "claim": "state governments are increasingly turning to private operators to fund, build, and manage high-end ecotourism experiences on public land",
+      "why": "The source discusses the trend but 'increasingly turning to' is editorial framing beyond what Buckley specifically stated."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 25,
+  "_meta": {
+    "article_id": "ENV_003",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

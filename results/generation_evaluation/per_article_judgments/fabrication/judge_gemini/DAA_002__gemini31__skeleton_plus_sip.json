@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Yet, speaking on Monday, he emphasized that the fire reflects a deeper pattern of vulnerability in the city.",
+      "why": "The timeline indicates Olcayto made these comments 'Yesterday' (Sunday), relative to the 'Monday morning' reference point, not on Monday."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a 2024 blaze destroyed a derelict building on Carlton Place",
+      "why": "The source materials state the building 'caught fire' and had a 'blaze', but do not confirm that it was completely 'destroyed'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "advocating for preventive care to stop historic buildings from falling into dereliction and becoming severe fire risks in the first place.",
+      "why": "The source mentions advocating for proactive maintenance; linking this to preventing severe fire risks is a logical deduction in this context."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 25,
+  "_meta": {
+    "article_id": "DAA_002",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Fars News Agency, a semi-official outlet",
+      "why": "The scaffold and source article describe Fars News Agency as a 'hardline news agency', not 'semi-official'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The language suggested that authorities intend to frame unrest during wartime not as dissent but as collaboration with a foreign adversary.",
+      "why": "Interpretive framing not explicitly stated in source materials, though loosely inferable from Radan's quote."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The aim appears twofold: to project social control and to counter any impression that anti-government mobilization might gain momentum.",
+      "why": "Plausible editorial inference from the described pro-establishment rallies, but not explicitly stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The invocation of that date in a direct warning to residents signaled that the state wanted the memory of the earlier crackdown to serve as deterrence.",
+      "why": "Interpretive narration not directly stated in source materials, though a reasonable reading."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For ordinary residents, the result is a city under layered pressure. There is the pressure of war itself, the pressure of a pervasive security presence and the pressure of trying to navigate daily life without reliable internet access.",
+      "why": "Narrative embellishment summarizing conditions; not directly contradicted but adds editorial flavor."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "UCW_008",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

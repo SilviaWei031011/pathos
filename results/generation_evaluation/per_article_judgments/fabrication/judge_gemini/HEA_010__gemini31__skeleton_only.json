@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "13 people are currently being treated in hospital",
+      "why": "The source states 13 people were treated, but does not explicitly confirm they are all 'currently' still in the hospital."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Investigators are expected to probe exactly when some of the patients were first admitted",
+      "why": "The source mentions a planned review and unresolved questions about admission times, making it a plausible inference that investigators will probe this."
+    },
+    {
+      "category": "embellishment",
+      "claim": "though the agency has not yet provided a detailed timeline of those reporting gaps.",
+      "why": "The source notes UKHSA is aware of delays, but the specific detail about not providing a 'detailed timeline' is added flavor."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the loss of two young lives over a single weekend",
+      "why": "The source confirms two deaths and a weekend timeline for the outbreak response, but does not explicitly state both deaths occurred over that single weekend."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "HEA_010",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

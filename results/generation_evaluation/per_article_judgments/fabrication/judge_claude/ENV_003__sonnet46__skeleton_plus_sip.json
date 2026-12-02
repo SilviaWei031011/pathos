@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "a landscape of pagoda rock formations and dense bushland",
+      "why": "Source mentions 'pagoda landforms' but 'dense bushland' is not explicitly stated; minor embellishment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The conservation area was declared only three years ago, after a long campaign by advocates who wanted the landscape shielded from industrial and commercial pressures",
+      "why": "The 'long campaign' and 'industrial and commercial pressures' are not stated in the source or scaffold; inferred from context."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "seeing a private accommodation complex proposed so soon after that declaration feels like a betrayal of what protection is supposed to mean",
+      "why": "Muir's grief/anger is documented but 'betrayal' is an editorial inference not directly quoted."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a charge that continues to shadow the debate today",
+      "why": "The source mentions the elitism accusation historically but doesn't say it 'continues to shadow the debate today'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "could shape the character of Australia's wild places for decades to come",
+      "why": "Editorial flourish not directly supported by any source statement."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Whether 18 twin cabins on less than a hectare of bushland constitute a resort, a low-impact camp, or something in between may seem like a semantic dispute",
+      "why": "Editorializing framing not present in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "often with public subsidies and with restrictions on independent public access or commercial competitors",
+      "why": "Buckley mentions subsidies and exclusion in the source but 'often' generalizes beyond what he specifically said."
+    },
+    {
+      "category": "embellishment",
+      "claim": "ignited a fierce debate about who Australia's national parks are really for",
+      "why": "Narrative framing/embellishment not directly stated in source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a global trend",
+      "why": "Buckley says Australia is 'at the forefront' which implies a global trend, but the source says 'at the forefront of private tourism development inside national parks' without explicitly calling it a global trend."
+    },
+    {
+      "category": "embellishment",
+      "claim": "chronically underfunded parks",
+      "why": "Mitchell said parks are 'severely underfunded'; 'chronically' is a slight embellishment of his language."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 4,
+    "embellishment": 6
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "ENV_003",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

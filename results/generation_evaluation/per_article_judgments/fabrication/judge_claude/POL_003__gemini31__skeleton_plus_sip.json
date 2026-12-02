@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Paxton's candidacy has been weighed down by lingering allegations of corruption and infidelity, which may have capped his support among primary voters and prevented an outright victory",
+      "why": "The causal claim that allegations 'capped his support and prevented an outright victory' is speculative editorializing not in the sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the results revealed limits to the immediate appeal of the party's most combative wing, forcing a prolonged nomination battle",
+      "why": "Reasonable editorial inference from the runoff result, though not explicitly stated in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "political observers caution that electoral dynamics in Texas may not seamlessly translate to other battleground states",
+      "why": "Source says 'sweeping conclusions should be treated with caution' but doesn't attribute this to 'political observers.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "an account her campaign subsequently disputed",
+      "why": "Source says Crockett tried to 'deny it'; scaffold says she 'disputed the account.' Saying 'her campaign' disputed it is a minor inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "POL_003",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

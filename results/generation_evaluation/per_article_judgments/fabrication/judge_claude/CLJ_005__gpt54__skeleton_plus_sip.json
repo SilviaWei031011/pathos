@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "one of the state's most closely watched trials",
+      "why": "The source says the case 'continues to captivate' but doesn't specifically call it 'most closely watched.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "They built a largely circumstantial case that combined cellphone records, testimony about Murdaugh's lies, and evidence of his collapsing finances.",
+      "why": "The source describes these elements but doesn't explicitly label the case as 'largely circumstantial.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "That distinction has long been at the heart of his public legal strategy: conceding moral and criminal collapse in one area while insisting that the state failed to prove the murders fairly.",
+      "why": "Characterizing it as a deliberate 'public legal strategy' is editorial narration not directly stated in sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "That case did not directly resolve whether she influenced Murdaugh's jury, but it added weight to defense claims that her conduct around the trial was improper.",
+      "why": "Plausible inference but not explicitly stated in the source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the case became a window into both a double homicide and a wider collapse involving stolen client money and abuse of power",
+      "why": "Narrative framing not directly stated in source, though consistent with the facts presented."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "one of South Carolina's most consequential criminal cases",
+      "why": "Not explicitly stated in sources, though a plausible characterization given the details provided."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "CLJ_005",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

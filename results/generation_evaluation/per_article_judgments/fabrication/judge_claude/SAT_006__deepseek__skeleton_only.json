@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "represent the tech industry's most direct acknowledgment that the sheer volume of AI-generated material is now a user-experience problem demanding a solution",
+      "why": "Editorial characterization not supported by sources; no claim about 'most direct acknowledgment' in scaffold or article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the technology for creation has outpaced the infrastructure for curation and control",
+      "why": "Editorializing not present in source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "allows users to reduce AI-generated content by category in their home feeds and search results",
+      "why": "Source mentions feeds but does not mention 'search results' as part of the tuner feature."
+    },
+    {
+      "category": "embellishment",
+      "claim": "It is one of the most granular controls yet offered by a major platform",
+      "why": "Comparative claim not supported by any source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a practice that devalues the work of human musicians and complicates royalty distributions",
+      "why": "Source mentions fraudulent streams but does not explicitly discuss royalty distribution complications."
+    },
+    {
+      "category": "fabrication",
+      "claim": "diVine, a forthcoming short-form video app founded by Jack Dorsey",
+      "why": "Source says diVine is a 'reboot of Twitter founder Jack Dorsey's defunct short form video app Vine' — not that Dorsey founded diVine."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The current moment is less a turning point than a reflection of a new, persistent reality",
+      "why": "Editorial commentary not in source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "clogging feeds with synthetic faces, robotic voices, and uncanny art",
+      "why": "Colorful description not directly supported by source; source mentions cartoonish videos, creepy images, fake bands."
+    },
+    {
+      "category": "embellishment",
+      "claim": "leaving users in limbo",
+      "why": "Editorial characterization not present in source."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 1,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "SAT_006",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

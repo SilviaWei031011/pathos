@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "legally unprecedented escalation",
+      "why": "The human source notes Chun Doo-hwan faced a death sentence in 1996, so it is not legally unprecedented."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Cho Eun-suk and her investigative team",
+      "why": "The human source and scaffold do not specify Cho Eun-suk's gender. Using 'her' is unsupported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "heavily armed military troops were deployed into the streets of Seoul",
+      "why": "The source says 'armed troops' not 'heavily armed'; 'heavily' is an unsupported embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The military forces specifically targeted the capital's democratic infrastructure",
+      "why": "Characterizing the Assembly and election offices as 'democratic infrastructure' being 'targeted' is editorializing."
+    },
+    {
+      "category": "embellishment",
+      "claim": "intense standoff between the deployed troops and the civilian demonstrators",
+      "why": "No 'standoff' between troops and demonstrators is described in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "legally stripping the military deployment of its domestic authority",
+      "why": "This specific legal characterization is not stated in the source; it is editorial embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "In a rare display of bipartisan unity against a sitting president",
+      "why": "Source says some ruling party members voted; calling it 'rare bipartisan unity' is embellishment."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Cho Eun-suk was tasked specifically with leading the probe into the martial law declaration and the resulting rebellion charges",
+      "why": "Source does not specify which of the three counsels handled which probe; this specificity is unsupported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "shocked the nation and the international community",
+      "why": "Source doesn't explicitly say the international community was 'shocked'; this is embellishment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the trial at the Seoul Central District Court nears its conclusion",
+      "why": "Verdict expected in February and sentencing requests made; nearing conclusion is a reasonable inference."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "setting the stage for a final showdown at the Supreme Court",
+      "why": "Source says appeals could go to Supreme Court; 'final showdown' is dramatic but inferentially supported."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 7
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 20,
+  "_meta": {
+    "article_id": "CLJ_006",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Vine, originally co-founded by Jack Dorsey",
+      "why": "The source says Jack Dorsey is the 'founder of Vine' / 'Twitter founder Jack Dorsey's defunct short form video app Vine.' He did not co-found Vine."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Whether they can evolve into effective solutions, or merely become settings most users never find, remains an open question",
+      "why": "The idea that settings might go unfound is editorial speculation not supported by source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a problem that has already fundamentally altered the texture of online life",
+      "why": "Editorializing language not directly supported by the source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The recent feature rollouts are early experiments in user-controlled curation",
+      "why": "Characterizing them as 'early experiments' is a reasonable inference from the testing/gradual rollout descriptions."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "SAT_006",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

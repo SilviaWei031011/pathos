@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "critics across the defence establishment say the Bundeswehr is still struggling to translate that pledge into deployable combat power",
+      "why": "\"deployable combat power\" is an embellished framing not directly stated in the source, though consistent with the general thrust."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Germany's military planning has outpaced its industrial and bureaucratic capacity to deliver",
+      "why": "Editorial interpretation not directly stated in source, though consistent with the facts presented."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Their value in a high-intensity conflict is diminished",
+      "why": "Editorializing not directly stated in source material, though a reasonable inference from the facts."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The prospect of Donald Trump returning to the White House has intensified concern in Europe",
+      "why": "Source says Trump IS president, not that he is returning. Article implies he hasn't yet returned, but source treats him as current president."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the debate that is no longer about whether Germany should spend more on defence, but whether it can do so fast enough",
+      "why": "Editorial framing not directly stated in source, though broadly consistent with the tone of the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Germany's rearmament drive has begun, but it is not yet producing the level of readiness required by the security environment",
+      "why": "Paraphrased editorial summary not a direct quote or claim from the source, though consistent with overall message."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 5
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "UCW_010",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

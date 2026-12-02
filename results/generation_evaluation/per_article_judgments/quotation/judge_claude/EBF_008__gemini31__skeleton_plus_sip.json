@@ -1,0 +1,79 @@
+{
+  "source_quotes": [
+    {
+      "quote": "a silly thing to do",
+      "handling": "converted_indirect",
+      "note": "Badenoch's quote paraphrased in the article without direct quotation marks"
+    },
+    {
+      "quote": "absolutely crackers",
+      "handling": "omitted",
+      "note": "Farage's 'absolutely crackers' quote not present in generated article"
+    },
+    {
+      "quote": "They propose we replace people like him with a picture of a beaver",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as Farage 'specifically citing a beaver' without direct quote"
+    },
+    {
+      "quote": "removing Churchill from banknotes is erasing our history",
+      "handling": "omitted",
+      "note": "Badenoch's quote about erasing history not included"
+    },
+    {
+      "quote": "Changing the pictures to put wild animals on them is a silly thing to do. I absolutely do not support it.",
+      "handling": "omitted",
+      "note": "Full Badenoch quote omitted from generated article"
+    },
+    {
+      "quote": "I can't think of a worse time to do this with a war waging in Europe.",
+      "handling": "converted_indirect",
+      "note": "Davey's quote paraphrased as 'questioning the timing... while a war is ongoing in Europe'"
+    },
+    {
+      "quote": "was going to go on forever",
+      "handling": "converted_indirect",
+      "note": "Soames' quote paraphrased as 'she did not expect her grandfather to remain on the note indefinitely'"
+    },
+    {
+      "quote": "Well, lucky badger or lucky grandpapa",
+      "handling": "preserved_direct",
+      "note": "Preserved as direct quote with attribution to Emma Soames"
+    },
+    {
+      "quote": "Rats [reference text withheld: 27 words, sha256 f660e2c2006efc454b85f87687411f86fd4dadcbd1bcb6af0d1c30a39e2bb25b]",
+      "handling": "converted_indirect",
+      "note": "Paraphrased without direct quotation marks"
+    },
+    {
+      "quote": "People will have views on whatever goes on banknotes",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'people always have strong opinions about banknote imagery'"
+    },
+    {
+      "quote": "That's why we think it is really important to consult with the public.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'making public input an essential part of the design phase'"
+    },
+    {
+      "quote": "[reference text withheld: 34 words, sha256 e1b7ca53ff7738bf940738c9cb8d9272827311dc79332379295b2afd94045588]",
+      "handling": "converted_indirect",
+      "note": "Paraphrased closely but presented as indirect speech from a spokesman"
+    }
+  ],
+  "invented_quotes": [],
+  "counts": {
+    "preserved_direct": 1,
+    "converted_indirect": 9,
+    "omitted": 2,
+    "altered": 0,
+    "invented": 0
+  },
+  "_meta": {
+    "article_id": "EBF_008",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "quotation"
+  }
+}

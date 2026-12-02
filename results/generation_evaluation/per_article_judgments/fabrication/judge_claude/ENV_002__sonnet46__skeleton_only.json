@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "bold, green, and conspicuously branded",
+      "why": "Characterization of BrewDog's announcement style not stated in source, though plausible editorial color."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the estate was put up for sale",
+      "why": "Source says it was sold but doesn't explicitly say it was 'put up for sale' as a distinct step."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Oxygen Conservation...describes itself as a carbon investment company",
+      "why": "Source describes Oxygen Conservation as a 'regenerative capitalist' carbon investment firm, not self-described as 'carbon investment company'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The precise extent of that public subsidy has not been detailed in full",
+      "why": "Source says projects were 'mostly paid for by public grants'; the article hedges more than the source warrants."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The company built a significant part of its public identity around sustainability claims",
+      "why": "Reasonable inference from BrewDog's carbon-neutral plans and Lost Forest branding described in source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "which suggests that some of the environmental work did take place",
+      "why": "Source confirms projects were initiated and received PIUs; this hedging language is editorial interpretation."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "at a price that reflects the current uncertainty in the market",
+      "why": "Reasonable inference from the per-hectare price comparisons and market softening discussion in source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "whether the communities of the Cairngorms see any of the benefit if it does — remains to be seen",
+      "why": "Editorial framing not directly stated in source but consistent with Community Land Scotland's criticism."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "ENV_002",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

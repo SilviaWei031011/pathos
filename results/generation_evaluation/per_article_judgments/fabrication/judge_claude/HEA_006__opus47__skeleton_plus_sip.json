@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Within moments, his heart was pounding in a way he had never felt before.",
+      "why": "The source says he described it as 'a bunny rabbit trying to jump out of my chest' but doesn't say 'within moments' or 'never felt before.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "His account is one of a growing number from Americans grappling with a disorder",
+      "why": "Narrative framing not directly stated in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "cardioversion, which uses an electrical shock or medication to restore a normal rhythm",
+      "why": "The source only mentions using a defibrillator (electric shock) for cardioversion, not medication. However, medication cardioversion is real."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a result that has prompted some doctors to rethink blanket prohibitions",
+      "why": "The source says 'some new evidence suggests that at least a little may be OK' but doesn't explicitly say doctors are rethinking prohibitions."
+    },
+    {
+      "category": "embellishment",
+      "claim": "from ablation catheters to implanted devices to refined medication regimens — will keep getting better",
+      "why": "Source says treatment is improving but doesn't specifically predict continued improvement of each modality."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The challenge, Bunch and others suggest, is making sure patients recognize the symptoms early enough to take advantage of them.",
+      "why": "This is a reasonable synthesis but not directly attributed to Bunch in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "one cup of coffee a day",
+      "why": "The source says 'one cup a day' referring to caffeine, not specifically coffee."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "With the U.S. population aging, he said, A-fib is expected to become more common",
+      "why": "Source says it's expected to become more common but doesn't explicitly attribute the reason to population aging via Bunch."
+    },
+    {
+      "category": "embellishment",
+      "claim": "catheter ablation, a procedure that targets heart tissue generating abnormal signals",
+      "why": "Source says 'ablation' not specifically 'catheter ablation,' though the description of the procedure implies catheter use."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 4,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "HEA_006",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

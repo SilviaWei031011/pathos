@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "The Scottish Fire and Rescue Service responded with one of its largest deployments of recent years",
+      "why": "Neither the scaffold nor the source article states that this was one of the largest deployments in recent years; this historical comparison is invented."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the density of shoppers and commuters in the area on a Sunday afternoon",
+      "why": "Adds narrative flavor about crowd density that is not explicitly detailed in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The suspected origin of the fire has revived long-running concerns about the safety of vape shops",
+      "why": "The source mentions immediate calls for tighter regulation, but characterizing these concerns as 'long-running' is an added narrative detail."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Such batteries are known to be capable of catching fire or exploding if damaged, improperly stored or defective",
+      "why": "A plausible explanation of general knowledge regarding lithium-ion batteries, expanding on the source's mention of battery explosions."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "investigators will not be able to access the most severely damaged parts of the building until it is declared structurally safe",
+      "why": "A logical deduction from the source's statement that access and safety checks are needed before reopening."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 25,
+  "_meta": {
+    "article_id": "DAA_003",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

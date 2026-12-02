@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "The study was early-stage and primarily designed to explore safety and dosing, not to prove clinical benefit such as fewer heart attacks or strokes.",
+      "why": "Not explicitly stated in sources, but a reasonable inference about a Phase 1-type trial with 15 participants."
+    },
+    {
+      "category": "embellishment",
+      "claim": "That permanence is part of the appeal and also part of the concern.",
+      "why": "Editorial framing not directly stated in sources, though consistent with the information provided."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Unlike conventional drugs that can be stopped if side effects emerge, gene editing is designed to make a lasting change.",
+      "why": "Not explicitly stated in sources but a logical inference from the permanence of gene editing discussed in the materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The momentum comes as other cholesterol-lowering options already exist that target the same biology without altering DNA.",
+      "why": "The word 'momentum' is editorial framing, though the factual content about existing drugs is supported."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Those drugs have established a proof of principle that suppressing these pathways can reduce harmful blood fats.",
+      "why": "Not explicitly stated but a reasonable inference from the existence of injected medicines targeting PCSK9 and ANGPTL3."
+    },
+    {
+      "category": "embellishment",
+      "claim": "push the field from theory into a more consequential phase",
+      "why": "Editorial characterization not directly supported by sources but not contradicted either."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Researchers and companies involved in the work are not presenting CRISPR as a general replacement for existing treatment.",
+      "why": "Not explicitly stated but reasonably inferred from the focus on high-risk patients."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "whether unintended changes could occur elsewhere in the genome",
+      "why": "Wu's concern about off-target effects is described as 'whether gene-editing hits only the intended target'; 'elsewhere in the genome' is a reasonable elaboration."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 5,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "HEA_005",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

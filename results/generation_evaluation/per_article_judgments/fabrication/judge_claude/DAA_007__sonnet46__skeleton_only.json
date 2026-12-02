@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "the team, one of the largest specialist rescue deployments Britain has sent abroad",
+      "why": "No source describes it as one of the largest specialist rescue deployments Britain has sent abroad."
+    },
+    {
+      "category": "embellishment",
+      "claim": "rescue officials maintained that people had been pulled alive from rubble days after previous major earthquakes around the world",
+      "why": "Not stated in the source or scaffold; added narrative context not supported by the given material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a city more than 200 kilometres from the plant but one where anxiety about radiation was already affecting the behaviour of both residents and visitors",
+      "why": "The 200km distance and claims about anxiety affecting behaviour are not in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "hundreds of thousands of people had been displaced, and many were sheltering in emergency centres with limited food, water and heating in cold winter conditions",
+      "why": "Details about limited food, water, heating, and cold winter conditions are not in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Footage and photographs emerging from the region showed entire neighbourhoods reduced to splintered timber and twisted metal, fishing boats deposited far inland",
+      "why": "Vivid descriptive details not present in the source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "roads destroyed, ports damaged, and local emergency services stretched far beyond capacity",
+      "why": "Plausible inference from the scale of destruction described, but not explicitly stated in sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "where Japanese authorities themselves were struggling to account for hundreds of thousands of displaced and missing people",
+      "why": "\"Hundreds of thousands\" is not stated; source says \"thousands and thousands\" are missing."
+    },
+    {
+      "category": "embellishment",
+      "claim": "one of the most destructive natural disasters in Japan's recorded history",
+      "why": "Not stated in the source material, though arguably true; added editorial characterization."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 6
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "DAA_007",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

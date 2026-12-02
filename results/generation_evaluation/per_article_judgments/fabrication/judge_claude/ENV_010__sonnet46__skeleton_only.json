@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Africa contributes least to the greenhouse gas emissions driving climate change but faces some of its most severe consequences",
+      "why": "General framing not stated in the source article or scaffold, though widely known and arguably implied."
+    },
+    {
+      "category": "embellishment",
+      "claim": "generated through projects such as forest conservation, renewable energy installations, or clean cooking stove programmes",
+      "why": "Source mentions planting trees and switching to cleaner fuels; 'forest conservation' and 'clean cooking stove programmes' are not mentioned."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Africa currently accounts for a small fraction of global carbon credit supply despite holding vast natural resources — forests, grasslands, and solar potential",
+      "why": "Not stated in source or scaffold; plausible background but unsupported by provided materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The firm's involvement signals growing interest from mainstream financial institutions in African carbon markets.",
+      "why": "Editorial interpretation not present in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "an arrangement under which Kenya's debt obligations would be redirected toward funding green projects rather than repaid in the conventional sense",
+      "why": "Source says 'debt swap...to free up money for green projects'; the elaboration on how it works is added color."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Debt swaps of this kind have attracted growing interest as a mechanism for freeing up fiscal space in heavily indebted developing countries",
+      "why": "Background commentary not in source or scaffold."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Sultan Al Jaber, the president-designate of COP28, was also present at the summit",
+      "why": "Source quotes Al Jaber speaking about carbon markets but doesn't explicitly say he was physically present at the summit."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Kenya has made significant investments in geothermal and wind power and has sought to attract international climate finance, making Nairobi a fitting host",
+      "why": "Background on Kenya's energy investments not in source or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The debate over carbon markets has intensified in recent years as the voluntary carbon market has faced scrutiny over the integrity of some credits",
+      "why": "Source mentions Al Jaber's comment on standards but this broader narrative is added context."
+    },
+    {
+      "category": "embellishment",
+      "claim": "ACMI and its backers have sought to position the initiative as committed to high-quality standards",
+      "why": "Not stated in source; inferred from context but unsupported."
+    },
+    {
+      "category": "fabrication",
+      "claim": "As the summit concluded its work",
+      "why": "Source says the summit was three days and opened on Monday; it had not concluded. More than 20 presidents expected from Tuesday."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 9
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "ENV_010",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

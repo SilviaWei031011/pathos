@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Lee Draper said, \"We thought she was covered\"",
+      "why": "This is an invented quote; the source text says he 'assumed that Megan had had a meningitis vaccination'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Helen Draper said, \"The communication just isn't there\"",
+      "why": "Invented quote and misattributed; Lee Draper is the one who said communication had been 'really, really poor'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Prof Pollard said, \"it performs less well in young people\"",
+      "why": "Invented quote; the source text states it does not work so well in young people, but not as a direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Prof Pollard said, \"About one in four teenagers and young people carry these bacteria in the back of their throat without symptoms\"",
+      "why": "Invented quote; the source provides this statistic as a general fact, not a quote from Pollard."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Prof Pollard said, \"Vaccination is not the fastest tool… because it takes a couple of weeks to reach fullest protection.\"",
+      "why": "Invented quote; Pollard actually said 'it doesn't protect you immediately and it takes some time'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Dr Hannbeck said, \"Some have exhausted their supply\"",
+      "why": "Invented quote; she actually said 'some have no stock left'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Symptoms include fever, headache, stiff neck, dislike of bright lights, and a rash that does not fade under a glass.",
+      "why": "These specific symptoms are external knowledge not provided in the source text or scaffold."
+    }
+  ],
+  "counts": {
+    "fabrication": 6,
+    "reasonable_inference": 0,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 45,
+  "_meta": {
+    "article_id": "HEA_009",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

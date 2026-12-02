@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "the 3,760-hectare estate",
+      "why": "The size of Kinrara estate (3,760 hectares) is not stated in the scaffold, shared information, or human source article. This figure appears invented."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Skepticism about additionality, permanence, and verification has led to volatility in credit prices, and regulatory scrutiny is increasing worldwide.",
+      "why": "Neither the scaffold nor the human source article mentions additionality, permanence, verification concerns, or worldwide regulatory scrutiny."
+    },
+    {
+      "category": "embellishment",
+      "claim": "as climate policy tightens globally",
+      "why": "No mention of global climate policy tightening in the source materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Land is not just an asset class. It's the foundation of rural life, ecology, and identity. When it's treated purely as a vehicle for carbon arbitrage, we all lose something.\"",
+      "why": "This quote attributed to Josh Doble does not appear in the human source article or scaffold. It appears fabricated."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "not just balance-sheet gains for distant shareholders",
+      "why": "Reasonable inference from Community Land Scotland's criticism, but not explicitly stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a landscape celebrated for its biodiversity and cultural heritage",
+      "why": "The Cairngorms' biodiversity and cultural heritage are not discussed in the source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The firm positions Kinrara as a long-term ecological and financial investment",
+      "why": "Reasonable inference from Stockdale's belief PIUs will rise in value, but 'ecological' framing is not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "In a separate deal announced this week",
+      "why": "Source says 'On Monday it emerged'; 'this week' is a slight embellishment of timing framing."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "its broader strategic shift away from land-based carbon initiatives",
+      "why": "Plausible inference but not explicitly stated in sources that BrewDog made a broader strategic shift."
+    },
+    {
+      "category": "embellishment",
+      "claim": "even among early adopters of corporate carbon forestry, the model is being reassessed",
+      "why": "Editorial characterization not directly supported by source materials."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 3,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 38,
+  "_meta": {
+    "article_id": "ENV_002",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

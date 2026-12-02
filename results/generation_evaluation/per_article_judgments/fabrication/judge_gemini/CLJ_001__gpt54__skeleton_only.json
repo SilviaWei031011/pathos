@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "TATP, an explosive material often scrutinized in terrorism investigations",
+      "why": "The sources describe TATP as a highly volatile chemical explosive known as 'mother of Satan', but do not explicitly mention its scrutiny in other cases."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a site that carries both symbolic and practical importance as the mayor’s residence",
+      "why": "This is narrative flavor adding context about Gracie Mansion that is not explicitly stated in the provided sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "amid a heavy police presence",
+      "why": "The sources mention NYPD officers standing nearby, barricades, and arrests, making a 'heavy police presence' a plausible inference for a mayoral protest."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "CLJ_001",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

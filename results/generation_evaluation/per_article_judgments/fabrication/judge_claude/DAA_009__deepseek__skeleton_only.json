@@ -1,0 +1,93 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"We wanted to give the families the opportunity to have their loved ones' names heard,\" Sheriff Davis told reporters.",
+      "why": "This quote is not found in the human source article or scaffold. It appears to be fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Our focus right now is on the methodical process of processing the scene and supporting the ongoing victim identification,\" an ATF spokesperson said.",
+      "why": "This ATF spokesperson quote is not in the source article or scaffold. Fabricated quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The agency's National Response Team, which specializes in post-blast investigations, is involved.",
+      "why": "No mention of ATF's National Response Team in the source article or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "One victim, a father of three from Waverly, was remembered by his church as a devoted member.",
+      "why": "No victim is described as a 'father of three' in the source. Donald Yowell lived in Waverly with wife and son (not three children)."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Another, a woman from Nashville who had worked at the plant for over a decade, was described by friends as the bedrock of her family.",
+      "why": "No victim is described as being from Nashville or working over a decade at the plant in the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"This isn't just a number. These are our neighbors, our friends, the people we see at the grocery store or at high school football games,\" said a local pastor who offered counseling services.",
+      "why": "This quote from a local pastor is not in the source article or scaffold. Fabricated quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Our hearts are broken for these families,\" he said. \"We ask that you keep them in your prayers as we work to find answers and begin the process of healing.\"",
+      "why": "This quote attributed to Sheriff Craft is not found in the source article or scaffold. Fabricated quote."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The force of the explosion was felt miles away, rattling windows and shaking homes in nearby towns including Bucksnort, McEwen, and Waverly.",
+      "why": "The source does not describe the blast rattling windows or shaking homes in nearby towns."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the scene left to investigators was one of utter devastation, complicating initial rescue efforts",
+      "why": "Source doesn't mention rescue efforts being complicated; it says there were no survivors."
+    },
+    {
+      "category": "embellishment",
+      "claim": "manufactured a range of products including detonating cords and boosters used in mining, quarrying, and defense",
+      "why": "Source says the plant specialises in development, manufacture, handling and storage of explosives but doesn't mention specific products."
+    },
+    {
+      "category": "embellishment",
+      "claim": "governed by a strict framework of federal safety regulations overseen by the ATF and the Occupational Safety and Health Administration (OSHA)",
+      "why": "OSHA is not mentioned in the source article or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Past incidents at similar facilities have been attributed to causes ranging from static electricity discharges and equipment failure to deviations from approved handling procedures.",
+      "why": "This historical context about past incidents is not in the source article or scaffold."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The Accurate Energetic Systems plant was a significant employer in an area with limited industrial job opportunities.",
+      "why": "Plausible inference from the rural setting described in the source, though not explicitly stated."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Fundraisers have been established for multiple families, and vigils have been planned in the coming days.",
+      "why": "Source mentions a weekend vigil; fundraisers are a reasonable inference from community mourning described."
+    },
+    {
+      "category": "embellishment",
+      "claim": "produced explosive charges and other energetic materials for commercial and military applications",
+      "why": "Source says the plant specialises in explosives but doesn't specify commercial and military applications."
+    }
+  ],
+  "counts": {
+    "fabrication": 7,
+    "reasonable_inference": 2,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 62,
+  "_meta": {
+    "article_id": "DAA_009",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

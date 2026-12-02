@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "a significant policy pivot",
+      "why": "The source describes Roswall's personal position/interview, not an official EU policy pivot."
+    },
+    {
+      "category": "embellishment",
+      "claim": "formally integrate ecological restoration and nature-based measures into their national security and border defense strategies",
+      "why": "The word 'formally' is not supported; Roswall advocated for this but no formal integration was announced."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a growing movement within European institutions",
+      "why": "The source only describes Roswall's individual views, not a broader institutional movement."
+    },
+    {
+      "category": "embellishment",
+      "claim": "By permitting forests, underbrush, and natural terrain to reclaim these frontier zones",
+      "why": "Source mentions 'bushes and trees' and 'hostile nature'; 'forests' and 'underbrush' are embellishments."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the waterlogged, unstable terrain of a restored bog or marsh presents a natural barrier that heavy armor and military transport vehicles struggle to traverse",
+      "why": "Source says 'It's very difficult for big tanks to go through'; the elaboration is a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Against the backdrop of the war in Ukraine and heightened tensions with Russia, the strategic utility of such natural barriers along Europe's eastern flank",
+      "why": "Source mentions Russia/Ukraine context but doesn't specifically frame it as 'eastern flank' strategy."
+    },
+    {
+      "category": "embellishment",
+      "claim": "carbon sequestration benefits",
+      "why": "Carbon sequestration of wetlands is not mentioned in the source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Driven by shifting climate patterns and environmental degradation",
+      "why": "Source mentions lack of rainfall and pressure on resources but doesn't specifically cite 'shifting climate patterns'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "regarding 'orphan' sites. For polluted areas where the responsible party is unknown, bankrupt, or no longer exists",
+      "why": "The term 'orphan sites' and the detail about polluters being 'bankrupt or no longer exists' are not in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Roswall described her recent discussions with Emma Reynolds...as highly aligned",
+      "why": "Source says they 'share the same view of objectives'; 'highly aligned' is an embellishment of tone."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a significant rhetorical and strategic shift",
+      "why": "This characterization is editorial commentary not supported by the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the European Union is signaling that protecting the environment is no longer viewed merely as an ecological imperative",
+      "why": "This frames Roswall's personal interview as an official EU signal, which is not supported."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 10
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "ENV_001",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

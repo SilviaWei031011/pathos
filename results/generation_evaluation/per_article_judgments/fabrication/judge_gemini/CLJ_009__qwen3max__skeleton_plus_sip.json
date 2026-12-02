@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“Officers are exhausted, not ready for yet another top-down reorganisation,” a Federation spokesperson said.",
+      "why": "Invents a direct quote. The source notes officers are exhausted, but does not provide this exact quote from a spokesperson."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Comparisons to doctors and lawyers are misleading—those professions have industrial rights and pay scales that policing simply doesn’t.”",
+      "why": "Fabricates a direct quote. The source contains a similar but different quote about industrial rights and pay."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“There’s no guarantee that bigger forces mean better policing,” the statement added",
+      "why": "Fabricates a direct quote. The actual source quote is \"Fewer forces doesn't guarantee more or better policing for communities.\""
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Where is the proof that fewer forces lead to lower crime?” asked a senior Conservative spokesperson. “This looks more like centralisation for its own sake than a response grounded in data.”",
+      "why": "Invents a direct quote and attributes it to a \"senior Conservative spokesperson.\" The source only notes the party's general position."
+    },
+    {
+      "category": "fabrication",
+      "claim": "As one voter recently told a BBC reporter: “I just want to know if someone will come when I call—if my phone gets snatched or my house gets broken into.”",
+      "why": "Fabricates a quote and interaction. The source says a former minister described these as typical questions from voters, not a voter speaking to the BBC."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "...subject to periodic renewal based on performance and conduct...",
+      "why": "The source mentions renewable professional licenses; inferring they are based on performance and conduct is highly plausible."
+    },
+    {
+      "category": "embellishment",
+      "claim": "...merged eight regional forces into a single Police Service of Scotland...",
+      "why": "The source mentions the merger of eight Scottish forces into one, but does not explicitly name the \"Police Service of Scotland\"."
+    },
+    {
+      "category": "embellishment",
+      "claim": "...facing criticism over delayed emergency responses and bureaucratic complexity.",
+      "why": "The source mentions \"operational problems\" and \"high-profile problems\" in Scotland, but the specific details are added flavor."
+    },
+    {
+      "category": "embellishment",
+      "claim": "...arguing that the current patchwork system hampers intelligence-sharing and resource allocation.",
+      "why": "The source says Sir Mark Rowley argued for the changes, but does not detail his specific arguments about intelligence and resources."
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 45,
+  "_meta": {
+    "article_id": "CLJ_009",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

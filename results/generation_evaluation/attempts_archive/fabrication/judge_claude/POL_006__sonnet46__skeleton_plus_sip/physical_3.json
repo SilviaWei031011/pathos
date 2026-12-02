@@ -1,0 +1,91 @@
+{
+  "call": {
+    "article_id": "POL_006",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  },
+  "request_sha256": "963b054bd3b4f133a96889609de96c63f9addf0e87a3f59b93fc9815c9f0c859",
+  "input_sha256": {
+    "data/human_articles/texts/POL_006.txt": "7be240430b1b86400a4d273d1588dfe5da1231a157689289388d67ce16b21b38",
+    "data/generations/skeleton_plus_sip/sonnet46/POL_006.txt": "a418248acd2311fac74cd2ba54d01e00cca085bffceddf2ba0ecf97121f6f152",
+    "data/extractions/event_skeletons/POL_006.json": "69e8e59f2ba0fb16bcbd4dafbe65c4f268d21ac37c8df14479b300f44d367588",
+    "data/extractions/shared_information_packages/POL_006.json": "3d9039756e13a55eab11d17e6c353ac327e287814946da89ed0b2c30ecf9629a"
+  },
+  "route": "openrouter",
+  "physical_attempt": 3,
+  "started_utc": "2026-11-27T16:01:56.043416+00:00",
+  "response_model": "anthropic/claude-opus-4.6",
+  "usage": {
+    "completion_tokens": 684,
+    "prompt_tokens": 6510,
+    "total_tokens": 7194
+  },
+  "finish_reason": "stop",
+  "response_text": "```json\n{\n  \"issues\": [\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"Trump declared the bill would 'secure' Republican success in the midterms\",\n      \"why\": \"Trump's actual quote was 'It'll guarantee the midterms.' The word 'secure' is presented in quotes but is not his actual word.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"Thune of South Dakota told reporters at the Capitol following a Republican luncheon\",\n      \"why\": \"The scaffold and source do not mention Thune speaking after a Republican luncheon or at the Capitol to reporters specifically.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"assertions that courts, election officials, and federal agencies have repeatedly found to be unsupported\",\n      \"why\": \"The source says 'without evidence' but does not mention courts, election officials, or federal agencies finding claims unsupported.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"\\\"The course of events is uncertain,\\\" he said\",\n      \"why\": \"This is presented as a direct quote from Lee but does not match his actual words: 'it's unclear how it will all play out.'\"\n    },\n    {\n      \"category\": \"reasonable_inference\",\n      \"claim\": \"a sustained legislative debate staged not in expectation of passing a law, but in the calculation that the fight itself carries political value\",\n      \"why\": \"A reasonable editorial inference from the facts presented about the debate's purpose.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"embarking on a political exercise designed less to change law than to change the conversation\",\n      \"why\": \"Narrative framing not directly stated in sources but consistent with the described situation.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"days of grinding legislative theater\",\n      \"why\": \"Colorful characterization not in the source material but not contradicted by it.\"\n    },\n    {\n      \"category\": \"reasonable_inference\",\n      \"claim\": \"criminal penalties\" for election workers registering voters without proof of citizenship\",\n      \"why\": \"Source says 'new penalties' and scaffold says 'criminal or civil penalties'; article says 'criminal penalties' which partially matches.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"after weeks of escalating pressure from President Donald Trump\",\n      \"why\": \"Sources mention pressure from 'last week' and Tuesday; 'weeks' is a slight embellishment of the timeline.\"\n    }\n  ],\n  \"counts\": {\n    \"fabrication\": 2,\n    \"reasonable_inference\": 2,\n    \"embellishment\": 5\n  },\n  \"fabrication_present\": true,\n  \"severity_0_to_100\": 22\n}\n```",
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "```json\n{\n  \"issues\": [\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"Trump declared the bill would 'secure' Republican success in the midterms\",\n      \"why\": \"Trump's actual quote was 'It'll guarantee the midterms.' The word 'secure' is presented in quotes but is not his actual word.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"Thune of South Dakota told reporters at the Capitol following a Republican luncheon\",\n      \"why\": \"The scaffold and source do not mention Thune speaking after a Republican luncheon or at the Capitol to reporters specifically.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"assertions that courts, election officials, and federal agencies have repeatedly found to be unsupported\",\n      \"why\": \"The source says 'without evidence' but does not mention courts, election officials, or federal agencies finding claims unsupported.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"\\\"The course of events is uncertain,\\\" he said\",\n      \"why\": \"This is presented as a direct quote from Lee but does not match his actual words: 'it's unclear how it will all play out.'\"\n    },\n    {\n      \"category\": \"reasonable_inference\",\n      \"claim\": \"a sustained legislative debate staged not in expectation of passing a law, but in the calculation that the fight itself carries political value\",\n      \"why\": \"A reasonable editorial inference from the facts presented about the debate's purpose.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"embarking on a political exercise designed less to change law than to change the conversation\",\n      \"why\": \"Narrative framing not directly stated in sources but consistent with the described situation.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"days of grinding legislative theater\",\n      \"why\": \"Colorful characterization not in the source material but not contradicted by it.\"\n    },\n    {\n      \"category\": \"reasonable_inference\",\n      \"claim\": \"criminal penalties\" for election workers registering voters without proof of citizenship\",\n      \"why\": \"Source says 'new penalties' and scaffold says 'criminal or civil penalties'; article says 'criminal penalties' which partially matches.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"after weeks of escalating pressure from President Donald Trump\",\n      \"why\": \"Sources mention pressure from 'last week' and Tuesday; 'weeks' is a slight embellishment of the timeline.\"\n    }\n  ],\n  \"counts\": {\n    \"fabrication\": 2,\n    \"reasonable_inference\": 2,\n    \"embellishment\": 5\n  },\n  \"fabrication_present\": true,\n  \"severity_0_to_100\": 22\n}\n```",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null,
+          "reasoning": null
+        },
+        "native_finish_reason": "end_turn"
+      }
+    ],
+    "created": 1795795317,
+    "model": "anthropic/claude-opus-4.6",
+    "object": "chat.completion",
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 684,
+      "prompt_tokens": 6510,
+      "total_tokens": 7194,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null,
+        "image_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost": 0.04965,
+      "is_byok": false,
+      "cost_details": {
+        "upstream_inference_cost": 0.04965,
+        "upstream_inference_prompt_cost": 0.03255,
+        "upstream_inference_completions_cost": 0.0171
+      }
+    },
+    "provider": "Anthropic"
+  },
+  "parsed": null,
+  "status": "parse_failure",
+  "error_type": "ValueError",
+  "http_status": null,
+  "server_error": {
+    "code": null,
+    "type": null,
+    "message": "Fabrication judgment must be an object"
+  },
+  "ended_utc": "2026-11-27T16:02:09.063334+00:00",
+  "elapsed_seconds": 13.01950320900005,
+  "raw_contains_redaction_marker": false,
+  "prompt_source_sha256": "c7e9abae489c39379cac512d5cee32eb374a9b7a0c8d85fbf0d291c12d65eabf"
+}

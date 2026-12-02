@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": true,
+    "where": true,
+    "why": true,
+    "how": true
+  },
+  "matches_human_lead_type": true,
+  "differences_vs_human": "Generated lead claims talks 'collapsed' and 'ended without agreement,' while human lead says talks are ongoing. Generated lead adds specific casualty figures and timeline details not in human lead. Potential factual inaccuracy about collapse.",
+  "quality_0_to_100": 35,
+  "notes": "Major factual concern: states talks 'collapsed' while human lead says they are still being held. This could be fabricated or premature.",
+  "_meta": {
+    "article_id": "UCW_003",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "lead_type": "soft",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": false,
+    "where": false,
+    "why": true,
+    "how": true
+  },
+  "matches_human_lead_type": true,
+  "differences_vs_human": "Generated lead is much longer (3 sentences vs 1), includes more detail about the suitcase weight, surgery, and NHS campaign. Omits timing (August bank holiday) and location (London). More feature-style narrative.",
+  "quality_0_to_100": 52,
+  "notes": "Overly long for a lead paragraph; reads more like a summary/nut graf. Good detail but violates brevity norms. Missing when/where.",
+  "_meta": {
+    "article_id": "HEA_008",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

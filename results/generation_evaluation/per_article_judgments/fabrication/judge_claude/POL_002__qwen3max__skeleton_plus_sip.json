@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"This is about showing voters we take the responsibility of government seriously... If people choose us to lead, we won't need time to find our feet. We'll hit the ground running.\"",
+      "why": "This is a fabricated direct quote. The actual quote from the source is different in wording and substance."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We believe Wales can thrive on its own terms... but this isn't about drawing lines on a map. It's about empowering communities, delivering services effectively...\"",
+      "why": "Fabricated direct quote not found in the source article or scaffold materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We don't assume power... But if given the chance to lead, even without a majority, we will govern with openness and seek common ground wherever possible.\"",
+      "why": "Fabricated direct quote not found in the source article or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Only Plaid Cymru has the scale, the vision, and the roots to become the leading alternative to Reform.\"",
+      "why": "Fabricated direct quote. The actual quote says \"We need one party to be bigger than Reform. It is only Plaid Cymru who can be that party.\""
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"They want to hear about the future—not just the mines we lost, but the opportunities we can build\"",
+      "why": "Fabricated quote attributed to Lindsay Whittle. The actual quote is different in wording."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Our nations share a common cause in seeking fairer, more democratic arrangements within these islands\"",
+      "why": "Fabricated direct quote attributed to John Swinney. No such quote appears in the source article or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"But with preparation, purpose, and partnership, we can turn this moment into real change for people's lives.\"",
+      "why": "Fabricated direct quote attributed to ap Iorwerth, not found in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Labour, historically dominant in Welsh politics, could play kingmaker, though tensions over policy direction may complicate any alliance.",
+      "why": "Labour's historical dominance in Wales is factual, but the kingmaker role and alliance tensions are speculative inferences not in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "signals Plaid's most concrete effort yet to position itself not just as an opposition force but as a credible party of government",
+      "why": "Characterization as 'most concrete effort yet' is editorial embellishment not stated in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a reversal of traditional rankings",
+      "why": "The characterization of polling order as a 'reversal of traditional rankings' is not stated in the source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "As the campaign intensifies",
+      "why": "Narrative embellishment not supported by specific claims in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 7,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 62,
+  "_meta": {
+    "article_id": "POL_002",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

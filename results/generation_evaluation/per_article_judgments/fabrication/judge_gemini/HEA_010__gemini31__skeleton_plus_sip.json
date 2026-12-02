@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Because of its rapid onset and high fatality rate",
+      "why": "The source mentions severe illness, blood poisoning, and brain inflammation, but does not explicitly state a 'high fatality rate'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "hospitals are required by law to inform health protection authorities",
+      "why": "The source states hospitals are 'duty bound' and 'required to inform' authorities about notifiable diseases, making 'by law' a plausible inference."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "With students aware that ambulances had taken their peers away the previous night, but lacking official public health communication, fear spread rapidly.",
+      "why": "The text notes ambulances took students away Saturday and panic set in by Sunday with complaints about communication, making this a logical narrative link."
+    },
+    {
+      "category": "embellishment",
+      "claim": "leaving them unable to provide clear instructions to terrified families.",
+      "why": "The source mentions a family seeking advice and the situation being a 'shambles,' but 'terrified' adds emotional flavor not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "As the immediate crisis begins to stabilize with the rollout of preventive antibiotics",
+      "why": "The source mentions distributing antibiotics and a review 'once the outbreak is contained,' but doesn't confirm the crisis is currently stabilizing."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "HEA_010",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

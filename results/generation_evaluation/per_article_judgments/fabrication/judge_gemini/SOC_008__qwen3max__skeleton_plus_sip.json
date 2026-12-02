@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "20 May 2021",
+      "why": "The specific publication date of 20 May 2021 is not provided in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "ensure all policies are assessed for their impact on low-income families",
+      "why": "This specific policy demand from Save the Children is invented; the source only says they want the government to ensure policy reduces child poverty."
+    },
+    {
+      "category": "fabrication",
+      "claim": "from housing policy to childcare provision",
+      "why": "These specific examples of devolved policy levers were invented and not mentioned by Ellie Harwood or the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Poverty isn’t just a statistic—it damages children’s health, education, and future prospects,\" she said. \"And it harms society as a whole.\"",
+      "why": "This is a fabricated direct quote attributed to Ellie Harwood, altering her actual words from the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We are committed to tackling inequality,\" he said, \"but we cannot do it alone. We need meaningful backing from both the Welsh and UK governments.\"",
+      "why": "This is a fabricated direct quote attributed to Huw Thomas. The source only provides a paraphrase of his statement."
+    },
+    {
+      "category": "fabrication",
+      "claim": "campaigners counter that relative poverty—which measures income against median household earnings—has risen significantly... and better reflects the lived reality",
+      "why": "This specific counter-argument, including the definition of relative poverty, is entirely invented and not in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "reported by the Trussell Trust and other aid organizations",
+      "why": "The Trussell Trust is a fabricated named entity not mentioned in the provided text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Parents describe choosing between heating and eating, skipping meals so their children can eat",
+      "why": "While the source mentions cutting back on food and heating, the specific details of 'choosing between heating and eating' and 'skipping meals' are added flavor."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"This isn’t just about money,\" Simmonds said. \"It’s about dignity, opportunity, and the kind of society we want to live in.\"",
+      "why": "This is a completely fabricated direct quote attributed to Melanie Simmonds."
+    }
+  ],
+  "counts": {
+    "fabrication": 8,
+    "reasonable_inference": 0,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "SOC_008",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

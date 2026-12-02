@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "A suitcase falling from an overhead rack on a crowded train is a common traveller's nightmare.",
+      "why": "Editorial color not supported by sources; the train is not described as 'crowded' in any source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"In a weird way, it made sense,\" Ms Macpherson said",
+      "why": "This exact quote is not in the source. The actual quotes are different: 'it just all made sense' and 'It's almost like a relief'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "its progression is typically slower",
+      "why": "The source says grade two oligodendroglioma is 'in the earlier stages' but doesn't explicitly say progression is 'typically slower' vs glioblastoma."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The distress it has caused my family has been the hardest part,\" she said. \"They look like they wish they could take it from me.\"",
+      "why": "These are fabricated quotes. The actual quotes differ: 'I wish it was me, not you' and 'the pain in their eyes, because they wanted it to be them not me'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a step often taken before starting certain cancer medications",
+      "why": "Sources say she is undergoing fertility treatment before starting vorasidenib but don't explain it as a common step."
+    },
+    {
+      "category": "embellishment",
+      "claim": "This position underscores a central tension in health technology assessment: weighing the value of progression-free survival against overall survival data and cost.",
+      "why": "Editorial analysis/commentary not directly stated in sources, though loosely inferable."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For patients like Ms Macpherson, the calculus is profoundly personal.",
+      "why": "Editorial commentary not in sources."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "HEA_008",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Kalshi, a Commodity Futures Trading Commission (CFTC)-regulated exchange based in Washington",
+      "why": "No source states Kalshi is based in Washington. Only Polymarket is identified as headquartered in New York; Kalshi's location is not specified."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"And they didn't make it clear you couldn't actually bet on someone dying until after they took my money.\"",
+      "why": "This is a fabricated quote. Stew said Kalshi had 'buried' the rules and the explanation seemed disingenuous, but this exact wording is invented."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"When you're betting on whether a foreign leader will be assassinated or a country will go to war, that's not risk management—it's grotesque\"",
+      "why": "Fabricated quote attributed to Craig Holman. His actual quote was about 'gruesome type of thing on the death of a head of state.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"If it walks like gambling and quacks like gambling, it should be regulated like gambling—by the states, not treated as a financial exchange.\"",
+      "why": "Fabricated quote attributed to Ben Schiffrin. His actual quote was 'things that are gambling should be regulated as gambling.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Calling it a 'contract' doesn't make it okay to gamble on someone's death.\"",
+      "why": "Fabricated quote attributed to Stew. His actual quote was about 'contract trading' still being 'betting,' not about gambling on death."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Polymarket, a New York-based platform not regulated by the CFTC",
+      "why": "The source says Polymarket 'operates on a limited basis in the US' but does not say it is not regulated by the CFTC."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "One flashpoint emerged in late February",
+      "why": "The timeline says 'just a few weeks ago' with a March 1 deadline, so late February is a reasonable inference but not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Prediction markets—once a niche corner of financial speculation",
+      "why": "Characterizing them as 'niche' is editorial flavor not directly stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a broader cultural shift toward probabilistic thinking in politics and finance",
+      "why": "This characterization is not supported by the source materials; it is editorial embellishment."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Michael Selig, who chaired the CFTC under Trump, defended the sector in a recent opinion piece...He criticized state actions as \"overly aggressive\"",
+      "why": "The source says Selig used the word 'overzealous,' not 'overly aggressive.' The scaffold uses 'overly aggressive' but the human source says 'overzealous.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "In letters to the administration this week",
+      "why": "The source says Democrats 'written to the administration' in recent weeks, but 'this week' is not confirmed."
+    },
+    {
+      "category": "fabrication",
+      "claim": "combined with Donald Trump's victory in the November presidential election",
+      "why": "The source does not specify November for Trump's election victory, though this is common knowledge and factually correct."
+    }
+  ],
+  "counts": {
+    "fabrication": 7,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 52,
+  "_meta": {
+    "article_id": "EBF_009",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

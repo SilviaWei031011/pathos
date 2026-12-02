@@ -1,0 +1,28 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The funds raised will go toward providing emergency shelter, medical care, and basic necessities to the hundreds of thousands of Japanese citizens displaced...",
+      "why": "The source mentions the humanitarian appeals but does not specify the exact allocation of funds or the total national number of displaced citizens."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The physical environment is highly challenging, with search teams navigating unstable structures and the widespread destruction left by the retreating floodwaters.",
+      "why": "While highly plausible, the specific details about navigating unstable structures and retreating floodwaters are narrative additions not explicitly in the text."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 0,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "DAA_007",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "By [News Service], Tampa, Fla. — February 18, 2026",
+      "why": "The specific date 'February 18, 2026' is invented; no such date appears in the source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "On a quiet Wednesday morning in Tampa, Julie Hughes stood at the counter",
+      "why": "The day of the week ('Wednesday') and scene details ('quiet morning', 'stood at the counter') are not in the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "watching as her glass bottle of hand soap was weighed, filled, and reweighed",
+      "why": "The source says 'liquid hand soap' but does not specify a 'glass bottle' or describe 'reweighing'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "stumbled upon the shop tucked into a neighborhood strip mall",
+      "why": "The 'neighborhood strip mall' detail is not in any source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Like I'm actually doing something tangible instead of just feeling guilty about waste",
+      "why": "This is a fabricated/paraphrased quote; Hughes's actual quotes differ and don't mention 'feeling guilty about waste'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "laundry detergent, dish soap, or essential oils",
+      "why": "The source mentions 'soap, shampoo and cleaning supplies'; laundry detergent, dish soap, and essential oils are not specified."
+    },
+    {
+      "category": "embellishment",
+      "claim": "avoiding dozens, if not hundreds, of single-use plastic bottles",
+      "why": "The source says 'imagine how much waste' but doesn't quantify 'dozens' or 'hundreds'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"It's not just about swapping one container for another,\" Hawaii explained. \"It's about breaking the cycle of disposability. Every time someone refills instead of buying new, they're keeping material out of the waste stream.\"",
+      "why": "This is a fabricated quote attributed to Kelly Hawaii; her actual quote in the source is different."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a modest but notable increase from just a decade ago",
+      "why": "The source does not compare current numbers to a decade ago."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Loop, a reusable packaging platform launched by TerraCycle",
+      "why": "TerraCycle is not mentioned in any source material as the launcher of Loop."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Unlike store-based refill models that rely on consumer-provided containers, Loop manages the entire logistics chain",
+      "why": "This characterization is not explicitly stated in the sources, though partially inferable."
+    },
+    {
+      "category": "fabrication",
+      "claim": "lipstick tubes, sample vials, and compacts",
+      "why": "The source mentions 'pumps, droppers and sample-sized containers' — lipstick tubes and compacts are not mentioned."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"These pieces fall through sorting machinery or contaminate other streams,\" she said.",
+      "why": "Fabricated quote; Snider's actual quotes differ. 'Contaminate other streams' is not in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "customer Aaralyn Holt refilled containers of laundry detergent and lavender oil, her third visit this month",
+      "why": "Aaralyn Holt is a completely fabricated person not mentioned in any source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The infrastructure for reuse eroded over decades,\" Miller said. \"Rebuilding it requires more than goodwill—it needs investment, coordination, and behavior change.\"",
+      "why": "This is a fabricated quote attributed to Miller; not found in any source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Waste prevention follows a hierarchy,\" Miller said. \"Reduce first, then reuse, then recycle. Refill stores are a great tool for reuse, but they're most effective when they replace single-use items entirely and fit seamlessly into people's lives.\"",
+      "why": "Fabricated quote; Miller's actual words in the source are different."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "depending on washing methods and local infrastructure",
+      "why": "Source says 'water and electricity used at home to clean reusables factor in' — 'local infrastructure' is a slight extrapolation."
+    }
+  ],
+  "counts": {
+    "fabrication": 8,
+    "reasonable_inference": 1,
+    "embellishment": 7
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 62,
+  "_meta": {
+    "article_id": "ENV_004",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

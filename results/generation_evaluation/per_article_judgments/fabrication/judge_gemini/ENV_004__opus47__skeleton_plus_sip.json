@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "On a Wednesday afternoon in February",
+      "why": "The specific day of the week and month are invented narrative details not found in the source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "set a row of small glass bottles on a counter",
+      "why": "The source materials do not specify that the containers were made of glass or arranged in a row."
+    },
+    {
+      "category": "fabrication",
+      "claim": "another regular, Aaralyn Holt, refilled bottles of laundry detergent and essential oil",
+      "why": "Aaralyn Holt is a fabricated named entity, and her actions are entirely invented."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "household basics",
+      "why": "Adding 'household basics' to the historical list of returnable items (soda, beer, dairy) is a plausible extension."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Reusable containers generally require more material and more energy to make,\" said Shelie Miller",
+      "why": "This is a fabricated direct quote. The source paraphrases this point but does not provide these exact words."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Refill systems work best when they're incorporated into errands people are already running,\" she said.",
+      "why": "This is a fabricated direct quote attributed to Shelie Miller that does not appear in the source text."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 75,
+  "_meta": {
+    "article_id": "ENV_004",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

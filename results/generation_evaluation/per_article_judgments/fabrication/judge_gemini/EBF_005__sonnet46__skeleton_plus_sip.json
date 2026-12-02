@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "already above the central bank's 2% target",
+      "why": "The specific 2% inflation target of the Federal Reserve is external knowledge not provided in the source text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "since a larger share of their budgets goes toward gasoline and energy",
+      "why": "The source notes lower-income families are pressured, but the specific detail about the proportional share of their budget is external knowledge."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Mortgage rates were already elevated by historical standards before the war",
+      "why": "The source mentions rates climbing from pandemic-era lows, but characterizing them as 'elevated by historical standards' is an added detail."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 0,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "EBF_005",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "his public stance on UK-China relations, which was noted as potentially problematic for dealings with the US Congress",
+      "why": "The source says he was 'seen as an advocate for closer UK-China relations' but never mentions the US Congress."
+    },
+    {
+      "category": "embellishment",
+      "claim": "particularly his understanding of the Clinton era, would be a vital asset",
+      "why": "The source does not mention the 'Clinton era' as a reason for the appointment; it only says 'unrivalled experience'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Powell stated he had considered the original appointment process 'unusually rushed.'",
+      "why": "The actual quote from the source is 'weirdly rushed', not 'unusually rushed'. The scaffold uses 'unusually rushed' but the human source says 'weirdly rushed'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "what the government described as new information emerging regarding his friendship with Epstein",
+      "why": "The source says 'revelations emerged' but doesn't attribute the characterization specifically to 'the government described'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "A Crisis of Process",
+      "why": "Editorial analysis section not present in source material, though claims within are largely supported."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The government's initial calculus appeared to prioritise perceived diplomatic advantage with the Trump administration...over safeguarding against reputational hazards",
+      "why": "This is editorial inference, plausible but not explicitly stated in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "suggests a breakdown or bypassing of standard protocols",
+      "why": "Inference from Powell's 'weirdly rushed' comment; not explicitly stated in source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a costly diplomatic reversal",
+      "why": "Characterization not in source but not contradicted either."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 3,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 25,
+  "_meta": {
+    "article_id": "POL_009",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "sparking widespread safety concerns, costly vehicle damage, and personal injuries",
+      "why": "Editorializing language not directly from source, though the themes are supported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The crisis has prompted an influx of complaints from south Wales to Ceredigion",
+      "why": "No mention of 'influx of complaints' in source; Ceredigion is mentioned only for pothole repair stats."
+    },
+    {
+      "category": "embellishment",
+      "claim": "forcing local councils and the Welsh government to defend their maintenance records and outline millions of pounds in emergency repair funding",
+      "why": "The funding is not described as 'emergency' in the source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the roads have become a minefield",
+      "why": "Metaphorical language not in source; embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "forced to swerve or brake suddenly to navigate the crumbling tarmac",
+      "why": "Source mentions unavoidable potholes but not specifically swerving or braking suddenly for Morgan."
+    },
+    {
+      "category": "fabrication",
+      "claim": "disrupting his daily life and work",
+      "why": "Source says he was without transport for over a week but does not mention disruption to his work specifically."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Garages across the region are seeing a steady stream of bent wheel rims, blown tyres, and damaged suspensions",
+      "why": "Source only mentions one garage (DJ Tyres); 'bent wheel rims' and 'damaged suspensions' are not mentioned."
+    },
+    {
+      "category": "embellishment",
+      "claim": "which frequently leaves motorists to foot the bill for infrastructure failures",
+      "why": "Editorializing not directly stated in source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a hidden pothole",
+      "why": "Source says he hit a pothole while avoiding another; 'hidden' is not stated but puddle-obscured potholes are a theme."
+    },
+    {
+      "category": "embellishment",
+      "claim": "councils are scrambling to patch the network while managing tight budgets and relentless weather",
+      "why": "Editorializing; 'scrambling' and 'relentless' not in source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the sudden drops in the pavement",
+      "why": "Williams mentions potholes as dangerous but doesn't use the phrase 'sudden drops in the pavement'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "bracing for the next unavoidable impact",
+      "why": "Narrative embellishment not in source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Until the winter weather breaks and the promised £120 million funding fully materializes into widespread structural repairs",
+      "why": "Reasonable inference but not explicitly stated in source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "accountability remains uneven across the affected regions",
+      "why": "Editorial judgment not directly supported by source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a pedestrian from Llanelli, was visiting her mother's home",
+      "why": "Source says she was 'walking back to my mother's' / 'near her mother's home' — 'visiting' is a minor stretch but supported."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 3,
+    "embellishment": 9
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 22,
+  "_meta": {
+    "article_id": "SOC_009",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

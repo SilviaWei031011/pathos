@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The article notes that U.S. stroke deaths rose over the last decade",
+      "why": "Self-referential phrasing ('The article notes') is an odd meta-reference but the underlying fact is supported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Smartwatches cannot replace clinical evaluation, but they can alert users to irregular rhythms that might otherwise go unnoticed until symptoms become severe or a complication occurs",
+      "why": "The source materials say smartwatches detect erratic heartbeats but don't explicitly discuss replacing clinical evaluation."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Part of that increase reflects an aging population",
+      "why": "The source says 70% of cases are in people 65+ and harms accumulate over time, but doesn't explicitly say an aging population drives the increase."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "In a condition where clots can form quickly and stroke risk is substantial, earlier detection can make a major difference",
+      "why": "Plausible inference from the facts given, but not explicitly stated by any source or expert."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Those recommendations are especially relevant because many of the drivers of A-fib overlap with broader cardiovascular risks",
+      "why": "Not explicitly stated in source materials, though it is a reasonable editorial observation."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "HEA_006",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

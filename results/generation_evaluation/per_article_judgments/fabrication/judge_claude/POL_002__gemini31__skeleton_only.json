@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "stepping away from abstract constitutional debates to address the day-to-day realities of residents across Wales",
+      "why": "Editorializing; the source says independence isn't the sharp focus but is still implicit, not that the party 'stepped away' from it."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a policy aimed at minimizing classroom distractions and supporting the broader goal of raising school standards",
+      "why": "The rationale for the smartphone policy is not stated in the source or scaffold; this is added editorial interpretation."
+    },
+    {
+      "category": "embellishment",
+      "claim": "This proposal speaks to a historical infrastructural challenge in Wales, where north-south travel has often been slow and fragmented",
+      "why": "Background context not in the source article or scaffold; added narrative color."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Rather than entering into formal, binding coalitions that might dilute the party's platform, he intends to seek cooperation from other parties on a case-by-case basis",
+      "why": "The source says he'd seek cooperation/common ground but doesn't specify rejecting formal coalitions or 'case-by-case' legislation."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "This approach places the 100-day roadmap at the center of future negotiations, serving as the baseline for any cooperative agreements",
+      "why": "Plausible inference from the roadmap and minority government preference, but not explicitly stated in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "By demonstrating competence in devolved areas like health, education, and transport, the party hopes to build the practical case for greater autonomy",
+      "why": "Editorial interpretation; the source links the agenda to 'resettling' the UK relationship but doesn't frame it as building a 'practical case'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "signaling a centralized, preventative approach to justice and community safety",
+      "why": "Interpretive framing not present in the source; the source just mentions the national agency proposal."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The choice of Newport—a major hub in south-east Wales—for the spring conference itself signals a clear intent to broaden the party's appeal beyond its traditional western and northern heartlands",
+      "why": "Plausible inference but not stated in the source; the source doesn't discuss the strategic reason for choosing Newport."
+    },
+    {
+      "category": "fabrication",
+      "claim": "This growing footprint at Westminster suggests that Plaid is increasingly viewed as a crucial player in the broader UK political landscape",
+      "why": "The source says the opposite: Westminster used to dismiss Plaid as 'quaint' and now sees them as 'a threat', not as a 'crucial player'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the party leadership is already strategizing for a fractured parliament in Cardiff",
+      "why": "Editorial characterization not directly supported; the source mentions ap Iorwerth's preference for minority government."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 7
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "POL_002",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

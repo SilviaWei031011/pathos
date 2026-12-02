@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "In January 2026, environmental experts and advocacy groups outlined clear strategies",
+      "why": "The date 'January 2026' is not supported by either the scaffold or the human source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "It requires extensive transportation networks to move the pulp and finished products",
+      "why": "Transportation networks are not mentioned in the scaffold or human source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "combined with the emissions associated with shipping the final product across the globe",
+      "why": "Shipping emissions are not mentioned in the source; the study cited coal-based electricity as the primary factor."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "bidets are gaining traction in the United States and Canada",
+      "why": "Canada is listed as a secondary location but bidet adoption in Canada is not specifically discussed in the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "which can be a barrier for renters or those on a tight budget",
+      "why": "The source mentions plumber/contractor installation but does not specifically mention renters or tight budgets."
+    },
+    {
+      "category": "fabrication",
+      "claim": "involving advocacy and industry groups operating out of hubs like Alexandria and Arlington, Virginia",
+      "why": "Neither the scaffold nor the human source mentions Alexandria or Arlington, Virginia."
+    },
+    {
+      "category": "embellishment",
+      "claim": "high-end, standalone models exceeding $600",
+      "why": "Source says 'toilet seats with fancy options' exceeding $600, not 'standalone models'—minor mischaracterization."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "it is still uncertain how quickly traditional manufacturers will scale up their lower-impact production lines",
+      "why": "Not explicitly stated but a reasonable inference from the unresolved issues in the scaffold."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 28,
+  "_meta": {
+    "article_id": "ENV_007",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

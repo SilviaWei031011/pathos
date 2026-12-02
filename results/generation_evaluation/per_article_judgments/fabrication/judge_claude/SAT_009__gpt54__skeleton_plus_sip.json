@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Artemis II carries unusually high symbolic and operational weight",
+      "why": "Editorializing not directly supported by source materials; characterization added by the writer."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "re-establish human deep-space operations beyond low Earth orbit",
+      "why": "Not explicitly stated in sources but reasonably inferred from the mission being the first crewed lunar trip in 50+ years."
+    },
+    {
+      "category": "embellishment",
+      "claim": "places the rocket in the same final preparation zone used for historic lunar missions",
+      "why": "Pad 39B's Apollo history is not mentioned in the source materials, though it is a known fact."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the crew itself includes Hansen, representing Canada. The result is a mission that NASA is presenting not only as the next American step in lunar exploration but also as a multinational effort",
+      "why": "NASA presenting it as a 'multinational effort' is not explicitly stated but reasonably inferred from the international contributions."
+    },
+    {
+      "category": "embellishment",
+      "claim": "each movement toward launch attracts scrutiny over whether NASA can keep to its latest timetable",
+      "why": "General editorial characterization not directly stated in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a crewed mission of unusual complexity",
+      "why": "Not explicitly stated in sources but a plausible characterization given the mission profile."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "SAT_009",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

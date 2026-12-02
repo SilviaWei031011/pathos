@@ -1,0 +1,133 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The illusion of the cloud as an untouchable, ethereal network was shattered this week",
+      "why": "Narrative framing not present in sources, though not contradicted."
+    },
+    {
+      "category": "fabrication",
+      "claim": "believed by security analysts to be an Iranian-made Shahed 136",
+      "why": "Source says 'thought to have been' but does not attribute this belief specifically to 'security analysts'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The Shahed 136, a loitering munition designed to crash into its target and detonate on impact",
+      "why": "Technical description of the Shahed 136 is not in the scaffold or source article, though factually accurate in reality."
+    },
+    {
+      "category": "embellishment",
+      "claim": "caused immediate and catastrophic physical damage to the facility",
+      "why": "Source says 'devastating fire' and shutdown; 'catastrophic' is editorial amplification."
+    },
+    {
+      "category": "embellishment",
+      "claim": "cooling mechanisms, and electrical routing systems that form the backbone of a modern data centre",
+      "why": "Specific mention of cooling mechanisms and electrical routing systems is not in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Before emergency crews could fully secure the first site",
+      "why": "Sources say 'soon after' but don't specify emergency crews hadn't secured the first site."
+    },
+    {
+      "category": "embellishment",
+      "claim": "placing the facility at severe risk and demonstrating the regional scale of the operation",
+      "why": "Source says 'said to be in trouble'; 'severe risk' and 'demonstrating regional scale' are editorial additions."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The geography of the strikes underscores the strategic vulnerability of the Arabian Peninsula's digital and physical choke points",
+      "why": "Reasonable inference from source discussion of Fujairah chokepoint and Strait of Hormuz."
+    },
+    {
+      "category": "embellishment",
+      "claim": "aiming instead directly at the economic and social nervous system of the Gulf",
+      "why": "Metaphorical framing not in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the network's failover mechanisms were overwhelmed",
+      "why": "Source says network couldn't withstand loss of two centres; 'failover mechanisms overwhelmed' is technical embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "daily life ground to a sudden halt",
+      "why": "Hyperbolic characterization; source describes specific service disruptions, not total halt of daily life."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the digital applications they rely on for basic urban survival",
+      "why": "'Basic urban survival' is dramatic embellishment not in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "leaving commuters stranded",
+      "why": "Not stated in sources; inferred but not confirmed."
+    },
+    {
+      "category": "embellishment",
+      "claim": "caused immediate commercial paralysis",
+      "why": "Sources describe disruption but 'commercial paralysis' is editorial amplification."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The geopolitical ambiguity surrounding the attacks was swiftly eliminated by Tehran",
+      "why": "Sources don't describe any period of 'geopolitical ambiguity' that was then eliminated."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "This public admission marks a significant escalation and a strategic pivot in regional hostilities",
+      "why": "Reasonable editorial inference from the source calling it 'believed to be a first'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Historically, tensions in and around the Strait of Hormuz have manifested in threats to global energy supplies, with attacks targeting oil tankers, refineries, and shipping lanes",
+      "why": "Background context not in sources, though generally accurate."
+    },
+    {
+      "category": "embellishment",
+      "claim": "crippling a nation's data centres can cause as much immediate economic and societal disruption as blockading its ports",
+      "why": "Comparative claim not made in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For a company that has invested heavily in building localised cloud regions to serve the Middle East, this directive is an extraordinary concession of vulnerability",
+      "why": "Editorial characterization not in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The government has heavily promoted data sovereignty, encouraging domestic and international companies to store their data locally within the UAE",
+      "why": "Not stated in sources; background claim added by the article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "As emergency crews continue to assess the waterlogged and fire-damaged remains of the AWS facilities",
+      "why": "Ongoing assessment by emergency crews is not mentioned in sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the primary objective was simply to prove that Iran could inflict massive civilian and economic disruption at will",
+      "why": "Reasonable inference from the source's discussion of unclear military impact."
+    },
+    {
+      "category": "embellishment",
+      "claim": "If a handful of loitering munitions can paralyze the digital infrastructure of one of the most advanced nations in the Middle East, the threshold for inflicting catastrophic economic damage has been drastically lowered",
+      "why": "Editorial commentary not in sources, though consistent with their tone."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 3,
+    "embellishment": 18
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "SAT_001",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "the semi-official Fars News Agency",
+      "why": "The source describes Fars News Agency as 'hardline', whereas Mehr News Agency is described as 'semi-official'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We are living in a city that feels both under siege from the outside and tightly controlled from within,” said one Tehran resident...",
+      "why": "This is a completely fabricated quote. The source includes quotes from residents, but none matching this statement."
+    },
+    {
+      "category": "fabrication",
+      "claim": "heavily employed during the mass “Woman, Life, Freedom” protests of 2022-2023",
+      "why": "The source text only mentions protests occurring in January; it does not mention the 'Woman, Life, Freedom' protests of 2022-2023."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The regime is haunted by the memory of the recent nationwide uprisings,” said a analyst with the US-based Human Rights Activists News Agency (HRANA)...",
+      "why": "The source mentions HRANA confirming civilian deaths, but does not contain any quotes from an HRANA analyst."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We are paying a fortune for snippets of connection,” another Tehran resident said. “It feels like we are being pushed back into the dark ages...\"",
+      "why": "This is a fabricated quote. The source mentions the high cost of internet access but does not include this quote from a resident."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Foreign Minister Abbas Araghchi has framed the war and the state’s response as a struggle for national sovereignty.",
+      "why": "The source only quotes Araghchi saying he is the voice of all Iranians and defends their rights; he does not frame the war as a struggle for sovereignty."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Israeli Prime Minister Benjamin Netanyahu has characterized his country’s actions as defensive strikes against a regime he views as existential threat.",
+      "why": "The source only mentions Netanyahu urging Iranians to stand up against the establishment, not characterizing strikes as defensive against an existential threat."
+    },
+    {
+      "category": "fabrication",
+      "claim": "akin to those seen in January over economic issues",
+      "why": "The source mentions the January protests but does not state that they were 'over economic issues'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "businesses are hobbled",
+      "why": "While not explicitly stated in the source, it is a highly plausible inference that a nationwide internet blackout would hobble businesses."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a move analysts say is designed to preempt any resurgence of the anti-government protests",
+      "why": "The source does not cite 'analysts' saying this, though it aligns with the overall premise of the provided text."
+    }
+  ],
+  "counts": {
+    "fabrication": 8,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "UCW_008",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

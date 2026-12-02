@@ -1,0 +1,10 @@
+# NOT A PRIMARY RESULT: SO+SIP pooled, for comparison with existing paper F.3 only.
+# Input: results/distance_evaluation/scores/combined_dimensions.csv
+# Input SHA256: 98cd9fde34dce5b2e9703b76713adb30c7f1b179ba1876258593116d1e47714e
+# Method: Pairwise rank correlations of pooled raw total means over seven sources; rank 1=farthest, average ties, Spearman=Pearson of ranks, Kendall=tau-b. Independent SciPy coefficient check on the original tie-aware rank vectors; expected_rho/expected_tau_b are current SciPy references, not historical values. Actual GPT/human ranks are recorded without a required historical ordering.
+# Precision: round-trip float parsing; no score rounding before calculation; full float output.
+# SO is primary and SIP is separate. Each LLM has n=180 pooled or n=90 per condition; human n=90 throughout. Current means and ranks come from saved unrounded outputs; no historical ordering or correlation is required. Dimension-specific and family comparisons have separate definitions. Overlapping marginal CIs are descriptive, not a formal test of equality or absence of self-bias.
+condition,metric,n_sources,judge_a,judge_b,spearman_rho,kendall_tau_b,concordant_pairs,discordant_pairs,ties_judge_a_only,ties_judge_b_only,ties_both,expected_rho,expected_tau_b,passed,reference,judge_a_gpt54_rank,judge_a_human_rank,judge_b_gpt54_rank,judge_b_human_rank
+combined,total_mean,7,gpt54,sonnet46,1.0,1.0,21,0,0,0,0,1.0,1.0,True,scipy_on_original_tie_aware_ranks,1.0,7.0,1.0,7.0
+combined,total_mean,7,gpt54,deepseek_v4_pro,0.9642857142857145,0.9047619047619048,20,1,0,0,0,0.9642857142857145,0.9047619047619049,True,scipy_on_original_tie_aware_ranks,1.0,7.0,1.0,7.0
+combined,total_mean,7,sonnet46,deepseek_v4_pro,0.9642857142857145,0.9047619047619048,20,1,0,0,0,0.9642857142857145,0.9047619047619049,True,scipy_on_original_tie_aware_ranks,1.0,7.0,1.0,7.0

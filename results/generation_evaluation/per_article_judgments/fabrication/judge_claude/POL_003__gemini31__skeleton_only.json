@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "a severely fractured Republican field",
+      "why": "The scaffold says the vote was 'split' but 'severely fractured' is editorializing beyond what's stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For much of the race, Crockett appeared to carry significant momentum",
+      "why": "Neither the scaffold nor the source article states Crockett carried momentum for much of the race."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The decision sparked a highly publicized dispute that referenced the Federal Communications Commission (FCC) and broader broadcast regulations",
+      "why": "The source says Colbert said CBS pulled the interview for fear of angering Trump's FCC; no 'broader broadcast regulations' dispute occurred."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Strong turnout metrics were also recorded further north in San Antonio",
+      "why": "The scaffold lists San Antonio as a secondary location and mentions Talarico campaigning there, but no turnout data for San Antonio is provided."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Despite facing relentless attacks over his conservative credentials and his perceived insufficient loyalty to Trump",
+      "why": "The source mentions the contest was about Trump loyalty but doesn't describe 'relentless attacks' on Cornyn specifically."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The ensuing weeks are expected to feature an intense and highly expensive campaign",
+      "why": "Neither source mentions expected campaign costs; 'highly expensive' is unsupported speculation."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Talarico enters the general election cycle unified with his party",
+      "why": "Crockett's concession and call for unity supports this inference, though 'unified' is an editorial judgment."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "POL_003",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

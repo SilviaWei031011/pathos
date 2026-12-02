@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "a glioblastoma — one of the most aggressive and deadly forms of brain cancer, with a median survival measured in months rather than years",
+      "why": "The source says glioblastoma could mean 'just two years to live if it was aggressive' — survival in years, not months."
+    },
+    {
+      "category": "embellishment",
+      "claim": "for what doctors believe was a significant period of time",
+      "why": "No source states doctors believed the tumour had been present for a 'significant period of time'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The drug works by inhibiting specific genetic mutations associated with this type of tumour and has been described by researchers and patient advocates as a significant step forward in treatment",
+      "why": "Neither the scaffold nor the source article describes vorasidenib's mechanism or quotes researchers calling it a 'significant step forward'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a step required because of the medication's potential effects on pregnancy",
+      "why": "The source says she is undergoing fertility treatment before starting vorasidenib but does not explain why; this is a plausible inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a disparity that the charity Brain Tumour Research has highlighted as a systemic problem in how brain tumour treatments are funded and approved",
+      "why": "The source mentions Brain Tumour Research re: cancer death stats and research spending, not specifically this funding disparity."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Brain Tumour Research and other patient organisations have long argued that awareness of brain tumour symptoms needs to be improved, both among the public and in primary care settings",
+      "why": "The source does not attribute this specific argument to Brain Tumour Research or mention 'other patient organisations'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The remaining 20% of the tumour that could not be safely removed during surgery remains in her brain",
+      "why": "Logically follows from 80% removal, but the source doesn't explicitly state the remainder 'could not be safely removed'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The cost and complexity of this path is not one all patients can navigate",
+      "why": "Reasonable editorial commentary but not stated in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 22,
+  "_meta": {
+    "article_id": "HEA_008",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

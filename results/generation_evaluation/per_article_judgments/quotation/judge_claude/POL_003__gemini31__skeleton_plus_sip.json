@@ -1,0 +1,74 @@
+{
+  "source_quotes": [
+    {
+      "quote": "a piece of shit",
+      "handling": "omitted",
+      "note": "Crockett's viral quote about Trump not included in generated article"
+    },
+    {
+      "quote": "bleach blond bad-built butch body",
+      "handling": "omitted",
+      "note": "Crockett's viral quote about Greene not included in generated article"
+    },
+    {
+      "quote": "woke indoctrination",
+      "handling": "preserved_direct",
+      "note": "Used in quotes and attributed to Paxton in generated article"
+    },
+    {
+      "quote": "anti-American ideology",
+      "handling": "preserved_direct",
+      "note": "Used in quotes and attributed to Paxton in generated article"
+    },
+    {
+      "quote": "We are trying to fundamentally change our politics, and it's working.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'attempting to change politics at a basic level...the approach was succeeding'"
+    },
+    {
+      "quote": "Love thy Neighbor",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'campaign signs invoking care for one's neighbor'"
+    },
+    {
+      "quote": "top versus bottom",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'economic and social hierarchy rather than party identity'"
+    },
+    {
+      "quote": "I can't tell you [how many people] have come up to me, whispering that they're not a Democrat.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'voters had privately told him they were not Democrats'"
+    },
+    {
+      "quote": "a top-notch hater",
+      "handling": "omitted",
+      "note": "Crockett's quote about the Atlantic journalist not included"
+    },
+    {
+      "quote": "[reference text withheld: 35 words, sha256 2410fe6edb5c8b992211c39756aaa48ba5f8c6e4b19a17ca9f3e21151366a197].",
+      "handling": "converted_indirect",
+      "note": "Paraphrased without direct quotation marks"
+    }
+  ],
+  "invented_quotes": [
+    {
+      "quote": "Make America Great Again",
+      "why_flagged": "Expansion of 'Maga' into full phrase in quotes; not directly quoted in source"
+    }
+  ],
+  "counts": {
+    "preserved_direct": 2,
+    "converted_indirect": 5,
+    "omitted": 3,
+    "altered": 0,
+    "invented": 1
+  },
+  "_meta": {
+    "article_id": "POL_003",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "quotation"
+  }
+}

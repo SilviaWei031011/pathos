@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"We could have the pods ready by June 2026 if implementation goes as planned,\"",
+      "why": "Turns a paraphrase from the input scaffold into a direct quote, which does not match the actual quote in the human source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We don't want any location to assume it has been selected before we can explain the plan and expectations directly,\"",
+      "why": "Turns a paraphrase from the input scaffold into a direct quote."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Lansing bought the inventory at a steep discount.",
+      "why": "Infers that the price drop from $1 million to $640,000 constitutes a 'steep discount'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Critics question whether displacing people without yet having the pods ready... amounts to a coherent strategy.",
+      "why": "Adds narrative flavor to the critics' arguments by specifically framing the sequencing of enforcement and pod readiness as a question of a 'coherent strategy'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The danger is that communities start treating modular housing as the answer instead of a temporary measure,\"",
+      "why": "Turns a paraphrase from the input scaffold into a direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"It's one option among many,\" Cook said of the pods.",
+      "why": "Turns a paraphrase from the input scaffold into a direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "leans on the 50 small steel structures",
+      "why": "Invented material; neither the scaffold nor the human source states that the modular pods are made of steel."
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "SOC_005",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

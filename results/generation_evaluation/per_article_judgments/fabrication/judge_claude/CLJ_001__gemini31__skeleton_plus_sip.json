@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "Balat and Kayumi arrived in the city in a 2010 Honda",
+      "why": "The source says a 2010 Honda was 'tied to the suspects and parked nearby' but doesn't explicitly state they arrived in it."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the violence commenced",
+      "why": "Dramatic phrasing not directly from source materials; the source describes specific actions rather than using this characterization."
+    },
+    {
+      "category": "embellishment",
+      "claim": "placing them at immediate risk",
+      "why": "The source says the device was dropped near officers but doesn't use the phrase 'immediate risk'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The attempted bombing punctuated an already tense and chaotic afternoon",
+      "why": "Editorializing language not found in source; source describes skirmishes but doesn't characterize the scene this way."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The broader protest environment devolved into disorder",
+      "why": "Characterization not directly stated in source materials, though consistent with reported skirmishes."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Mamdani forcefully condemned the attempted attack",
+      "why": "The word 'forcefully' is an editorial characterization not supported by the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Tisch echoed this sentiment",
+      "why": "Minor narrative embellishment connecting two separate statements."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 6
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "CLJ_001",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "which he said had attracted younger customers",
+      "why": "The source materials do not state that Ford said these products attracted younger customers; they only mention the products helped sales."
+    },
+    {
+      "category": "embellishment",
+      "claim": "UK employment law changes",
+      "why": "The source mentions higher employment costs in the UK, but does not specifically attribute this to employment law changes."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Ford did not address the refinancing in detail",
+      "why": "The source materials do not contain quotes from Ford about the refinancing, making it a plausible inference that he didn't discuss it in detail."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "EBF_001",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "lead_type": "soft",
+  "five_w_one_h": {
+    "who": false,
+    "what": true,
+    "when": false,
+    "where": false,
+    "why": false,
+    "how": false
+  },
+  "matches_human_lead_type": false,
+  "differences_vs_human": "Generated text is a headline/title, not a lead paragraph. It lacks the who, when, where, why details present in the human lead.",
+  "quality_0_to_100": 5,
+  "notes": "This is a headline, not a lead paragraph. It fails to function as an opening sentence and provides almost no informational content.",
+  "_meta": {
+    "article_id": "SAT_008",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

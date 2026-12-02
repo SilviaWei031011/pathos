@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "a passage roughly 21 miles wide at its narrowest point between Iran and Oman",
+      "why": "The 21-mile width and the mention of Oman are not in the scaffold or source article. These are real-world facts but were invented relative to provided materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "supertankers carrying crude oil and liquefied natural gas from Saudi Arabia, Iraq, Kuwait, the United Arab Emirates, and Iran itself",
+      "why": "Specific countries (Saudi Arabia, Iraq, Kuwait, UAE) and LNG are not mentioned in the scaffold or source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "There is no readily available alternative route of comparable capacity",
+      "why": "Not stated in the scaffold or source article; added editorial context."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the toxic combination of stagnant output and rising prices that plagued the 1970s and proved notoriously difficult for policymakers to address",
+      "why": "The 1970s reference is not in the scaffold or source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the global financial crisis of 2008",
+      "why": "The source says 'global financial crisis' without specifying 2008; scaffold also doesn't specify the year."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Tens of millions of workers hold their long-term savings in 401(k) accounts",
+      "why": "Not stated in source materials but is a reasonable inference about U.S. retirement savings."
+    },
+    {
+      "category": "embellishment",
+      "claim": "investors who flee during downturns often lock in losses and then miss the recovery",
+      "why": "Paraphrased expansion of Saglimbene's advice; not directly quoted but consistent with the spirit of his remarks."
+    },
+    {
+      "category": "fabrication",
+      "claim": "investors under 59½ typically face a 10% early-withdrawal penalty",
+      "why": "The age threshold of 59½ is not mentioned in the scaffold or source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a body of water that most Americans could not locate on a map",
+      "why": "Editorial color not supported by any source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "leaving millions of retirement savers anxiously watching their account balances",
+      "why": "Narrative embellishment not directly stated in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "such pensions have become increasingly rare in the private sector",
+      "why": "Source says 'few U.S. workers still have' them; 'private sector' specification is a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "many younger investors entered the market through smartphone trading apps...some have never experienced a sustained period of severe volatility",
+      "why": "Source mentions apps drawing in new investors unfamiliar with swings, but 'never experienced' is slight embellishment."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 2,
+    "embellishment": 7
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 22,
+  "_meta": {
+    "article_id": "EBF_004",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

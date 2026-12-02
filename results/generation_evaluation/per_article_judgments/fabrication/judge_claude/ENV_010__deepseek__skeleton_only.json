@@ -1,0 +1,98 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"We have an unprecedented opportunity to unlock a virtuous cycle of climate action and economic development,\" President Ruto told assembled leaders",
+      "why": "Fabricated quote. The actual Ruto quote in the source article is about green growth being \"a fountain of multi-billion dollar economic opportunities.\""
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"This is about scaling high-integrity projects that deliver for climate, nature, and communities,\" said a spokesperson for Climate Asset Management.",
+      "why": "Fabricated quote not found in the source article or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Kevin Kariuki, vice president for power, energy, climate and green growth at the African Development Bank",
+      "why": "The source says \"a vice president at the African Development Bank\" — the specific portfolio title is fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Africa's climate financing needs run into the hundreds of billions annually.\"",
+      "why": "Fabricated quote attributed to Kariuki. Source quotes him saying deals were \"very welcome\" but not enough."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We need to have a serious conversation about using SDRs for climate finance...The current architecture is not delivering at scale or speed.\"",
+      "why": "Fabricated quote attributed to Kenewendo. Her actual quote is about no success attracting climate finance."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Innovative finance mechanisms are no longer a luxury; they are an absolute necessity.\"",
+      "why": "Fabricated quote attributed to Patricia Scotland. Her actual quotes are about the private sector and energy potential."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Sultan Al Jaber...stating, \"Carbon markets can and must deliver a new source of climate finance for the Global South.\"",
+      "why": "Fabricated quote. Source quotes Al Jaber about lack of commonly-agreed standards undermining integrity."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Carrying signs reading \"Don't Gas Africa\" and \"Our Climate is Not for Sale\"",
+      "why": "Specific protest signs are not mentioned in the source article or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Carbon credits are a false solution. They are a form of carbon colonialism,\" said one protester, who gave her name as Amani.",
+      "why": "Fabricated protester name and quote not in the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Today marks a significant milestone...We are putting demand behind the promise.\"",
+      "why": "Fabricated quote attributed to Hassaan Ghazali not found in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "delegates met at the Kenyatta International Convention Centre",
+      "why": "The venue is not mentioned in the source article or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "ranging from forest conservation to renewable energy",
+      "why": "Source mentions planting trees and cleaner fuels but not specifically \"forest conservation\" as ACMI project types."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a mechanism seen as a potential model for other nations",
+      "why": "The source does not characterize the German debt swap as a potential model for other nations."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "channeling over $700 million in near-term demand and investment",
+      "why": "$450M + $200M + ~$62M + ~$65M ≈ $777M; $700M is a rough but reasonable aggregation."
+    },
+    {
+      "category": "embellishment",
+      "claim": "As the summit concluded, African leaders were still negotiating a final declaration",
+      "why": "Source says leaders plan to issue a declaration but doesn't describe active negotiation at summit's conclusion."
+    },
+    {
+      "category": "fabrication",
+      "claim": "60 million euro ($64 million)",
+      "why": "Source says 60 million euros ($65 million), not $64 million."
+    }
+  ],
+  "counts": {
+    "fabrication": 12,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 62,
+  "_meta": {
+    "article_id": "ENV_010",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

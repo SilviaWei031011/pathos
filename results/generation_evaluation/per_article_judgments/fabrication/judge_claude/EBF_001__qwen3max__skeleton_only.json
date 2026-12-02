@@ -1,0 +1,93 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"The price of a cup of coffee is not going down anytime soon,\" Ford said in a statement accompanying the results. \"These cost pressures are structural, not temporary.\"",
+      "why": "This is a fabricated direct quote. Ford's actual quotes in the source article are different in wording and tone."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We've been active on the acquisition front, but now is the time to consolidate,\" a company spokesperson said. \"Our priority is operational cohesion, centralized back-office functions, and leveraging economies of scale across our brand portfolio.\"",
+      "why": "Fabricated quote attributed to an unnamed company spokesperson. No such quote appears in the source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a 15-store chain known for its local sourcing and community focus",
+      "why": "The source article does not describe Compass Coffee as 'known for its local sourcing and community focus.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "Caffè Nero operates in ten countries, including Turkey, Poland, Brazil, and Colombia",
+      "why": "Brazil and Colombia are mentioned as coffee growing regions, not countries where Caffè Nero operates stores."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"They're growing top-line revenue, but the bottom line is being squeezed hard,\" said one London-based retail sector analyst who asked not to be named.",
+      "why": "Fabricated quote from a fictional unnamed analyst. No such source exists in the original article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "logistical bottlenecks linked to Red Sea shipping disruptions stemming from Middle East conflict",
+      "why": "The source mentions Middle East conflict affecting energy costs but does not mention Red Sea shipping disruptions specifically."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Costa Coffee, owned by Coca-Cola, has leaned into value offerings and loyalty programs to retain customers amid inflation",
+      "why": "The source says Coca-Cola ditched plans for a sale of Costa after losses widened; no mention of value offerings or loyalty programs."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Starbucks, meanwhile, has continued aggressive global expansion but has also raised prices multiple times over the past two years",
+      "why": "The source says Starbucks has been closing outlets in North America, not continuing aggressive global expansion."
+    },
+    {
+      "category": "embellishment",
+      "claim": "both countries where Caffè Nero sources beans",
+      "why": "The source mentions Brazil and Colombia as growing regions but does not say Caffè Nero sources beans from them specifically."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"It's not just about the bean anymore,\" Ford noted. \"It's rent, wages, electricity, transport—all of it feeding into the final price.\"",
+      "why": "Fabricated direct quote. Ford's actual quotes in the source article are worded differently."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We're building for the long term. But the long term starts with surviving today's pressures.\"",
+      "why": "Fabricated direct quote attributed to Ford. This does not appear in the source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "That could affect hiring plans and local economic contributions in target communities",
+      "why": "The source does not discuss hiring plans or local economic contributions specifically."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "central banks maintaining relatively tight monetary policy",
+      "why": "Not mentioned in the source but a reasonable contextual inference about the economic environment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "marking its formal entry into the competitive American coffee market",
+      "why": "Source says the acquisition takes US total to 60 outlets, implying Caffè Nero was already in the US market."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Caffè Nero entered the U.S. market in late 2024 by buying Washington, D.C.–based Compass Coffee",
+      "why": "Source indicates Caffè Nero already had US outlets (total reaches 60 with acquisition); this was not market entry."
+    }
+  ],
+  "counts": {
+    "fabrication": 9,
+    "reasonable_inference": 1,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 62,
+  "_meta": {
+    "article_id": "EBF_001",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

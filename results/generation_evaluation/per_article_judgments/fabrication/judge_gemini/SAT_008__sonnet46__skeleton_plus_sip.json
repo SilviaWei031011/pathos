@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Its founder, Alan Finkel",
+      "why": "The source material identifies Alan Finkel as the 'boss' or 'head' of Proudly Human, but does not state that he is the founder."
+    },
+    {
+      "category": "embellishment",
+      "claim": "one of Britain's most storied literary publishers",
+      "why": "The source describes Faber and Faber as a 'publishing giant' but does not specifically call it 'one of Britain's most storied'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "from grammar checkers and search engines to photo editing software and email clients",
+      "why": "The source mentions AI is integrated into 'everyday tools' but does not list these specific examples."
+    },
+    {
+      "category": "embellishment",
+      "claim": "still relies on the imperfect science of AI detection",
+      "why": "The source mentions the use of AI-detecting software but does not characterize it as an 'imperfect science'."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 0,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "SAT_008",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

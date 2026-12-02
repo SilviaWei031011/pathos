@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Rubio will be meeting with Israeli Prime Minister Benjamin Netanyahu",
+      "why": "The source mentions Rubio's trip to Israel and Netanyahu's stance on Iran, but does not state that a meeting between the two is scheduled."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "discuss non-proliferation issues, including the lack of visibility into the Iranian program",
+      "why": "The source says Grossi and Yeaw discussed non-proliferation issues 'including in Iran'; inferring this refers to the lack of visibility is plausible."
+    },
+    {
+      "category": "embellishment",
+      "claim": "threaten to plunge the Middle East into a broader and more devastating conflict",
+      "why": "The source notes the U.N. called the military movements 'extremely concerning,' but the specific phrasing about plunging into a devastating conflict is added flavor."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "UCW_006",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

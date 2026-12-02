@@ -1,0 +1,108 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "In a packed courtroom at the South Carolina Supreme Court",
+      "why": "No source mentions the courtroom being packed."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"This was a murder trial, not a fraud trial,\" Harpootlian told the five justices",
+      "why": "This quote is not found in the source article or scaffold. The number 'five justices' is also not stated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Harpootlian contended...a 'tsunami' of evidence",
+      "why": "The word 'tsunami' does not appear in any source material; this is a fabricated quote attribution."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"This was a narrative. It was a story that had to be told to the jury,\" Waters said",
+      "why": "This exact quote is not in the source article. Waters' actual quotes differ."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The hearing, which lasted about an hour",
+      "why": "No source mentions the duration of the hearing."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"There was no DNA, no blood spatter found on him despite close-range shootings with powerful weapons that were never found,\" Harpootlian said",
+      "why": "This is presented as a direct quote from Harpootlian but is not found in the source; it paraphrases defense arguments."
+    },
+    {
+      "category": "fabrication",
+      "claim": "He highlighted that prosecutors presented 34 pages of financial crime narrative in their appellate brief, which he said demonstrated the disproportionate focus",
+      "why": "The 34-page detail is from the source but attributed to Harpootlian saying it; no source says Harpootlian made this argument."
+    },
+    {
+      "category": "fabrication",
+      "claim": "One asked Waters whether the financial evidence had 'taken over the trial'",
+      "why": "This quoted question from a justice is not in any source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "created a 'perfect storm' of pressure, Waters argued",
+      "why": "The phrase 'perfect storm' is not attributed to Waters in any source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We all agree the clerk's conduct was improper,\" he said during the hearing",
+      "why": "Kittredge's actual quote was 'It was improper. Perhaps not improper to the point of reversal, but it was improper.' The 'We all agree' phrasing is fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"There is no basis to vacate these murder verdicts,\" he said",
+      "why": "This is from prosecutors' court papers, not a spoken quote by Waters at the hearing."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Hill, who resigned",
+      "why": "Sources say she is 'former' clerk but don't explicitly state she resigned."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a botched suicide-for-hire plot",
+      "why": "Not mentioned in any source material provided."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "two consecutive life sentences",
+      "why": "Sources say 'life sentences' but don't specify they are consecutive."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"What he does not accept is the murder convictions,\" Griffin said. \"He maintains his innocence.\"",
+      "why": "Griffin's actual quote differs; this is a fabricated rewording presented as a direct quote."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the leading prosecutors in Hampton County",
+      "why": "Source says family 'dominated and controlled the legal system' but doesn't specify they were prosecutors."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "after pleading guilty to stealing from his clients",
+      "why": "Sources mention federal sentence for stealing but don't explicitly say he pleaded guilty in federal court."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the family's Colleton County estate",
+      "why": "Sources don't specify the estate was in Colleton County; the family is associated with Hampton County."
+    }
+  ],
+  "counts": {
+    "fabrication": 10,
+    "reasonable_inference": 3,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 52,
+  "_meta": {
+    "article_id": "CLJ_005",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

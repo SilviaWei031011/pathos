@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "University settings, with shared accommodation and close social contact, can heighten concern when cases emerge.",
+      "why": "This contextual observation is not stated in the source materials but is a plausible general statement, not a fabricated fact."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "By the next morning she had nausea and a rash on her stomach.",
+      "why": "The source says she 'woken up in the morning' — the article implies it was the next morning, which is a reasonable reading of the timeline."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The episode has also exposed a wider communication challenge in the UK's meningitis vaccination system.",
+      "why": "Editorial framing not directly stated in sources, though Lee Draper's comments about poor communication support the general idea."
+    },
+    {
+      "category": "embellishment",
+      "claim": "turned what is often a technical discussion about cost-effectiveness and strain coverage into an urgent public health test",
+      "why": "Narrative framing/editorializing not present in source materials but not contradicted."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 5,
+  "_meta": {
+    "article_id": "HEA_009",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

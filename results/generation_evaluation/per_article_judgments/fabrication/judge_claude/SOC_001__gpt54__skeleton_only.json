@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "preventing some visa holders from ever reaching Australia to make a protection claim onshore",
+      "why": "Reasonable interpretation but the specific framing of 'onshore protection claim' is editorial narration not in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "could stop other temporary visa holders from affected countries from boarding flights to Australia",
+      "why": "The 'boarding flights' detail is an editorial embellishment; sources say 'travelling to Australia' without specifying flights."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the government was asking parliament to create a mechanism",
+      "why": "Minor narrative framing not directly stated but implied by the sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Labor argued the legislation was designed for exceptional situations rather than as a general migration tool",
+      "why": "Reasonable inference from the safeguards and urgency framing, though not explicitly stated in those terms."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "indicating how quickly the government had moved as the regional security situation worsened",
+      "why": "The 'worsened' characterization is inferred; sources note changing circumstances but don't say 'worsened' explicitly."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Critics say that may place people fleeing danger in an impossible position",
+      "why": "Paraphrased editorial summary not directly quoted from any source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Angus Taylor was among the senior Coalition figures involved in the response as the government sought rapid parliamentary consideration",
+      "why": "Taylor commented on the footballers but his involvement in the bill's passage is inferred."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "SOC_001",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

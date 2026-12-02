@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": false,
+    "where": true,
+    "why": true,
+    "how": false
+  },
+  "matches_human_lead_type": true,
+  "differences_vs_human": "Generated lead lacks specific numbers (store counts, sales figures, acquisition details). It's more general and summary-like, missing the Compass Coffee acquisition, specific expansion targets, and competitor context present in the human lead.",
+  "quality_0_to_100": 52,
+  "notes": "Captures the two main themes (expansion + rising prices) but is vague and lacks the concrete details, figures, and quotes that make the human lead informative.",
+  "_meta": {
+    "article_id": "EBF_001",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

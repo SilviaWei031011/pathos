@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "deepening fears that the conflict was moving beyond military targets and into the infrastructure that underpins global oil flows",
+      "why": "Inferred from the provided facts that energy sites were struck and markets reacted with fear, though the specific phrasing about moving beyond military targets is added."
+    },
+    {
+      "category": "embellishment",
+      "claim": "importers in Asia, Europe and elsewhere face the prospect of supply shortages, higher freight costs and competition for alternative cargoes",
+      "why": "Adds standard economic context regarding the consequences of the Strait of Hormuz closing; 'higher freight costs' is a plausible but unstated detail."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "governments, companies and consumers now bracing for the possibility that the disruption... may last longer, and cost more, than policymakers are currently willing to concede",
+      "why": "A journalistic synthesis contrasting the reassurances from US policymakers (Trump, Wright) with the dire warnings from experts (Seigle) and regional officials."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "EBF_002",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

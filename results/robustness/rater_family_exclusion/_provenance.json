@@ -1,0 +1,165 @@
+{
+  "inputs": [
+    {
+      "path": "results/distance_evaluation/scores/combined_dimensions.csv",
+      "sha256": "98cd9fde34dce5b2e9703b76713adb30c7f1b179ba1876258593116d1e47714e"
+    },
+    {
+      "path": "results/distance_evaluation/scores/distance_scores_final.csv",
+      "sha256": "32a5b3f54a9df82a103437cfc0f0ebc8e06ae5a97db157a8cf31d901a345a770"
+    },
+    {
+      "path": "results/emotion_dynamics/llm_judge/by_source_headline_K8.csv",
+      "sha256": "17cd23126bb5a7fb735ce4242cbc2fa2d7ba8733afe3ee42696eed4e7a7086f0"
+    },
+    {
+      "path": "results/emotion_dynamics/cross_method/article_metrics/K8_full_corpus/emotion_dynamics_article_level_K8.csv",
+      "sha256": "559123ee8a472b8092fca054635c6c363d0281bd433e8277f9ef59c164ba4b98"
+    },
+    {
+      "path": "results/emotion_dynamics/cross_method/article_metrics/K8_human_corpus/emotion_dynamics_article_level_K8.csv",
+      "sha256": "33ad2905df83d39bcc189b0dea21f9c06c0739d192fa590810acd0bc0a84ea0c"
+    },
+    {
+      "path": "results/emotion_dynamics/llm_judge/gpt54_ekman7_K8.csv",
+      "sha256": "cde9e7fff95787035bbc99a9419aa04143f8d1e643839492cf260bbe48e86bc4"
+    },
+    {
+      "path": "results/emotion_dynamics/llm_judge/gpt54_vad_K8.csv",
+      "sha256": "7a5ba72181aaf5967a4ebff9f503fb39956254df18bd12576f0e459b2d09e279"
+    },
+    {
+      "path": "results/emotion_dynamics/llm_judge/sonnet46_ekman7_K8.csv",
+      "sha256": "248a097c359f83d903cafad0f41c9cf43189dec09ddfaf7d8b02323bf0f7b3aa"
+    },
+    {
+      "path": "results/emotion_dynamics/llm_judge/sonnet46_vad_K8.csv",
+      "sha256": "3af807700855ddc7c0e04a13388f676b4d1b90463d73c5d117cc51c1edc9ce9b"
+    },
+    {
+      "path": "results/emotion_dynamics/llm_judge/deepseek_v4_pro_ekman7_K8.csv",
+      "sha256": "0d68ba9d12fa990baa66120c0f3494fa02ec8e12d3bcb1f9d36d465d0e91a8e9"
+    },
+    {
+      "path": "results/emotion_dynamics/llm_judge/deepseek_v4_pro_vad_K8.csv",
+      "sha256": "e88f45e3c2eede28e0b241acbc82df6d1ab8285682ff08aa5094c7e893b158cf"
+    }
+  ],
+  "script": {
+    "path": "scripts/robustness/rater_family_exclusion.py",
+    "sha256": "0fa529f1820de00d2c11238d5a71cbf6aa95e288ec067f8724ee1d815b13d9e8"
+  },
+  "started_at_utc": "2026-11-27T21:33:59.885206+00:00",
+  "completed_at_utc": "2026-11-27T21:34:00.801688+00:00",
+  "verification": {
+    "max_abs_difference_distance_vs_saved": 0.0,
+    "max_abs_difference_entropy_vs_saved": 4.4319959635608086e-07,
+    "max_abs_difference_arousal_peak_position_vs_saved": 0.0
+  },
+  "raters": [
+    "gpt54",
+    "sonnet46",
+    "deepseek_v4_pro"
+  ],
+  "family_rater": {
+    "gpt54": "gpt54",
+    "opus47": "sonnet46",
+    "sonnet46": "sonnet46",
+    "deepseek": "deepseek_v4_pro"
+  },
+  "rater_sets": {
+    "gpt54": {
+      "all_raters": [
+        "gpt54",
+        "sonnet46",
+        "deepseek_v4_pro"
+      ],
+      "outside_family": [
+        "sonnet46",
+        "deepseek_v4_pro"
+      ]
+    },
+    "opus47": {
+      "all_raters": [
+        "gpt54",
+        "sonnet46",
+        "deepseek_v4_pro"
+      ],
+      "outside_family": [
+        "gpt54",
+        "deepseek_v4_pro"
+      ]
+    },
+    "sonnet46": {
+      "all_raters": [
+        "gpt54",
+        "sonnet46",
+        "deepseek_v4_pro"
+      ],
+      "outside_family": [
+        "gpt54",
+        "deepseek_v4_pro"
+      ]
+    },
+    "gemini31": {
+      "all_raters": [
+        "gpt54",
+        "sonnet46",
+        "deepseek_v4_pro"
+      ],
+      "outside_family": [
+        "gpt54",
+        "sonnet46",
+        "deepseek_v4_pro"
+      ]
+    },
+    "deepseek": {
+      "all_raters": [
+        "gpt54",
+        "sonnet46",
+        "deepseek_v4_pro"
+      ],
+      "outside_family": [
+        "gpt54",
+        "sonnet46"
+      ]
+    },
+    "qwen3max": {
+      "all_raters": [
+        "gpt54",
+        "sonnet46",
+        "deepseek_v4_pro"
+      ],
+      "outside_family": [
+        "gpt54",
+        "sonnet46",
+        "deepseek_v4_pro"
+      ]
+    }
+  },
+  "rule": "the human article is scored by the same rater set as the LLM article it is compared with; rater scores are summed over the rater set on the integer scale of hundredths; the dominant category and the arousal peak take the first maximum",
+  "tests": "scipy.stats.ttest_rel of per-reference differences against zero; scipy.stats.false_discovery_control(method='bh') over the six LLMs of a measure, condition and rater set",
+  "bootstrap": "percentile 95% interval of the mean difference; reference articles resampled with replacement; one shared index matrix",
+  "seed": 20261128,
+  "n_resamples": 10000,
+  "random_generator": "numpy.random.RandomState (MT19937)",
+  "models": [
+    "gpt54",
+    "opus47",
+    "sonnet46",
+    "gemini31",
+    "deepseek",
+    "qwen3max"
+  ],
+  "conditions": [
+    "skeleton_only",
+    "skeleton_plus_sip"
+  ],
+  "reference_count": 90,
+  "environment": {
+    "python": "3.9.6",
+    "numpy": "2.0.2",
+    "scipy": "1.13.1",
+    "platform": "macOS-26.5.1-arm64-arm-64bit"
+  }
+}

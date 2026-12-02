@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "exposing how heavily daily life in the Gulf depends on a small number of cloud facilities",
+      "why": "Editorial framing not explicitly stated in sources, though implied by the events described."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The guidance suggested that the damage was not being treated as a short-lived local outage, but as a broader regional risk to data availability and service continuity.",
+      "why": "Interpretive editorial framing not directly stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The sequence illustrates a central weakness in cloud systems that are marketed as resilient but can still suffer cascading failures when multiple sites are disabled at once.",
+      "why": "Editorial analysis/commentary not present in source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The model has become widely associated with Iranian long-range drone operations.",
+      "why": "General background claim not stated in sources, though widely known and not contradicted."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "If the strikes were intended to show that cloud infrastructure can be targeted with relative ease, they may force a reassessment of regional digital security.",
+      "why": "Reasonable inference supported by expert quotes in the human source about needing to protect datacentres."
+    },
+    {
+      "category": "embellishment",
+      "claim": "That may prove difficult for some customers, especially those whose operations are designed around low-latency regional hosting or who depend on local cloud environments for regulatory or commercial reasons.",
+      "why": "Speculative detail about customer challenges not in source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Whether that reflected a wider target set or a partially unsuccessful attempt to expand the disruption remains unclear.",
+      "why": "Reasonable inference from the reported Bahrain incident details."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 5
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "SAT_001",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

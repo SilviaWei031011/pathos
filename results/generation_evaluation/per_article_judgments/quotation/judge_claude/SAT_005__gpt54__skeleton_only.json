@@ -1,0 +1,64 @@
+{
+  "source_quotes": [
+    {
+      "quote": "could not extract",
+      "handling": "preserved_direct",
+      "note": "Used in context describing FBI's inability to access iPhone data"
+    },
+    {
+      "quote": "optional, extreme",
+      "handling": "omitted",
+      "note": "Apple's description of Lockdown Mode not quoted in generated article"
+    },
+    {
+      "quote": "extremely rare and highly sophisticated cyberattacks",
+      "handling": "omitted",
+      "note": "Apple's description of threat level not directly quoted"
+    },
+    {
+      "quote": "very few individuals",
+      "handling": "omitted",
+      "note": "Apple's description of intended users not quoted"
+    },
+    {
+      "quote": "Most people will never be targeted by attacks of this nature",
+      "handling": "omitted",
+      "note": "Apple support page quote omitted entirely"
+    },
+    {
+      "quote": "It would be wrong to intentionally weaken our products with a government-ordered backdoor",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as Apple arguing that building such access would endanger users more broadly"
+    },
+    {
+      "quote": "could not compel her to provide her passcodes",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'agents told Natanson they could not compel her to provide passcodes'"
+    },
+    {
+      "quote": "to use Natanson's biometrics, such as facial recognition or fingerprints, to open her devices",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'the warrant permitted them to attempt unlocking devices with her biometrics'"
+    },
+    {
+      "quote": "certain complex web technologies",
+      "handling": "omitted",
+      "note": "Apple's description of blocked web technologies not quoted"
+    }
+  ],
+  "invented_quotes": [],
+  "counts": {
+    "preserved_direct": 1,
+    "converted_indirect": 3,
+    "omitted": 5,
+    "altered": 0,
+    "invented": 0
+  },
+  "_meta": {
+    "article_id": "SAT_005",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "quotation"
+  }
+}

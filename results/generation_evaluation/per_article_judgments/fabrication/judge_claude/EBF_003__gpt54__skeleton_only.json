@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The review is therefore being watched not only by trade lawyers and government negotiators, but by businesses that have organized investment and sourcing decisions around the assumption of relatively stable regional trade rules.",
+      "why": "Plausible but not stated in source material; editorial narration about who is watching the talks."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The possibility of a U.S. withdrawal, even if used as leverage rather than carried out, adds a layer of uncertainty that could affect planning long before any final decision is made.",
+      "why": "Speculative editorial commentary not directly supported by source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Mexican officials are entering the talks with a clear preference for continuity over confrontation",
+      "why": "Characterization not explicitly stated in source, though broadly consistent with Mexico's stated goals."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The agreement's review mechanism was designed to force periodic political reconsideration rather than allow the pact to continue indefinitely without formal assessment.",
+      "why": "Reasonable inference about the purpose of the review mechanism, not explicitly stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Some trade analysts see the process as a chance to update rules and address new concerns, including enforcement and circumvention. Others view the threat of withdrawal as a sign that the review could become a broader test of whether the three-country framework remains politically sustainable.",
+      "why": "No specific analysts or views cited in source material; editorial framing."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Lori Wallach...Her involvement underscores that the negotiations are likely to draw scrutiny not just from governments and businesses, but from policy advocates",
+      "why": "Source quotes Wallach commenting on the agreement but does not describe her as 'involved' in the negotiations."
+    },
+    {
+      "category": "embellishment",
+      "claim": "It is an early test of whether North America's trade framework can be renewed in a period of harder-edged economic policy and strategic competition.",
+      "why": "Editorial characterization not found in source material."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "EBF_003",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

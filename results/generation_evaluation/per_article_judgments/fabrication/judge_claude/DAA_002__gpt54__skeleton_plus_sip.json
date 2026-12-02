@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "made the incident one of the most visible fires in Glasgow in recent memory",
+      "why": "Not stated in source materials; editorial characterization not directly supported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Each incident has had its own immediate circumstances, but together they have fed a sense that Glasgow is losing parts of its built inheritance",
+      "why": "Narrative framing not explicitly stated in sources, though consistent with the tone."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Many buildings remain in private ownership, and restoring them can require major capital, lengthy legal processes and difficult technical work",
+      "why": "General inference not explicitly stated in source, though consistent with context provided."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "risks associated with vacancy and delayed redevelopment are no longer confined to isolated sites",
+      "why": "Plausible editorial inference from the pattern of incidents described, but not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the incident left behind more than a damaged building beside a station. It reopened an argument about what it would take to protect a city centre",
+      "why": "Narrative flourish not directly from sources but consistent with overall reporting."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Older structures may also pose specific safety challenges that are not always straightforward to address through contemporary standards",
+      "why": "Reasonable inference from the discussion of pre-1919 buildings and compartmentalisation issues."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "DAA_002",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

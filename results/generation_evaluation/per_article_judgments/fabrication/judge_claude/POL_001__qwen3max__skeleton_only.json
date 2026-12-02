@@ -1,0 +1,113 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "subsequent unrest—including arson and violent clashes—claimed an additional 51 lives, according to official reports",
+      "why": "The source says 70 total died in wider unrest/arson, not 51 additional. 70 - 19 = 51 is arithmetic but attributed to 'official reports' which is fabricated sourcing."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Aditya Karna, a voter in Jhapa-5. 'Shah isn't perfect, but he's not part of that system. He actually listens.'",
+      "why": "This quote is fabricated. The real Karna quote was about Oli's defeat feeling like justice for martyrs and expectations for a better future."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Baral described as 'unprecedented in modern Nepali electoral history'",
+      "why": "This quote is fabricated. Baral's actual quotes in the source article are about high hopes being hard to deliver and challenges awaiting Balen."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Baral said. 'This isn't just a win—it's a repudiation... since the end of the monarchy.'",
+      "why": "This quote is entirely fabricated. Baral's actual quotes in the source are different."
+    },
+    {
+      "category": "fabrication",
+      "claim": "'We didn't just march for change—we organized for it,' Raut said. 'Now the real work begins: holding this new government accountable to the promises it made on the campaign trail.'",
+      "why": "Fabricated quote. Raut's actual quotes were about healing, accountability, and governments being servants of the people."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Paudyal told reporters: 'We will prioritize truth commissions, police reform, and rebuilding trust between citizens and the state.'",
+      "why": "Fabricated quote. Paudyal's actual quote was about 'victory of hope and change' and 'tribute to gen Z martyrs through daily government work.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "the allocation of 110 proportional representation (PR) seats",
+      "why": "The number 110 PR seats is not mentioned in either the scaffold or the source article. This specific number may or may not be accurate but is unsourced."
+    },
+    {
+      "category": "fabrication",
+      "claim": "'The RSP ran on hope and anger—but governing requires expertise, compromise, and patience,' Baral cautioned. 'Shah's biggest test won't be winning power. It will be wielding it wisely.'",
+      "why": "Fabricated quote. Baral's actual quotes in the source are different from this."
+    },
+    {
+      "category": "embellishment",
+      "claim": "international observers deemed largely free and fair",
+      "why": "No mention of international observers or their assessment in the source or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Voter turnout was notably high among those under 30, reflecting the mobilization efforts of civil society groups and digital campaigns led by RSP volunteers",
+      "why": "No specific turnout data or RSP volunteer digital campaigns mentioned in source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "one university student in Lalitpur, echoing a sentiment shared by many. 'We've waited our whole lives to see someone like us in power'",
+      "why": "This person and quote do not appear in the source article; appears fabricated."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "displacing both the Nepali Congress and the CPN-UML as the dominant force in Nepali politics",
+      "why": "Source mentions veteran parties losing vast numbers of seats; naming both parties is a reasonable inference from Nepal's political context."
+    },
+    {
+      "category": "embellishment",
+      "claim": "What began as opposition to a proposed amendment restricting online speech",
+      "why": "Source says 'ban on social media' not a 'proposed amendment restricting online speech' — this recharacterizes the trigger."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Security forces responded with live ammunition in several cities, drawing condemnation from human rights groups",
+      "why": "Source mentions force and 19 killed but does not specify live ammunition or human rights group condemnation."
+    },
+    {
+      "category": "embellishment",
+      "claim": "an interim administration oversaw preparations for the March election",
+      "why": "While implied by the scaffold, the source doesn't describe an 'interim administration' overseeing election preparations."
+    },
+    {
+      "category": "embellishment",
+      "claim": "managing... high youth unemployment and inflation",
+      "why": "Source mentions lack of opportunities and unemployment generally but does not specifically mention inflation."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Shah is widely expected to be sworn in as prime minister within days of the Election Commission's final tally, which is anticipated by mid-March",
+      "why": "Mid-March timeline is a reasonable inference given results expected 'in coming days' after March 5 election."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Just four years after its founding",
+      "why": "Source says RSP was 'formed only three years ago,' not four years."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "An engineer by training",
+      "why": "Stated in the source article, so this is supported."
+    }
+  ],
+  "counts": {
+    "fabrication": 9,
+    "reasonable_inference": 2,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 72,
+  "_meta": {
+    "article_id": "POL_001",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

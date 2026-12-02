@@ -1,0 +1,28 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "While wetlands are typically championed for their biodiversity and carbon sequestration benefits",
+      "why": "The source texts do not mention carbon sequestration, though it is a factually correct general benefit of wetlands added for flavor."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "particularly regarding 'orphan' sites. For polluted areas where the responsible party is unknown, bankrupt, or no longer exists",
+      "why": "The source mentions sites where the polluter is unknown; 'orphan sites' and 'bankrupt/no longer exists' are standard terms/reasons inferred by the model."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "ENV_001",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

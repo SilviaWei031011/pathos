@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "struck northern Cebu",
+      "why": "The source materials specify Bogo and Cebu province but do not explicitly state 'northern Cebu', although it is geographically accurate."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "tried to reconnect with relatives and information networks disrupted by the quake",
+      "why": "Plausibly inferred from the source detail that residents in San Remigio were charging their phones."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "affecting a province where coastal links are important to movement and supply",
+      "why": "Inferred from the reported collapse of Bogo's seaport and the archipelagic nature of the Philippines."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "DAA_005",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

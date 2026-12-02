@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "represent the most senior public statement yet of a crisis that has been building for years",
+      "why": "Neither the scaffold nor the source article characterize these warnings as 'the most senior public statement yet.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The decline in seizures, in other words, does not necessarily mean less cocaine is moving — it may mean traffickers are getting better at moving it undetected.",
+      "why": "This is an editorial inference drawn from the EU drugs agency's suggestions, not a direct quote or stated claim in the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "corruption a structural problem rather than an occasional one",
+      "why": "The characterization as 'structural rather than occasional' is editorial framing not found in the source materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The judge had to immediately leave home and family and live in a secret location",
+      "why": "Presented as a direct quote from Willocx, but the actual quote was 'From one day to another, you have to leave your house...' — wording is altered."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "according to authorities, order killings",
+      "why": "The source says 'order murders'; the scaffold says the same. 'Killings' is a close paraphrase but attributed as 'according to authorities.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "The audacity of the networks had been demonstrated starkly",
+      "why": "Editorial characterization not present in source materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "A year earlier, in 2022, organized drug gangs had been believed to be behind a plot to kidnap Belgium's interior minister.",
+      "why": "The article says 'a Belgian interior minister' not 'Belgium's interior minister' — subtle but changes meaning (implies the sitting one)."
+    },
+    {
+      "category": "embellishment",
+      "claim": "named for the sense that the justice system was approaching a critical breaking point",
+      "why": "The source says 'counting down to doomsday'; the generated article's explanation is a reasonable paraphrase but adds interpretive framing."
+    },
+    {
+      "category": "embellishment",
+      "claim": "his words left little room for comfort",
+      "why": "Editorial/narrative embellishment not in source materials."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "CLJ_002",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "source_quotes": [
+    {
+      "quote": "could not extract",
+      "handling": "converted_indirect",
+      "note": "Integrated without quotes as 'could not extract data'"
+    },
+    {
+      "quote": "optional, extreme",
+      "handling": "converted_indirect",
+      "note": "Paraphrased without quotes as 'optional, highly restrictive'"
+    },
+    {
+      "quote": "extremely rare and highly sophisticated cyberattacks.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased without quotes as 'rare and sophisticated digital threats'"
+    },
+    {
+      "quote": "very few individuals",
+      "handling": "converted_indirect",
+      "note": "Paraphrased without quotes as 'small number of users'"
+    },
+    {
+      "quote": "Most people will never be targeted by attacks of this nature,",
+      "handling": "converted_indirect",
+      "note": "Paraphrased without quotes as 'most users are unlikely to encounter...'"
+    },
+    {
+      "quote": "brute force",
+      "handling": "converted_indirect",
+      "note": "Integrated without quotes as 'brute-force attempts'"
+    },
+    {
+      "quote": "It would be wrong to intentionally weaken our products with a government-ordered backdoor,",
+      "handling": "converted_indirect",
+      "note": "Paraphrased without quotes as 'it would be wrong to weaken its products...'"
+    },
+    {
+      "quote": "could not compel her to provide her passcodes,",
+      "handling": "converted_indirect",
+      "note": "Paraphrased without quotes as 'could not force her to provide passcodes'"
+    },
+    {
+      "quote": "to use Natanson's biometrics, such as facial recognition or fingerprints, to open her devices.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased without quotes as 'allowed them to use her biometrics in an attempt to open devices'"
+    },
+    {
+      "quote": "certain complex web technologies.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased without quotes as 'some browser technologies are restricted'"
+    }
+  ],
+  "invented_quotes": [
+    {
+      "quote": "attack surface",
+      "why_flagged": "Appears in quotation marks in the generated text but is not present in the human source."
+    }
+  ],
+  "counts": {
+    "preserved_direct": 0,
+    "converted_indirect": 10,
+    "omitted": 0,
+    "altered": 0,
+    "invented": 1
+  },
+  "_meta": {
+    "article_id": "SAT_005",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "quotation"
+  }
+}

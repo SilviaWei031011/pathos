@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"The start of a new year always brings a surge of health advice, but the volume and contradictions have reached a point where it's overwhelming for the average person,\" one doctor involved in the AP's reporting noted.",
+      "why": "This is a fabricated quote not found in the source article or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The basics are non-negotiable: sunscreen and a simple, consistent cleanser and moisturizer,\" one dermatologist stated.",
+      "why": "This is a fabricated quote not found in the source article or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The Associated Press has convened a panel of medical experts",
+      "why": "The source says AP \"got the downlow\" from experts; it did not convene a formal panel."
+    },
+    {
+      "category": "embellishment",
+      "claim": "high-tech biohacking gear",
+      "why": "The source does not mention \"biohacking gear\" specifically."
+    },
+    {
+      "category": "embellishment",
+      "claim": "unnecessary medicalization, anxiety over normal bodily fluctuations",
+      "why": "The source does not discuss medicalization or anxiety from normal fluctuations."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "heart disease, and diabetes",
+      "why": "Source says \"dementia and many other health issues\" but doesn't specifically name heart disease or diabetes as lowered risks."
+    },
+    {
+      "category": "embellishment",
+      "claim": "exercises like push-ups, squats, and planks",
+      "why": "Source mentions calisthenics/bodyweight workouts but doesn't list specific exercises."
+    },
+    {
+      "category": "embellishment",
+      "claim": "regardless of location or income",
+      "why": "Source says \"comfort of home\" but doesn't explicitly frame it in terms of income."
+    },
+    {
+      "category": "embellishment",
+      "claim": "often irritate the skin and lighten wallets without providing proven benefits over fundamental protection and hydration",
+      "why": "Source says routines are unnecessary but doesn't claim they irritate skin."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the most radical act may be to embrace the simple, the proven, and the unglamorous",
+      "why": "Editorial flourish not in the source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "improve digestion and satisfaction",
+      "why": "Source says \"eat slower\" but doesn't specify digestion and satisfaction as reasons."
+    },
+    {
+      "category": "embellishment",
+      "claim": "These doubts, often amplified in alternative wellness circles",
+      "why": "Source doesn't attribute doubts specifically to alternative wellness circles."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 2,
+    "embellishment": 7
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 38,
+  "_meta": {
+    "article_id": "HEA_007",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

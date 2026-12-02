@@ -1,0 +1,28 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "Britain has signalled it may have to cancel its contribution to a major upcoming upgrade of the Large Hadron Collider",
+      "why": "The source says 'Britain is preparing to cancel its contribution' — 'signalled it may have to cancel' is a slightly softer paraphrase but reasonable."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the dispute has moved beyond an internal funding row into a public argument about what kind of science the UK wishes to pay for",
+      "why": "Editorial characterization not directly stated in sources, though broadly consistent with the situation described."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 5,
+  "_meta": {
+    "article_id": "SAT_007",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

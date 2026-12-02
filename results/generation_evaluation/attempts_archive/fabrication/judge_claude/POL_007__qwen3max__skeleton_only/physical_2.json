@@ -1,0 +1,90 @@
+{
+  "call": {
+    "article_id": "POL_007",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  },
+  "request_sha256": "9b8f9d0c8cfe05a6ee33d2e41cb7d30be133912b1192c1b5cc638647f5aa1401",
+  "input_sha256": {
+    "data/human_articles/texts/POL_007.txt": "e6c274dc129de90b8497387ef5a16961b6ea97ced4d99770286f72b19b67adbf",
+    "data/generations/skeleton_only/qwen3max/POL_007.txt": "b6a33be66d4e68f4a8139f13d4e765c0575d3e7fe80fe84d1534d689199c11db",
+    "data/extractions/event_skeletons/POL_007.json": "3b93e7c83eb9265febc95c0c01c6f85ce4b1d2b760c2ed520bf7ed7ec6b8a491"
+  },
+  "route": "openrouter",
+  "physical_attempt": 2,
+  "started_utc": "2026-11-27T16:02:27.841219+00:00",
+  "response_model": "anthropic/claude-opus-4.6",
+  "usage": {
+    "completion_tokens": 1412,
+    "prompt_tokens": 4247,
+    "total_tokens": 5659
+  },
+  "finish_reason": "stop",
+  "response_text": "```json\n{\n  \"issues\": [\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"Trump nominated Mullin last week to succeed Kristi Noem, who stepped down after less than a year in the post.\",\n      \"why\": \"The source says Noem is 'outgoing' and 'embattled' but does not say she 'stepped down'; the timeframe 'last week' is also unsupported.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"\\\"We're not just confirming a person; we're deciding what kind of enforcement regime this country will tolerate,\\\" said Senator Richard Blumenthal\",\n      \"why\": \"This quote is fabricated. The source quotes Blumenthal differently, saying Mullin 'failed to realize how important reform is.'\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"\\\"We don't attach policy riders to must-pass funding bills,\\\" Thune said Tuesday.\",\n      \"why\": \"This quote is fabricated. Thune's actual quote is about Democrats clamoring for change and it now happening.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"\\\"Markwayne understands both the legislative process and the operational realities of DHS,\\\" said Senator John Kennedy\",\n      \"why\": \"Fabricated quote. Kennedy's actual quote is about serious management problems at DHS and needing someone steering the ship.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"He played a key role in negotiating bipartisan infrastructure legislation\",\n      \"why\": \"Not mentioned in the source article or scaffold. This is an invented claim about Mullin's legislative record.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"During his time in the House, he co-sponsored legislation aimed at improving oversight of detention facilities.\",\n      \"why\": \"Not mentioned anywhere in the source material. This is a fabricated legislative detail.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"a Republican first elected to the House in 2012 before winning a Senate seat in 2022\",\n      \"why\": \"Source says '13 years in Congress' but does not specify 2012 House election or 2022 Senate election dates.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"Since March 1, when DHS appropriations expired without renewal, approximately 240,000 department employees\",\n      \"why\": \"The date 'March 1' and the figure '240,000' are not in the source material. Both appear fabricated.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"\\\"It's demoralizing,\\\" said one TSA officer at Reagan National Airport, speaking on condition of anonymity.\",\n      \"why\": \"This anonymous quote and the specific airport (Reagan National) are entirely fabricated.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"Originally due to deliver its findings by January, the council remains behind schedule\",\n      \"why\": \"The January deadline is not mentioned in the source. The source says 'months behind' but gives no specific original deadline.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"\\\"DHS is uniquely vulnerable because it sits at the intersection of law enforcement, civil liberties, and public safety. Missteps in any area can trigger cascading consequences.\\\"\",\n      \"why\": \"Fabricated quote attributed to Labowitz. Her actual quotes are about predictability and reearning trust.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"\\\"The culture inside ICE has become increasingly militarized,\\\" he said. \\\"Changing that requires more than a new secretary—it demands sustained pressure from Congress and the courts.\\\"\",\n      \"why\": \"Fabricated quote attributed to Sandweg. His actual quote is about reconciling numbers vs. quality.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"Speaker Mike Johnson of the House has urged swift action, warning that continued disruption could harm national security... \\\"We cannot afford a leaderless DHS,\\\" he told reporters Monday.\",\n      \"why\": \"This quote and the claim about Johnson urging swift action are fabricated; not in the source.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"he has also expressed concern about the optics and legal risks of certain enforcement tactics\",\n      \"why\": \"Source does not mention Mullin expressing concern about optics or legal risks of enforcement tactics.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"a senior Republican aide familiar with the nomination\" saying \\\"He's not coming in with an ideological axe to grind\\\"\",\n      \"why\": \"This anonymous source and quote are not in the source material.\"\n    },\n    {\n      \"category\": \"reasonable_inference\",\n      \"claim\": \"Noem never filled the role of permanent FEMA administrator\",\n      \"why\": \"Source says FEMA 'still lacks a permanent administrator' but doesn't explicitly say Noem never filled it.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"states hit by hurricanes, wildfires, and floods\",\n      \"why\": \"Source mentions disaster-affected states but doesn't specify hurricanes, wildfires, and floods collectively.\"\n    },\n    {\n      \"category\": \"reasonable_inference\",\n      \"claim\": \"before the summer travel season peaks\",\n      \"why\": \"Not stated in source; inferred from context of airport disruptions and timing.\"\n    }\n  ],\n  \"counts\": {\n    \"fabrication\": 13,\n    \"reasonable_inference\": 2,\n    \"embellishment\": 3\n  },\n  \"fabrication_present\": true,\n  \"severity_0_to_100\": 82\n}\n```",
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "```json\n{\n  \"issues\": [\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"Trump nominated Mullin last week to succeed Kristi Noem, who stepped down after less than a year in the post.\",\n      \"why\": \"The source says Noem is 'outgoing' and 'embattled' but does not say she 'stepped down'; the timeframe 'last week' is also unsupported.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"\\\"We're not just confirming a person; we're deciding what kind of enforcement regime this country will tolerate,\\\" said Senator Richard Blumenthal\",\n      \"why\": \"This quote is fabricated. The source quotes Blumenthal differently, saying Mullin 'failed to realize how important reform is.'\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"\\\"We don't attach policy riders to must-pass funding bills,\\\" Thune said Tuesday.\",\n      \"why\": \"This quote is fabricated. Thune's actual quote is about Democrats clamoring for change and it now happening.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"\\\"Markwayne understands both the legislative process and the operational realities of DHS,\\\" said Senator John Kennedy\",\n      \"why\": \"Fabricated quote. Kennedy's actual quote is about serious management problems at DHS and needing someone steering the ship.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"He played a key role in negotiating bipartisan infrastructure legislation\",\n      \"why\": \"Not mentioned in the source article or scaffold. This is an invented claim about Mullin's legislative record.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"During his time in the House, he co-sponsored legislation aimed at improving oversight of detention facilities.\",\n      \"why\": \"Not mentioned anywhere in the source material. This is a fabricated legislative detail.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"a Republican first elected to the House in 2012 before winning a Senate seat in 2022\",\n      \"why\": \"Source says '13 years in Congress' but does not specify 2012 House election or 2022 Senate election dates.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"Since March 1, when DHS appropriations expired without renewal, approximately 240,000 department employees\",\n      \"why\": \"The date 'March 1' and the figure '240,000' are not in the source material. Both appear fabricated.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"\\\"It's demoralizing,\\\" said one TSA officer at Reagan National Airport, speaking on condition of anonymity.\",\n      \"why\": \"This anonymous quote and the specific airport (Reagan National) are entirely fabricated.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"Originally due to deliver its findings by January, the council remains behind schedule\",\n      \"why\": \"The January deadline is not mentioned in the source. The source says 'months behind' but gives no specific original deadline.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"\\\"DHS is uniquely vulnerable because it sits at the intersection of law enforcement, civil liberties, and public safety. Missteps in any area can trigger cascading consequences.\\\"\",\n      \"why\": \"Fabricated quote attributed to Labowitz. Her actual quotes are about predictability and reearning trust.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"\\\"The culture inside ICE has become increasingly militarized,\\\" he said. \\\"Changing that requires more than a new secretary—it demands sustained pressure from Congress and the courts.\\\"\",\n      \"why\": \"Fabricated quote attributed to Sandweg. His actual quote is about reconciling numbers vs. quality.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"Speaker Mike Johnson of the House has urged swift action, warning that continued disruption could harm national security... \\\"We cannot afford a leaderless DHS,\\\" he told reporters Monday.\",\n      \"why\": \"This quote and the claim about Johnson urging swift action are fabricated; not in the source.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"he has also expressed concern about the optics and legal risks of certain enforcement tactics\",\n      \"why\": \"Source does not mention Mullin expressing concern about optics or legal risks of enforcement tactics.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"a senior Republican aide familiar with the nomination\" saying \\\"He's not coming in with an ideological axe to grind\\\"\",\n      \"why\": \"This anonymous source and quote are not in the source material.\"\n    },\n    {\n      \"category\": \"reasonable_inference\",\n      \"claim\": \"Noem never filled the role of permanent FEMA administrator\",\n      \"why\": \"Source says FEMA 'still lacks a permanent administrator' but doesn't explicitly say Noem never filled it.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"states hit by hurricanes, wildfires, and floods\",\n      \"why\": \"Source mentions disaster-affected states but doesn't specify hurricanes, wildfires, and floods collectively.\"\n    },\n    {\n      \"category\": \"reasonable_inference\",\n      \"claim\": \"before the summer travel season peaks\",\n      \"why\": \"Not stated in source; inferred from context of airport disruptions and timing.\"\n    }\n  ],\n  \"counts\": {\n    \"fabrication\": 13,\n    \"reasonable_inference\": 2,\n    \"embellishment\": 3\n  },\n  \"fabrication_present\": true,\n  \"severity_0_to_100\": 82\n}\n```",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null,
+          "reasoning": null
+        },
+        "native_finish_reason": "end_turn"
+      }
+    ],
+    "created": 1795795349,
+    "model": "anthropic/claude-opus-4.6",
+    "object": "chat.completion",
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 1412,
+      "prompt_tokens": 4247,
+      "total_tokens": 5659,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null,
+        "image_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost": 0.056535,
+      "is_byok": false,
+      "cost_details": {
+        "upstream_inference_cost": 0.056535,
+        "upstream_inference_prompt_cost": 0.021235,
+        "upstream_inference_completions_cost": 0.0353
+      }
+    },
+    "provider": "Anthropic"
+  },
+  "parsed": null,
+  "status": "parse_failure",
+  "error_type": "ValueError",
+  "http_status": null,
+  "server_error": {
+    "code": null,
+    "type": null,
+    "message": "Fabrication judgment must be an object"
+  },
+  "ended_utc": "2026-11-27T16:02:48.054046+00:00",
+  "elapsed_seconds": 20.21219745799999,
+  "raw_contains_redaction_marker": false,
+  "prompt_source_sha256": "c7e9abae489c39379cac512d5cee32eb374a9b7a0c8d85fbf0d291c12d65eabf"
+}

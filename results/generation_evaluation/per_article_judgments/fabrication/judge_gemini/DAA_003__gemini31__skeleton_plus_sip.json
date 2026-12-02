@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "cafes",
+      "why": "The source material mentions 'a cafe' (singular), whereas the generated article pluralizes it to 'cafes'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "intense, difficult-to-extinguish blazes associated with lithium-battery fires",
+      "why": "The source mentions vulnerability to lithium-battery fires, but adding 'intense, difficult-to-extinguish' is added flavor not explicitly in the text."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "speaking to reporters near the police cordons",
+      "why": "The source states Swinney spoke to reporters 'at the scene' and that police had cordoned off streets; inferring he spoke near the cordons is reasonable."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "DAA_003",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

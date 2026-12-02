@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "From neighborhood sports clubs to office teams and family circles",
+      "why": "The article adds 'neighborhood sports clubs' and 'family circles' as framing not explicitly stated in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a tool once associated mainly with casual conversation now sits at the center of how people organize clubs, workplaces and everyday relationships",
+      "why": "Editorializing/narration not directly supported by the source, though not contradicted."
+    },
+    {
+      "category": "embellishment",
+      "claim": "What emerges from the advice is a picture of group chats as small social systems, each with its own purpose and rules",
+      "why": "Interpretive framing added by the generated article, not stated in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "something written casually, in haste or for a limited audience can quickly circulate more widely",
+      "why": "Reasonable inference from Wesson's advice that messages can be forwarded and can be 'career limiting.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "chat platforms are efficient for quick coordination, but less effective when nuance, structure or confidentiality is required",
+      "why": "Reasonable inference from the Emily Post Institute and Wesson's advice about using other communication methods."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "SAT_004",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

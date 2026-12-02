@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Moving at a crawl to ensure the structural integrity of the fully stacked launch vehicle and its payload",
+      "why": "The source doesn't state the reason for slow speed was structural integrity; it just notes the top speed of 0.82 mph."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the arrival of the rocket at the pad represents the physical manifestation of years of rigorous training and preparation",
+      "why": "Narrative embellishment not stated in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "John Honeycutt...and other agency leaders face the task of managing these final preparations under intense public scrutiny",
+      "why": "\"Intense public scrutiny\" is not mentioned in the source article or scaffold."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "This initial phase will allow the crew to perform vital checkouts of Orion's operational systems before committing to the deep-space transit",
+      "why": "The source says they spend 2 days in Earth orbit but doesn't specify the purpose as system checkouts."
+    },
+    {
+      "category": "embellishment",
+      "claim": "These extended windows provide necessary operational flexibility should engineers require more time to evaluate data from the wet dress rehearsal",
+      "why": "The source doesn't explain why multiple windows exist; this is added narration."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the module contains the life support systems necessary to sustain Wiseman, Glover, Koch, and Hansen throughout their 10-day mission",
+      "why": "Source says ESM provides oxygen, nitrogen, water for life support; attributing full life support to ESM for entire mission is a slight inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Sian Cleaver and the teams at Airbus have been instrumental in designing and preparing this module for flight",
+      "why": "Source identifies Cleaver as a spacecraft engineer who comments on the module; \"instrumental\" is embellishment."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 5
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "SAT_009",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

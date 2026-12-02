@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "parents struggling with housing, food and energy costs",
+      "why": "The source mentions energy bills and living costs, but specifically listing housing and food is added flavor."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "survey data can be incomplete if respondents misremember, misunderstand, or do not disclose all sources of income",
+      "why": "The source attributes the gap to 'respondent misreporting'; specifying the psychological reasons for this is a plausible inference."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "critics say they can miss dimensions of deprivation such as debt, housing insecurity or inability to afford essentials",
+      "why": "The source mentions 'material deprivation' and lacking 'necessities'; listing debt and housing insecurity is a reasonable expansion of this concept."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "SOC_007",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

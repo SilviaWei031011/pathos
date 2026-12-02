@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Eswar Prasad... pointed out that the world economy has recently demonstrated remarkable resilience, absorbing the massive shock of Russia’s invasion of Ukraine",
+      "why": "The source text states the world economy absorbed the shock of Russia's invasion, but Prasad only specifically cited broad U.S. tariffs in his remarks."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The crisis poses an existential economic threat to highly exposed developing nations like Pakistan.",
+      "why": "The source describes Pakistan as 'fragile' and in a 'bleak position,' but 'existential economic threat' adds dramatic flavor not explicitly supported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The reallocation has severely squeezed the commercial sector",
+      "why": "While the source notes restaurants are warning of shutdowns, stating the entire 'commercial sector' is 'severely squeezed' is an embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The halt in fertilizer shipments has spiked costs for farmers worldwide.",
+      "why": "The source mentions increased costs for farmers, but adding 'worldwide' is a slight narrative embellishment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "as crop yields are threatened by a lack of affordable nutrients.",
+      "why": "The source mentions fertilizer disruptions leading to food shortages; inferring this happens via threatened crop yields from lack of nutrients is reasonable."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "U.S. and Israeli missile strikes on Iran",
+      "why": "The source states the strikes killed the Iranian leader, making it a highly plausible inference that the strikes occurred on Iran."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "EBF_006",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

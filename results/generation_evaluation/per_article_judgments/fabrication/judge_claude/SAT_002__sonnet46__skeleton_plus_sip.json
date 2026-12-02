@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "working in London with his collaborator Francis Crick",
+      "why": "The source does not say Watson was working in London in 1953. The London reference is to the Sunday Times Magazine. The discovery location is not specified as London."
+    },
+    {
+      "category": "fabrication",
+      "claim": "shared the 1962 Nobel Prize in Physiology or Medicine",
+      "why": "The year 1962 and the specific Nobel category 'Physiology or Medicine' are not stated in the scaffold or source article. While factually true, it was not provided."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a small institution on Long Island that he would transform into a major research center",
+      "why": "The source says Watson became director there but does not describe it as 'small' or say he 'transformed' it into a major research center."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a chemist whose X-ray imaging work",
+      "why": "Rosalind Franklin is described as a 'scientist' in the source, not specifically as a 'chemist.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the prize is not given posthumously",
+      "why": "True fact but not stated in the scaffold or source article; added as external knowledge."
+    },
+    {
+      "category": "embellishment",
+      "claim": "suggesting that people of African descent were intellectually inferior to white people",
+      "why": "The source quotes Watson's specific words; the generated article paraphrases more broadly than the source states, though the gist is supported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "an unusual tenure even by academic standards",
+      "why": "Editorial color not present in the source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The double helix he described more than 70 years ago continues to be read out, copied, and passed on in every living cell — indifferent, as biology tends to be, to the reputations of those who first understood it",
+      "why": "Poetic closing not supported by source; pure editorial embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The laboratory's statement drew a clear line — one that institutions in science have increasingly been pressed to draw — between honoring a discovery and endorsing the person who made it",
+      "why": "Editorial interpretation not present in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The matter might have rested there, as a painful coda to an otherwise towering career",
+      "why": "Narrative embellishment not in source."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 2,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "SAT_002",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

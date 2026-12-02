@@ -1,0 +1,138 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "AUSTIN—",
+      "why": "Standard journalistic dateline added for flavor, not provided in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "state representative from Round Rock",
+      "why": "The source does not mention Talarico being from Round Rock."
+    },
+    {
+      "category": "fabrication",
+      "claim": "representing Dallas",
+      "why": "The source does not mention Crockett representing Dallas."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“James is a fighter for working families, and I’m proud to stand with him.”",
+      "why": "This is a fabricated quote attributed to Jasmine Crockett."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "outreach to suburban moderates and rural voters",
+      "why": "Plausible inference from Talarico's stated strategy to appeal to moderates and independents."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "particularly young voters and communities of color",
+      "why": "Plausible inference from Crockett's strategy to increase turnout within the Democratic base."
+    },
+    {
+      "category": "fabrication",
+      "claim": "message centered on reproductive rights, economic justice, and resistance to GOP-led culture wars",
+      "why": "The source does not detail these specific policy platforms for Crockett."
+    },
+    {
+      "category": "fabrication",
+      "claim": "remove an Atlantic journalist from a rally in San Antonio after the reporter asked about discrepancies in her voting record",
+      "why": "The source does not state the rally was in San Antonio or that the reporter asked about voting record discrepancies."
+    },
+    {
+      "category": "fabrication",
+      "claim": "calling it “inaccurate and biased,”",
+      "why": "Fabricated quote attributed to Crockett regarding the journalist incident."
+    },
+    {
+      "category": "fabrication",
+      "claim": "citing “editorial decisions” unrelated to content",
+      "why": "Fabricated quote and reasoning attributed to CBS."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "concerns at the Federal Communications Commission (FCC) about equal-time rules",
+      "why": "Plausible inference from the source mentioning Colbert's fear of angering the FCC."
+    },
+    {
+      "category": "fabrication",
+      "claim": "two-term establishment figure",
+      "why": "Directly contradicts the source, which states Cornyn is seeking a fifth term."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Congressman Wesley Hunt, a military veteran",
+      "why": "The source does not state Hunt is a Congressman or a military veteran."
+    },
+    {
+      "category": "fabrication",
+      "claim": "predictions that Paxton would dominate due to Trump’s endorsement",
+      "why": "The source does not state Trump endorsed Paxton; it actually notes Cornyn might gain Trump's endorsement."
+    },
+    {
+      "category": "fabrication",
+      "claim": "suburban counties around Houston and Dallas",
+      "why": "The source does not mention Cornyn outperforming in these specific counties."
+    },
+    {
+      "category": "fabrication",
+      "claim": "national backing from groups like the Congressional Leadership Fund",
+      "why": "The source does not mention the Congressional Leadership Fund backing Hunt."
+    },
+    {
+      "category": "fabrication",
+      "claim": "under indictment for securities fraud and abuse of office",
+      "why": "The source mentions allegations of corruption, but not specific indictments for securities fraud and abuse of office."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The runoff gives Republicans a chance to recalibrate,” said Dr. Maria Lopez, a political scientist at the University of Texas at Austin.",
+      "why": "Fabricated named entity and fabricated quote."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Texas has not elected a Democrat to statewide office since 1994",
+      "why": "Historically accurate detail added that aligns with the source's mention of 'decades without winning'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "In 2024, Democratic presidential nominee Joe Biden narrowed the margin in Texas to under four points",
+      "why": "Invented statistic and historical event not present in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Beto O’Rourke’s near-miss Senate bid in 2018",
+      "why": "Invented historical reference not present in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Cornyn, as Senate Minority Whip",
+      "why": "The source does not state Cornyn is the Senate Minority Whip."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Texas families care about the cost of groceries, the quality of schools, and whether they can see a doctor when they’re sick—not Washington drama,”",
+      "why": "Fabricated quote attributed to Talarico."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The Republican runoff is scheduled for May 27, with the general election set for November 3, 2026.",
+      "why": "The specific dates for the runoff and general election are not in the source text."
+    }
+  ],
+  "counts": {
+    "fabrication": 19,
+    "reasonable_inference": 3,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "POL_003",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

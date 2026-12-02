@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "His silence on reforms has alienated some key lawmakers.",
+      "why": "The source attributes Sen. Blumenthal's opposition to a private meeting where Mullin failed to grasp the need for reform, not to his public silence."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the Oklahoma Republican",
+      "why": "The text identifies Mullin as an Oklahoma senator aligned with Trump and supported by Republicans, making his party affiliation a safe inference."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Lawmakers from both parties acknowledge the steep administrative climb ahead for the department.",
+      "why": "The text includes quotes from both Republicans (Kennedy) and Democrats (Blumenthal, Schatz) highlighting serious management and policy issues at DHS."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "POL_007",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

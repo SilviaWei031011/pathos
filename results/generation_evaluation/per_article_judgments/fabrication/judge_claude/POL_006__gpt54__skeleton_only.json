@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "the House approved it earlier in 2026",
+      "why": "The source says 'earlier this year' but does not specify 2026. The scaffold also does not mention 2026."
+    },
+    {
+      "category": "embellishment",
+      "claim": "turning the chamber into the latest stage for a political clash driven as much by President Donald Trump's demands as by the bill's legislative prospects",
+      "why": "Editorializing framing not directly stated in source, though broadly consistent with the facts."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The 51-48 tally underscored both the GOP's internal strains and the narrowness of its Senate majority",
+      "why": "Interpretive characterization not explicitly stated in the source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "By Tuesday evening, the Senate had entered a debate whose legislative destination was clear but whose political consequences were not",
+      "why": "Narrative embellishment not directly supported by source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "making inaction politically costlier for Senate Republicans than pursuing a bill they know cannot pass",
+      "why": "Plausible inference from Trump's threats and Republican leaders' decision to proceed despite lacking votes."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The episode also points to a broader pattern in Washington in 2026: legislation can become a vehicle for political signaling even when its prospects are minimal",
+      "why": "Editorial commentary and broader trend analysis not present in source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "particularly those wary of crossing him before a midterm cycle",
+      "why": "Reasonable inference from Trump's endorsement threats, though not explicitly stated in source."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "POL_006",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

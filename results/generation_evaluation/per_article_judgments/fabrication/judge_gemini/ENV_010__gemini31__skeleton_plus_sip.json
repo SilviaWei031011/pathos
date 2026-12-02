@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "a dynamic that Germany’s 60 million euro debt swap with Kenya was explicitly designed to mitigate on a smaller scale",
+      "why": "The source notes the debt swap frees up money for green projects, making it a reasonable inference that it mitigates the debt burden constraining such investments."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "That declaration will serve as Africa’s primary negotiating framework when the global community convenes in Dubai for COP28",
+      "why": "The source states the declaration outlines Africa's position ahead of COP28, making it reasonable to describe it as their negotiating framework."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Companies and nations can then purchase these credits",
+      "why": "The source only mentions companies buying carbon credits, though adding 'nations' is a common knowledge embellishment not contradicted by the text."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "ENV_010",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

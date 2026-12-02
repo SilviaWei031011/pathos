@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "The Inkomati River, which flows from South Africa through Eswatini and into Mozambique",
+      "why": "Neither the scaffold nor the human source mentions the river flowing through Eswatini. This geographic detail is not supported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The road closures have also hampered the delivery of humanitarian supplies to affected communities",
+      "why": "Neither source explicitly states humanitarian supply delivery was hampered by road closures, though it is plausible."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Officials had not, as of the latest reports, received confirmation of imminent dam releases",
+      "why": "The source says the mayor is worried about dam discharges but doesn't say officials had not received confirmation."
+    },
+    {
+      "category": "embellishment",
+      "claim": "rescue operations were being conducted with the possibility of worsening conditions in mind",
+      "why": "Not explicitly stated in either source; inferred from the mayor's concerns about dam discharges."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Officials warned that more rain was forecast",
+      "why": "The source mentions concern about heavy rain in South Africa but no explicit forecast warning by officials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the immediate priorities are food and clean water",
+      "why": "Food shortages are mentioned but clean water is not specifically discussed in either source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "In a country where many households already operate on thin margins, the price spikes add a further layer of hardship",
+      "why": "Editorial commentary not supported by the source material, though not contradicted."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Mozambique is no stranger to devastating flood seasons. The memory of Cyclone Idai in 2019, which killed more than 900 people and left hundreds of thousands homeless, remains vivid.",
+      "why": "Cyclone Idai is not mentioned in either source. While factually accurate, it is added context not from the sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "No formal decision had been made as of Saturday",
+      "why": "The source says the cabinet would 'consider' it, implying no decision yet, but this is inference."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a challenge that rescue coordinators said was complicating ongoing operations",
+      "why": "The mayor called it 'a challenge' but 'rescue coordinators' as a separate attribution is not in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the question of what comes after the water recedes is one that will define the months ahead",
+      "why": "Editorial narration not directly supported by either source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the prospect of being moved out to make way for classrooms — before adequate alternative accommodation is found — presents a serious concern",
+      "why": "Mivinga expressed this concern but the article generalizes it beyond what the source states."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 3,
+    "embellishment": 8
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "DAA_006",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

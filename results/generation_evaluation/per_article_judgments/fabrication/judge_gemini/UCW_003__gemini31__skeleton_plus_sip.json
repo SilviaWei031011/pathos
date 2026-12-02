@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "ending without an agreement late Thursday night",
+      "why": "The source states the talks stalled on the night of Nov. 7 and overnight clashes were reported Friday, making it a logical deduction that Nov. 7 was Thursday."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a weeks-long ceasefire",
+      "why": "The ceasefire began on Oct. 19 and the latest events are reported on Friday, Nov. 8, making it nearly three weeks long."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Afghanistan’s Taliban-led government immediately blamed Pakistan for the blasts.",
+      "why": "The source notes that Afghanistan blamed Pakistan, but does not specify that it happened 'immediately'."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "UCW_003",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

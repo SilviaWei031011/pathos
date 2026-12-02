@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "a key metric used by health assessment bodies to judge whether a drug's benefits justify its cost to the taxpayer",
+      "why": "The 'cost to the taxpayer' framing is not stated in the source materials; it's an editorial embellishment of the NICE cost-benefit rationale."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "she requires regular scans every three months to monitor the remaining 20% of the tumour",
+      "why": "The '20%' figure is a reasonable inference from 80% removal, but the source doesn't explicitly frame scans as monitoring 'the remaining 20%'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Unwilling to wait for a potential change in policy or the conclusion of the NICE review",
+      "why": "The source doesn't characterize her motivation as 'unwilling to wait'; this is narrative embellishment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Because of the nature of the medication, she is undergoing fertility treatment before she can begin taking it",
+      "why": "Source says she's doing fertility treatment before starting vorasidenib but doesn't explicitly say it's 'because of the nature of the medication'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Despite this high mortality rate among younger demographics",
+      "why": "The source says brain tumours are the leading cause of cancer death under 40 but doesn't characterize it as a 'high mortality rate'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "While still an incurable brain cancer, it is typically a slower-growing tumour",
+      "why": "The human source actually calls oligodendroglioma 'fast-growing'; calling it 'slower-growing' relative to glioblastoma is an inference not directly supported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "concerns from staff about a potential spinal injury",
+      "why": "The scaffold mentions 'concern about possible spinal injury' but the human source says 'CT scan to check she had not fractured her spine'; 'staff' is not mentioned."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "HEA_008",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

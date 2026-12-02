@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "Oil shocks can ripple through nearly every part of the economy, raising transportation, manufacturing and household costs while eroding consumer purchasing power.",
+      "why": "Not stated in source materials but is a reasonable inference from the stagflation discussion and general economic knowledge."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "If energy prices remain high, the result could be pressure on both corporate profits and household budgets at the same time.",
+      "why": "Not explicitly stated in source but is a plausible inference from the stagflation and high oil price discussion."
+    },
+    {
+      "category": "embellishment",
+      "claim": "That would make the market's path harder to predict than in a downturn driven mainly by financial conditions or investor sentiment.",
+      "why": "Comparative claim about predictability not found in source materials; editorial flavor."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "advisers often note that falling stock prices can benefit long-term savers who are still contributing regularly to 401(k) plans, because they are buying shares at lower prices",
+      "why": "Source says drops may be 'like stocks going on sale' for younger investors but doesn't explicitly mention regular 401(k) contributions."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "measures that restrain inflation can also weaken growth, while steps to support the economy can risk adding to price pressure",
+      "why": "Not explicitly stated in source but is a reasonable elaboration of 'no good tools to fix' stagflation."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the war involving Iran has turned the Strait of Hormuz from a strategic vulnerability into an immediate economic one",
+      "why": "Characterization not found in source materials; editorial framing."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a market struggling to price a rapidly changing geopolitical shock rather than settling on a clear direction",
+      "why": "Interpretive narration not directly stated in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "many newer investors entered the market through smartphone trading apps during calmer years",
+      "why": "Source says apps drew in new investors unfamiliar with wild swings but doesn't explicitly say they entered 'during calmer years.'"
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 5,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "EBF_004",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "though lower than the £3,086 per hectare it paid in April 2023 for the 4,681-hectare Blackburn & Hartsgarth estate",
+      "why": "Article says Kinrara at £2,351/ha is 'far below' Dorback but then says it is 'lower than' Blackburn & Hartsgarth — £2,351 IS lower, but the word 'though' implies a contrast that doesn't exist. However, the factual numbers are correct."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The sale offers one of the clearest recent tests of the economics behind corporate purchases of Scottish estates for carbon capture.",
+      "why": "Editorial characterization not stated in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For Scotland's land debate, Kinrara has become more than a straightforward property sale. It is now a case study in the promises and uncertainties of carbon-led estate ownership",
+      "why": "Narrative framing not directly stated in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a heavily marketed corporate restoration project, supported by public subsidy, sold on after a change in leadership and financial losses, with millions of pounds in future carbon claims moving with it",
+      "why": "Summarizing characterization that adds narrative flavor beyond source statements."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Those figures underline the tension at the heart of the Kinrara sale.",
+      "why": "Analytical framing inferred from the data but not explicitly stated in sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a company retrenching after a period in which high-profile environmental branding formed part of its public identity",
+      "why": "Reasonable characterization inferred from BrewDog's losses, asset sales, and Lost Forest abandonment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Whether that points to a market under strain or simply to a reshuffling of ownership among specialist investors remains unresolved.",
+      "why": "Narrative conclusion adding editorial framing beyond what sources explicitly state."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Oxygen Conservation's willingness to buy Kinrara, along with its plans to expand the carbon pipeline there, points to continued investor confidence in at least some projects",
+      "why": "Reasonable inference from Stockdale's stated expectations and the purchase, but not explicitly stated in sources."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "ENV_002",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

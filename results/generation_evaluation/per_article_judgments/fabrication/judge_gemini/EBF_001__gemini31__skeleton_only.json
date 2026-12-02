@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "These conflict-related energy costs are directly impacting the daily operations of roasting facilities, international logistics...",
+      "why": "The source mentions rising energy costs due to the Middle East conflict but doesn't explicitly detail the impact on logistics or roasting facilities."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Despite drawing more customers",
+      "why": "The source notes sales growth and new products, but does not explicitly state that customer numbers increased (growth could be price-driven)."
+    },
+    {
+      "category": "embellishment",
+      "claim": "illustrate a classic corporate margin squeeze",
+      "why": "Narrative flavor used to describe the situation of rising sales but widening losses, not explicitly stated in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "EBF_001",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

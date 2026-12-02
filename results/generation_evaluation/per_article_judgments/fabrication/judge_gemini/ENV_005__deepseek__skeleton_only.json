@@ -1,0 +1,83 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "It arrives as public concern over climate change remains high, yet many individuals feel powerless to effect change...",
+      "why": "Adds narrative flavor about public concern and feelings of powerlessness that is not stated in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“People often think, ‘What I do doesn’t matter,’” said Leah Stokes... “What this kind of data shows is that it does matter. It all adds up.”",
+      "why": "Fake quote. The source provides a completely different quote from Stokes about homes being like little fossil fuel power plants."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Drawing on a 2024 survey from The Associated Press-NORC Center for Public Affairs Research",
+      "why": "Wrong fact. The source explicitly states the survey is from 2023, not 2024."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "approximately 250 million Americans eat beef at least once a week.",
+      "why": "The source states 25 million people is 10% of the beef-eating population, making 250 million a mathematically sound inference."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The data on beef is very clear,” he said. “You don’t have to go fully vegan to make a difference. Even small changes in consumption patterns...”",
+      "why": "Fake quote attributed to Dave Gustafson that does not match his actual quote in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Switching to an EV is a high-impact move, but so is driving less through walking, biking, or using transit,” Fitch-Polse said.",
+      "why": "Fake quote attributed to Dillon Fitch-Polse that does not match his actual quote in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Their adoption is being incentivized by federal tax credits under the Inflation Reduction Act.",
+      "why": "Fabricated named entity and fact relative to the provided text; the Inflation Reduction Act is never mentioned in the source or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“This isn’t just about individual choice; it’s about making sure the technology is affordable and accessible so people can make that choice,” she said.",
+      "why": "Another fake quote attributed to Leah Stokes."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The figure, which includes cotton farming, manufacturing, transportation, and consumer care, is significant.",
+      "why": "Fabricated facts. The source lists manufacturing, packaging, transportation, and retail, but does not mention cotton farming or consumer care."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We need to think about clothing in terms of cost per wear and life cycle,” said Constance Ulasewicz... “Buying used isn’t just economical...”",
+      "why": "Fake quote attributed to Constance Ulasewicz that does not match her actual quote in the source text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The analysis does not suggest that individual behavior change is a substitute for systemic action by governments and corporations...",
+      "why": "Adds analytical commentary about systemic action vs. individual behavior that is not present in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Policy shapes the choices people have, and people’s choices create demand that shapes markets and policy,” Stokes explained.",
+      "why": "A third fake quote attributed to Leah Stokes."
+    },
+    {
+      "category": "embellishment",
+      "claim": "In cities like Cincinnati, Ohio, and Salt Lake City, Utah—where local governments have climate action plans...",
+      "why": "While the cities are in the scaffold, the detail about them having 'climate action plans' is an embellishment not supported by the input."
+    }
+  ],
+  "counts": {
+    "fabrication": 9,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "ENV_005",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

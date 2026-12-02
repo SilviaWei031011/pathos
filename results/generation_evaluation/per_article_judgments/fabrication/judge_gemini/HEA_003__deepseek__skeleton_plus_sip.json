@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"The messaging has created major confusion,\" said Dr. Scott Rivkees",
+      "why": "The generation turns a paraphrase from the scaffold into a direct quote. The human source uses different wording."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The cuts to core CDC staffing have badly damaged routine reporting on illness and death,\" Plough added.",
+      "why": "The generation turns a paraphrase from the scaffold into a direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The CDC remains focused on measles prevention, treatment education, targeted public health interventions, and providing accurate public information,\" Nixon said.",
+      "why": "The generation alters the exact wording of the direct quote provided in the human source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The three measles deaths we know about imply the true number of infections is likely much higher than the roughly 1,100 officially tracked cases,\" Nuzzo said.",
+      "why": "The generation turns a paraphrase from the scaffold into a direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"It’s a relatively inexpensive way to fill information gaps,\" she noted",
+      "why": "The generation turns a paraphrase from the scaffold into a direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The administration has sought other ways to pull money from state and local health departments since Congress replenished the CDC's funding package,\" Plough said.",
+      "why": "The generation turns a paraphrase from the scaffold into a direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Herd immunity is what ends measles transmission,\" she said. \"If vaccination rates do not improve, the virus will continue to find susceptible individuals.\"",
+      "why": "The generation invents a direct quote by modifying a paraphrase from the scaffold."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "concentrated in communities with low vaccination rates",
+      "why": "Plausible inference based on the fact that 94% of cases are among unvaccinated people or those with unknown status."
+    },
+    {
+      "category": "embellishment",
+      "claim": "marking a grim milestone",
+      "why": "Flavor text adding narrative weight to the 1,100 cases figure."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The human toll of the outbreak continues to mount.",
+      "why": "Flavor text transitioning to the statistics about unvaccinated individuals."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For now, the American public is left with a fragmented picture of the epidemic.",
+      "why": "Flavor text summarizing the experts' concerns about surveillance and messaging."
+    }
+  ],
+  "counts": {
+    "fabrication": 7,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "HEA_003",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"It's consistent to support their legal asylum process while also supporting integrity measures for the migration system,\" Taylor said.",
+      "why": "This is a fabricated direct quote. The source article paraphrases Taylor differently and quotes him saying something else entirely."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Kon Karapanagiotidis described the bill as \"extremely alarming\"",
+      "why": "The source article quotes him calling it \"truly appalling,\" not \"extremely alarming.\" The scaffold uses \"extremely alarming\" but the human source says otherwise."
+    },
+    {
+      "category": "embellishment",
+      "claim": "\"The safeguards are insufficient,\" Steggall said, warning the measure was open to misuse.",
+      "why": "Steggall's actual quotes in the source are about it being \"racist\" and undermining the visa system; \"safeguards are insufficient\" is a paraphrase presented as a direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"This marks a further move to cut off access to asylum in Australia,\" Power said.",
+      "why": "The actual quote from Power is \"another step towards ending access to asylum in Australia\" — this is a misquote presented in quotation marks."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Hill told parliament the current system had a structural gap: once a visa was issued, the government had limited options if circumstances changed dramatically before the holder actually boarded a plane.",
+      "why": "This is a reasonable paraphrase/inference from Hill's statements but not directly stated in those terms."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The Iranian women's football team's situation has given that tension a human face.",
+      "why": "Editorial/narrative commentary not present in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The central tension the bill has exposed is unlikely to resolve cleanly.",
+      "why": "Editorial commentary/analysis not in the source materials."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "SOC_001",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

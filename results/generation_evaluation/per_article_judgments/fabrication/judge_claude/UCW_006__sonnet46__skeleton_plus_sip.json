@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"Iran was not willing to go far enough,\" Trump said in remarks in Texas on Friday",
+      "why": "The actual quote was 'don't want to quite go far enough. It's too bad.' This is presented as a direct quote but alters the wording."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The stalemate came as multiple governments began withdrawing diplomatic staff, issuing urgent travel warnings, and suspending airline service in the region — precautionary moves that underscored growing fears of a military escalation.",
+      "why": "The characterization of 'growing fears of military escalation' is editorial framing not directly stated in sources, though implied."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The IAEA's inability to confirm Iran's claims about the state of its enrichment program adds a significant layer of uncertainty to negotiations in which verification mechanisms are central.",
+      "why": "Editorial analysis/commentary not directly stated in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Whether those preparations reflect an accurate reading of the situation — or whether diplomacy will once again pull the region back from the edge — may become clearer when Rubio lands in Israel early next week.",
+      "why": "Speculative editorial conclusion not found in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "What is clear is that governments around the world are no longer treating escalation as a distant possibility.",
+      "why": "Editorial characterization not directly stated in sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Trump's public frustration and the cascade of precautionary diplomatic measures suggest the window for a negotiated outcome may be narrowing.",
+      "why": "Reasonable editorial inference from the facts presented, though not explicitly stated in sources."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "UCW_006",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

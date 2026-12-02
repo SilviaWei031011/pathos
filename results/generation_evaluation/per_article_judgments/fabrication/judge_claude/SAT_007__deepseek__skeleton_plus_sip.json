@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "leaked STFC council minutes...refer to a 'major transfer' of funding from curiosity-led research to 'priority programmes' and 'targeted strategic programmes'",
+      "why": "The source says 'major shift of funding from curiosity-driven research to priority areas and targeted programmes' — 'major transfer' and 'targeted strategic programmes' are inaccurate rewording."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The timing felt like a one-two punch",
+      "why": "Colorful editorial characterization not found in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "A bitter dispute over the future of British science has erupted",
+      "why": "Dramatic framing not directly stated in source, though a dispute is described."
+    },
+    {
+      "category": "embellishment",
+      "claim": "An Accounting Black Hole?",
+      "why": "Metaphorical section heading not supported by source language."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The Spectre of a Diminished Role",
+      "why": "Dramatic section heading not from source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The symbolism is potent",
+      "why": "Editorial commentary not in source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the promised funding cannot come soon enough",
+      "why": "Editorial closing sentiment not from source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The government insists it is protecting the seedcorn of discovery",
+      "why": "'Seedcorn of discovery' is a metaphor not found in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Researchers argue this makes it easier for funding to be effectively redirected without a formal change in policy",
+      "why": "Not explicitly stated in source but a plausible inference from the discussion of flexible university spending and opaque accounting."
+    },
+    {
+      "category": "fabrication",
+      "claim": "STFC, which funds particle physics, astronomy, and nuclear physics",
+      "why": "Nuclear physics is not mentioned as an STFC-funded area in the source; it is mentioned only in context of Onwurah's tracking question."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a deliberate decision to move money away from these fields",
+      "why": "Source says 'a choice to reduce that aspect of the budget' — 'deliberate decision' is a close paraphrase/inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "SAT_007",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

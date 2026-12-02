@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "the Conservatives have agreed to the retirement of an equivalent number of existing Conservative life peers.",
+      "why": "The source and scaffold state that 'some' life peers will retire, not an 'equivalent number' (which implies exactly 15)."
+    },
+    {
+      "category": "fabrication",
+      "claim": "his [Lord Salisbury's] automatic right to participate in the legislative process will be extinguished by the new law, alongside the rest of the 92",
+      "why": "The source explicitly states that Lord Salisbury retired from the house in 2017, meaning he is not among the 92 peers losing their seats to the new law."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Because life peers are appointed for their own lifetimes and their titles do not pass to their heirs upon death",
+      "why": "This is a factual definition of life peerages used to explain the compromise, though not explicitly detailed in the source texts."
+    },
+    {
+      "category": "embellishment",
+      "claim": "drawing a line under a constitutional arrangement that has defined the upper chamber of the Palace of Westminster for generations.",
+      "why": "Adds narrative flavor about the historical significance of the change without contradicting the source material."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 45,
+  "_meta": {
+    "article_id": "POL_008",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

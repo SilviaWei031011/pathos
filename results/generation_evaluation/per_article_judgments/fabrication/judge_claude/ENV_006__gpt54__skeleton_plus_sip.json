@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "In Nashville, Tennessee, for example, a Department of Transportation truck was photographed on Jan. 22 applying salt brine to a roadway ahead of a winter storm expected over the weekend.",
+      "why": "No mention of Nashville, a DOT truck, Jan. 22, or any specific photograph in the scaffold or human source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The Nashville Department of Transportation's use of salt brine ahead of an expected storm illustrates another strategy experts often emphasize: timing.",
+      "why": "Nashville DOT event is entirely fabricated; not present in any source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "If snow is allowed to compact under foot or vehicle traffic, it can bond more firmly to pavement and become harder to remove.",
+      "why": "Plausible general knowledge but not stated in the scaffold or human source article."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "removing snow mechanically can reduce how much chemical treatment is needed afterward",
+      "why": "Reasonable inference from the advice to shovel multiple times during storms, but not explicitly stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "That claim reflects a broader push in the deicing market toward products marketed as gentler on infrastructure and ecosystems",
+      "why": "Characterization of a 'broader push in the deicing market' is not supported by the source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "trying to achieve that standard in every storm can lead to overapplication, especially with salt, increasing runoff and damage without necessarily improving safety proportionally",
+      "why": "Reasonable inference from Orr's advice about over-application, but the proportional safety claim is not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Applying treatment before precipitation or before ice bonds to pavement can improve performance and may reduce the amount needed later.",
+      "why": "General winter maintenance knowledge but not stated in the scaffold or source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "calcium magnesium acetate",
+      "why": "The source says 'calcium manganese acetate,' not 'calcium magnesium acetate.' These are different chemical compounds."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 52,
+  "_meta": {
+    "article_id": "ENV_006",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

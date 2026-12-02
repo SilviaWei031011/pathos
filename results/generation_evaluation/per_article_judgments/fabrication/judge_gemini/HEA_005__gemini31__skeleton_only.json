@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "shifting the paradigm from chronic disease management to a single, permanent genetic intervention.",
+      "why": "Adds narrative flavor about a paradigm shift, which is not explicitly stated but aligns with the source's description of a one-time fix."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Dr. Luke Laffin and Dr. Steven Nissen are described as experts who are 'closely watching these developments.'",
+      "why": "The source states they actually oversaw the ANGPTL3 study; describing them merely as experts 'closely watching' is a narrative reframing of their role."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "UT Southwestern Medical Center represents the 'rigorous clinical ecosystem evaluating the viability of these therapies.'",
+      "why": "The source notes UT Southwestern discovered the PCSK9 mutation, making it a plausible inference that they are part of the broader ecosystem evaluating this."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "HEA_005",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"We're going to have a debate that will allow the American people to see where everybody stands,\" Senate Majority Leader John Thune (R-S.D.) told reporters Tuesday.",
+      "why": "This direct quote is not found in the source article or scaffold. Thune's actual quotes were about putting Democrats 'on the record' and 'how it ends remains to be seen.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Any Republican that votes against the SAVE America Act will lose my endorsement!\" Trump posted on social media Tuesday morning.",
+      "why": "The actual quote was 'I WILL NEVER (EVER!) ENDORSE ANYONE WHO VOTES AGAINST SAVE AMERICA!!!' - this is a fabricated paraphrase presented as a direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "he said the bill would \"secure\" the midterms and warned of \"serious consequences\" if it did not pass",
+      "why": "Trump actually said 'It'll guarantee the midterms' and 'big trouble' - 'secure' and 'serious consequences' are fabricated quotes."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Lee also suggested Trump's judgment of the Senate effort would hinge on whether Republicans appeared to have made \"the maximum possible effort.\"",
+      "why": "The actual quote was 'we gave it everything we have' - 'the maximum possible effort' is a fabricated quote attributed to Lee."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We are not opposed to voter identification,\" Senate Democratic Leader Chuck Schumer (N.Y.) said Tuesday. \"This bill is about something very different: using the guise of voter ID to remove large numbers of people from the voter rolls before they can even cast a ballot.\"",
+      "why": "This is a fabricated direct quote. Schumer's actual words were different: 'this is about purging the voter rolls in a massive way, so you never even get the chance to show a voter ID.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "Trump said Monday he would not sign a bipartisan housing bill",
+      "why": "The sources say Trump conditioned signing other legislation on SAVE Act passage but do not specify he said this on Monday specifically."
+    },
+    {
+      "category": "embellishment",
+      "claim": "As speeches droned on into Tuesday evening",
+      "why": "No source material describes speeches 'droning on into Tuesday evening' - this is narrative embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a theatrical legislative maneuver aimed at placating former President Donald Trump's demands",
+      "why": "Calling it 'theatrical' and 'placating' is editorial characterization not in the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Murkowski...offered no immediate public explanation for her vote against opening debate",
+      "why": "The sources don't mention whether Murkowski offered an explanation or not."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "who has clashed with Trump before",
+      "why": "Not stated in sources but is widely known public knowledge about Murkowski."
+    },
+    {
+      "category": "embellishment",
+      "claim": "in a political era where the act of fighting often outweighs the outcome, Republicans are betting that the fight itself is the point",
+      "why": "Editorial commentary/analysis not directly supported by source material."
+    }
+  ],
+  "counts": {
+    "fabrication": 6,
+    "reasonable_inference": 1,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 62,
+  "_meta": {
+    "article_id": "POL_006",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

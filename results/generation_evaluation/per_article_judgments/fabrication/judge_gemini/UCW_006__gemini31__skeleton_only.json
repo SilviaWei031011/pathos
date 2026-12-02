@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "His agenda is expected to include deep consultations with Israeli Prime Minister Benjamin Netanyahu",
+      "why": "The source notes Rubio's visit to Israel and Netanyahu's stance on Iran, making a meeting between the two a highly plausible assumption for an editor."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "coordinated U.S. and Israeli military strikes",
+      "why": "The source mentions 'U.S. and Israeli strikes' during the war, making it a reasonable inference that they were coordinated."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "shuttling between the delegations",
+      "why": "The source states Oman is mediating 'indirect talks,' which inherently implies a mediator shuttling between the two sides."
+    },
+    {
+      "category": "embellishment",
+      "claim": "advising them to leave the country immediately",
+      "why": "The source states China advised its citizens to leave Iran, but does not specify that the warning said to do so 'immediately'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "keeping a narrow window open for a potential resolution",
+      "why": "This is narrative flavor added to describe Trump's decision to allow negotiations to continue despite his dissatisfaction."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "UCW_006",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

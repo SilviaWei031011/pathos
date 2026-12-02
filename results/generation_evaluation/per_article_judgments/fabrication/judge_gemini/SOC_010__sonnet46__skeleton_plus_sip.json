@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Researchers... are pushing back against one of romance's most enduring beliefs — and their timing, arriving on Valentine's Day, is deliberate.",
+      "why": "The source states the article/review was prompted by Valentine's Day, not that the researchers deliberately timed their decades of studies for the holiday."
+    },
+    {
+      "category": "embellishment",
+      "claim": "It is an idea that has sold billions of greeting cards",
+      "why": "Adds narrative flavor about the commercial impact of the soulmate idea that is not found in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Earlier European conceptions of love were less tied to exclusivity and sexuality,\" Swami has noted.",
+      "why": "Fabricates a direct quote by paraphrasing the source's description of Swami's views on early European love."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Plato recorded it as a playful speech at a dinner party, not a cosmological fact.",
+      "why": "Introduces external historical context about Plato's Symposium that was not provided in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Some people misread intense chemistry and inconsistency as destiny,\" Pavitt has said, \"when it may reflect unhealthy emotional patterns and anxiety.\"",
+      "why": "Converts an indirect paraphrase from the scaffold into a fabricated direct quote attributed to Pavitt."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 0,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "SOC_010",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "prompting intense scrutiny of the federal containment strategy",
+      "why": "The scaffold says 'prompting scrutiny' but 'intense' is an embellishment not directly supported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "In the absence of a robust, highly visible national campaign, local officials have had to shoulder the primary burden of outbreak management",
+      "why": "This framing is not explicitly stated in the source; it is an editorial inference/embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Federal health officials have pushed back aggressively against the narrative",
+      "why": "The word 'aggressively' is not supported by the source; the spokesperson simply called claims 'entirely inaccurate'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the growing public alarm",
+      "why": "Neither the scaffold nor the source article mentions 'public alarm' explicitly."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "bypassing the delays inherent in traditional clinical reporting",
+      "why": "The source discusses wastewater as a substitute for lagging clinical detection; this is a reasonable paraphrase/inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "this administrative bottleneck has contributed to significant delays",
+      "why": "Calling it an 'administrative bottleneck' is editorial characterization not in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "if the structural damage to the surveillance network will take additional time to repair",
+      "why": "Not explicitly stated but reasonably inferred from experts' concerns about whether restored funding suffices."
+    },
+    {
+      "category": "embellishment",
+      "claim": "fueling concerns that the agency was not treating the escalating caseload with the necessary urgency",
+      "why": "Plough's quote implies this but the specific phrasing is editorial embellishment."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 6
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "HEA_003",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

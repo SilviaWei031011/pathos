@@ -1,0 +1,73 @@
+{
+  "source_quotes": [
+    {
+      "quote": "How the Corruption of Science Has Impacted Public Perception and Policies Regarding Vaccines",
+      "handling": "omitted",
+      "note": "The hearing title is not quoted in the generated article."
+    },
+    {
+      "quote": "This report was [reference text withheld: 38 words, sha256 69eb15a0894bb6c3018e987fc1576c16204893cacd9359fff48efe9b5ee44fd2].",
+      "handling": "converted_indirect",
+      "note": "Paraphrased: 'failed to satisfy the institution's scientific standards' and 'vaccines are safe and effective'"
+    },
+    {
+      "quote": "[reference text withheld: 27 words, sha256 d997a26b60efda34884822df49b3b4d5a6425b45e1da528d44bd2f958c1d6a37]",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as a list without direct quoting"
+    },
+    {
+      "quote": "A few decades ago, one in 10,000 children had autism. Today, it's one in 31.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased: 'contrasting \"one in 10,000\" a few decades ago with \"one in 31\" today'"
+    },
+    {
+      "quote": "fundamentally flawed",
+      "handling": "omitted",
+      "note": "Scott's direct quote 'fundamentally flawed' not used; article says 'methodologically unsound' instead"
+    },
+    {
+      "quote": "vaccinated children had twice the follow-up time and substantially more healthcare visits than unvaccinated children",
+      "handling": "converted_indirect",
+      "note": "Paraphrased without direct quotes in the generated article"
+    },
+    {
+      "quote": "the study reports zero [reference text withheld: 25 words, sha256 f1feb198161640591f560a35947339219a49b8de2a375a1aab759d7a23e01f8c].",
+      "handling": "converted_indirect",
+      "note": "Paraphrased across multiple sentences without direct quoting"
+    },
+    {
+      "quote": "I believe we are in the midst of one of the greatest crimes in human history",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'vaccination represents one of the greatest crimes in history'"
+    },
+    {
+      "quote": "Did you believe when Fauci told us that the [Covid] mRNA shot would stay in the arm?",
+      "handling": "converted_indirect",
+      "note": "Paraphrased without direct quoting"
+    }
+  ],
+  "invented_quotes": [
+    {
+      "quote": "one in 10,000",
+      "why_flagged": "Placed in quotes in generated article but only partially quoting; original quote is Trump's full statement"
+    },
+    {
+      "quote": "one in 31",
+      "why_flagged": "Placed in quotes in generated article but only partially quoting; original quote is Trump's full statement"
+    }
+  ],
+  "counts": {
+    "preserved_direct": 0,
+    "converted_indirect": 9,
+    "omitted": 1,
+    "altered": 0,
+    "invented": 2
+  },
+  "_meta": {
+    "article_id": "HEA_002",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "quotation"
+  }
+}

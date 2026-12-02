@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Whether the revised headline becomes a political boon — showing a less severe starting point — or a liability — inviting accusations that the government is moving the goalposts — will depend on how the change is communicated",
+      "why": "Speculative political analysis not present in source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The timing is awkward for ministers",
+      "why": "Editorial characterization not stated in source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "it is why the revisions are expected to reach back to 2018, the earliest year for which such linkage is possible",
+      "why": "The source says revisions go back to 2018 and the law was passed in 2018, but doesn't explicitly say 2018 is the earliest linkage year."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a problem that, by every account on all sides, continues to define the lives of millions of children across the UK",
+      "why": "Rhetorical flourish not directly supported by source quotes."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "he used that conclusion to mount a broader critique of the way poverty is measured",
+      "why": "Reasonable characterization of Gregg's statements but framing language not in source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the IFS had already warned of 'substantial uncertainty'",
+      "why": "The source says 'considerable uncertainty', not 'substantial uncertainty'."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "SOC_007",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

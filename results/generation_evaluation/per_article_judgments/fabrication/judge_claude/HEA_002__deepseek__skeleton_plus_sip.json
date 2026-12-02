@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Senator Ron Johnson (R-Wis.)",
+      "why": "The state abbreviation '(R-Wis.)' is not stated in the scaffold or source article; it is factually correct but not provided in inputs."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The authors were afraid of losing their jobs if this paper was published,\" Siri testified.",
+      "why": "This is presented as a direct quote from Siri, but no such exact quote appears in the source article or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"was not published because it failed to satisfy its scientific standards.\"",
+      "why": "The actual quote from Henry Ford Health uses 'did not meet the rigorous scientific standards we demand'; this is a misquote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"If you see the doctor more, you're more likely to be diagnosed,\" Scott said.",
+      "why": "This direct quote is not found in the source article or scaffold; it appears to be fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Senator Richard Blumenthal (D-Conn.)",
+      "why": "The party and state '(D-Conn.)' are not provided in the scaffold or source article, though factually correct."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The hearing ultimately underscored a persistent cycle in the vaccine debate",
+      "why": "Editorial/analytical framing not present in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "in an era of deep distrust",
+      "why": "Characterization not supported by source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "which Rogers did not directly answer",
+      "why": "Source says audience members applauded but doesn't explicitly say Rogers answered or didn't; this is an inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "became a forum for clashing narratives on vaccine safety",
+      "why": "Narrative framing language not in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The hearing did not note that after widespread vaccination, measles cases and deaths in the U.S. fell to nearly zero",
+      "why": "Source says the chart stopped in 1960 and provides post-vaccine context, but doesn't explicitly say the hearing itself failed to note this."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Dr. Jake Scott",
+      "why": "The title 'Dr.' is not used in the source article, though it's a reasonable assumption for a physician."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"sensitivity analyses\" (as a direct quote from Siri)",
+      "why": "The source says Siri 'claimed the authors ran sensitivity analyses' but doesn't present it as a direct quote."
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 28,
+  "_meta": {
+    "article_id": "HEA_002",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

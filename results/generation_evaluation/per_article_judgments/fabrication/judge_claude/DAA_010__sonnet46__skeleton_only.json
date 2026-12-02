@@ -1,0 +1,83 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "forcing more than 20,000 people from their homes in France, Spain and Morocco alone",
+      "why": "The sources give 16,000 (France) + 3,200 (Spain) + 1,300 (Morocco) = 20,500, but the article rounds to '20,000' and says 'alone', inflating the framing beyond stated figures."
+    },
+    {
+      "category": "fabrication",
+      "claim": "reported to be intensifying as of 18 July 2022",
+      "why": "The specific date '18 July 2022' is not stated in the scaffold or source article. The scaffold says 'mid-July 2022' without a specific date."
+    },
+    {
+      "category": "embellishment",
+      "claim": "fires continued to spread through pine forests that line France's Atlantic coast",
+      "why": "Pine forests are not mentioned in the source or scaffold; this is added descriptive detail."
+    },
+    {
+      "category": "embellishment",
+      "claim": "after weeks of abnormal heat",
+      "why": "The source says 'since Tuesday' for the current heatwave; 'weeks' is unsupported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "this summer one of the most dangerous on record for the Iberian Peninsula",
+      "why": "Not stated in the source or scaffold; editorial characterization without support."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the catastrophic blazes that killed dozens in Attica in 2018",
+      "why": "The Attica fires occurred in 2018 and killed over 100 people, but this event is not mentioned in the source or scaffold — it is fabricated context."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The Po basin, which accounts for a substantial share of Italy's agricultural output, has been suffering from one of its worst droughts in decades",
+      "why": "The source only says the Po is reduced to a trickle; agricultural output share and 'worst in decades' are unsupported additions."
+    },
+    {
+      "category": "embellishment",
+      "claim": "warming temperatures destabilise the permafrost and ice that bind the mountain's upper slopes together",
+      "why": "The source mentions 'exceptional climatic conditions' and rockfall risk but does not specify permafrost destabilization."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the fire season in the Mediterranean region grow longer and more destructive with each passing year",
+      "why": "Not stated in the source; general climate narrative added without direct support."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "thousands of firefighters deployed across the region",
+      "why": "The source says Darmanin praised firefighters' 'remarkable courage' and thousands deployed across Mediterranean; reasonable inference for France."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the conditions for fire to spread remain acute, and authorities have made clear that further evacuations cannot be ruled out",
+      "why": "Scaffold says fires remained active and new heat records predicted; reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "many of them in the middle of the summer holiday season",
+      "why": "Implied by campsite/tourist references but not explicitly stated as a characterization of evacuees."
+    },
+    {
+      "category": "embellishment",
+      "claim": "swept across southern Europe and the Mediterranean on Monday",
+      "why": "The source does not say fires swept on Monday specifically; Monday is referenced only for predicted heat records and UK temperatures."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 2,
+    "embellishment": 8
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "DAA_010",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

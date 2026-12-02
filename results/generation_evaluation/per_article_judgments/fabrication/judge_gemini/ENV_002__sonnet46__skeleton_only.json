@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "made the kind of announcement that had become familiar from the company: bold, green, and conspicuously branded",
+      "why": "Adds narrative flavor about the company's typical announcement style, which is plausible given their 'punk' branding but not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the estate has changed hands with considerably less fanfare",
+      "why": "Narrative contrast added for stylistic effect; not explicitly detailed in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "through planning frameworks",
+      "why": "The source mentions grants and carbon code certification, but does not specifically mention planning frameworks."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The article does not report direct or immediate effects on residents near the Kinrara estate",
+      "why": "This is a meta-reference accidentally carried over from the scaffold's 'human_impact' section, breaking the fourth wall of the generated article."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "less as agricultural or sporting land",
+      "why": "The source mentions 'sporting estates', making the inclusion of 'agricultural' a reasonable inference for traditional Highland land use."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "ENV_002",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

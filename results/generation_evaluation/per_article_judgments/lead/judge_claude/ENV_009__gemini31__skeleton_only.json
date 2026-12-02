@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": true,
+    "where": true,
+    "why": false,
+    "how": false
+  },
+  "matches_human_lead_type": false,
+  "differences_vs_human": "Human lead is a soft/explanatory intro defining El Niño/La Niña broadly. Generated lead fabricates a specific NOAA announcement with concrete timing (2026) not in the source, making it a hard news lead with potentially hallucinated details.",
+  "quality_0_to_100": 30,
+  "notes": "Likely hallucinated NOAA announcement and 2026 forecast. Overly specific claims not grounded in source. Doesn't match human's general explainer tone.",
+  "_meta": {
+    "article_id": "ENV_009",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

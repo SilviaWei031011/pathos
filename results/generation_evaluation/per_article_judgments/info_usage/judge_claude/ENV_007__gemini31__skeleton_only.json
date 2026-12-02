@@ -1,0 +1,155 @@
+{
+  "elements": [
+    {
+      "field": "headline_event",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "date_or_period",
+      "classification": "used_modified",
+      "note": "Article says 'January 2026' instead of 2025"
+    },
+    {
+      "field": "primary_location",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "secondary_locations[0] (Canada)",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "secondary_locations[1] (Brazil)",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "secondary_locations[2] (China)",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "secondary_locations[3] (Europe)",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "core_actors[0] (Gary Bull)",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "core_actors[1] (Ashley Jordan)",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "core_actors[2] (Kory Russel)",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "core_actors[3] (Ronalds Gonzalez)",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "core_actors[4] (Mark Pitts)",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "core_actors[5] (Environmental Paper Network)",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "core_actors[6] (NRDC)",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "core_actors[7] (Forest Stewardship Council)",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "core_actors[8] (Sustainable Forestry Initiative)",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "core_actors[9] (Kimberly-Clark Corporation)",
+      "classification": "omitted",
+      "note": "Not mentioned by name in the article"
+    },
+    {
+      "field": "core_actors[10] (Georgia-Pacific)",
+      "classification": "omitted",
+      "note": "Not mentioned by name in the article"
+    },
+    {
+      "field": "trigger",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "key_developments[0] (conventional TP production)",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "key_developments[1] (Environmental Paper Network calculation)",
+      "classification": "omitted",
+      "note": "Specific stats (1B gallons, 1.6M trees) omitted"
+    },
+    {
+      "field": "key_developments[2] (recycled materials and chlorine-free)",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "key_developments[3] (NRDC Issue with Tissue report, top brands)",
+      "classification": "used_modified",
+      "note": "Top brand names omitted from article"
+    },
+    {
+      "field": "key_developments[4] (bamboo TP China study)",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "key_developments[5] (bamboo TP renewable energy)",
+      "classification": "omitted",
+      "note": "Renewable energy finding not mentioned"
+    },
+    {
+      "field": "key_developments[6] (AF&PA emissions reductions)",
+      "classification": "used_modified",
+      "note": "Kimberly-Clark and Georgia-Pacific not named"
+    },
+    {
+      "field": "key_developments[7] (bidets as alternative, $30-$600)",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "institutional_responses[0] (NRDC annual grades)",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "institutional_responses[1] (FSC and SFI certifications)",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "institutional_responses[2] (AF&PA sustainability focus)",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "human_impact",
+      "classification": "used_modified",
+      "note": "Higher costs mentioned; plumber noted; specifics less detailed"
+    },
+    {
+      "field": "unresolved",
+      "classification": "used_modified",
+      "note": "Price uncertainty covered; bamboo context-dependency omitted"
+    }
+  ],
+  "counts": {
+    "used_faithfully": 21,
+    "used_modified": 5,
+    "omitted": 4,
+    "not_applicable": 0
+  },
+  "overall_faithfulness_0_to_100": 75,
+  "_meta": {
+    "article_id": "ENV_007",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "info_usage"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "into kitchens, school bags, pediatricians' waiting rooms and birthday-cake planning",
+      "why": "\"school bags\" and \"pediatricians' waiting rooms\" are not mentioned in the source material; these are embellished examples."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The benefit, she suggested, lies less in any single answer the chatbot produces than in the mental space it clears.",
+      "why": "This interpretive framing is not attributed to Bhasin in the source material; it is an editorial embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "users are routinely editing, translating or simply discarding AI outputs",
+      "why": "The source mentions one example of culturally mismatched output; 'routinely editing, translating or discarding' is unsupported embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "photographs of school letters",
+      "why": "No mention of photographs of school letters being shared with chatbots in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "home addresses",
+      "why": "The source mentions 'location' generally but not specifically 'home addresses' being typed into chatbots."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a user base that has quietly claimed the technology as its own",
+      "why": "Reasonable editorial inference from the trend described, though not explicitly stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "listed the ingredients she had on hand",
+      "why": "Source says she asked ChatGPT to plan meals 'with what she had in the pantry' but doesn't say she listed ingredients explicitly."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Within seconds, the chatbot returned a neat table",
+      "why": "The speed ('within seconds') and 'neat' description are not in the source material."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 7
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "SAT_010",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

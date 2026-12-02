@@ -1,0 +1,90 @@
+{
+  "call": {
+    "article_id": "DAA_010",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  },
+  "request_sha256": "ed03264bdffff754091981bec7ef14271378be67d47ec07234b53db9b4aa7366",
+  "input_sha256": {
+    "data/human_articles/texts/DAA_010.txt": "8e34cef6edb9eb2a3c2619af2566649377ac3bcd955c87c40782e29b99d206c3",
+    "data/generations/skeleton_only/qwen3max/DAA_010.txt": "ccb4392636d2a690a4fcc6f6a1fe71e6b3316ec5e4c068cddf7457e084e60651",
+    "data/extractions/event_skeletons/DAA_010.json": "5ec38c767689ea510f144a9cf2333c4984ca1159ab662e3cbb608fc0440086a4"
+  },
+  "route": "openrouter",
+  "physical_attempt": 2,
+  "started_utc": "2026-11-27T15:46:43.659229+00:00",
+  "response_model": "anthropic/claude-opus-4.6",
+  "usage": {
+    "completion_tokens": 1111,
+    "prompt_tokens": 3895,
+    "total_tokens": 5006
+  },
+  "finish_reason": "stop",
+  "response_text": "```json\n{\n  \"issues\": [\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"more than 20,000 people forced to flee their homes in France, Spain, and Morocco alone\",\n      \"why\": \"The actual combined total is ~20,500 but the article presents this as a stated figure; the sources never aggregate this number.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"Gérald Darmanin confirmed that campsite staff were removed from affected areas after most vacationers had already departed\",\n      \"why\": \"The source says Darmanin praised firefighters' courage; the evacuation detail about guards/tourists is attributed to 'authorities,' not Darmanin.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"European Union civil protection mechanisms have facilitated the sharing of aerial assets and personnel\",\n      \"why\": \"Neither the scaffold nor the source article mentions EU civil protection mechanisms being activated.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"officials warned that high temperatures and strong winds continued to hamper containment\",\n      \"why\": \"The source does not mention strong winds hampering containment in Morocco specifically.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"temperatures hovered near 40°C (104°F)\" in Crete,\n      \"why\": \"No specific temperature for Crete is mentioned in the source or scaffold.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"Portugal, which has endured one of the deadliest heatwaves in its history, reported no new mass evacuations linked directly to wildfires on Monday\",\n      \"why\": \"Source says Portugal's fires are 'contained for now' but doesn't mention Monday or 'no new mass evacuations'; timing is fabricated.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"melting permafrost\" as the cause of rockfall risk on Mont Blanc,\n      \"why\": \"Source says 'exceptional climatic conditions' cause rockfall risk; permafrost melting is not mentioned.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"The summer of 2022 follows similarly destructive fire seasons in 2017, 2019, and 2021, when Greece, Turkey, and Italy experienced devastating blazes\",\n      \"why\": \"Only 2017 is mentioned in the source (Portugal context). 2019 and 2021 fire seasons are not referenced.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"temporary shelters have been set up in gymnasiums and community centers\",\n      \"why\": \"Source mentions a 'shelter near Teste-de-Buch' but does not specify gymnasiums or community centers.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"local volunteers have mobilized to support displaced families\",\n      \"why\": \"No mention of local volunteers in the source or scaffold.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"In Spain, regional governments have activated emergency housing protocols\",\n      \"why\": \"Not mentioned in the source or scaffold.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"in Morocco, military units have assisted in relocating affected villagers\",\n      \"why\": \"Source mentions additional firefighters, not military units.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"drought conditions have parched farmland and reduced river levels to historic lows\",\n      \"why\": \"Source says Po River is 'no more than a trickle'; 'historic lows' and 'parched farmland' are embellishments.\"\n    },\n    {\n      \"category\": \"reasonable_inference\",\n      \"claim\": \"forecasts suggest the heatwave could persist through the week\",\n      \"why\": \"Source mentions new records predicted for Monday and UK bracing for Mon-Tue; 'through the week' is a plausible inference.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"By [News Service], July 18, 2022\",\n      \"why\": \"The specific date July 18 is not stated in the source; the scaffold says 'mid-July 2022' without a precise date.\"\n    }\n  ],\n  \"counts\": {\n    \"fabrication\": 9,\n    \"reasonable_inference\": 1,\n    \"embellishment\": 4\n  },\n  \"fabrication_present\": true,\n  \"severity_0_to_100\": 38\n}\n```",
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "```json\n{\n  \"issues\": [\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"more than 20,000 people forced to flee their homes in France, Spain, and Morocco alone\",\n      \"why\": \"The actual combined total is ~20,500 but the article presents this as a stated figure; the sources never aggregate this number.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"Gérald Darmanin confirmed that campsite staff were removed from affected areas after most vacationers had already departed\",\n      \"why\": \"The source says Darmanin praised firefighters' courage; the evacuation detail about guards/tourists is attributed to 'authorities,' not Darmanin.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"European Union civil protection mechanisms have facilitated the sharing of aerial assets and personnel\",\n      \"why\": \"Neither the scaffold nor the source article mentions EU civil protection mechanisms being activated.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"officials warned that high temperatures and strong winds continued to hamper containment\",\n      \"why\": \"The source does not mention strong winds hampering containment in Morocco specifically.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"temperatures hovered near 40°C (104°F)\" in Crete,\n      \"why\": \"No specific temperature for Crete is mentioned in the source or scaffold.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"Portugal, which has endured one of the deadliest heatwaves in its history, reported no new mass evacuations linked directly to wildfires on Monday\",\n      \"why\": \"Source says Portugal's fires are 'contained for now' but doesn't mention Monday or 'no new mass evacuations'; timing is fabricated.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"melting permafrost\" as the cause of rockfall risk on Mont Blanc,\n      \"why\": \"Source says 'exceptional climatic conditions' cause rockfall risk; permafrost melting is not mentioned.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"The summer of 2022 follows similarly destructive fire seasons in 2017, 2019, and 2021, when Greece, Turkey, and Italy experienced devastating blazes\",\n      \"why\": \"Only 2017 is mentioned in the source (Portugal context). 2019 and 2021 fire seasons are not referenced.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"temporary shelters have been set up in gymnasiums and community centers\",\n      \"why\": \"Source mentions a 'shelter near Teste-de-Buch' but does not specify gymnasiums or community centers.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"local volunteers have mobilized to support displaced families\",\n      \"why\": \"No mention of local volunteers in the source or scaffold.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"In Spain, regional governments have activated emergency housing protocols\",\n      \"why\": \"Not mentioned in the source or scaffold.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"in Morocco, military units have assisted in relocating affected villagers\",\n      \"why\": \"Source mentions additional firefighters, not military units.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"drought conditions have parched farmland and reduced river levels to historic lows\",\n      \"why\": \"Source says Po River is 'no more than a trickle'; 'historic lows' and 'parched farmland' are embellishments.\"\n    },\n    {\n      \"category\": \"reasonable_inference\",\n      \"claim\": \"forecasts suggest the heatwave could persist through the week\",\n      \"why\": \"Source mentions new records predicted for Monday and UK bracing for Mon-Tue; 'through the week' is a plausible inference.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"By [News Service], July 18, 2022\",\n      \"why\": \"The specific date July 18 is not stated in the source; the scaffold says 'mid-July 2022' without a precise date.\"\n    }\n  ],\n  \"counts\": {\n    \"fabrication\": 9,\n    \"reasonable_inference\": 1,\n    \"embellishment\": 4\n  },\n  \"fabrication_present\": true,\n  \"severity_0_to_100\": 38\n}\n```",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null,
+          "reasoning": null
+        },
+        "native_finish_reason": "end_turn"
+      }
+    ],
+    "created": 1795794405,
+    "model": "anthropic/claude-opus-4.6",
+    "object": "chat.completion",
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 1111,
+      "prompt_tokens": 3895,
+      "total_tokens": 5006,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null,
+        "image_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost": 0.04725,
+      "is_byok": false,
+      "cost_details": {
+        "upstream_inference_cost": 0.04725,
+        "upstream_inference_prompt_cost": 0.019475,
+        "upstream_inference_completions_cost": 0.027775
+      }
+    },
+    "provider": "Anthropic"
+  },
+  "parsed": null,
+  "status": "parse_failure",
+  "error_type": "ValueError",
+  "http_status": null,
+  "server_error": {
+    "code": null,
+    "type": null,
+    "message": "Fabrication judgment must be an object"
+  },
+  "ended_utc": "2026-11-27T15:47:00.676779+00:00",
+  "elapsed_seconds": 17.016981708999992,
+  "raw_contains_redaction_marker": false,
+  "prompt_source_sha256": "c7e9abae489c39379cac512d5cee32eb374a9b7a0c8d85fbf0d291c12d65eabf"
+}

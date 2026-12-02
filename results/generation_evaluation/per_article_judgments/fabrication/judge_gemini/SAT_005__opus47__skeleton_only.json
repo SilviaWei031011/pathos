@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "The FBI ultimately gained access through a third-party method, and the legal showdown was set aside without a definitive court ruling.",
+      "why": "The source text mentions the 2016 San Bernardino dispute but does not state how it was resolved or that the FBI used a third-party method."
+    },
+    {
+      "category": "embellishment",
+      "claim": "That distinction, long recognized by courts wrestling with the Fifth Amendment implications of forced device unlocking, proved pivotal.",
+      "why": "The source notes that passcodes are harder to compel than biometrics, but does not mention the Fifth Amendment or courts wrestling with it."
+    },
+    {
+      "category": "embellishment",
+      "claim": "journalists covering sensitive beats, human rights workers, dissidents and government officials among them.",
+      "why": "The source says the feature is for individuals targeted 'because of who they are or what they do,' but does not list these specific professions."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Wired connections to a computer or accessory are blocked when the iPhone is locked, a change that has particular relevance for forensic tools...",
+      "why": "Inferred from the source's mention of 'tighter restrictions on connecting your phone or computer... to other computers and accessories.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Tools used by law enforcement to pull data from iPhones often depend on exploiting vulnerabilities reached through the device's wired interface.",
+      "why": "A plausible technical inference explaining why restricting connections to other computers complicates forensic extraction."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Press freedom advocates have long warned that searches and seizures of journalists' devices threaten the confidentiality of sources...",
+      "why": "Adds external context about press freedom advocates and source confidentiality not present in the provided text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Courts in various jurisdictions have treated compelled disclosure of a passcode differently from compelled use of a fingerprint or face scan...",
+      "why": "Expands on the source's mention of passcodes vs. biometrics by adding external legal context about court jurisdictions and testimony."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "SAT_005",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

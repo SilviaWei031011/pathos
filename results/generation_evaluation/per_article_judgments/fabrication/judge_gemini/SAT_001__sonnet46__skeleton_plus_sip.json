@@ -1,0 +1,28 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The guidance was an acknowledgment of how completely the situation had slipped beyond the company's control.",
+      "why": "Adds dramatic narrative flavor about the company's loss of control that is not explicitly stated in the source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "many of them workers who depend on app-based services for basic daily functions",
+      "why": "Infers that the foreign nationals are workers reliant on these apps, which is a plausible deduction from the provided demographics and app usage."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "SAT_001",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

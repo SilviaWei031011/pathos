@@ -1,0 +1,28 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "overwhelmed hospitals",
+      "why": "The source text mentions widespread destruction and casualties but does not specifically state that hospitals were overwhelmed."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The disruption to communication networks has made it extraordinarily difficult for authorities to account for all foreign nationals",
+      "why": "The text mentions individuals being cut off, having no power, and being feared missing, making this a plausible deduction for the authorities' challenges."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "DAA_008",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

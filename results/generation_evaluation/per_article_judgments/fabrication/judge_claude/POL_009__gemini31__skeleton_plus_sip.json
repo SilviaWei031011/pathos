@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "a bitter dispute over a severance payment",
+      "why": "Characterizing it as 'bitter' is not supported by the sources; they describe a dispute but not its emotional tone."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Mandelson's exceptional political experience",
+      "why": "Starmer said 'unrivalled experience' per the human source; the scaffold says 'exceptional experience'. 'Exceptional' vs 'unrivalled' is a misquote."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Donald Trump's incoming administration",
+      "why": "The sources don't specify Trump's administration was 'incoming' at the time of appointment; this is inferred from context."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Mandelson's tenure in Washington proved short-lived",
+      "why": "Plausible inference from the timeline (appointed late Dec 2024, sacked Sep 2025) but not explicitly stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The 147 pages represent only a fraction of the paper trail",
+      "why": "Sources say thousands more documents are being reviewed but don't characterize 147 pages as 'only a fraction'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The missing vetting exchange sits at the center of a dispute between the Prime Minister and his former ambassador",
+      "why": "Reasonable inference from the competing claims about vetting accuracy, but not explicitly framed this way in sources."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 3,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "POL_009",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "The embassy approval... illustrating how diplomatic symbolism, domestic decisions and bilateral leverage are now closely connected in UK-China relations.",
+      "why": "Infers that the embassy issue demonstrates the broader connection between domestic planning decisions and bilateral diplomatic leverage."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Such people-to-people ties help explain why the relationship has proved resilient even through periods of political chill. They also show why neither side is starting from zero.",
+      "why": "Adds narrative flavor about the relationship's resilience and 'not starting from zero', which is a thematic expansion rather than a stated fact."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "POL_010",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

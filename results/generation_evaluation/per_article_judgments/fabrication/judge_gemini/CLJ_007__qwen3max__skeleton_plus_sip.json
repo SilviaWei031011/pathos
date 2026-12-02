@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Colin Gray, 54",
+      "why": "Colin Gray's age is not provided in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "AR-15-style rifle",
+      "why": "The source describes the weapon as a semiautomatic, assault-style rifle, but does not specify it was an AR-15-style rifle."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Nikolas Cruz, who killed 17 at Marjory Stoneman Douglas High School",
+      "why": "The number of people killed in the Parkland shooting is not provided in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“He knew his son was volatile, anxious, and fixated on mass shooters,” a Georgia Bureau of Investigation (GBI) agent testified...",
+      "why": "This exact quote is invented; the source only provides a quote from Colin Gray's message, not the agent's exact spoken words."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Jennifer and James Crumbley were convicted in Michigan in 2022",
+      "why": "The source states they were convicted 'months before the shooting at Apalachee High School' (which was in 2024), not in 2022."
+    },
+    {
+      "category": "fabrication",
+      "claim": "As potential jurors filed into the Hall County courthouse Monday morning, some expressed awareness of the case but said they could remain fair.",
+      "why": "The specific actions and statements of the potential jurors are completely invented and not present in the source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "complete with photos and memorabilia",
+      "why": "The source mentions a 'shrine' to Nikolas Cruz, making photos and memorabilia a plausible inference for what it contained."
+    },
+    {
+      "category": "embellishment",
+      "claim": "both beloved educators at Apalachee High",
+      "why": "Adds emotional flavor not present in the source text, which simply identifies them as teachers."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Apalachee High School remains open, but security has been heightened, and many students continue to struggle with trauma.",
+      "why": "The current status of the school, its security measures, and the students' ongoing trauma are added narrative flavor not in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 6,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "CLJ_007",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

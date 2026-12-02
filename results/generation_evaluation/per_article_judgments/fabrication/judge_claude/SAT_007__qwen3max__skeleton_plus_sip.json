@@ -1,0 +1,83 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "April 2024",
+      "why": "No specific publication date of 'April 2024' is stated in the scaffold or source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "LONDON —",
+      "why": "Dateline not specified in source materials, though the topic is UK-based so it's plausible."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We are in a position where we have overcommitted,\" she said during a hearing",
+      "why": "This direct quote is not found in the source article or scaffold. Dougherty referred to 'an overabundance of ambition' instead."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "telling reporters that the affected projects were fully funded when approved",
+      "why": "Source says 'We always had the money for these projects' told to a BBC journalist ('he told me'), not 'reporters' plural."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a move that may not kill the plant immediately but dooms it in the long term",
+      "why": "Elaboration on the tree/roots metaphor not present in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "such as the High-Luminosity LHC upgrade",
+      "why": "Source mentions 'one of the Large Hadron Collider's next major upgrades' but does not name it as the High-Luminosity LHC specifically."
+    },
+    {
+      "category": "embellishment",
+      "claim": "from medical imaging to data analytics",
+      "why": "Source does not mention specific industries like medical imaging or data analytics as spin-offs."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Several UK tech firms already rely on talent and innovations spun out of particle physics and astronomy programs",
+      "why": "Source mentions Williams's work is used by 'a British-based company' but doesn't say 'several UK tech firms'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "each became foundational to trillion-dollar industries",
+      "why": "Source says 'multi-billion pound industries'; 'trillion-dollar' is an unsupported escalation."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Labour MP Chi Onwurah",
+      "why": "Source does not specify Onwurah's party affiliation, though she is indeed Labour."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Many of us are among the brightest in our fields,\" he told MPs, \"but without grants, we face moving abroad or leaving research entirely to earn a living.\"",
+      "why": "This is presented as a direct quote to MPs but the source attributes similar words to general remarks, not as a direct parliamentary quote."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Now, a decade later, many fear that very model is under threat.",
+      "why": "Reasonable inference from the context but not explicitly stated in those terms."
+    },
+    {
+      "category": "embellishment",
+      "claim": "effectively sidelining British researchers from shaping the future of their fields",
+      "why": "Editorial characterization not directly stated in source materials."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 5,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 28,
+  "_meta": {
+    "article_id": "SAT_007",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

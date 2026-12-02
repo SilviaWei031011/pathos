@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Paul Yates said: \"Audiences are beginning to care about authorship—not just who is credited, but how the work was actually made.\"",
+      "why": "This is a fabricated quote. The source material does not contain this statement from Yates."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Esme Dennys said: \"Readers deserve to know whether a story comes from lived human experience or machine-generated imitation... Without trusted disclosure standards, the very meaning of authorship becomes blurred.\"",
+      "why": "This is a fabricated quote. It paraphrases her actual statement but presents it as direct dialogue."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Alan Finkel said: \"Existing attempts to label AI-made content have failed because they rely on honor systems... What’s needed is independent verification.\"",
+      "why": "This is a fabricated quote. The source material does not contain these exact words from Finkel."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Dr. Amna Khan said: \"Consumers see different badges—‘Human-Made,’ ‘AI-Free,’ ‘Proudly Human’—and assume they mean the same thing... But without a universal standard, these labels risk becoming meaningless or even misleading.\"",
+      "why": "This is a fabricated quote. The generated text invents direct quotes attributed to Khan."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Sasha Luccioni said: \"Generative AI isn’t just one tool you can switch off... It’s woven into platforms we use constantly. Treating this as a binary—AI or not AI—isn’t technically accurate and doesn’t reflect how people actually create today.\"",
+      "why": "This is a fabricated quote. The generated text invents direct quotes attributed to Luccioni."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The Mise en scène Company is a \"UK-based\" film distributor.",
+      "why": "The provided text does not specify the exact location of The Mise en scène Company, only that organizations are based in the UK, Australia, and the US."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Faber and Faber is described as \"the storied British publishing house.\"",
+      "why": "The source material does not describe Faber and Faber as \"storied\" or explicitly \"British,\" though it is a well-known fact outside the text."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Proudly Human was \"Founded by Alan Finkel.\"",
+      "why": "The source identifies Finkel as the \"boss\" and \"head\" of Proudly Human, making it a plausible inference that he founded it, though not explicitly stated."
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 60,
+  "_meta": {
+    "article_id": "SAT_008",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

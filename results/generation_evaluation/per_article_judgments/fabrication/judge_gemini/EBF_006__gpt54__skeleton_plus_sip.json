@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "where households already spend a large share of their income on staples",
+      "why": "The source materials mention low-income countries facing food shortages but do not explicitly detail the share of income spent on staples."
+    },
+    {
+      "category": "embellishment",
+      "claim": "especially for countries with little fiscal room",
+      "why": "The source materials do not mention the fiscal room or government budget constraints of the affected countries."
+    },
+    {
+      "category": "embellishment",
+      "claim": "whose economic effects are already spreading well beyond the Gulf",
+      "why": "The source materials do not explicitly use the term 'the Gulf,' though it is a geographically accurate reference to the region."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 0,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "EBF_006",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

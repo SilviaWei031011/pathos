@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": true,
+    "where": true,
+    "why": false,
+    "how": false
+  },
+  "matches_human_lead_type": false,
+  "differences_vs_human": "Human lead is a soft/explainer lead introducing El Niño/La Niña generally; generated lead is a hard news lead citing current La Niña conditions and NOAA's 2026 El Niño forecast.",
+  "quality_0_to_100": 55,
+  "notes": "Well-written but may introduce specific claims (2026 El Niño forecast) not necessarily in the source article. Mismatches the explainer tone of the original.",
+  "_meta": {
+    "article_id": "ENV_009",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "Water pumped in by firefighters caused further damage to the site's equipment.",
+      "why": "The source mentions attempts to suppress flames with water caused damage; attributing this to firefighters and specifying 'equipment' is a logical inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Amazon... took the unusual step of advising clients",
+      "why": "The source states Amazon advised clients, but characterizing it as an 'unusual step' adds narrative flavor not explicitly in the text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For a country that has spent years marketing itself as a frictionless, digitally mediated society, the disruption was jarring.",
+      "why": "Adds narrative flavor about the UAE's marketing and the 'jarring' nature of the disruption, which is not explicitly stated in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "hit hard, from the other side of the Gulf.",
+      "why": "Geographic flavor text referring to Iran's location relative to the UAE."
+    },
+    {
+      "category": "embellishment",
+      "claim": "That hypothesis has now acquired an empirical grounding.",
+      "why": "Narrative phrasing to connect Eric Schmidt's past warning to the current event."
+    },
+    {
+      "category": "embellishment",
+      "claim": "was, in its quiet way, the most telling answer so far.",
+      "why": "Editorializing/narrative conclusion added to Amazon's advice to clients."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 5
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "SAT_001",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

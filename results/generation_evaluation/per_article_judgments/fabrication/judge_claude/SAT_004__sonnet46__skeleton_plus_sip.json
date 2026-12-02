@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Group chats have become as routine as the morning commute.",
+      "why": "Metaphorical embellishment not found in source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a neighborhood WhatsApp group coordinating a street party",
+      "why": "Specific example invented for illustration; source mentions 'night out with friends' and 'kid's birthday party', not street party."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a committee organizing a charity fundraiser",
+      "why": "Specific example not in source; source discusses task-focused groups generically."
+    },
+    {
+      "category": "embellishment",
+      "claim": "dozens or hundreds of people pausing what they are doing to read something that adds nothing",
+      "why": "Dramatized description not directly stated in source, though the principle is supported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "condolences, for example, are not an appropriate occasion for a string of pictograms",
+      "why": "'String of pictograms' is embellished phrasing; source says avoid emoji when sending condolences."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "messages can be forwarded, screenshotted, and in disputed situations, produced as evidence",
+      "why": "Source mentions forwarding and tribunal evidence; 'screenshotted' is a reasonable inference but not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the group messaging app has quietly colonized daily life — and brought with it a thicket of unspoken social rules",
+      "why": "Narrative flourish not in source material."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 6
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "SAT_004",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

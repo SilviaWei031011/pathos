@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "since Nepal transitioned to a federal democratic republic",
+      "why": "Adds historical flavor about Nepal's transition to a federal democratic republic not present in the source text."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "September 2025",
+      "why": "The article is dated March 2026 and refers to protests in 'September last year,' making 2025 a logical deduction."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "claimed an additional 51 lives",
+      "why": "The source states 19 protesters were killed and the wider unrest left 70 dead, making 51 a mathematically sound deduction."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“This is not my victory—it belongs to the people,” Shah said",
+      "why": "The source states Shah held up a banner reading 'Congratulations to all of you, this is your victory.' The generation alters the words and makes it a spoken quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The people have endorsed hope, change, and the energy of the gen Z movement,” he said. “Honoring those who died in the protests will depend not on speeches, but on the daily work of a Shah-led government.”",
+      "why": "This is a fabricated quote. The source provides a different direct quote for Ramesh Paudyal."
+    },
+    {
+      "category": "fabrication",
+      "claim": "allocates an additional 110 seats through proportional representation",
+      "why": "The number 110 is not provided in the source text, which only mentions 'additional seats appointed through proportional representation.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Public expectations of Shah are exceptionally high,” Baral said. “But Nepal’s bureaucracy remains deeply entrenched. Changing political leadership doesn’t automatically translate into better governance.”",
+      "why": "This is a fabricated quote. The source provides a different direct quote for Lok Raj Baral."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“But once in office, Shah will face immediate and continuous challenges—from economic stagnation to institutional inertia,” he warned.",
+      "why": "Another fabricated quote for Lok Raj Baral, altering his actual words from the source text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Shah has offered few specifics on foreign policy during the campaign",
+      "why": "Adds narrative detail about Shah's campaign focus that is not supported or contradicted by the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Critics accused him of overreach, but supporters praised his hands-on approach and refusal to defer to party elders or bureaucratic norms.",
+      "why": "Adds flavor about the public reaction to his mayoral tenure not found in the source text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Nepal’s judiciary and security apparatus have historically resisted external oversight.",
+      "why": "Adds background context about Nepal's institutions that is not present in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "crowds gathered outside City Hall late Saturday night, waving party flags and chanting slogans. Similar scenes unfolded in towns across the Tarai plains and hill districts",
+      "why": "Invents specific scenes of celebration and locations (City Hall, Tarai plains, hill districts) not mentioned in the source text."
+    }
+  ],
+  "counts": {
+    "fabrication": 6,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "POL_001",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

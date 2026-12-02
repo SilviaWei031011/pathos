@@ -1,0 +1,123 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "June 2024",
+      "why": "No specific date is provided in the scaffold or source article; this date is fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "court filing unsealed this week",
+      "why": "Neither the scaffold nor the source says the filing was 'unsealed this week.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "Natanson, who covers education policy for The Washington Post",
+      "why": "Neither the scaffold nor the source article mentions her beat as education policy."
+    },
+    {
+      "category": "fabrication",
+      "claim": "told colleagues she had disabled biometric unlocking on her iPhone as a precaution",
+      "why": "Source says she told this via court filing, not 'told colleagues'; framing is invented."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Syed Rizwan Farook, one of the shooters in the San Bernardino terrorist attack",
+      "why": "The source does not name Farook; this specific name, while factually accurate, is not in the provided sources."
+    },
+    {
+      "category": "fabrication",
+      "claim": "iPhone 5c",
+      "why": "Neither the scaffold nor the source article specifies the model as iPhone 5c."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the FBI reportedly paid a third party to unlock the device",
+      "why": "Neither the scaffold nor the source mentions the FBI paying a third party to unlock the San Bernardino phone."
+    },
+    {
+      "category": "fabrication",
+      "claim": "disabling just-in-time JavaScript compilation in Safari",
+      "why": "Not mentioned in the scaffold or source article; this is a specific technical detail not supported."
+    },
+    {
+      "category": "fabrication",
+      "claim": "preventing wired connections to computers unless recently paired",
+      "why": "Source says restrictions on connections but doesn't specify 'unless recently paired.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "stripping certain metadata from photos shared via iMessage",
+      "why": "Source says location info stripped from shared photos generally, not specifically 'via iMessage.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "private firms like NSO Group, whose Pegasus spyware has been linked to surveillance of reporters and dissidents worldwide",
+      "why": "NSO Group and Pegasus are not mentioned in the scaffold or source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Apple markets Lockdown Mode not as a feature for everyday users but as a 'last line of defense'",
+      "why": "The phrase 'last line of defense' does not appear in the source; Apple calls it 'optional, extreme' protection."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a conflict that has simmered since Apple's high-profile legal battle with the U.S. government nearly a decade ago",
+      "why": "Narrative framing not present in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Introduced by Apple in 2022 with iOS 16",
+      "why": "Source says available in iOS 16 but doesn't specify 2022 introduction date."
+    },
+    {
+      "category": "embellishment",
+      "claim": "such as journalists, activists, diplomats, and political figures",
+      "why": "Source says 'very few individuals' targeted due to who they are; specific categories are embellished."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "is not accused of any wrongdoing",
+      "why": "Not stated in sources but reasonably inferred from the context of the investigation."
+    },
+    {
+      "category": "embellishment",
+      "claim": "according to people familiar with the matter",
+      "why": "Source says 'according to a court filing'; the attribution to unnamed people is fabricated sourcing."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Law enforcement agencies have repeatedly warned that widespread use of end-to-end encryption...creates 'warrant-proof spaces'",
+      "why": "Not in the source materials; added narrative context."
+    },
+    {
+      "category": "embellishment",
+      "claim": "In public statements and congressional testimony over the years, company executives have emphasized...",
+      "why": "Congressional testimony not mentioned in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The Committee to Protect Journalists and other organizations have urged newsrooms to adopt robust digital hygiene practices",
+      "why": "CPJ not mentioned in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "compelled decryption—forcing someone to reveal a password—raises Fifth Amendment issues regarding self-incrimination",
+      "why": "Legal analysis not in sources but a well-known legal principle reasonably inferred."
+    }
+  ],
+  "counts": {
+    "fabrication": 11,
+    "reasonable_inference": 2,
+    "embellishment": 7
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 42,
+  "_meta": {
+    "article_id": "SAT_005",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

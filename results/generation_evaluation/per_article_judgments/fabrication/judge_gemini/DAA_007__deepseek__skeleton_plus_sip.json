@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "where hundreds of thousands have been displaced.",
+      "why": "The provided texts only mention 7,545 people evacuated in Ofunato; they do not state that hundreds of thousands have been displaced nationally."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Ms. Caffyn told the BBC",
+      "why": "The source doesn't explicitly say she spoke to the BBC, but it's a plausible inference since other quotes in the source are given to the BBC."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "drawn from fire and rescue services across England and Wales",
+      "why": "The source says \"across the UK\", but the specific fire brigades listed are all located in England and Wales, making this a reasonable deduction."
+    },
+    {
+      "category": "embellishment",
+      "claim": "As a massive international relief operation gathers pace",
+      "why": "Adds narrative flavor about the broader international relief operation gathering pace, which is not detailed in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The coming days will test the reach of diplomacy and the limits of rescue in one of the most complex disasters of the modern age.",
+      "why": "A dramatic concluding remark that adds narrative flavor without contradicting the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "DAA_007",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": true,
+    "where": true,
+    "why": false,
+    "how": true
+  },
+  "matches_human_lead_type": true,
+  "differences_vs_human": "Generated lead is more concise, omitting names/ages of suspects, that devices didn't explode, IS allegiance, and that Mamdani was not home. Closely mirrors the human lead's core facts.",
+  "quality_0_to_100": 82,
+  "notes": "Strong, concise hard lead covering key facts. Could benefit from naming suspects and noting IS allegiance for completeness.",
+  "_meta": {
+    "article_id": "CLJ_001",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

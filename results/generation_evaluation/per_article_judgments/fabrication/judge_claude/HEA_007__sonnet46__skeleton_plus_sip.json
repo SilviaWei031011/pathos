@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "January is traditionally the most profitable month for gym chains, as resolution-makers sign up in large numbers, many of whom will stop attending within weeks.",
+      "why": "Not stated in the source article or scaffold; added as contextual color about gym culture."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Protein-enhanced products — bars, powders, fortified snacks — have become a dominant category in the food industry",
+      "why": "The source says people don't need products that promise a big boost; specific product types and 'dominant category' framing are added."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The protein boom, in other words, may be more lucrative for manufacturers than it is beneficial for the average consumer.",
+      "why": "Editorial inference not present in the source article or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "an animal fat that has circulated as a skin care trend in certain online communities",
+      "why": "Source mentions beef tallow but doesn't describe it as circulating in 'certain online communities' specifically."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "it costs a fraction of the products being marketed alongside it",
+      "why": "Implied by the $200 serum comparison but not explicitly stated in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a reflection of growing evidence that loneliness and social isolation carry measurable health risks, including links to cognitive decline and dementia",
+      "why": "Source links lifestyle changes to dementia risk but doesn't specifically tie loneliness/social isolation to cognitive decline."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The treatment, they suggested, is largely unnecessary for healthy individuals.",
+      "why": "Source quote says 'expensive urine'; the generated article omits this direct quote and replaces it with a softer paraphrase."
+    },
+    {
+      "category": "embellishment",
+      "claim": "marketed with the language of optimization and personalization, offering consumers the sense that they are taking sophisticated control of their health",
+      "why": "Characterization of marketing language not present in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "much of the information they encounter comes from sources with no medical expertise and, in many cases, a financial interest in the choices consumers make",
+      "why": "Reasonable but the 'financial interest' framing is editorial addition not explicitly in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 7
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "HEA_007",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

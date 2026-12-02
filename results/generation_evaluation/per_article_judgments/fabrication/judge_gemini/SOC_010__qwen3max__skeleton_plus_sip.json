@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "Shakespeare’s *Romeo and Juliet*",
+      "why": "The source mentions Shakespeare and 'star-crossed lovers', which is a direct reference to the prologue of Romeo and Juliet, making this a plausible addition."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The idea that we’re meant to find one person who completes us emotionally, sexually, and socially really crystallized in medieval Europe,” Swami said.",
+      "why": "This is a fabricated direct quote. The source provides different quotes from Swami regarding medieval Europe and love."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“In contrast, those who see relationships as something you build together over time—through communication, compromise, and repair—are far more resilient,” Carroll said.",
+      "why": "This is a fabricated direct quote. Carroll's actual quotes in the source are worded differently."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Believing your relationship is ‘meant to be’ sounds romantic,” Knee noted, “but it sets up unrealistic expectations. Real relationships require work—and that’s okay.”",
+      "why": "This is a fabricated direct quote. The source contains no direct quotes from C. Raymond Knee."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“People often confuse anxiety with passion,” she said. “If someone is hot and cold... that unpredictability can create a powerful pull. But that’s not compatibility...”",
+      "why": "This is a fabricated direct quote. While it paraphrases Pavitt's ideas, it invents the exact wording and presents it as a quote."
+    },
+    {
+      "category": "embellishment",
+      "claim": "matching theory—a field used to design everything from school admissions to kidney exchanges",
+      "why": "While factually true in the real world, the specific applications of matching theory to school admissions and kidney exchanges are not in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The math doesn’t support the idea of a unique, preordained partner,” Leo said. “Instead, it suggests there are several people with whom you could build a fulfilling...”",
+      "why": "This is a fabricated direct quote. The source contains no direct quotes from Greg Leo."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We’ve been sold the idea that true love should feel effortless,” said Carroll. “But meaningful relationships aren’t found—they’re made.”",
+      "why": "This is another fabricated direct quote attributed to Jason Carroll that does not appear in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“In a fragmented world, the idea that someone out there perfectly understands and completes you is deeply comforting,” he said. “But comfort isn’t always truth.”",
+      "why": "This is another fabricated direct quote attributed to Viren Swami that does not appear in the source text."
+    }
+  ],
+  "counts": {
+    "fabrication": 7,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "SOC_010",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

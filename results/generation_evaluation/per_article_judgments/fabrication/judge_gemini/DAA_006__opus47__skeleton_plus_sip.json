@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"Rescue operations are still under way,\" Sidat said",
+      "why": "The mayor's actual quote in the source was \"We still have people to rescue...\", making this a fabricated direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Save your lives before your possessions,\" he said",
+      "why": "The farmer's actual quote was \"We should value life more than the goods,\" making this a fabricated direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "he intended to rebuild \"from nothing\"",
+      "why": "The farmer actually said \"We'll restart life from scratch,\" making \"from nothing\" a fabricated direct quote."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 0,
+    "embellishment": 0
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "DAA_006",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

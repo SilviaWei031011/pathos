@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "one of the deadliest industrial disasters to hit the area in recent memory",
+      "why": "Neither the scaffold nor the source article characterize it as one of the deadliest industrial disasters in the area."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the scene has shifted from rescue hopes to recovery and investigation",
+      "why": "No mention of any rescue phase in the source or scaffold; officials said there were no survivors from the start."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the pressure on local authorities to provide clarity to communities affected across the region",
+      "why": "No source mentions pressure on authorities; this is narrative embellishment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "whether the blast was caused by an accident, equipment failure, handling issue or another factor",
+      "why": "The source says cause is unknown; listing specific possible causes is a reasonable inference but not stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Such responses are common in rural and small-town communities, where workplaces often draw employees from several neighboring counties",
+      "why": "General sociological commentary not present in source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "any broader questions about plant operations and safety",
+      "why": "Source does not raise questions about plant operations or safety standards."
+    },
+    {
+      "category": "embellishment",
+      "claim": "By explicitly warning that the released names were not tied to individually identified remains, Davis and Craft sought to avoid giving families a false sense of closure",
+      "why": "Motivation attributed to the sheriffs is not stated in the source; editorial interpretation."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 6
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "DAA_009",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

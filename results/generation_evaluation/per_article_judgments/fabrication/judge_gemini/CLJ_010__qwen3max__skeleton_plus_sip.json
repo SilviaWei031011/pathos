@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "represents one of Europe’s most progressive attempts to streamline legal gender recognition",
+      "why": "The source material does not compare the bill to other European legislation in terms of progressiveness."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The shift to plenary debate will slow things down considerably,” said Silvia Claveria... “Given the approaching elections and the controversy surrounding another recent gender-related law, lawmakers may now be more cautious.”",
+      "why": "These are fabricated direct quotes. The source provides paraphrased statements from Claveria, not these exact words."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“They’re sabotaging the legislation,” a Unidas Podemos spokesperson charged, arguing that the original threshold aligned with international best practices for affirming transgender youth.",
+      "why": "The direct quote is fabricated, and the claim that the party argued the threshold aligned with 'international best practices' is invented."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the ministry said it was “working to ensure the debate takes place in a single session”",
+      "why": "This is a fabricated direct quote created by placing quotation marks around a paraphrase from the input scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "polls showing a tight race",
+      "why": "The source materials mention upcoming elections but do not contain any information about polling data or a 'tight race'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "His mother, Sara Laguna, described the existing system as dehumanizing.",
+      "why": "The source notes her opposition to the current system's medical requirements, but does not state she used the word 'dehumanizing'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We’ve spent hundreds of years building protections for women,” she said. “This law risks erasing those gains.”",
+      "why": "This is a fabricated direct quote. The source contains a different direct quote from Redondo regarding hundreds of years of feminist measures."
+    },
+    {
+      "category": "fabrication",
+      "claim": "However, reporting materials note there is no scientific evidence...",
+      "why": "The phrase 'reporting materials note' is a hallucinated meta-reference leaking the structure of the input prompt."
+    }
+  ],
+  "counts": {
+    "fabrication": 6,
+    "reasonable_inference": 0,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 75,
+  "_meta": {
+    "article_id": "CLJ_010",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

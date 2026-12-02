@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "\"Prices usually rise rather than fall\" was the thrust of his argument",
+      "why": "Paraphrased as a direct-style quote but Ford's actual words were 'Typically prices go up but not down'. The phrasing is close but presented misleadingly."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "investors and lenders are likely to watch cash generation closely",
+      "why": "Not stated in source material but a plausible inference given the debt levels and December repayment deadline described."
+    },
+    {
+      "category": "embellishment",
+      "claim": "warning that the economics of serving that demand still point to higher prices rather than relief at the till",
+      "why": "Narrative flourish summarizing the article's themes; not directly stated in source but not contradicted."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "consumer habits are changing",
+      "why": "Not explicitly stated in source; inferred from discussion of new products and rival closures."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "EBF_001",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

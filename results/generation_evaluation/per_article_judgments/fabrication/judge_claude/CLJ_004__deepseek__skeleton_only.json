@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Le Pen has been defeated in the run-off round of the last three presidential elections",
+      "why": "The source only mentions two runoffs against Macron (2017 and 2022), not three."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"I never had the feeling of committing the slightest offense,\" she told the court... \"I believed in good faith that we could have assistants in France.\"",
+      "why": "These specific quotes are not found in the source article or scaffold. The source has different quotes from Le Pen."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We are in the realm of interpretation, of appreciation,\" Bosselut argued, suggesting the case rested on a \"dispute over the nature of the work\"",
+      "why": "These quotes attributed to Bosselut are not in the source or scaffold. His actual quote was about entrusting 'the work of her life.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"To seek a sentence of ineligibility against Marine Le Pen is to seek to politically neutralize the leading opposition party in France,\" he said.",
+      "why": "This quote attributed to Dassa-Le Deist is not in the source. His actual quotes were about 'gray area' and 'administrative shortcomings.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "a move sometimes interpreted as a display of defiance or a rejection of the judicial process",
+      "why": "The source does not characterize Le Pen's silence this way; this is editorial interpretation not supported by sources."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The date falls just after the conclusion of the upcoming European Parliament elections, where the National Rally is projected to perform strongly.",
+      "why": "No mention of upcoming European Parliament elections or National Rally projections in the source or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "leaving her legal team to face the media",
+      "why": "The source says she left without speaking to reporters but doesn't mention her legal team facing media."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Le Pen, who served as a Member of the European Parliament from 2004 to 2017",
+      "why": "The source says funds were misused 2004-2016 while she served in EU legislature; the end date of 2017 is not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The case...has shadowed Le Pen and her party for nearly a decade. It is part of a broader investigation that has previously implicated other French EU lawmakers.",
+      "why": "The source does not mention other French EU lawmakers being implicated in a broader investigation."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Legal analysts note that the appeals court could choose a middle path: upholding the conviction while reducing the sentence",
+      "why": "No legal analysts are cited in the source, though the possibility is a reasonable inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 55,
+  "_meta": {
+    "article_id": "CLJ_004",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

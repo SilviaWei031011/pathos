@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "leaving her to process the trauma of what she had witnessed as a small child entirely alone",
+      "why": "The source says the topic was never discussed, but 'entirely alone' is an embellishment not directly stated."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the burden fell entirely on the victims' families to initiate complex and emotionally taxing family court proceedings to restrict a convicted killer's parental responsibility",
+      "why": "The source implies this (killers need to be consulted, family campaigned to strip rights) but doesn't explicitly state this process."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Without such court orders, grieving families who had taken on the care of the children could still be forced to consult the convicted murderer on key decisions",
+      "why": "Reasonable inference from the source stating killers must be consulted on decisions, but 'forced to consult' is slightly embellished."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Ahern's decision to speak out now is directly tied to a more recent tragedy that occurred in north Wales",
+      "why": "The article doesn't explicitly say Ahern's decision to speak out was 'directly tied' to Jade Ward's case specifically."
+    },
+    {
+      "category": "embellishment",
+      "claim": "campaigners' relief has recently turned to frustration",
+      "why": "The source describes shock and disappointment but 'relief turned to frustration' is narrative embellishment."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The government department stated that it is working to implement Jade's Law 'as quickly and safely as possible'",
+      "why": "The actual quote from the source is 'as swiftly and safely as possible', not 'as quickly and safely as possible'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The charity, which provides support for children whose parents are imprisoned",
+      "why": "The source does not describe the charity's specific mission; this is assumed but not stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Advocates stress that every day the law remains inactive is another day that bereaved families must navigate the family court system",
+      "why": "This specific framing is not attributed to any source; it's editorial embellishment."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "CLJ_008",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

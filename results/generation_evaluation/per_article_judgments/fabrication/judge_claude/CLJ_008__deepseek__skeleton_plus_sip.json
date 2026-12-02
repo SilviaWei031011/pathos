@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Jade Ward, 27",
+      "why": "The age of Jade Ward at death (27) is not stated in the scaffold, shared information package, or human source article. This is an invented detail."
+    },
+    {
+      "category": "embellishment",
+      "claim": "This week, Ahern, now 36, has spoken publicly",
+      "why": "The timing 'this week' is not specified in any source material; the sources only say she spoke out, not when exactly."
+    },
+    {
+      "category": "fabrication",
+      "claim": "actions were 'wholly out of character'",
+      "why": "The source says 'out of character'; the word 'wholly' is fabricated and changes the quote."
+    },
+    {
+      "category": "embellishment",
+      "claim": "unless a separate, often lengthy and costly, family court application is made to remove those rights",
+      "why": "The sources say killers need to be consulted on decisions, but do not describe the family court process as 'lengthy and costly'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The law, once active, will apply only to future convictions",
+      "why": "Not explicitly stated in the sources, though it is a plausible legal inference about commencement of new legislation."
+    },
+    {
+      "category": "fabrication",
+      "claim": "nearly two years after Jade's killing",
+      "why": "Jade was killed in 2021; the 'almost two years' in the source refers to time since the law was passed (May 2024), not since the killing."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The Ministry, in its statement, expressed sympathy for the families discussed but emphasised the complexities of implementation",
+      "why": "The MoJ expressed sympathy and said 'as swiftly and safely as possible' but did not explicitly emphasise 'complexities of implementation'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "\"I started to question everything,\" she said",
+      "why": "The human source says she 'started to question much of what she had been told'; 'everything' is a slight alteration presented as a quote."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 1,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 32,
+  "_meta": {
+    "article_id": "CLJ_008",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

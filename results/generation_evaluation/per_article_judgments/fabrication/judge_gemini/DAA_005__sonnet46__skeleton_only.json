@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "killing three coast guard personnel and a firefighter sheltering inside.",
+      "why": "The source states people were in the gymnasium watching a basketball game when the earthquake struck, not sheltering inside."
+    },
+    {
+      "category": "embellishment",
+      "claim": "placed this among the more deadly seismic events to strike the Philippines in recent memory.",
+      "why": "Adds unverified historical context about the relative deadliness of the earthquake compared to others in recent memory."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Shallow undersea earthquakes... are particularly dangerous because the proximity of the fault rupture to the surface concentrates the release of energy...",
+      "why": "Adds scientific explanation about the mechanics of shallow earthquakes not present in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "choosing instead to shelter outdoors or in open spaces where they feel less vulnerable",
+      "why": "Adds specific details about residents sleeping outdoors or in open spaces, which is not explicitly stated in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "logistics of providing adequate temporary housing, food, water, and medical care to more than 170,000 affected people",
+      "why": "Infers that the 170,000 affected people need food, water, and medical care, which is a plausible logistical challenge for disaster relief."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The Red Cross had mobilized personnel across the affected area as part of broader relief efforts.",
+      "why": "Plausible inference based on the Red Cross's involvement and the scale of the disaster."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "DAA_005",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "That target has quietly passed.",
+      "why": "The word 'quietly' is editorializing not supported by the source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "spreading into rural areas that had not previously been associated with entrenched deprivation",
+      "why": "Source says north/west Wales saw sharp rises but doesn't say these areas were not previously associated with deprivation."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "child poverty in Wales is now overwhelmingly a problem of low-paid work rather than worklessness",
+      "why": "The 75% figure supports this inference, though the source doesn't explicitly frame it as 'low-paid work vs worklessness'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the principal working-age benefit, which is reserved to Westminster",
+      "why": "Describing Universal Credit as 'the principal working-age benefit' is added context not in the sources, though not inaccurate."
+    },
+    {
+      "category": "embellishment",
+      "claim": "not merely cushioning its effects",
+      "why": "Simmonds called for ensuring policy reduces child poverty; the 'not merely cushioning' framing is added editorial language."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "families have absorbed job losses, reduced hours and rising costs",
+      "why": "Source mentions furlough and redundancy impacts but doesn't specifically list 'reduced hours and rising costs'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "widely cited as a more radical possible response to entrenched low incomes",
+      "why": "Source says 'more radical ideas' but doesn't say 'widely cited'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Simmonds, of Save the Children, said Welsh ministers and councils needed to ensure that their policies were demonstrably reducing child poverty",
+      "why": "Source says charity wants to 'make sure we are going in the right direction in reducing child poverty'; 'demonstrably' is a slight embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "concentrated in the country's cities",
+      "why": "Source mentions Cardiff specifically but doesn't characterize poverty as 'concentrated in cities' generally."
+    },
+    {
+      "category": "fabrication",
+      "claim": "She said parents on low incomes had also described lacking the equipment, resources and skills to support their children's learning at home during lockdowns",
+      "why": "The word 'during lockdowns' is added; the source quote doesn't mention lockdowns specifically, just 'at home'."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 3,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "SOC_008",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

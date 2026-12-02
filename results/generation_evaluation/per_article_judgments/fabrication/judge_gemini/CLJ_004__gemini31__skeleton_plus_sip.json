@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "at the expense of European taxpayers",
+      "why": "The source states the advantage was 'at the expense of the European Parliament,' which is funded by European taxpayers."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the party itself is appealing its conviction as a corporate entity",
+      "why": "The source notes the party itself was convicted and is appealing; referring to it as a corporate entity in a legal context is a standard inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Bardella... has taken on an increasingly visible leadership role within the party",
+      "why": "The source mentions his surging popularity and status as Le Pen's protege, making this a plausible narrative addition."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "CLJ_004",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

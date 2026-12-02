@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Behind closed doors, Chinese officials delivered a stark and unambiguous warning",
+      "why": "\"Behind closed doors\" and \"stark and unambiguous\" are embellishments not stated in the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the UK government officially approved the embassy plans. By granting this approval, London effectively removed the final, explicit obstacle",
+      "why": "\"final, explicit obstacle\" is editorializing not directly supported by the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "This declaration of a middle path aims to preserve British economic interests and market access in the East while maintaining its traditional, foundational security alliances in the West",
+      "why": "The specific framing about \"market access in the East\" and \"foundational security alliances\" is embellishment beyond what Starmer stated."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the Canadian episode serves as a glaring, real-time cautionary tale",
+      "why": "Reasonable editorial inference from the juxtaposition of Canada's experience and Starmer's upcoming visit."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The reaction from the United States was immediate, aggressive, and economically threatening",
+      "why": "The timing descriptor \"immediate\" and characterization \"aggressive\" are not specified in the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The ongoing intimidation and harassment of dissidents on British soil complicates the political optics",
+      "why": "Sources mention \"threats\" to Chinese nationals but do not specifically say \"intimidation and harassment of dissidents.\""
+    },
+    {
+      "category": "embellishment",
+      "claim": "that same power's transnational repression",
+      "why": "The term \"transnational repression\" is not used in the sources; this is editorial characterization."
+    },
+    {
+      "category": "fabrication",
+      "claim": "settled to Beijing's satisfaction",
+      "why": "Sources say the visit wouldn't be announced until the issue was \"resolved,\" not that it had to be resolved \"to Beijing's satisfaction.\""
+    },
+    {
+      "category": "embellishment",
+      "claim": "an era that saw grand declarations of mutual investment and deep economic integration",
+      "why": "Sources mention a \"golden age\" and closer economic ties but not \"grand declarations of mutual investment and deep economic integration.\""
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "London must now weigh those potential economic gains against the very real threat of severe economic retaliation from its closest ally",
+      "why": "Reasonable inference from the Trump tariff threat on Canada, though not explicitly stated about the UK."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "aimed at fracturing Western consensus and drawing U.S. allies closer to its own orbit",
+      "why": "Reasonable inference from the scaffold's mention of broader geopolitical realignment, though more specific than stated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Multiple heads of state and government have visited the Chinese capital to meet with President Xi Jinping, including representatives from France, South Korea, Ireland, and Finland",
+      "why": "The list omits Canada, which is explicitly mentioned in both sources as having visited Beijing."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 3,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "POL_010",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

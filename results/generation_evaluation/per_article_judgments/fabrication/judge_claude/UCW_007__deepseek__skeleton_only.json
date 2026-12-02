@@ -1,0 +1,83 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"We have made substantial progress toward a framework of international security guarantees,\" said a Western diplomat involved in the discussions, speaking on condition of anonymity.",
+      "why": "This quote is attributed to an anonymous 'Western diplomat' but does not appear in the source article. It appears fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "roughly 500 kilometers from the border",
+      "why": "The distance of 500 km for the Kostroma arsenal is not mentioned in the source article or scaffold. This is an invented detail."
+    },
+    {
+      "category": "fabrication",
+      "claim": "with Russian sources confirming a fire at the Lipetsk site",
+      "why": "The source article does not mention Russian sources confirming anything about the Lipetsk fire."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"What they are discussing is fundamentally different,\" said Olga Oliker, a regional security expert.",
+      "why": "This quote and named expert do not appear in the source article. The entire quote appears fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "As President Macron stated, the work is to ensure that \"when the guns fall silent, the security of Ukraine is already irrevocably fortified.\"",
+      "why": "This Macron quote does not appear in the source article or scaffold. It appears fabricated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The 1994 Budapest Memorandum, in which Ukraine gave up its Soviet-era nuclear arsenal in exchange for security assurances from Russia, the U.S., and the U.K., is now seen as a cautionary tale",
+      "why": "The Budapest Memorandum is not mentioned in the source article. This is added background/analysis not supported by the inputs."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The proposed model bears some resemblance to the U.S. security commitments to Israel or South Korea",
+      "why": "Comparisons to Israel and South Korea security models are not in the source article. This is editorial analysis."
+    },
+    {
+      "category": "fabrication",
+      "claim": "former presidential advisor Jared Kushner",
+      "why": "The source article identifies Kushner as 'Trump's son-in-law,' not as 'former presidential advisor.' The scaffold says 'participant in the U.S. delegation.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "These facilities would serve as nodes for training, equipment maintenance, and the secure stockpiling of weapons, ensuring a rapid-response capability.",
+      "why": "The specific functions (training, maintenance, rapid-response) of the hubs are elaborated beyond what the source states."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The need to create structures that can endure electoral shifts was an unspoken subtext of the negotiations.",
+      "why": "Plausible inference given the political context, but not stated in the source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Russian President Vladimir Putin has consistently dismissed the legitimacy of Western-backed security assurances for Ukraine, framing the conflict as a proxy war against Russia itself.",
+      "why": "The source says Putin ruled out NATO troops on Ukrainian soil; 'proxy war' framing is not in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "reported comments from former U.S. President Donald Trump",
+      "why": "The source article refers to Trump without calling him 'former' president; context suggests he is the current president."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Ukraine's Security Service (SBU)",
+      "why": "The source article says 'Ukraine's Security Service' but does not use the acronym 'SBU'. The actual Ukrainian acronym could be SBU, but this specific identification is added."
+    }
+  ],
+  "counts": {
+    "fabrication": 8,
+    "reasonable_inference": 1,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 62,
+  "_meta": {
+    "article_id": "UCW_007",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

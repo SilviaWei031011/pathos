@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Pakistan imports the vast majority of its energy",
+      "why": "The human source explicitly states that Pakistan imports 40% of its energy, which contradicts the claim that it imports the 'vast majority'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "could severely damage the post-pandemic recovery",
+      "why": "Neither the input scaffold nor the human source article mentions the pandemic or a post-pandemic recovery."
+    },
+    {
+      "category": "embellishment",
+      "claim": "central banks were evaluating their interest rate trajectories based on domestic demand and gradually cooling inflation",
+      "why": "The source notes concerns that inflation remains stuck above the 2% target, making 'gradually cooling' an unsupported narrative addition."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 0,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "EBF_006",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

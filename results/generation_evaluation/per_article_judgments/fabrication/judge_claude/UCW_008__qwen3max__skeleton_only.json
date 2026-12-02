@@ -1,0 +1,113 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Fars News Agency described as 'semi-official'",
+      "why": "Both scaffold and source describe Fars as 'hardline' news agency, not 'semi-official'. Mehr is the semi-official one."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Israel has not officially confirmed the strikes",
+      "why": "Neither the scaffold nor the source article discuss whether Israel confirmed or denied the strikes."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Netanyahu has repeatedly warned of retaliatory actions against Iranian targets following Tehran's involvement in regional hostilities",
+      "why": "Source says Netanyahu urged Iranian people to stand up against establishment; no mention of repeated warnings of retaliatory actions."
+    },
+    {
+      "category": "fabrication",
+      "claim": "charged him with undermining national security",
+      "why": "Source says using Starlink carries up to two years in prison; no mention of 'undermining national security' charge specifically."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The message, devoid of specific details about alleged protest plans, appeared designed to instill caution through ambiguity",
+      "why": "The source quotes the IRGC message with specific language about 'neo-ISIS' and January 8; editorial interpretation not in source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "convoys of vehicles adorned with national and religious symbols have paraded through neighborhoods",
+      "why": "Source mentions loudspeakers and flag-bearing supporters walking streets at night; no mention of vehicle convoys."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Araghchi has accused Israel and its Western allies of seeking to exploit Iran's wartime vulnerabilities to foment regime change",
+      "why": "Source only mentions Araghchi's CBS interview about Zoom access; no such accusation is reported."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a recurring theme in the Islamic Republic's political discourse since the 2017–2018 and 2022–2023 protest waves",
+      "why": "Source does not reference 2017-2018 or 2022-2023 protest waves."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The internet blackout has disrupted banking, education, healthcare coordination, and family communication",
+      "why": "Source mentions communication difficulties but does not specifically mention banking, education, or healthcare disruption."
+    },
+    {
+      "category": "fabrication",
+      "claim": "sometimes hundreds of dollars—for temporary Starlink access or encrypted virtual private networks (VPNs)",
+      "why": "Source says ~$6 for 1GB; 'hundreds of dollars' is not supported. VPNs not mentioned in source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Hrana has documented rising cases of digital surveillance and arbitrary detentions linked to online activity",
+      "why": "Source mentions Hrana only in context of confirming 7,000 civilian deaths in January protests, not digital surveillance."
+    },
+    {
+      "category": "fabrication",
+      "claim": "protests in January—which erupted after the death of a young conscript during mandatory military training",
+      "why": "Source does not describe the cause of January protests; this appears entirely fabricated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "\"You don't know who's watching,\" said one Tehran resident",
+      "why": "This quote does not appear in the source article; appears to be a fabricated quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"People are dressing more conservatively, avoiding gatherings, even changing their routes to work.\"",
+      "why": "Source has a woman saying she stopped wearing colourful clothes; the rest of this quote is fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The absence of protests doesn't mean consent,\" said one civil society observer",
+      "why": "This quote and source attribution do not appear in the source article; fabricated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Others rely on sporadic, localized Wi-Fi hotspots or messaging via Bluetooth when cellular networks fail",
+      "why": "Source does not mention Wi-Fi hotspots or Bluetooth messaging."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Analysts note that wartime conditions often suppress protest in the short term",
+      "why": "No analysts are quoted or referenced in the source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Loudspeakers in public squares have broadcast patriotic songs late into the night",
+      "why": "Source says 'chants and songs supporting the establishment on loudspeakers' at night; 'public squares' and 'patriotic' are embellishments."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "framing connectivity as a strategic asset rather than a public utility",
+      "why": "Reasonable editorial inference from the selective restoration policy described in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 13,
+    "reasonable_inference": 1,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 72,
+  "_meta": {
+    "article_id": "UCW_008",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

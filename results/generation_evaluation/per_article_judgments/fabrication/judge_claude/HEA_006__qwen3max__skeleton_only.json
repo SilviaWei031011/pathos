@@ -1,0 +1,103 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"The first time I felt my heart racing uncontrollably, I thought I was having a panic attack,\" said Daniel Moore... \"But when it didn't stop after 20 minutes, I went to the ER—and that's when I learned I had atrial fibrillation.\"",
+      "why": "Fabricated quote. Moore actually said it felt like a bunny rabbit jumping out of his chest after chugging ice-cold milk. He already knew it was A-fib as a radiologist."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Moore's experience mirrors that of many newly diagnosed patients: sudden, disorienting symptoms followed by a steep learning curve about a condition they'd never heard of.",
+      "why": "Moore was a radiologist who already knew what A-fib was when it happened. He did not have a 'learning curve about a condition he'd never heard of.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"My heart was pounding so hard I could feel it in my throat,\" she recalled. \"I couldn't catch my breath. It was terrifying.\"",
+      "why": "Fabricated quote from Stahley. The source article does not contain these words."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Stahley admitted she hadn't connected her occasional fatigue and lightheadedness to a cardiac issue until the acute event forced a diagnosis.",
+      "why": "Not stated in the source. The article doesn't say Stahley had prior fatigue/lightheadedness she failed to connect to a cardiac issue."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Smartwatches from Apple, Fitbit, and others now feature electrocardiogram (ECG) capabilities and algorithms that flag irregular rhythms suggestive of AFib.",
+      "why": "Apple and Fitbit are not mentioned in the source article. Specific brand names are fabricated additions."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Wearable devices are raising awareness, which is a good thing,\" said Dr. Jose Joglar. \"But they can also cause anxiety if people don't understand what the alerts mean. Confirmation through clinical evaluation is essential.\"",
+      "why": "Fabricated quote. Joglar is not quoted saying this in the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Ablation has come a long way,\" said Dr. T. Jared Bunch. \"Success rates are higher, recovery times are shorter, and we're seeing better long-term outcomes...\"",
+      "why": "Fabricated quote. Bunch's actual quotes in the source are different; this specific quote is invented."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Treating AFib isn't just about fixing the rhythm—it's about addressing the whole patient,\" he said. \"We look at comorbidities, mental health, activity levels. All of it matters.\"",
+      "why": "Fabricated quote attributed to Epstein. His actual quote was about technology evolving, not this holistic approach statement."
+    },
+    {
+      "category": "fabrication",
+      "claim": "An estimated 12.1 million Americans are projected to have the condition by 2030, according to AHA estimates",
+      "why": "This specific statistic (12.1 million by 2030) is not in the source article. The source says 'more than 10 million Americans have it.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"There's still a lot of confusion about what AFib is and why it matters,\" said Stahley... \"People think, 'Oh, it's just an irregular heartbeat,' but it can lead to stroke, heart failure, even death if not managed properly.\"",
+      "why": "Fabricated quote. Stahley's actual quote was 'If you're feeling a little off, get it checked out.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "Medical institutions across the country...are responding with specialized AFib clinics, multidisciplinary care teams, and community outreach programs.",
+      "why": "Not mentioned in the source article. No evidence of specialized clinics or outreach programs."
+    },
+    {
+      "category": "fabrication",
+      "claim": "At UT Southwestern, Moore now participates in educational initiatives aimed at demystifying the condition for both colleagues and the public.",
+      "why": "Not stated in the source article. Moore's educational initiatives are fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We've made tremendous progress,\" said Dr. Joglar. \"But the key is getting people informed, engaged, and into care before a stroke or other complication becomes their first symptom.\"",
+      "why": "Fabricated quote. Joglar's actual quotes in the source are about COVID-19 vaccines and guidelines authorship."
+    },
+    {
+      "category": "fabrication",
+      "claim": "particularly those with symptomatic AFib and no major structural heart disease",
+      "why": "Source says ablation is first choice for 'certain patients, including those with heart failure,' not those without structural heart disease."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Stahley...now advocates for greater awareness among both patients and healthcare providers.",
+      "why": "Plausible given her quote about getting checked out, but not explicitly stated in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "adding another layer of complexity in the post-pandemic era",
+      "why": "Flavor text not directly supported by the source, though COVID-19 link is mentioned."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the medical community remains cautiously optimistic",
+      "why": "General characterization not directly stated, though Bunch's optimism is noted in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 14,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 82,
+  "_meta": {
+    "article_id": "HEA_006",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

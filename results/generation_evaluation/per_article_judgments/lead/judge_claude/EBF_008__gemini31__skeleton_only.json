@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": false,
+    "where": false,
+    "why": false,
+    "how": false
+  },
+  "matches_human_lead_type": true,
+  "differences_vs_human": "Generated lead is a headline, not a proper lead paragraph. Missing key details: BBC interview context, public wishes rationale, specific figures (Churchill, Austen). Includes 'political debate' not in human lead.",
+  "quality_0_to_100": 15,
+  "notes": "This is a headline/title, not a lead paragraph. Lacks sentence structure, missing most 5W1H elements, and adds unsupported framing.",
+  "_meta": {
+    "article_id": "EBF_008",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

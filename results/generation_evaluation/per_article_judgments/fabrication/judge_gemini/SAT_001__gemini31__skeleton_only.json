@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "believed by security analysts to be an Iranian-made Shahed 136",
+      "why": "The source says 'what is thought to have been', and attributing this assessment to security analysts is a plausible inference."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The Shahed 136, a loitering munition designed to crash into its target and detonate on impact",
+      "why": "The source does not define the Shahed 136, but this is accurate external knowledge that an editor would likely allow."
+    },
+    {
+      "category": "embellishment",
+      "claim": "caused extensive secondary damage to the highly sensitive computing hardware, cooling mechanisms, and electrical routing systems",
+      "why": "The source only mentions water caused 'further damage'; specifying the exact hardware components is narrative flavor."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Before emergency crews could fully secure the first site, a second AWS data centre in the UAE was struck",
+      "why": "The source simply states the second strike happened 'soon after'. The detail about crews not yet securing the site is added narration."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Cloud computing architectures... are specifically designed with redundancy in mind. Data and processing workloads are typically distributed...",
+      "why": "Explains how cloud redundancy works to contextualize why losing two centers was catastrophic, which is a plausible technical inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Historically, tensions in and around the Strait of Hormuz have manifested in threats to global energy supplies, with attacks targeting oil tankers...",
+      "why": "Adds historical background about the Strait of Hormuz that is not present in the source texts, though it serves as accurate flavor."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The government has heavily promoted data sovereignty, encouraging domestic and international companies to store their data locally within the UAE.",
+      "why": "A plausible inference based on the source's discussion of the UAE's massive investments in AI and data centers."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 4,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "SAT_001",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

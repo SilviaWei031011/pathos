@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "Dr. T. Jared Bunch... and Dr. Laurence Epstein... are among experts emphasizing that early recognition matters because atrial fibrillation is not simply an inconvenience...",
+      "why": "The source attributes quotes about treatment optimism to these doctors, but the specific emphasis on early recognition is synthesized from general expert consensus."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "earlier practice when it [ablation] was often reserved for people whose symptoms persisted despite medication.",
+      "why": "The source states ablation was traditionally used 'when other approaches failed,' which the generation reasonably infers to mean failing to respond to medication."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For clinicians, that presents both an opportunity and a challenge: more cases may be caught earlier, but many patients arrive with little understanding...",
+      "why": "Adds narrative framing about the situation presenting an 'opportunity and a challenge' for clinicians, which is not explicitly stated in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For patients like Moore and Stahley, the condition’s reality is measured not only in clinical definitions but in the urgency of an episode. A racing heart can be disorienting...",
+      "why": "Adds dramatic flavor and narrative transitions about the condition's reality and the disorientation of a racing heart."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "HEA_006",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

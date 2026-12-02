@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "including the catastrophic blazes that killed dozens in Attica in 2018.",
+      "why": "The 2018 Attica fires and the deaths caused by them are external facts not mentioned in the provided source or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The Po basin, which accounts for a substantial share of Italy's agricultural output, has been suffering from one of its worst droughts in decades.",
+      "why": "The source mentions the Po Valley drought but does not state it accounts for a substantial share of agricultural output or is the worst in decades."
+    },
+    {
+      "category": "fabrication",
+      "claim": "as warming temperatures destabilise the permafrost and ice that bind the mountain's upper slopes together.",
+      "why": "The source attributes rock falls to 'exceptional climatic conditions' but does not mention destabilizing permafrost and ice."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "reported to be intensifying as of 18 July 2022",
+      "why": "The scaffold mentions mid-July 2022 and Monday; July 18, 2022, was indeed that Monday, making this a plausible deduction."
+    },
+    {
+      "category": "embellishment",
+      "claim": "made this summer one of the most dangerous on record for the Iberian Peninsula.",
+      "why": "The source notes Portugal's worst fire damage since 2017, but calling it one of the most dangerous on record for the whole peninsula is an embellishment."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "DAA_010",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

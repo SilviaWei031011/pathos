@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Saturday morning on Manhattan's Upper East Side",
+      "why": "The source says 'approximately 12.15pm' which is midday, not morning. The article adds 'morning' without support."
+    },
+    {
+      "category": "embellishment",
+      "claim": "investigators were aware that both men had traveled internationally in recent weeks",
+      "why": "Tisch said 'recent international travel' but did not specify 'in recent weeks' — the timeframe is an embellishment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "If convicted, both men would face potentially lengthy federal prison sentences.",
+      "why": "Not stated in source materials but a reasonable inference given the severity of federal terrorism charges."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a detail that underscored how rapidly events appeared to have unfolded before the two young men arrived in New York with the devices",
+      "why": "Interpretive narration not present in source materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The criminal complaint signed by FBI agent Jennifer Gioia",
+      "why": "The complaint was signed by federal magistrate judge Gary Stein, not by Gioia. Gioia authored/wrote the account within it."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The FBI's New York Joint Terrorism Task Force is leading the investigation alongside the NYPD",
+      "why": "Sources say FBI and NYPD are investigating but don't explicitly say JTTF is 'leading' the investigation."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Mamdani addressed the events at a press conference Monday",
+      "why": "The source doesn't specify Mamdani held a press conference Monday; his statements are quoted but the venue/timing isn't specified."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 22,
+  "_meta": {
+    "article_id": "CLJ_001",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

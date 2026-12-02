@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "turned on Tuesday into a fight over a study the public still cannot read",
+      "why": "Characterizing it as a 'fight' is editorial framing not directly stated in sources, though not contradicted."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "should not be treated as credible evidence against childhood vaccination",
+      "why": "Scott said the study was 'fundamentally flawed'; the paraphrase that it shouldn't be 'credible evidence against vaccination' is a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For Scott, the Danish paper illustrated the difference between unpublished claims and scrutinized evidence",
+      "why": "This characterization of Scott's reasoning is editorial narration not directly quoted or stated in sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "did not support the idea that routine childhood vaccination was driving broad increases in chronic disease",
+      "why": "Reasonable inference from the Danish study finding no statistically significant increased risk, but not explicitly stated by Scott."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Those current outbreaks formed a stark counterpoint to a hearing devoted in large part to questioning vaccine science",
+      "why": "Editorial commentary/framing not directly from sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "how an unpublished study can become a centerpiece of national debate — even as published research and current disease trends point in a different direction",
+      "why": "Editorial conclusion not directly stated in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Scott drew that contrast explicitly",
+      "why": "The source says Scott referenced the Danish study as a comparison; calling it 'explicit' contrast is a slight inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "HEA_002",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

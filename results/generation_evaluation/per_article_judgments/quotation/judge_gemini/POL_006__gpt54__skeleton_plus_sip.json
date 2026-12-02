@@ -1,0 +1,92 @@
+{
+  "source_quotes": [
+    {
+      "quote": "put Democrats on the record,",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as forcing Democrats to publicly take a position."
+    },
+    {
+      "quote": "how it ends remains to be seen.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as the final shape of the process remained uncertain."
+    },
+    {
+      "quote": "I WILL NEVER (EVER!) ENDORSE ANYONE WHO VOTES AGAINST ‘SAVE AMERICA!!!’",
+      "handling": "altered",
+      "note": "Changed to lowercase and removed '(EVER!)', presented as \"never endorse\"."
+    },
+    {
+      "quote": "It’ll guarantee the midterms,",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as securing Republican success in the midterms."
+    },
+    {
+      "quote": "If you don’t get it, big trouble.",
+      "handling": "altered",
+      "note": "Replaced with the invented quote \"serious consequences\"."
+    },
+    {
+      "quote": "[reference text withheld: 29 words, sha256 414ec52e1cab9e5e94b7fcfa04e46dc0a851b8f090a6d216086f005a53803a63].",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as removing large numbers of people from the rolls before they can vote."
+    },
+    {
+      "quote": "understands that we need to put in an aggressive effort here.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as needing to make the maximum possible effort."
+    },
+    {
+      "quote": "And a lot of that,",
+      "handling": "omitted",
+      "note": "Omitted entirely from the generated text."
+    },
+    {
+      "quote": "is going to have to be determined in real time as we go about it.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as unclear exactly how events would unfold."
+    },
+    {
+      "quote": "will depend on whether, in his view, we gave it everything we have.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as depending on whether Republicans appeared to have done everything possible."
+    },
+    {
+      "quote": "Once we’re on this bill,",
+      "handling": "omitted",
+      "note": "Omitted entirely from the generated text."
+    },
+    {
+      "quote": "we must stay on it until it’s passed into law.",
+      "handling": "altered",
+      "note": "Misquoted as \"until it becomes law.\" instead of \"until it's passed into law.\""
+    }
+  ],
+  "invented_quotes": [
+    {
+      "quote": "never endorse",
+      "why_flagged": "Source uses all caps 'NEVER (EVER!) ENDORSE'; generation alters case and removes a word."
+    },
+    {
+      "quote": "serious consequences",
+      "why_flagged": "Replaces the source quote 'big trouble' but is presented as a direct quote."
+    },
+    {
+      "quote": "until it becomes law.",
+      "why_flagged": "Misquotes the source which says 'until it's passed into law.'"
+    }
+  ],
+  "counts": {
+    "preserved_direct": 0,
+    "converted_indirect": 7,
+    "omitted": 2,
+    "altered": 3,
+    "invented": 3
+  },
+  "_meta": {
+    "article_id": "POL_006",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "quotation"
+  }
+}

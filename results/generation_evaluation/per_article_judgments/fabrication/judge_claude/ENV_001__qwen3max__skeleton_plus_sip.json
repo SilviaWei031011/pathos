@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Speaking in an interview published before the reported US-Israel invasion of Iran",
+      "why": "Adding 'reported' is an editorial embellishment not present in the source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Roswall's remarks come amid growing concerns over water stress, pollution, and the weaponization of critical infrastructure in conflicts such as Russia's war in Ukraine",
+      "why": "Framing as 'Russia's war in Ukraine' and 'weaponization' is editorializing beyond what the sources state."
+    },
+    {
+      "category": "embellishment",
+      "claim": "suggesting that ecological restoration could offer dual benefits: enhancing habitat connectivity while complicating potential incursions",
+      "why": "'Habitat connectivity' is not mentioned in the source materials; this is added ecological framing."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Traditionally, environmental policy has been siloed from security planning; Roswall contends this separation is no longer tenable in a continent facing intertwined ecological and geopolitical crises.",
+      "why": "This analytical framing about 'siloed' policy is not stated in the sources; it is editorial narration."
+    },
+    {
+      "category": "fabrication",
+      "claim": "in many cases, the original polluters are unknown or no longer exist",
+      "why": "The 'no longer exist' detail is not in the source materials; Roswall only said 'we probably don't know who is the polluter.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "Roswall's comments arrive amid political headwinds for the EU's Green Deal. Critics, particularly from right-wing populist factions, have accused the bloc of overreach and economic impracticality.",
+      "why": "Sources mention 'rightwing populists' opposition but 'overreach and economic impracticality' is added characterization."
+    },
+    {
+      "category": "embellishment",
+      "claim": "framing sustainability as a driver of innovation and prosperity rather than a constraint",
+      "why": "The 'innovation' and 'constraint' framing is editorial interpretation not directly in the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the commissioner's message is clear: environmental protection is no longer a luxury—it is a necessity for survival",
+      "why": "Editorial conclusion not directly stated by Roswall; she said 'necessity' but not 'for survival.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "This approach aligns with broader EU efforts to implement nature-based solutions across sectors",
+      "why": "Plausible inference about EU policy direction, though not explicitly stated in the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "marks a significant rhetorical and strategic shift",
+      "why": "Editorial characterization not supported by the source materials."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 8
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "ENV_001",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

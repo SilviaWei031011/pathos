@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "a redesign that has quickly become a political and cultural flashpoint",
+      "why": "\"cultural flashpoint\" is editorializing language not directly supported by sources, though not contradicted."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The shift to wildlife therefore closes, at least for now, one chapter in a recurring argument over representation on national currency.",
+      "why": "Plausible inference from the background about representation disputes, but not explicitly stated in sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "suggesting that even within Churchill's family the redesign is not necessarily seen as a slight",
+      "why": "Reasonable inference from Emma Soames's quotes, but not explicitly stated in sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "whose notes circulate widely across England and Wales",
+      "why": "Bank of England notes circulate across England and Wales is common knowledge/reasonable inference, but not stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a suggestion ruled out in practice by the Bank's insistence that household pets are excluded and by its focus on native wildlife rather than mascots or fictional creations",
+      "why": "The source article actually says the Bank has NOT specifically ruled out baked goods; the generated article overstates the ruling out."
+    },
+    {
+      "category": "embellishment",
+      "claim": "They are also miniature statements about national identity, memory and values",
+      "why": "Editorial commentary not found in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "which helps explain why a decision about anti-counterfeiting and visual themes has turned into a broader argument about history and patriotism",
+      "why": "Narrative framing/editorializing not directly from sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Britain's money will be asking a different question about what belongs in the national pocket",
+      "why": "Rhetorical flourish not supported by source material."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 5
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "EBF_008",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

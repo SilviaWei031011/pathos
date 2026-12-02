@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "leaving unresolved a bitter dispute over cross-border violence",
+      "why": "\"bitter\" is editorializing not directly supported by source materials"
+    },
+    {
+      "category": "embellishment",
+      "claim": "one of the world's most volatile frontiers",
+      "why": "Characterization not stated in source materials"
+    },
+    {
+      "category": "embellishment",
+      "claim": "a cascade of cross-border shelling and shooting incidents",
+      "why": "\"cascade\" is embellishment; source says \"several\" shelling and shooting incidents"
+    },
+    {
+      "category": "embellishment",
+      "claim": "the most serious military confrontation between the two neighbors in recent memory",
+      "why": "Source says \"deadliest in years\" not \"most serious in recent memory\""
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The two Taliban movements are separate organizations but share deep ideological and personal ties, complicating Afghanistan's willingness to move against TTP",
+      "why": "\"deep ideological and personal ties\" and \"complicating willingness\" are inferences from the stated close alliance and refusal to act"
+    },
+    {
+      "category": "embellishment",
+      "claim": "Faced with threats of further escalation from both sides, Qatar stepped in to convene emergency talks in Doha",
+      "why": "\"emergency\" is not used in source; source says Qatar brought them to the table after threats of escalation"
+    },
+    {
+      "category": "fabrication",
+      "claim": "though he provided no details about how Washington planned to engage",
+      "why": "Source does not state Trump provided no details; this is an invented negative claim not in the materials"
+    },
+    {
+      "category": "embellishment",
+      "claim": "making it both politically and culturally contested",
+      "why": "Characterization not explicitly stated in source, though implied"
+    },
+    {
+      "category": "embellishment",
+      "claim": "officials and analysts have described as the most serious in years",
+      "why": "No analysts are cited in source materials; source says \"deadliest in years\" attributed generally"
+    },
+    {
+      "category": "embellishment",
+      "claim": "with civilian casualties continuing to accumulate along the border",
+      "why": "\"accumulate\" adds dramatic framing not in source"
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 8
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "UCW_003",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

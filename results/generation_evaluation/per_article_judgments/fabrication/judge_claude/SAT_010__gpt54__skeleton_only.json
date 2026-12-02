@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "For Priyanshi Durbha... one of the most useful applications of generative artificial intelligence has not been coding or office work. It has been dinner.",
+      "why": "The source says her 'most transformative AI moment' was in the kitchen, but doesn't specifically mention coding or office work as comparisons."
+    },
+    {
+      "category": "embellishment",
+      "claim": "A meal planner may not fully grasp regional preferences. A summary tool may flatten the tone or context of a school message. A drafting assistant may produce language that sounds generic or culturally off.",
+      "why": "These specific hypothetical examples (flattening tone, sounding generic) are not stated in the source; they are editorial elaboration."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For some, AI helped bridge the gap between paid work and unpaid domestic labor by speeding up transitions between the two.",
+      "why": "Not explicitly stated in the source; an editorial inference from the interviews described."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The appeal of these tools is especially understandable in India's urban professional households, where digital services have already become embedded in everyday life.",
+      "why": "Not directly stated in source but a plausible contextual inference."
+    },
+    {
+      "category": "fabrication",
+      "claim": "including top performers like GPT-5",
+      "why": "The source article mentions GPT-5 in OpenAI's November assessment, but the generated article does not include this claim, so no issue here."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the uses emerging in homes may become as significant as those taking shape in offices",
+      "why": "Editorial inference not stated in source, but plausible given the context."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "SAT_010",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The idea reflects a wider shift in European policymaking, where climate adaptation, infrastructure protection and civil defense are increasingly discussed together rather than as separate policy silos.",
+      "why": "The text adds broader context about a shift in European policymaking and policy silos that is not explicitly mentioned in the source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The principle that polluters should pay is politically attractive and widely invoked, but contamination that has built up over time can be hard to trace.",
+      "why": "The article introduces the 'polluter pays' principle's political attractiveness and the difficulty of tracing historical contamination as added flavor."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "By presenting restoration, water security and pollution control as contributors to competitiveness and defense, Roswall is attempting to strengthen the case for environmental policy at a time when it is often challenged as costly...",
+      "why": "This is a plausible analytical inference about her motives and the broader political context of environmental policy being challenged as costly."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "ENV_001",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

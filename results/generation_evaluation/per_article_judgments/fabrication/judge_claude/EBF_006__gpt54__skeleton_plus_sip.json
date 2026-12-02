@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Those steps underscore how quickly a geopolitical and military crisis can become an everyday economic one.",
+      "why": "Editorial commentary not found in source materials, though not contradicted."
+    },
+    {
+      "category": "embellishment",
+      "claim": "That points to a familiar dilemma for import-dependent economies: households face rising costs just as policymakers lose room to cushion growth.",
+      "why": "Analytical framing added by the writer, not directly stated in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Those estimates matter because even after oil retreated from its Monday peak, prices remained well above their level before the strikes.",
+      "why": "Implied by the numbers ($90 vs. under $70) but not explicitly stated in the source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "That makes the closure of the strait more than an oil story. It is also a food-security story",
+      "why": "Narrative framing not in source, though consistent with the facts presented."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Higher fertilizer costs can reduce agricultural productivity, pushing up food prices and worsening shortages where households already spend a large share of their income on staples.",
+      "why": "The 'large share of income on staples' detail is inferred, not explicitly stated in source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "governments, central banks, businesses and households are left to navigate a conflict whose economic effects are already spreading well beyond the Gulf",
+      "why": "Concluding editorial framing not directly from source materials."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "EBF_006",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

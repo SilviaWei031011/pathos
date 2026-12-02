@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Scholz stood before the Bundestag in February 2022 and declared a 'Zeitenwende'",
+      "why": "The provided text mentions Scholz's pledge after the 2022 invasion but does not specify that he made it before the Bundestag or in February 2022."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The speech was widely praised as a historic break with decades of post-Cold War underinvestment in defence.",
+      "why": "The source calls it a 'historic pledge' but does not mention it being widely praised or explicitly reference post-Cold War underinvestment."
+    },
+    {
+      "category": "fabrication",
+      "claim": "easing Germany's constitutionally embedded debt restrictions",
+      "why": "The source mentions 'tight restrictions on debt' but does not state that they are constitutionally embedded."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "new special defence funds that require a two-thirds parliamentary majority",
+      "why": "The source states that a 'blocking minority of one third' could prevent agreement, which mathematically implies a two-thirds majority is required."
+    },
+    {
+      "category": "embellishment",
+      "claim": "raising urgent questions about Berlin's reliability as a cornerstone of European security",
+      "why": "Adds dramatic framing and characterisation not explicitly stated in the source, though it aligns with the article's overall theme."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 25,
+  "_meta": {
+    "article_id": "UCW_010",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

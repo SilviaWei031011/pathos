@@ -1,0 +1,93 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "In Nashville, a Department of Transportation truck laid down salt brine on a roadway on Thursday, Jan. 22, ahead of a winter storm expected to hit Tennessee over the weekend.",
+      "why": "This specific event in Nashville on Jan. 22 is not mentioned in the scaffold or human source article. It is an invented detail."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Scenes like it play out across much of the country each winter",
+      "why": "Generic narration not directly supported but not contradicted either."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a price difference that adds up quickly for municipalities treating hundreds of lane-miles or homeowners clearing long driveways",
+      "why": "The 'hundreds of lane-miles' and 'long driveways' detail is added color not in the sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "including the brines increasingly favored for pre-treating roads",
+      "why": "Pre-treatment brines are not mentioned in the scaffold or human source; plausible industry knowledge but unsupported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "with the sharp crystals acting almost like tiny blades",
+      "why": "The 'tiny blades' metaphor is added narration; source says crystals are 'sharp' but doesn't use this comparison."
+    },
+    {
+      "category": "embellishment",
+      "claim": "That can improve safety on steep sidewalks and back roads where chemical deicers are impractical.",
+      "why": "'Steep sidewalks and back roads' is added specificity not in the sources."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"That's how they try to relieve the discomfort,\" Manchester said.",
+      "why": "This direct quote is not found in the human source or scaffold. The source says dogs chew paws 'because that's the only way they know to make it feel better.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "For some pet owners, Manchester said, that risk alone is reason to seek out non-salt alternatives.",
+      "why": "The source says 'For some people, animal safety is a strong reason' but doesn't attribute this specifically to Manchester."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "not simply waiting out a storm",
+      "why": "Reasonable paraphrase of Tirado's advice but slightly reworded beyond what's stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "letting accumulation build into a dense, compacted layer that is harder to clear and more tempting to blast with salt",
+      "why": "The 'dense, compacted layer' and 'tempting to blast with salt' are added narrative details not in sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "specialists caution that even the most promising alternatives carry some drawbacks of their own",
+      "why": "General inference consistent with the article's theme but not a specific statement from any source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "experts pointed out this month",
+      "why": "The timing 'this month' is not specified in the sources; the scaffold says no specific date."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "sand that accumulates in soils over multiple winters can hinder plants from taking root",
+      "why": "Source says sand can 'accumulate in your soil, eventually becoming a problem for plant growth' but doesn't specify 'multiple winters' or 'taking root.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "which blend salt with sugar-beet byproducts",
+      "why": "Source says 'beet juice or beet extract' but doesn't specifically call them 'sugar-beet byproducts.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "intended to reduce the amount of chloride needed",
+      "why": "Source describes benefits of beet coatings but doesn't explicitly say they reduce the amount of chloride needed."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 6,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "ENV_006",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

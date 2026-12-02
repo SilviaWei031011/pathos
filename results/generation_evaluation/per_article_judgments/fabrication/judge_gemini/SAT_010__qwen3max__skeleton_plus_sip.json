@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "AI is now seeping into kitchens, nurseries, and WhatsApp group chats.",
+      "why": "Adds specific locations and apps (nurseries, WhatsApp) for narrative flavor, which are not explicitly mentioned in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "one recipe called for ingredients unfamiliar in her South Indian kitchen",
+      "why": "Invented detail. The source states ChatGPT gave her unwanted salad recipes for leftover cucumbers, not that it suggested unfamiliar ingredients."
+    },
+    {
+      "category": "fabrication",
+      "claim": "draft polite replies to other parents",
+      "why": "Invented detail. The source specifies she used AI to draft a polite message to a teacher, not to other parents."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“This is a new trend,” said Payal Arora... “There’s no public data tracking how urban Indian women are integrating AI into household and emotional labor.”",
+      "why": "Fabricated quote. The source and scaffold paraphrase Arora's point about the lack of public data; they do not provide this direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“When you reduce the accumulation of small decisions... it frees up mental bandwidth,” said Divija Bhasin. “That preserved time and reduced decision fatigue directly support well-being.”",
+      "why": "Fabricated quote. The source paraphrases Bhasin's views on outsourcing cognitive tasks; it does not contain this direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Once you input your child’s name... or even your home location... you’re no longer in purely ‘domestic’ territory,” warned Vijayant Singh. “At that point... extracting that data... is practically very difficult.”",
+      "why": "Fabricated quote. The text invents a direct quote for Singh by altering and expanding upon his actual statements in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "festivals misunderstood in context",
+      "why": "Fabricated detail. Neither the scaffold nor the source mentions AI misunderstanding Indian festivals."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The challenge is balancing caution with openness,” she said. “If we focus only on potential harms, we might overlook how meaningfully these tools are helping women navigate overwhelming demands.”",
+      "why": "Fabricated quote. The text invents a direct quote for Payal Arora based on a paraphrase in the scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "With millions of new smartphone users coming online each year and affordable data fueling digital engagement...",
+      "why": "Adds broader context about India's digital landscape and smartphone usage not present in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "who often operate as de facto chief operating officers of their households",
+      "why": "Adds a descriptive metaphor for urban working women that is not in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "As Durbha put it: “It’s not about replacing human judgment. It’s about reclaiming a little space to breathe.”",
+      "why": "Fabricated quote. This quote does not appear anywhere in the source or scaffold."
+    }
+  ],
+  "counts": {
+    "fabrication": 8,
+    "reasonable_inference": 0,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "SAT_010",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

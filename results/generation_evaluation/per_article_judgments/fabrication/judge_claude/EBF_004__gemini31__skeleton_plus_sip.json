@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "sending shockwaves through international energy and financial markets",
+      "why": "Dramatic language not directly stated in sources, though consistent with the described events."
+    },
+    {
+      "category": "embellishment",
+      "claim": "leaving investors to navigate wild intraday swings and mounting fears of global stagflation",
+      "why": "Narrative embellishment combining supported facts with dramatic framing not in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the supply bottleneck worsens",
+      "why": "Sources say storage is filling up but don't characterize it as 'worsening' explicitly."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "as measures used to fight inflation often further suppress economic growth",
+      "why": "The source says the Fed has 'no good tools to fix' stagflation; this explanation is a reasonable inference of why."
+    },
+    {
+      "category": "embellishment",
+      "claim": "in a testament to the chaotic trading environment",
+      "why": "Editorializing language not present in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the broader market has so far avoided a catastrophic collapse",
+      "why": "Characterization not in source; sources just note S&P 500 is 4.4% below its high."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "financial professionals are broadly urging patience",
+      "why": "Sources cite one strategist and general advice; 'broadly' is a reasonable inference from the pattern described."
+    },
+    {
+      "category": "embellishment",
+      "claim": "panic-selling during the turmoil",
+      "why": "The word 'panic-selling' is not used in the sources, though the concept is implied."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "potentially benefit from accumulating shares at lower stock prices",
+      "why": "Source says 'drops in prices may almost be like stocks going on sale' — this is a close paraphrase."
+    },
+    {
+      "category": "embellishment",
+      "claim": "A fortunate subset of U.S. workers",
+      "why": "The word 'fortunate' is editorial; source just says 'few U.S. workers still have' defined-benefit pensions."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the permanent loss of future recovery and growth potential",
+      "why": "Source says 'no chance of those investments recovering their losses and growing over time' — 'permanent' is a slight inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "hinges on geopolitical developments that remain entirely uncertain",
+      "why": "Dramatic framing; source says 'no one knows' but doesn't use 'hinges on geopolitical developments.'"
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 4,
+    "embellishment": 8
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "EBF_004",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

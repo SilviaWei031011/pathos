@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Pixelfed, an open-source social media platform",
+      "why": "The sources describe Pixelfed as an ad-free Instagram rival and a social media platform, but do not state that it is open-source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Detection tools are imperfect, and the technology has become so deeply integrated into the content creation pipeline...",
+      "why": "Plausible explanation inferred from the expert's quote that removing AI content is 'incredibly difficult' and comparable to industrial smog."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "For digital artists, illustrators, and photographers whose livelihoods and online visibility have been threatened by the rapid, low-cost production of synthetic imagery...",
+      "why": "Infers the specific motivations for artists flocking to Cara, which bans AI, though the source only mentions it is a platform for artists that bans AI."
+    },
+    {
+      "category": "embellishment",
+      "claim": "...tech companies are facing a user revolt.",
+      "why": "Exaggerates user complaints and frustration into a 'revolt' for dramatic narrative effect."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 20,
+  "_meta": {
+    "article_id": "SAT_006",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

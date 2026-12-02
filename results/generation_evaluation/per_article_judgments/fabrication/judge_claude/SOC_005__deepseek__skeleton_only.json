@@ -1,0 +1,83 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"We're trying to be proactive in creating a safe, managed environment,\" said Lansing City Council member Peter Spadafore.",
+      "why": "This quote is not found in the human source article. Spadafore's actual quotes are different."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Communities are struggling with visible encampments and public pressure, while also recognizing the profound need for low-barrier shelter and housing options that work. The question is always about the bridge between those two realities.\"",
+      "why": "This quote attributed to Nick Cook is fabricated. His actual quote in the source is different."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"There's a push and pull,\" said Nick Cook",
+      "why": "This quote attributed to Nick Cook does not appear in the human source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"It's a more dignified option than a tent or a doorway,\" said one attendee, according to city officials.",
+      "why": "This quote from an attendee does not appear in the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Where do people go after the pod?\" asked Deyanira Nevárez Martínez",
+      "why": "This quote is fabricated; Martínez's actual quotes in the source are different."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The plan needs to be clear that this is temporary with a direct link to services and permanent housing opportunities. Without that, we're just creating another precarious situation.\"",
+      "why": "This quote attributed to Martínez is not in the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The service provider component is absolutely key,\" Coleman said. \"This isn't just about putting up units. It's about providing the support that helps people stabilize and move forward.\"",
+      "why": "This quote attributed to Kim Coleman is fabricated; not in the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "contractors would be responsible for the 24/7 management of the pod community, including security, maintenance, and providing critical support services like case management, mental health resources, and assistance securing permanent housing",
+      "why": "These specific operational details (24/7 management, security, case management, mental health) are not in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The perfect cannot be the enemy of the good. These pods can be part of the solution if they are implemented well—with robust services, a clear exit strategy, and community buy-in,\" he said. \"But they are one tool. The larger crisis of affordable housing scarcity continues unabated.\"",
+      "why": "This quote attributed to Nick Cook is fabricated; not in the source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a stalled project nearly 100 miles away",
+      "why": "The distance of 'nearly 100 miles' is not stated in the source, though it may be roughly accurate geographically."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The feedback will inform the final plan that goes before the City Council for approval, a step that is still months away.",
+      "why": "The source does not explicitly state that a final plan must go before City Council for approval or that it is months away."
+    },
+    {
+      "category": "fabrication",
+      "claim": "will not be an option this coming winter or next",
+      "why": "Source says pods won't be ready this winter; saying 'or next' winter is unsupported (June 2026 could be before next winter)."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "leaving unsheltered residents to rely on existing, often overburdened, emergency shelter systems",
+      "why": "The source doesn't explicitly describe existing shelters as 'often overburdened,' though it's a plausible inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 10,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 62,
+  "_meta": {
+    "article_id": "SOC_005",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

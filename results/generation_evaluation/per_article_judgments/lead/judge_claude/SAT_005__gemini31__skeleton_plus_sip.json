@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": false,
+    "where": false,
+    "why": false,
+    "how": true
+  },
+  "matches_human_lead_type": true,
+  "differences_vs_human": "Generated lead names the specific feature (Lockdown Mode) and identifies the reporter as from Washington Post, adding more detail than the human lead which kept it vaguer.",
+  "quality_0_to_100": 75,
+  "notes": "Solid lead with key details but 'recently' is vague for timing; naming Lockdown Mode upfront may reduce narrative tension vs human lead.",
+  "_meta": {
+    "article_id": "SAT_005",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

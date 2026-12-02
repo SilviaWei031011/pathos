@@ -1,0 +1,108 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"I'll tell ChatGPT what's in my fridge—say, lentils, potatoes, and yogurt—and it gives me three meal ideas with recipes\"",
+      "why": "Fabricated quote. The source article describes her using pantry items for meal plans but never mentions lentils, potatoes, yogurt, or three meal ideas."
+    },
+    {
+      "category": "fabrication",
+      "claim": "suggesting paneer-based dishes for a South Indian household that doesn't consume dairy, for instance",
+      "why": "Fabricated example. The source article mentions a cucumber/salad anecdote, not paneer or dairy issues."
+    },
+    {
+      "category": "fabrication",
+      "claim": "queries in Hindi, Tamil, or Bengali frequently produce inaccurate or generic responses",
+      "why": "Not stated in the source. The source mentions AI struggles with Indian languages generally but doesn't specify Hindi, Tamil, or Bengali."
+    },
+    {
+      "category": "fabrication",
+      "claim": "November 2023 internal assessment",
+      "why": "The source says \"November assessment\" without specifying 2023 or calling it \"internal.\""
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"I know there are privacy concerns, but honestly, the time I save feels worth it,\" said Agarwal in Mumbai. \"I'm not sharing medical records—just asking for lunchbox ideas. And that ten minutes I get back? I use it to breathe, or play with my kids without feeling frazzled.\"",
+      "why": "Fabricated quote. Agarwal's actual quotes in the source are different; this quote is invented."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Singh recommends avoiding the entry of any personally identifiable information about children or family members and using privacy-focused settings where available",
+      "why": "Fabricated recommendation. Singh's actual quotes in the source do not include this specific advice."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Arora suggests that Indian developers create localized AI assistants trained specifically on regional contexts",
+      "why": "Fabricated suggestion. Arora's actual quotes in the source do not include this recommendation."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"If training data skews Western or elite, the tools won't serve the full spectrum of Indian households.\"",
+      "why": "Fabricated quote attributed to Arora. Not found in the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"That exemption creates a blind spot,\" said Vijayant Singh",
+      "why": "Fabricated quote. Singh's actual quotes in the source are different from this."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"If you're using ChatGPT to plan your child's birthday party and enter their name, age, school, and allergies, that data could be stored, used for model training, or potentially exposed in a breach—and you'd have little recourse under the current law.\"",
+      "why": "Fabricated quote. Singh's actual quote discusses the exemption differently and doesn't mention birthday party, allergies, or breaches."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "once data is ingested into large language models, it cannot be 'deleted' in the conventional sense",
+      "why": "Reasonable inference from Singh's quote about pulling information back out of a trained model posing challenges."
+    },
+    {
+      "category": "embellishment",
+      "claim": "eldercare",
+      "why": "The source mentions in-laws but not eldercare specifically."
+    },
+    {
+      "category": "embellishment",
+      "claim": "drafting school permission slips",
+      "why": "Source mentions school circulars and messages to teachers, not permission slips specifically."
+    },
+    {
+      "category": "embellishment",
+      "claim": "in late-night chats with bots, in meal plans generated between conference calls, in carefully worded messages drafted during naptime",
+      "why": "Narrative embellishment not found in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the taste of tamarind rice, the rhythm of joint-family dynamics",
+      "why": "Poetic embellishment not in the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Galaxy Arora Seth uses AI to generate social media captions that align with her brand voice",
+      "why": "Source says she brainstorms branded content scripts, not social media captions aligned with brand voice."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "growing fast among tech-literate, middle- and upper-middle-class women in cities",
+      "why": "Plausible inference from context but Arora's actual quote doesn't mention class demographics."
+    },
+    {
+      "category": "fabrication",
+      "claim": "misinterpreting festival-specific rituals",
+      "why": "Not mentioned anywhere in the source article."
+    }
+  ],
+  "counts": {
+    "fabrication": 12,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 68,
+  "_meta": {
+    "article_id": "SAT_010",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

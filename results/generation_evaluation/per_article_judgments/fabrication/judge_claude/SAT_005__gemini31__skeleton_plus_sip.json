@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "the hardware was handed over to the FBI's Computer Analysis Response Team",
+      "why": "The source says CART couldn't extract data but doesn't explicitly describe a handover process."
+    },
+    {
+      "category": "embellishment",
+      "claim": "leaving federal investigators at a technical impasse when encountering the feature in the field",
+      "why": "Editorial characterization not directly stated in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Today, that same corporate philosophy is embedded in the architecture of Lockdown Mode",
+      "why": "Plausible inference connecting Apple's anti-backdoor stance to Lockdown Mode, but not explicitly stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a reporter testing the feature encountered numerous immediate hurdles",
+      "why": "Source doesn't say 'immediate' or 'numerous'; minor embellishment of the testing experience."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the FBI successfully utilized biometric authorization to bypass the lock on Natanson's MacBook",
+      "why": "Source says agents unlocked MacBook with her fingerprint; calling it 'biometric authorization to bypass the lock' is a reasonable restatement."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The security benefits of Lockdown Mode come at a steep cost to everyday usability",
+      "why": "Characterizing the cost as 'steep' is editorial embellishment not directly stated in sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "This outcome aligns with a broader consensus among digital security and legal experts",
+      "why": "Source mentions 'experts' but doesn't characterize it as a 'broader consensus' or include 'legal experts'."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "SAT_005",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

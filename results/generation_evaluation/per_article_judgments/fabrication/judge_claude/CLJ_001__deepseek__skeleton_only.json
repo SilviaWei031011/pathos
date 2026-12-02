@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Balat and Kayumi traveled from Pennsylvania to New York City to participate in the demonstration",
+      "why": "The source says they traveled to NYC but does not say they came to 'participate in the demonstration'; they came to attack it."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The devices could have caused serious injury or death,\" said New York City Police Commissioner Jessica Tisch in a statement, noting the swift police response.",
+      "why": "Tisch said this at a press conference, not 'in a statement.' Also the quote is slightly altered from the original phrasing."
+    },
+    {
+      "category": "fabrication",
+      "claim": "led to the arrest of Kayumi within an hour of the incident",
+      "why": "Source says both were arrested within an hour of arriving in NYC from Pennsylvania, not just Kayumi."
+    },
+    {
+      "category": "fabrication",
+      "claim": "charges include attempting and conspiring to use a weapon of mass destruction, which carries a maximum sentence of life in prison",
+      "why": "The 'maximum sentence of life in prison' detail is not in the source or scaffold. The specific charges listed differ from the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "attempting and conspiring to provide material support to a designated foreign terrorist organization (ISIS), and using an explosive device during a crime of violence",
+      "why": "The actual charges listed in the source differ: transportation of explosive materials, interstate transport/receipt, unlawful possession. These named charges are fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"New York City will not tolerate violence or attempts to incite terror among our residents,\" he said. \"I am grateful to the NYPD officers who swiftly arrested the individuals involved and to the Bomb Squad detectives who safely removed the devices, protecting everyone present.\"",
+      "why": "This is a fabricated quote. The actual Mamdani quotes in the source are different in wording and content."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The case highlights the ongoing challenge for law enforcement in addressing ideologically motivated violence stemming from both domestic and international extremist narratives.",
+      "why": "Editorial commentary not supported by any source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "creating a complex intersection of opposing extremist views at a single event",
+      "why": "Editorial analysis/narration not in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The use of the weapon of mass destruction statute, typically associated with large-scale terrorist plots, indicates prosecutors believe the improvised explosives constituted a significant threat",
+      "why": "Speculative editorial commentary not in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For now, the incident serves as a stark reminder of the potential for localized political tensions to attract or catalyze violence from individuals aligned with foreign terrorist ideologies.",
+      "why": "Editorial narration not supported by source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the intent behind targeting a political figure's home during a public demonstration",
+      "why": "Source doesn't explicitly say they targeted the mayor's home; they targeted the protest/protesters at that location."
+    },
+    {
+      "category": "fabrication",
+      "claim": "anti-Islam activist Jake Lang",
+      "why": "Source describes Lang as a 'far-right influencer,' not an 'anti-Islam activist.'"
+    }
+  ],
+  "counts": {
+    "fabrication": 7,
+    "reasonable_inference": 1,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 55,
+  "_meta": {
+    "article_id": "CLJ_001",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

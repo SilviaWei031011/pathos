@@ -1,0 +1,88 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "a 2024 survey from The Associated Press-NORC Center for Public Affairs Research",
+      "why": "The human source article says it was a 2023 survey, not 2024."
+    },
+    {
+      "category": "fabrication",
+      "claim": "approximately 250 million Americans eat beef at least once a week",
+      "why": "The source says 74% eat beef weekly, yielding ~25 million as 10%. 250 million implies ~75% of 333M, but the article never states 250 million."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"People often think, 'What I do doesn't matter,'\" said Leah Stokes... \"What this kind of data shows is that it *does* matter. It all adds up.\"",
+      "why": "This quote is not in the human source article. Stokes's actual quotes are about fossil fuel infrastructure in homes."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The data on beef is very clear,\" he said. \"You don't have to go fully vegan to make a difference. Even small changes in consumption patterns, when scaled across a population, have a massive effect on the emissions profile of our food system.\"",
+      "why": "This Gustafson quote is fabricated. His actual quote is about beef having one of the largest carbon footprints per pound."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Switching to an EV is a high-impact move, but so is driving less through walking, biking, or using transit,\" Fitch-Polse said. \"The goal is reducing vehicle miles traveled by fossil-fuel cars. An EV is one path; not needing to drive as much is another.\"",
+      "why": "This Fitch-Polse quote is fabricated. His actual quote is about large percentage of people changing travel habits."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"This isn't just about individual choice; it's about making sure the technology is affordable and accessible so people can make that choice,\" she said.",
+      "why": "This Stokes quote is fabricated; not found in the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Buying used isn't just economical; it's a direct rejection of the emissions and waste associated with producing something new. It's a conscious consumer choice that has a measurable effect.\"",
+      "why": "This Ulasewicz quote is fabricated. Her actual quote is about not throwing clothes in the trash and repairing clothing."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Policy shapes the choices people have, and people's choices create demand that shapes markets and policy,\" Stokes explained. \"When millions of people start choosing heat pumps, or EVs, or eating less beef, it sends a powerful market signal and builds political support for more ambitious policies.\"",
+      "why": "This Stokes quote is entirely fabricated; not in the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We need to think about clothing in terms of cost per wear and life cycle,\" said Constance Ulasewicz",
+      "why": "This quote is fabricated; not found in the source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Their adoption is being incentivized by federal tax credits under the Inflation Reduction Act.",
+      "why": "The Inflation Reduction Act is not mentioned in the source article or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "It arrives as public concern over climate change remains high, yet many individuals feel powerless to effect change",
+      "why": "Editorializing not supported by the source; source only says climate change is 'often viewed as too big for individual action.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "roughly 6 million homes",
+      "why": "Reasonable math: 10% of ~60 million households = ~6 million. Not explicitly stated in source but logically follows."
+    },
+    {
+      "category": "embellishment",
+      "claim": "In cities like Cincinnati, Ohio, and Salt Lake City, Utah—where local governments have climate action plans—such individual shifts, multiplied across communities, would directly further municipal targets.",
+      "why": "The source never mentions these cities having climate action plans; scaffold only lists them as secondary locations."
+    },
+    {
+      "category": "embellishment",
+      "claim": "which includes cotton farming, manufacturing, transportation, and consumer care",
+      "why": "Source says 'manufacturing, packaging, transportation and retail'—not cotton farming or consumer care."
+    }
+  ],
+  "counts": {
+    "fabrication": 9,
+    "reasonable_inference": 1,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 72,
+  "_meta": {
+    "article_id": "ENV_005",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

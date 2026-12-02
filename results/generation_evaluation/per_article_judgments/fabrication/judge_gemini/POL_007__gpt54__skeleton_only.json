@@ -1,0 +1,28 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Republicans say that is precisely why Trump picked him.",
+      "why": "The source notes Republicans hope the nomination will appease Democrats, but does not state they claim this was Trump's specific motivation for the pick."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Speaker Mike Johnson and House Republicans, meanwhile, have resisted Democratic attempts to use appropriations as leverage for immigration policy changes.",
+      "why": "The source states 'Republicans' resisted these demands and mentions Johnson is Speaker; attributing the resistance specifically to him and the House is plausible."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "POL_007",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "inputs": [
+    {
+      "path": "data/human_articles/sources.csv",
+      "sha256": "83398fb845d8c22ff3543bafbe9e4ca1afa165a39ccab6b67dfac85d94ee5446"
+    },
+    {
+      "path": "scripts/generation/run_generation.py",
+      "sha256": "bcaa2326bc6f131c2f02748b48b491572fb0d57254d502b9e027b74b688dcbed"
+    }
+  ],
+  "input_directories": [
+    {
+      "path": "data/human_articles/texts",
+      "files": 90,
+      "sha256": "398ec803a50f8871d160377e1a4dc7257c4823b468b464d0a3ec154310b29d0b"
+    },
+    {
+      "path": "data/extractions/event_skeletons",
+      "files": 90,
+      "sha256": "aa612d395ae3dceb9f89122949ea5dd579732a8821b2bfffe887bd3c09f4355b"
+    },
+    {
+      "path": "data/generations/skeleton_only",
+      "files": 540,
+      "sha256": "789cbdcb008d70831deba6dd4ebd800a50fd5e47bbcdbdd17f1318799ec6353b"
+    }
+  ],
+  "script": {
+    "path": "scripts/robustness/reference_overlap.py",
+    "sha256": "1776d5bb4a7f0d80809f9a91b4833ea1bb18e74cc73e680bdbaf3af859f58009"
+  },
+  "started_at_utc": "2026-11-27T20:31:04.943758+00:00",
+  "completed_at_utc": "2026-11-27T20:31:05.395513+00:00",
+  "words": "lower-cased alphanumeric tokens, with an apostrophe suffix kept as part of the word",
+  "ngram_sizes": [
+    5,
+    8
+  ],
+  "rule": "a word of a generated article is covered when it lies inside a word n-gram that also occurs in the reference article; it is covered outside the input when that n-gram does not occur in the rendered Skeleton; a run is a maximal sequence of consecutive words covered outside the input",
+  "groups": {
+    "before_2025": [
+      "CLJ_010",
+      "DAA_007",
+      "DAA_008",
+      "DAA_010",
+      "EBF_010",
+      "ENV_010",
+      "SOC_008"
+    ],
+    "2025_or_later": 83
+  },
+  "listed_runs": "the 10 longest runs of each group at n = 8, ordered by length, reference and model",
+  "models": [
+    "gpt54",
+    "opus47",
+    "sonnet46",
+    "gemini31",
+    "deepseek",
+    "qwen3max"
+  ],
+  "condition": "skeleton_only",
+  "reference_count": 90,
+  "environment": {
+    "python": "3.9.6",
+    "numpy": "2.0.2",
+    "platform": "macOS-26.5.1-arm64-arm-64bit"
+  }
+}

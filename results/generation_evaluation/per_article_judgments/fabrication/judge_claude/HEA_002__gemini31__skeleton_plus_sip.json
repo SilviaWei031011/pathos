@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "devolved into a fierce dispute",
+      "why": "The source describes a 'debate' but 'devolved into a fierce dispute' adds dramatic characterization not in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "bringing broader anti-vaccination sentiments to the forefront of the congressional agenda",
+      "why": "Editorializing language not directly supported by the source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a drop historians attribute to improvements in sanitation, healthcare access, and nutrition",
+      "why": "Source says 'due to other factors like improved sanitation, healthcare access and nutrition' but doesn't attribute this to 'historians' specifically."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the highly contagious virus has returned, bringing fatal consequences",
+      "why": "Dramatic phrasing not in the source, though factually consistent with the information provided."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The congressional hearing concluded without resolving the central disputes",
+      "why": "The source doesn't explicitly state the hearing 'concluded without resolving' disputes, though this is a reasonable summary."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "critics noted was absent regarding the unpublished 2020 study they were championing",
+      "why": "The scaffold notes the irony of demanding transparency while no data from the unpublished study is available, but doesn't say 'critics noted' this."
+    },
+    {
+      "category": "embellishment",
+      "claim": "stand at an impasse",
+      "why": "Characterization not directly stated in the source materials."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 5
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "HEA_002",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "a controversial Chinese mega-embassy",
+      "why": "The source text mentions the embassy was an 'issue' that needed resolving, but does not explicitly describe it as 'controversial'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the long-stalled issue of the new Chinese embassy",
+      "why": "The source notes the issue had to be resolved but does not state that it was 'long-stalled'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "in his Beijing establishment",
+      "why": "The source says Wang pours a pint in a Beijing pub where his beer is served, making it reasonable to infer it is his establishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "As Starmer touches down in Beijing",
+      "why": "The trip is described as 'upcoming' and he is 'preparing to travel'; stating he 'touches down' slightly advances the timeline for narrative effect."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "POL_010",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

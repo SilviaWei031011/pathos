@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"These figures are a wake-up call,\" said Melanie Simmonds... \"We cannot allow children in Wales to be locked into poverty. We need urgent action from both governments to tackle this.\"",
+      "why": "This quote is fabricated. Simmonds' actual quote was about families cutting back on essentials and sinking into debt."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The safety net that social security should provide is full of holes,\" said Ellie Harwood... \"When three-quarters of children in poverty are from working families, it's clear that low pay and inadequate benefits are driving this crisis.\"",
+      "why": "This quote is fabricated. Harwood's actual quotes were different, about figures speaking for themselves and poverty harming child development."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We are committed to tackling inequality in the capital, but we cannot do it alone,\" he stated",
+      "why": "Fabricated quote. Huw Thomas actually said figures were 'no surprise' and the authority was 'determined to fight inequality'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Cutting Universal Credit would be catastrophic for families in Wales who are already struggling,\" Simmonds warned.",
+      "why": "This quote is fabricated; not found in the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the planned £20-a-week cut to Universal Credit, scheduled for autumn 2021",
+      "why": "The £20-a-week figure and 'autumn 2021' timing are not mentioned in the source article or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "children being 'swept up' into poverty changed to 'locked into' hardship",
+      "why": "The source uses 'swept up' but the article uses 'locked into' — altering the charity's actual language."
+    },
+    {
+      "category": "embellishment",
+      "claim": "drawing on the experiences of families supported by Save the Children",
+      "why": "Source doesn't specify the human impact details came from families 'supported by Save the Children' specifically."
+    },
+    {
+      "category": "embellishment",
+      "claim": "data from the Trussell Trust, which supplied more than 54,000 food bank parcels",
+      "why": "The source mentions 54,000 food bank parcels but does not attribute them specifically to the Trussell Trust."
+    },
+    {
+      "category": "fabrication",
+      "claim": "which charities warn would plunge hundreds of thousands more children across the UK into poverty",
+      "why": "This specific claim about 'hundreds of thousands more children' is not in the source article or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The report concludes that the drivers are UK-wide—primarily stagnant wages, the freeze on working-age benefits prior to 2020, and inadequate support for childcare costs",
+      "why": "The source mentions stagnating incomes but not 'freeze on working-age benefits' or 'inadequate support for childcare costs' as report conclusions."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "With powers over areas like education, housing, and local economic development, the Welsh Government faces pressure to use its levers more forcefully",
+      "why": "Reasonable inference from Harwood's comments about what public bodies can do, though not explicitly stated in source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "parents skipping meals",
+      "why": "Source says 'cut back on essentials such as food' but doesn't specifically mention parents skipping meals."
+    }
+  ],
+  "counts": {
+    "fabrication": 6,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 62,
+  "_meta": {
+    "article_id": "SOC_008",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

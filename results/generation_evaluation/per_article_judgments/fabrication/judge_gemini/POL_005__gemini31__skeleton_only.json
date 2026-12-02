@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The resulting three-way contest became one of the most closely watched races of the primary cycle.",
+      "why": "The sources note the race was competitive and hotly contested, but do not explicitly rank it as one of the most closely watched of the cycle."
+    },
+    {
+      "category": "embellishment",
+      "claim": "an influx of super PAC spending that blanketed the state's airwaves.",
+      "why": "The sources mention millions in super PAC spending, but do not specifically state that this money was used to blanket the airwaves with ads."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "seeking to capitalize on the influential name in the campaign's closing hours.",
+      "why": "It is a logical deduction that publicizing the draft endorsement of a famous civil rights leader right before the election was meant to capitalize on his name."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "urging his supporters and the party apparatus to rally behind Stratton as they prepare for the general election",
+      "why": "A plausible interpretation of Krishnamoorthi's concession speech calling for \"Democratic unity\" after losing the primary to Stratton."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the electorate that determined these crucial matchups was relatively small, amplifying the impact of dedicated partisan bases.",
+      "why": "It is a standard political inference that low voter turnout (estimated at 25% in Chicago) amplifies the power of highly motivated partisan bases."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Biss will run against Republican nominee John Elleson in what promises to be another closely watched congressional race.",
+      "why": "The sources do not state that the general election in the 9th District will be closely watched."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "POL_005",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

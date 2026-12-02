@@ -1,0 +1,93 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "using a high-level session to sharply criticize Israel's recent moves",
+      "why": "\"sharply\" is editorial embellishment not directly stated in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The back-to-back summits underscore a pivotal moment in Middle East diplomacy",
+      "why": "Characterizing them as \"back-to-back summits\" is narrative framing not in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "pausing a devastating, more than two-year war",
+      "why": "\"devastating\" is an editorial characterization not present in the source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "delivered a stark assessment",
+      "why": "\"stark\" is editorial characterization not in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Israeli officials have not shied away from the implications of the policy",
+      "why": "Editorial framing/narration not present in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Notably, 14 of the 15 Security Council members backed the statement",
+      "why": "Source says \"nearly all of its 15 members — minus the United States\"; 14 is a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the massive undertaking of rebuilding Gaza",
+      "why": "\"massive undertaking\" is editorial characterization not in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The mechanics of how these forces and funds will be managed—and by which international body—remains a point of contention",
+      "why": "This specific framing about management mechanics is not stated in the source, though related tensions are."
+    },
+    {
+      "category": "embellishment",
+      "claim": "vigorously defend the Board of Peace",
+      "why": "\"vigorously\" is editorial embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "stressed the human stakes of the diplomatic maneuvering",
+      "why": "Editorial framing not present in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "She highlighted her involvement in a broad Israeli-Palestinian coalition",
+      "why": "Source says both Qasas and Tamir said they represent the coalition; attributing \"highlighted her involvement\" to Qasas alone is a slight inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a sobering final assessment",
+      "why": "\"sobering\" is editorial characterization not in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "warned that Gaza must not remain 'trapped between war and peace'",
+      "why": "The actual quote from the source is \"no man's land between peace and war,\" not \"trapped between war and peace.\""
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Some concrete military commitments are beginning to emerge",
+      "why": "Editorial inference; the source mentions Indonesia's readiness but doesn't characterize it as \"commitments beginning to emerge.\""
+    },
+    {
+      "category": "fabrication",
+      "claim": "Waltz described the new Washington-based body as an action-oriented initiative",
+      "why": "Source says Waltz said the board is \"not talking, it is doing\"; \"Washington-based body\" is not stated in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 3,
+    "embellishment": 10
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "UCW_004",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

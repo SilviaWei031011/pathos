@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "toilet paper has become an unlikely focus of scrutiny",
+      "why": "Editorializing not present in source material"
+    },
+    {
+      "category": "embellishment",
+      "claim": "The association's position suggests that major producers are making changes within existing production systems, rather than leaving the shift entirely to smaller niche brands.",
+      "why": "Interpretive framing not stated in source material"
+    },
+    {
+      "category": "embellishment",
+      "claim": "The attention on toilet paper reflects a broader shift in consumer environmentalism toward ordinary, frequently purchased goods.",
+      "why": "Broader societal claim not supported by source material"
+    },
+    {
+      "category": "embellishment",
+      "claim": "Unlike one-time purchases such as appliances or cars, toilet paper is a recurring household item, meaning small differences in sourcing and manufacturing can add up over time.",
+      "why": "Analogy and reasoning not present in source material"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "That has made the category an appealing target for advocacy groups seeking measurable changes in consumer behavior and corporate practice.",
+      "why": "Plausible inference from NRDC's sustained reporting but not explicitly stated in sources"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "if processing and transport depend on more carbon-intensive systems, the overall environmental burden can rise",
+      "why": "Reasonable inference from the bamboo/coal study findings but transport not specifically cited as a factor"
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "ENV_007",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

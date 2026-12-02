@@ -1,0 +1,28 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "unlock billions in much-needed revenue for conservation, renewable energy, and sustainable agriculture projects",
+      "why": "The source mentions planting trees and cleaner fuels, but does not specifically mention sustainable agriculture projects."
+    },
+    {
+      "category": "embellishment",
+      "claim": "hundreds of billions required annually to fund Africa's energy transition",
+      "why": "The source mentions unlocking $500 billion in climate finance, but does not specify that this amount is required 'annually'."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 0,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "ENV_010",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

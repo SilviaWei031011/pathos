@@ -1,0 +1,88 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "triggering an urgent rollout of preventive antibiotics",
+      "why": "The source says preparations were made to distribute antibiotics; 'urgent rollout' is embellishment not directly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Because of its rapid onset and high fatality rate",
+      "why": "'High fatality rate' is not mentioned in the source or scaffold; only severity is described."
+    },
+    {
+      "category": "fabrication",
+      "claim": "hospitals are required by law to inform health protection authorities",
+      "why": "Source says 'duty bound' and scaffold says 'required'; neither specifies 'by law' explicitly."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a severe information vacuum fueled panic across the university campus",
+      "why": "Source mentions student complaints and 999 calls but 'severe information vacuum' and 'panic across campus' is embellished narration."
+    },
+    {
+      "category": "embellishment",
+      "claim": "communication had been entirely inadequate during a highly volatile weekend",
+      "why": "Source says students 'complained about the lack of communication'; 'entirely inadequate' and 'highly volatile' are embellishments."
+    },
+    {
+      "category": "fabrication",
+      "claim": "East Kent Hospitals NHS Trust has so far declined to answer questions",
+      "why": "Source says the trust 'has not responded to questions', not that it 'declined' — these have different implications."
+    },
+    {
+      "category": "embellishment",
+      "claim": "leaving them unable to provide clear instructions to terrified families",
+      "why": "'Terrified families' is not stated in the source; Dr Frost says they're 'in the dark' but doesn't describe families as terrified."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Because many of the seriously unwell individuals were too sick to communicate",
+      "why": "Source says patients were 'seriously unwell' making it 'difficult to ascertain timelines'; 'too sick to communicate' is an inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "As the immediate crisis begins to stabilize with the rollout of preventive antibiotics",
+      "why": "No source material states the crisis is stabilizing; this is speculative narration."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a community demanding answers",
+      "why": "Source describes criticism from parents, students, and GPs but 'community demanding answers' is embellished framing."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "whether the UKHSA could have issued earlier warnings to prevent the panic that overwhelmed emergency services on Sunday",
+      "why": "Source mentions ~40 calls but doesn't say emergency services were 'overwhelmed'; reasonable inference from the volume."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Simultaneously, East Kent Hospitals NHS Trust notified the UKHSA of additional cases",
+      "why": "Source says hospital notified UKHSA of more cases by Saturday evening; 'simultaneously' with ambulance calls is a minor inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "With students aware that ambulances had taken their peers away the previous night",
+      "why": "Plausible but not stated in source; narrative embellishment about student awareness."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "whether earlier action could have altered the devastating outcome",
+      "why": "Source raises question of whether measures should have started sooner; 'altered the devastating outcome' is a reasonable inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 4,
+    "embellishment": 8
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "HEA_010",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

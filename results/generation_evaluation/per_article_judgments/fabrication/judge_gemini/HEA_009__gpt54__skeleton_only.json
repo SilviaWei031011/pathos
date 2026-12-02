@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Among those who died was Meg Draper, a university student.",
+      "why": "The source states Meg Draper died \"last October\" and her parents were devastated to hear \"more students\" were dying, meaning she was not part of this outbreak."
+    },
+    {
+      "category": "embellishment",
+      "claim": "That surge in private demand illustrates a recurring feature of infectious disease outbreaks: even when officials say there is no evidence of spread... anxiety can quickly widen.",
+      "why": "The article adds narrative commentary about recurring features of infectious disease outbreaks and anxiety widening, which is not in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Universities are often treated as sensitive settings in meningitis responses because close living arrangements and frequent social contact can increase the risk of transmission among young adults.",
+      "why": "It is a plausible explanation for why the vaccination programme is targeting campus halls, though not explicitly stated in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "HEA_009",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

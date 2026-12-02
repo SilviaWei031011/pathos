@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "a dramatic legal demand that underscores the extraordinary political and judicial reckoning",
+      "why": "Editorializing language not found in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "could reshape how the country understands the limits of presidential power",
+      "why": "Interpretive framing not stated in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The martial law lasted only hours",
+      "why": "Sources say it was 'short-lived' but don't specify 'only hours' explicitly."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "in the early hours of December 2024",
+      "why": "Sources don't specify 'early hours'; they say 'night' of the declaration."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The speed with which the National Assembly, the Constitutional Court, and the broader public responded to reject the decree was widely interpreted as a sign that those democratic foundations, however stressed, had held.",
+      "why": "This interpretive framing is not stated in the source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a president who believed his government was under siege",
+      "why": "Yoon said the opposition was a threat, but 'under siege' is embellished characterization."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Cho's team argued...at the close of a rebellion trial",
+      "why": "Sources describe sentencing requests on Tuesday but don't explicitly say it was 'the close' of the trial."
+    },
+    {
+      "category": "embellishment",
+      "claim": "pushed their way into the building",
+      "why": "Sources say lawmakers 'managed to enter' — 'pushed their way' adds dramatic flavor."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Chun Doo-hwan, the military strongman who ruled in the 1980s",
+      "why": "Chun ruled from 1980-1988 but also seized power in 1979; calling him ruler 'in the 1980s' is acceptable. Not a fabrication."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For a country that spent decades building democratic norms after authoritarian rule, the sight of armed soldiers surrounding the legislature in the middle of the night struck many South Koreans as an alarming regression.",
+      "why": "Narrative embellishment not directly stated in sources, though consistent with background."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 7
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "CLJ_006",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

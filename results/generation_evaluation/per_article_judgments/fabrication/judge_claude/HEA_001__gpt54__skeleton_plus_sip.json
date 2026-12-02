@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "McLaughlin said... she said, trans patients can receive care that is less effective or even harmful",
+      "why": "McLaughlin uses they/them pronouns per the source article; using 'she' is factually incorrect."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the measures represent one of the most sweeping federal efforts yet to restrict care for transgender people",
+      "why": "Characterization as 'most sweeping federal efforts yet' is editorializing not directly supported by source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the shrinking map of care",
+      "why": "Metaphorical/narrative language not present in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "intensified a national conflict over who gets to define biological reality in healthcare policy",
+      "why": "Narrative framing not directly stated in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Their decisions reflect the growing pressure on hospitals and clinics as the federal government moves to penalize providers financially",
+      "why": "The causal link between financial penalties and hospital decisions is implied but not explicitly stated in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "HEA_001",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "he and approximately 30 other early-career physicists",
+      "why": "The source states he is 'among 30' (30 total), whereas 'he and 30 other' implies 31, a minor phrasing difference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "publicly disputed the claim",
+      "why": "The source says the scientist spoke to the journalist ('told me'), which the generation embellishes as a public dispute."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "UKRI, the umbrella government agency that oversees the STFC",
+      "why": "The sources do not explicitly state UKRI oversees STFC, though it is a logical deduction from UKRI's role in reorganizing the funding system."
+    },
+    {
+      "category": "embellishment",
+      "claim": "raise public and political awareness",
+      "why": "The source quote from Higgs only mentions raising 'awareness', without specifying 'public and political'."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "SAT_007",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

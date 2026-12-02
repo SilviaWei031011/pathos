@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "former attorney general Ken Paxton",
+      "why": "The source and scaffold identify Paxton as the current Texas attorney general, not former."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Wesley Hunt, a congressman",
+      "why": "The provided text identifies Hunt only as a Republican Senate candidate, not a congressman."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The 34th district has been a competitive battleground in recent cycles",
+      "why": "The provided text does not discuss the historical competitiveness of the 34th district."
+    },
+    {
+      "category": "fabrication",
+      "claim": "No Democrat has won a statewide race in the state since 1994",
+      "why": "The source mentions Democrats haven't won a statewide race in \"decades,\" but does not specify the year 1994."
+    },
+    {
+      "category": "embellishment",
+      "claim": "demographic changes have gradually made Texas more competitive in presidential years",
+      "why": "The source text does not mention demographic changes affecting presidential races in Texas."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 0,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "POL_003",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "On Thursday, Jan. 22, 2026, trucks from the Nashville Department of Transportation took to the city’s streets to apply salt brine ahead of a winter storm expected to hit Tennessee over the weekend.",
+      "why": "The specific date, location (Nashville, Tennessee), and event are completely invented and not present in the provided source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Across the United States, scenes like this play out whenever winter weather threatens to coat roads, sidewalks, and driveways in hazardous snow and ice.",
+      "why": "Adds narrative flavor about scenes playing out across the US, which is plausible context but not explicitly stated in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "as seen in a Jan. 11, 2024, file photo showing bags of salt and snow shovels prominently displayed for sale in Portland, Oregon",
+      "why": "The reference to a specific file photo, date, and location (Portland, Oregon) is entirely fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Calcium magnesium acetate, for instance, was developed as a more environmentally friendly replacement for rock salt.",
+      "why": "The source material specifies 'Calcium manganese acetate,' not 'Calcium magnesium acetate.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "blended products featuring special coatings that Tirado says can lessen the corrosiveness and environmental hazards of traditional salt products.",
+      "why": "The source attributes the statement about blends and coatings reducing corrosiveness to 'experts,' not specifically to Martin Tirado."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 0,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "ENV_006",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

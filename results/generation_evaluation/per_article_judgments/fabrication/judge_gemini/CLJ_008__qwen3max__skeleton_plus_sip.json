@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "More than two years after Parliament passed legislation",
+      "why": "The source material states it has been \"almost two years later,\" not more than two years."
+    },
+    {
+      "category": "embellishment",
+      "claim": "during a public statement last December",
+      "why": "The source says Karen Robinson was \"talking about the delay in December,\" but does not specify it was a formal \"public statement.\""
+    },
+    {
+      "category": "fabrication",
+      "claim": "“But here we are, still waiting.”",
+      "why": "This direct quote attributed to Karen Robinson is completely invented and does not appear in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Ahern told reporters.",
+      "why": "The source simply says \"Gemma said\"; specifying that she was speaking to reporters is a narrative addition."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The government previously said the law would protect children by stopping killers from exercising undue influence over their lives,” a spokesperson noted",
+      "why": "The source provides this as a paraphrase of the government's position, not a direct quote from a spokesperson."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Children who lose one parent to domestic homicide while the other is imprisoned are often overlooked... not months or years later.”",
+      "why": "Sarah Burrows' quote has been significantly altered and includes fabricated phrases not present in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“If Jade’s Law had existed back then,” she said, “maybe things could have been different for me.”",
+      "why": "This direct quote attributed to Gemma Ahern is completely invented."
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 0,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "CLJ_008",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

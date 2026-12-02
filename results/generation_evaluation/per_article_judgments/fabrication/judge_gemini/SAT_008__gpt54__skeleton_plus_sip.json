@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "UK film distributor The Mise en scène Company",
+      "why": "The provided source material does not specify that The Mise en scène Company is based in the UK."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Critics of weak certification, however, warn that a label without transparent standards can become little more than reassurance branding.",
+      "why": "Adds narrative flavor ('reassurance branding') to the source's point that self-certification is insufficient without full verification."
+    },
+    {
+      "category": "embellishment",
+      "claim": "In that climate, a “human-made” label is not just a marketing device but also a statement about labor, authorship and value.",
+      "why": "Thematic expansion on the source's mention of workplace fears and economic premiums, adding interpretive flavor not strictly in the text."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 0,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 20,
+  "_meta": {
+    "article_id": "SAT_008",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

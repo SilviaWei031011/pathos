@@ -1,0 +1,28 @@
+{
+  "evaluation_date": "2026-09-22",
+  "judges": [
+    "gpt-5.4",
+    "claude-sonnet-4-6",
+    "deepseek-v4-pro"
+  ],
+  "judge_temperature": 0,
+  "runs_per_article": 3,
+  "reverse_scored_items": [
+    "Q2",
+    "Q4",
+    "Q7",
+    "Q11"
+  ],
+  "aggregation_method": "median across 3 runs, reverse-score [Q2,Q4,Q7,Q11], mean of 3 items per dimension, judge-standardized z-scores as primary analysis metric",
+  "total_articles": 1170,
+  "total_api_calls": 10530,
+  "successful_calls": 10530,
+  "batches": [
+    "human (90 articles)",
+    "llm_batch1: gpt54+deepseekchat+qwen3max (540 articles)",
+    "llm_batch2: gemini31+opus47+sonnet46 (540 articles)"
+  ],
+  "scale_items_path": "prompts/distance_evaluation/scale_items.json",
+  "prompt_template_path": "prompts/distance_evaluation/prompt_template.txt",
+  "analysis_ready_path": "results/distance_evaluation/scores/distance_scores_final.csv"
+}

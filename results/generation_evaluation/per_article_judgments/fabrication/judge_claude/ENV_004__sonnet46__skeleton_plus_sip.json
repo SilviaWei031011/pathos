@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "On a Wednesday morning in Tampa",
+      "why": "No source mentions the day of the week being Wednesday. This specific detail is invented."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Aaralyn Holt was also at Lufka, refilling containers of laundry detergent and essential oils",
+      "why": "Aaralyn Holt is not mentioned in any source material. This person and their actions are entirely fabricated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "hold them under a dispenser",
+      "why": "The sources describe weighing and filling but do not specify dispensers or the mechanics of filling."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The act of making a positive choice feels rewarding,\" she said",
+      "why": "This is not Hughes's actual quote. Her real quote references a 'dopamine hit' and feeling good."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Reusable containers are not automatically better environmentally,\" Miller said.",
+      "why": "This is presented as a direct quote but does not appear in the source. Miller's views are paraphrased as direct speech."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the range varied depending on how the mug was washed",
+      "why": "Sources mention cleaning methods factor in generally but don't specifically tie the 4-32 range to washing method variation."
+    },
+    {
+      "category": "embellishment",
+      "claim": "A bottle that gets refilled twice and then forgotten in a cabinet is a different calculation",
+      "why": "Illustrative hypothetical not in sources, though consistent with the payback period concept discussed."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"It gives me a sense of control,\" she said, \"over at least some of this.\"",
+      "why": "This is a fabricated direct quote. Hughes's actual quote is about dopamine hits and having control over choices."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Lipstick tubes, compact cases, and small bottles often combine multiple materials — plastic, metal, glass, rubber",
+      "why": "Sources mention mixed materials but don't enumerate specific materials like rubber, lipstick tubes, or compact cases."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "supply chains must be redesigned",
+      "why": "Not explicitly stated but a reasonable inference from the described barriers to refillable systems."
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 52,
+  "_meta": {
+    "article_id": "ENV_004",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "energy use and production methods matter as much as, or more than, the plant from which the paper is made.",
+      "why": "The source notes coal electricity increases impact, but doesn't explicitly state it matters 'as much as, or more than' the plant source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "which can add another hurdle for renters or households not prepared to modify bathroom fixtures.",
+      "why": "The source mentions some bidets require a plumber or contractor, but does not specifically mention renters or modifying fixtures."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the issue remains less straightforward than many other household purchases.",
+      "why": "The source says it can be hard to know what to look for, but does not explicitly compare it to 'many other household purchases.'"
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "ENV_007",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

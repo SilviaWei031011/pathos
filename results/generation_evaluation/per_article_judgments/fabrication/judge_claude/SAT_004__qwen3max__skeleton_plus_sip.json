@@ -1,0 +1,103 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Group messaging apps have become the digital town squares of modern life",
+      "why": "Metaphorical embellishment not found in source materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"It's about thinking how your message will land with the people receiving it,\" said Rupert Wesson",
+      "why": "This exact quote is not in the source article. The source says etiquette is based on 'care and consideration for others.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "Debrett's, the centuries-old British guide to social conduct",
+      "why": "The phrase 'centuries-old' is not stated in the source or scaffold. While possibly true, it's an unsupported specific claim."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Just because it feels informal doesn't mean it isn't permanent,\" he warned",
+      "why": "This quote is not found in the human source article. It appears to be fabricated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "from neighborhood soccer teams to national security councils",
+      "why": "Illustrative embellishment not in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "While Signal offers end-to-end encryption",
+      "why": "Not stated in source materials but is a well-known fact about Signal."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Don't get upset if someone doesn't respond\"",
+      "why": "Source says 'Don't get angry if someone doesn't respond' — 'upset' vs 'angry' is a misquote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"If you need an answer from a specific person, contact them directly.\"",
+      "why": "Source says 'Better send him/her a direct message' — this is a paraphrased fabrication presented as a direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "describing, for example, a \"7-inch-long block of text\"",
+      "why": "Source says '7-inch-long unformatted message' not 'block of text.' Misquote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Clarity and concision matter more than perfect grammar,\" Wesson added",
+      "why": "Not a direct quote from the source. Wesson said 'let brevity and clarity be your guide.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Different symbols mean very different things to different people,\" Wesson said",
+      "why": "Not an exact quote. Source mentions 'world of difference' between specific emojis, not this phrasing as a quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Replies should be proportionate,\" Wesson advised. \"Ask yourself: does everyone really need to see this?\"",
+      "why": "These quotes are not found in the source article. They appear fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The same principles that apply to writing a letter or speaking at a dinner party apply here—just adapted for speed and scale.\"",
+      "why": "This quote attributed to Wesson is not in the source article. Fabricated quote."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the choice between muting and leaving depends on the group's nature",
+      "why": "Reasonable summary of Wesson's advice about context-dependent departure."
+    },
+    {
+      "category": "embellishment",
+      "claim": "trigger unnecessary anxiety through constant notifications",
+      "why": "'Anxiety' is not mentioned in source; source mentions annoyance/discomfort from notifications."
+    },
+    {
+      "category": "embellishment",
+      "claim": "or even into a courtroom",
+      "why": "Source mentions 'employment tribunals' not courtrooms generally, though this is a minor embellishment."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a 15-point code of conduct",
+      "why": "Source calls it a '15-point list' of guidance, not a 'code of conduct.' Minor but presents it differently."
+    }
+  ],
+  "counts": {
+    "fabrication": 10,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 52,
+  "_meta": {
+    "article_id": "SAT_004",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

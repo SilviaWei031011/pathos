@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Aerial conditions show extensive inundation across the region",
+      "why": "Source says 'aerial views show water as far as the eye can see'; 'aerial conditions' is an odd rephrasing but not contradicted."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The heavy reliance on educational facilities as emergency accommodation has created secondary administrative hurdles for the government",
+      "why": "Characterizing the school-shelter situation as 'secondary administrative hurdles' is an inference not explicitly stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "thousands remain in limbo inside Marracuene's classrooms, waiting for the rivers to fall",
+      "why": "Narrative flourish; the figure at Marracuene shelters is ~4,000 so 'thousands' is roughly supported, but 'in limbo' is embellishment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The N1's closure has caused immediate supply chain failures",
+      "why": "Sources describe shortages and price hikes; calling them 'supply chain failures' is a plausible inference but not directly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The deluge has also physically divided the country, paralyzing major infrastructure",
+      "why": "Dramatic characterization not directly stated in sources, though road closures and bans are documented."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the national cabinet is expected to consider postponing the start of classes",
+      "why": "Source says Tovela 'hinted' / 'indicated' cabinet would consider it; 'expected to consider' slightly strengthens the language."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "DAA_006",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

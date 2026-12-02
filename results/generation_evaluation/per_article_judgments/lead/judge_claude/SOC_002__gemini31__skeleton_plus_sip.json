@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": true,
+    "where": true,
+    "why": false,
+    "how": true
+  },
+  "matches_human_lead_type": false,
+  "differences_vs_human": "Human lead is a narrative/soft lead using specific anecdotes and quotes to draw readers in; generated lead is a summary-style hard lead. Generated lead omits Trump's role, ICE operations, and specific incidents that anchor the human version.",
+  "quality_0_to_100": 48,
+  "notes": "Accurate summary but generic; lacks the vivid storytelling and specific details of the human lead. Misses key causal elements (Trump, ICE).",
+  "_meta": {
+    "article_id": "SOC_002",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

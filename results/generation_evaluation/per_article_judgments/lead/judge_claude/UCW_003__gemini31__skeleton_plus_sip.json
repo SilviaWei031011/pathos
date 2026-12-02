@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": true,
+    "where": true,
+    "why": true,
+    "how": true
+  },
+  "matches_human_lead_type": true,
+  "differences_vs_human": "Generated lead adds specific details not confirmed in human lead: talks 'stalled' and 'ended without agreement,' specific casualty figures from 'fresh clashes,' and timing ('Thursday night'). May include fabricated specifics.",
+  "quality_0_to_100": 40,
+  "notes": "Well-structured but appears to fabricate specific details (talks stalling, exact casualty numbers, timing) not supported by the baseline.",
+  "_meta": {
+    "article_id": "UCW_003",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

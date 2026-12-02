@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"The key thing is consideration for the other participants,\" said Rupert Wesson",
+      "why": "This is a fabricated quote. The source says: \"Etiquette is always based on the idea of care and consideration for others, Wesson said.\""
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Look at the culture of the group,\" Wesson said. \"See what the accepted norms are.\"",
+      "why": "This is a fabricated quote. The source says: \"It is always best to err on the side of caution until you are very clear on the purpose and culture...\""
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"You have to be cautious because it can be forwarded,\" he said of workplace messages.",
+      "why": "This is a fabricated quote. The source says: \"Assume anything messaged can be forwarded and be especially cautious of work chats...\""
+    },
+    {
+      "category": "embellishment",
+      "claim": "Broadcasting a \"Thanks!\" to a 150-person company announcement channel is often seen as unnecessary noise.",
+      "why": "The source mentions a group of 50 or more; the specific scenario of a 150-person company announcement channel is added flavor."
+    },
+    {
+      "category": "embellishment",
+      "claim": "A common flashpoint across all contexts is the \"lazy question.\"",
+      "why": "The term \"lazy question\" is an added stylistic phrase not found in the source material, though the concept is supported."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The underlying principle is to minimize disruption and avoid signaling rejection to the broader group.",
+      "why": "A plausible inference drawn from the advice on how to politely exit a group chat without causing a scene."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 60,
+  "_meta": {
+    "article_id": "SAT_004",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

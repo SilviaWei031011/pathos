@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Paul Yates said the rise of AI-generated content, such as the entirely AI-generated viral band Velvet Sundown revealed last year, has 'increased the commercial value of human-made work.'",
+      "why": "The Velvet Sundown example was not attributed to Yates in the source. Yates spoke about AI content generally; the article conflates two separate points."
+    },
+    {
+      "category": "embellishment",
+      "claim": "framed the move as a commercial distinction, not an ideological stand",
+      "why": "The source quotes Yates supporting AI but emphasizing economic premium; calling it 'not an ideological stand' is editorial characterization not in source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a cottage industry of certification has sprung up",
+      "why": "Characterization not present in source materials; editorial flavor."
+    },
+    {
+      "category": "embellishment",
+      "claim": "from grammar checkers and photo-editing software to search algorithms and recommendation engines",
+      "why": "Specific examples of embedded AI tools not mentioned in source; added as illustrative detail."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "consumer education will be as important as the badges themselves",
+      "why": "Not stated in source but a plausible inference from expert comments about confusion and complexity."
+    },
+    {
+      "category": "embellishment",
+      "claim": "potentially rendering them mere marketing gimmicks rather than reliable guides",
+      "why": "Editorial characterization not in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The publishing industry, however, is where the certification race is most active and the stakes feel most acute",
+      "why": "Source doesn't rank industries this way; it says arts sector is the focus, not specifically publishing as 'most active'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The venerable London publisher Faber and Faber",
+      "why": "'Venerable' and 'London' are characterizations; source doesn't describe Faber this way, though Faber is indeed London-based."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Hall herself requested the stamp, criticizing the use of copyrighted books to train AI models as 'large-scale theft of creative work.'",
+      "why": "Source says Hall described it as 'creative larceny at scale', not 'large-scale theft of creative work'. The quote is fabricated."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Faber and Faber began placing a 'Human Written' stamp on some books in 2024",
+      "why": "Source doesn't specify the year Faber started; 2024 is inferred from context but not explicitly stated."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 3,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 28,
+  "_meta": {
+    "article_id": "SAT_008",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

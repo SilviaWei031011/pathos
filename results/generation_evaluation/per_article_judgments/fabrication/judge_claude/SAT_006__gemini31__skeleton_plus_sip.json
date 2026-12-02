@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Vine, which was originally founded by Jack Dorsey",
+      "why": "The source says Vine was Jack Dorsey's app (Twitter founder), but Dorsey did not found Vine. The scaffold says 'founder of Vine' but the human source says 'Twitter founder Jack Dorsey's defunct short form video app Vine.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "a crisis of authenticity in the music industry",
+      "why": "The source discusses AI music flooding streaming but does not characterize it as a 'crisis of authenticity in the music industry.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "creators whose livelihoods and digital spaces have been disrupted by synthetic imagery",
+      "why": "The source does not mention artists' livelihoods being disrupted; it only says Cara bans AI-generated work."
+    },
+    {
+      "category": "embellishment",
+      "claim": "represents a significant shift in how tech companies govern synthetic media",
+      "why": "This editorial characterization is not supported by the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "daily digital diets",
+      "why": "Colorful phrasing not in the source, though not contradicted."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "heavily impacting both listeners and human artists",
+      "why": "The source mentions accounts masquerading as real artists and fraudulent streams but doesn't explicitly say human artists are 'heavily impacted.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "user interest and demand have heavily exceeded their initial expectations",
+      "why": "Source says 'unexpectedly high demand'; 'heavily exceeded' is an embellishment of degree."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 25,
+  "_meta": {
+    "article_id": "SAT_006",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

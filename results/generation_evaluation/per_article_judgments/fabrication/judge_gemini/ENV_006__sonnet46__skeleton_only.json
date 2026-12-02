@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "experts explained this January",
+      "why": "The scaffold explicitly states no specific date was given in the article, making 'this January' an invented detail."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Millions of pounds are applied to highways, driveways, and sidewalks each season",
+      "why": "Adds narrative scale to the widespread use of rock salt mentioned in the source without contradicting it."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the same compound found in table salt",
+      "why": "A widely known fact about sodium chloride that clarifies the chemical name for readers, plausible for an editor to allow."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "chloride does not break down or filter out easily once it enters a water supply — it persists",
+      "why": "A plausible scientific inference about salt in water that an editor might allow, though not explicitly stated in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "elevated chloride levels in lakes and streams across the northern United States",
+      "why": "Adds geographic flavor and narration about the extent of the problem without contradicting the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "wiping down a dog's paws after walks... considering protective booties... Pet-safe deicing products have become a growing market segment",
+      "why": "The source mentions dogs' paws getting cut, but the specific advice about booties, wiping paws, and pet-safe products is external information."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "accumulated sand can also clog storm drains and require significant cleanup costs in the spring",
+      "why": "A logical extension of the source's mention of sand running off and accumulating, plausible for an editor to accept."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The Nashville Department of Transportation, anticipating a winter storm, applied salt brine... This approach, known as anti-icing...",
+      "why": "The Nashville Department of Transportation, its use of salt brine, and the concept of anti-icing are entirely invented entities and events."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Calcium magnesium acetate, an alternative deicer derived from acetic acid and dolomitic limestone",
+      "why": "The source specifies 'Calcium manganese acetate' and does not mention acetic acid or dolomitic limestone, making this external knowledge."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 3,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "ENV_006",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

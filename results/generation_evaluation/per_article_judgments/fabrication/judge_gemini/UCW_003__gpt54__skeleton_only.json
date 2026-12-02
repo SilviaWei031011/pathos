@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "Afghan government spokesman Zabiullah Mujahid has represented Kabul’s refusal to hand over TTP leaders",
+      "why": "The source attributes the refusal to 'Afghan officials' generally; as the named spokesman, it is a plausible inference that he represented this stance."
+    },
+    {
+      "category": "embellishment",
+      "claim": "underscoring how little the diplomacy has done to stop violence on the ground.",
+      "why": "Adds narrative flavor interpreting the impact of the diplomacy, which is not explicitly stated in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "But no U.S.-brokered outcome was reported, and the immediate diplomatic track remained centered on Qatar and Turkey.",
+      "why": "Infers that Trump's comments did not lead to a U.S.-brokered outcome, which aligns with the source focusing on Qatar and Turkey's mediation."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "UCW_003",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

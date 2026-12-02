@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": true,
+    "where": true,
+    "why": true,
+    "how": false
+  },
+  "matches_human_lead_type": true,
+  "differences_vs_human": "Generated lead is much more concise, lacks key details about the study's authors, witnesses (Siri, Zervos), Ron Johnson's role, and the specific claims about why the study was unpublished. Uses editorializing language like 'devolved'.",
+  "quality_0_to_100": 52,
+  "notes": "Captures the core event but is too vague. 'Devolved' is editorializing. Missing critical specifics about the study and key actors that the human lead provides.",
+  "_meta": {
+    "article_id": "HEA_002",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

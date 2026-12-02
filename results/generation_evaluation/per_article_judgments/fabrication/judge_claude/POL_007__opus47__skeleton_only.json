@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "reeling from turmoil at its disaster-relief arm",
+      "why": "\"Reeling\" is editorializing not directly supported by source language, though turmoil at FEMA is supported."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the shooting deaths of two protesters in Minneapolis...last week",
+      "why": "Neither the scaffold nor the source article specifies the shootings occurred \"last week.\""
+    },
+    {
+      "category": "embellishment",
+      "claim": "\"The selection should help break the impasse,\" Republicans have contended in recent days",
+      "why": "This is presented as a direct quote from Republicans but is actually paraphrased scaffold language, not an actual quote."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the funding lapse drags into a second month",
+      "why": "Source says \"monthlong\" lapse; \"second month\" slightly overstates but is a plausible inference from ongoing standoff."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Several airports have reported unusually long security lines",
+      "why": "Source says \"Some airports have started to see long security lines\" — \"several airports have reported\" implies formal reporting."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "his status as a sitting senator typically smooths the path through his own chamber",
+      "why": "Not stated in source but is a well-known convention; reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a concrete sign of the strain on a workforce that has been asked to absorb the cost of Washington's political deadlock",
+      "why": "Editorial framing not present in source, though the underlying facts are supported."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Sen. John Kennedy...who sits on committees with jurisdiction over the department, is among those expected to press Mullin on the operational questions confronting ICE",
+      "why": "Source doesn't say Kennedy sits on relevant committees or that he's expected to press Mullin on ICE operations specifically."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Republicans, including Speaker Mike Johnson in the House, have largely closed ranks behind the argument that Democrats should drop their policy demands and pass a clean appropriations measure",
+      "why": "Source doesn't explicitly say Johnson argued for a clean measure, but his alignment with Republicans is supported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Mullin would be expected to spend considerable political capital early in his tenure trying to rebuild trust with appropriators in both chambers",
+      "why": "Source says he's expected to improve relationships with Congress but doesn't specifically mention appropriators or political capital."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "figures described by officials",
+      "why": "Source says \"official figures seen by The Associated Press\" — \"described by officials\" is a slight mischaracterization."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 4,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 25,
+  "_meta": {
+    "article_id": "POL_007",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

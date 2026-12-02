@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "sudden and sweeping overhaul of its migration framework",
+      "why": "The source describes urgent amendments and new powers, but 'sweeping overhaul' is a dramatic characterization not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "unprecedented powers",
+      "why": "The source refers to them as 'new powers', but does not explicitly confirm they are 'unprecedented' in the history of the migration framework."
+    },
+    {
+      "category": "embellishment",
+      "claim": "with Brisbane featuring as a secondary location in the broader unfolding of the week's events",
+      "why": "This awkwardly incorporates the scaffold's metadata ('secondary_locations') into the narrative as flavor text, though Brisbane was the site of a press conference."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 0,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "SOC_001",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

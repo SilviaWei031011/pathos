@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "similar practices were widespread among other political groups in the European Parliament.",
+      "why": "The source does not state that the defense argued other political groups engaged in similar practices."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The rules were not clear,” Bosselut told the court... “This was not a case of fraud or deception, but of differing interpretations of complex administrative provisions.”",
+      "why": "This quote is completely invented. The source provides a different quote for Bosselut regarding Le Pen entrusting the court with her life's work."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The evidence shows a deliberate and sustained diversion of public funds... This was not a mere oversight—it was a calculated abuse of the system.”",
+      "why": "This quote attributed to prosecutor Madoz-Blanchet is fabricated. The source provides different quotes for him."
+    },
+    {
+      "category": "fabrication",
+      "claim": "imposing a four-year prison sentence—two of them suspended",
+      "why": "The source explicitly states she was sentenced to two years of house arrest with an electronic bracelet, not a four-year prison sentence."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Jordan Bardella, the party’s 28-year-old president",
+      "why": "The source explicitly states Jordan Bardella is 30 years old, not 28."
+    },
+    {
+      "category": "fabrication",
+      "claim": "David Dassa-Le Deist... emphasized... the party had already taken steps to reform its internal financial controls and comply fully with EU regulations",
+      "why": "The source does not mention Dassa-Le Deist arguing about internal financial reforms; he argued there was a 'gray area' and 'administrative shortcomings'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The European Anti-Fraud Office (OLAF) first opened an investigation into the National Rally’s use of parliamentary assistants in 2017",
+      "why": "The involvement of OLAF and the 2017 investigation date are external facts not provided in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "National Rally, which emerged as the largest French delegation in the European Parliament following the 2024 elections.",
+      "why": "The 2024 European Parliament election results are external facts not mentioned in the source text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Both the defense and prosecution retain the right to appeal further to France’s Court of Cassation...",
+      "why": "While factually true in the French legal system, this detail about the Court of Cassation is not mentioned in the source text."
+    }
+  ],
+  "counts": {
+    "fabrication": 8,
+    "reasonable_inference": 0,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "CLJ_004",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

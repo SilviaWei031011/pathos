@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "In meningitis cases, speed matters: identifying links between cases, tracing close contacts and offering preventive antibiotics can be crucial in limiting further spread...",
+      "why": "Plausible background knowledge about meningitis response inferred from the article's focus on delays and preventative antibiotics."
+    },
+    {
+      "category": "embellishment",
+      "claim": "...where students may live in multiple private addresses rather than in a single hall of residence...",
+      "why": "The source mentions different private addresses, but the contrast with a single hall of residence is added narrative flavor."
+    },
+    {
+      "category": "embellishment",
+      "claim": "...with students responding to symptoms and rumours in an atmosphere of mounting alarm.",
+      "why": "The source mentions panic and 40 emergency calls, but 'rumours' is an added narrative detail not explicitly stated in the text."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "HEA_010",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

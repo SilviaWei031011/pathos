@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "She ran for the presidency in 2012",
+      "why": "The provided text only mentions Le Pen running against Macron in 2017 and 2022; her 2012 run is external knowledge."
+    },
+    {
+      "category": "fabrication",
+      "claim": "With Macron constitutionally barred from seeking a third term",
+      "why": "The source text does not mention that Emmanuel Macron is constitutionally barred from seeking a third term."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Bardella, who has served as party president... though he has not held elected office at the national executive level",
+      "why": "The source notes Bardella's lack of experience but does not mention his role as party president or his specific lack of national executive office."
+    },
+    {
+      "category": "fabrication",
+      "claim": "softening the party's image from its origins under her father, Jean-Marie Le Pen",
+      "why": "The source does not mention Jean-Marie Le Pen or any efforts by Marine Le Pen to soften the party's image."
+    },
+    {
+      "category": "fabrication",
+      "claim": "France has been navigating a period of governmental instability following the 2024 legislative elections, in which the National Rally made significant gains",
+      "why": "The 2024 legislative elections, tactical voting alliances, and resulting governmental instability are entirely absent from the source text."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "intent — a necessary element of criminal culpability — had not been established",
+      "why": "A plausible legal inference based on the defense's argument that the failings were administrative and done in good faith rather than intentional."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "French electoral law does not automatically permit a candidate under such a ban to run",
+      "why": "A plausible inference based on the source stating that a ban from holding elected office would prevent her from running."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a pointed silence at the end of a trial that carries enormous consequences",
+      "why": "Adds narrative flavor to the supported fact that she left the courthouse without speaking to reporters."
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 50,
+  "_meta": {
+    "article_id": "CLJ_004",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": false,
+    "where": false,
+    "why": true,
+    "how": true
+  },
+  "matches_human_lead_type": true,
+  "differences_vs_human": "Generated lead says 'On Tuesday' instead of 'Last October'; omits California location; adds more descriptive detail about TED and challenge types; splits into two sentences with more elaboration.",
+  "quality_0_to_100": 62,
+  "notes": "Fabricates timing ('Tuesday' vs October); omits California. Good detail on TED connection and scope, but inaccurate temporal reference is a significant flaw.",
+  "_meta": {
+    "article_id": "SOC_004",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

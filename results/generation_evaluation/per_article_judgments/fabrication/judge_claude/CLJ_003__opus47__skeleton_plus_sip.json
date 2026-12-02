@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "the beaches of the Hamptons, the slopes of Aspen",
+      "why": "Poetic embellishment; sources mention these locations but not 'beaches' or 'slopes' specifically."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The breadth of the verdict — 19 counts sustained across three defendants — reflected the jury's acceptance of the government's core theory: that the brothers acted in concert, over years, to lure women into situations in which they could be assaulted with impunity.",
+      "why": "Interpretive analysis not stated in sources, but a plausible editorial inference from the verdict."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Many had described the same experience in strikingly similar terms: an invitation into a glamorous world, a drink that felt wrong, a loss of bodily control, and, later, the difficulty of being believed.",
+      "why": "'Difficulty of being believed' is not explicitly stated in sources; the rest is a narrative summary with added flavor."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The women who took the stand, she said, had nothing financial to gain by testifying in a federal criminal trial.",
+      "why": "Espinosa's argument was about lawsuits/wealth; 'nothing financial to gain by testifying' is a reasonable paraphrase but slightly extends her stated point."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Even in the final days before the trial concluded, new allegations continued to surface.",
+      "why": "Tutor's lawsuit was filed 'last week' but calling it 'final days before the trial concluded' is an unsupported temporal framing."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "That public prominence helped bring their conduct into the open.",
+      "why": "Not explicitly stated in sources but a plausible inference from the described sequence of events."
+    },
+    {
+      "category": "embellishment",
+      "claim": "parties in glittering apartments",
+      "why": "Sources mention parties and apartments (e.g., Efron's) but 'glittering' is added color."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Federal authorities then opened a criminal investigation, culminating in the 2024 arrests and Monday's verdict.",
+      "why": "Sources say the government 'opened a criminal case'; calling it an 'investigation' culminating in arrests is a reasonable inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 4,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "CLJ_003",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

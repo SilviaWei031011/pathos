@@ -1,0 +1,23 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The case stems from one of the deadliest school shootings in Georgia in recent years.",
+      "why": "The source material states four people were killed but does not explicitly rank the shooting's deadliness in Georgia's recent history."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 0,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "CLJ_007",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

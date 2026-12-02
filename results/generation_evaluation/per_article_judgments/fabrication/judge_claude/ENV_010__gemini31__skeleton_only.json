@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "the continent must be recognized not merely as a victim of global warming, but as a primary destination for green investment and a critical player in global climate solutions",
+      "why": "Ruto's actual quote focused on 'green growth' and 'economic opportunities'; 'critical player in global climate solutions' is embellished framing."
+    },
+    {
+      "category": "embellishment",
+      "claim": "unlock billions in much-needed revenue for conservation, renewable energy, and sustainable agriculture projects across the continent",
+      "why": "The source mentions carbon credits generally but does not specify 'conservation, renewable energy, and sustainable agriculture' as target areas for ACMI."
+    },
+    {
+      "category": "embellishment",
+      "claim": "This financial maneuver is designed to forgive a portion of Kenya's bilateral debt on the condition that the Kenyan government redirects the equivalent funds toward domestic green projects",
+      "why": "The source says 'debt swap...to free up money for green projects' but does not detail the specific mechanism of conditional debt forgiveness."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "market-based mechanisms allow wealthy nations and multinational corporations to offset their continued emissions rather than reducing them at the source",
+      "why": "The source says protesters call credits 'a pretext for continued pollution'; the elaboration about reducing at source is a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "which points to the crippling effect of sovereign debt on the ability of developing nations to invest in climate resilience and transition away from fossil fuels",
+      "why": "Source says debt servicing costs nearly equal climate finance needs; 'crippling effect' and 'transition away from fossil fuels' are editorial embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "these figures represent only a fraction of the hundreds of billions required annually to fund Africa's energy transition and climate adaptation needs",
+      "why": "Source mentions 12% of needed money but does not specify 'hundreds of billions required annually' — this is an unsourced quantification."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "African nations hope to unlock significantly more climate finance without exacerbating existing debt crises",
+      "why": "Source mentions SDR expansion to unlock $500 billion; 'without exacerbating debt crises' is a plausible inference but not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The structural limitations of current global finance mechanisms have prompted African leaders to look toward broader macroeconomic reforms on the international stage",
+      "why": "This is editorial narration not directly supported by specific claims in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The presence of Sultan Al Jaber, the COP28 president, at the Nairobi summit",
+      "why": "The source quotes Al Jaber but does not say he was physically present at the summit; he may have spoken remotely."
+    },
+    {
+      "category": "embellishment",
+      "claim": "As the three-day summit concluded",
+      "why": "The source article was written on the first day (Monday); the article implies reporting from the summit's conclusion, which is unsupported."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the broader debate over the standards, efficacy, and legitimacy of carbon markets continues to simmer",
+      "why": "Al Jaber mentioned lack of agreed standards; 'efficacy and legitimacy' debate is a reasonable inference from protests and his comments."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 3,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "ENV_010",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

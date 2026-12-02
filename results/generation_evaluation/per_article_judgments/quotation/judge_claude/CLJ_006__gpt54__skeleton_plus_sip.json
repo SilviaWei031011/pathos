@@ -1,0 +1,58 @@
+{
+  "source_quotes": [
+    {
+      "quote": "anti-state activities",
+      "handling": "altered",
+      "note": "Changed to 'anti-state conduct' in the generated article"
+    },
+    {
+      "quote": "a self-coup",
+      "handling": "converted_indirect",
+      "note": "Used without direct quotes, described as characterization rather than quoted phrase"
+    },
+    {
+      "quote": "frenzied",
+      "handling": "omitted",
+      "note": "Yoon's word 'frenzied' describing investigations is not present in the generated article"
+    },
+    {
+      "quote": "manipulation",
+      "handling": "altered",
+      "note": "Reworded into 'distorted and manipulative manner' rather than preserving original quotes"
+    },
+    {
+      "quote": "distortion",
+      "handling": "altered",
+      "note": "Reworded into 'distorted and manipulative manner' rather than preserving original quotes"
+    },
+    {
+      "quote": "excessive",
+      "handling": "omitted",
+      "note": "Yoon's lawyers' characterization of the sentence request as 'excessive' is omitted as a direct quote"
+    }
+  ],
+  "invented_quotes": [
+    {
+      "quote": "anti-state conduct",
+      "why_flagged": "Source says 'anti-state activities'; 'anti-state conduct' is an altered wording presented in quotes"
+    },
+    {
+      "quote": "distorted and manipulative manner",
+      "why_flagged": "Source quotes 'manipulation' and 'distortion' separately; this combined phrasing is invented"
+    }
+  ],
+  "counts": {
+    "preserved_direct": 0,
+    "converted_indirect": 1,
+    "omitted": 2,
+    "altered": 3,
+    "invented": 2
+  },
+  "_meta": {
+    "article_id": "CLJ_006",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "quotation"
+  }
+}

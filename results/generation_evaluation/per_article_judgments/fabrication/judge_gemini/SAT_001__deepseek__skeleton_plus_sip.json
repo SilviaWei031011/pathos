@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“What we’re likely seeing is Iranian planners drawing on lessons from the conflict in Ukraine, using asymmetric attacks on critical infrastructure...”",
+      "why": "The article fabricates a direct quote by putting quotation marks around the scaffold's indirect paraphrase of Sean Gorman's views."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The UAE is highly committed to becoming a leading AI player... They will need to answer security concerns quickly if attacks...”",
+      "why": "The article fabricates a direct quote by putting quotation marks around the scaffold's indirect paraphrase of Chris McGuire's views."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The threat is genuine... Defending data centres against such attacks would be costly, but I suspect that from now on...”",
+      "why": "The article fabricates a direct quote by putting quotation marks around the scaffold's indirect paraphrase of Vili Lehdonvirta's views."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The key issue is whether the UAE can demonstrate that its infrastructure is defensible... especially if Iran shows it can continue targeting...”",
+      "why": "The article fabricates a direct quote by putting quotation marks around the scaffold's indirect paraphrase of Sean Gorman's views."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Iran would understand that,” Lehdonvirta noted",
+      "why": "The article fabricates a direct quote by putting quotation marks around the scaffold's indirect paraphrase of Vili Lehdonvirta's views."
+    },
+    {
+      "category": "embellishment",
+      "claim": "sterile, humming halls of cloud computing",
+      "why": "Adds narrative flavor not present in the source material, though plausible for a data centre."
+    },
+    {
+      "category": "embellishment",
+      "claim": "unglamorous, essential warehouses of the digital age",
+      "why": "Adds descriptive flavor to characterize data centres, which is not in the source but fits the context."
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 0,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 60,
+  "_meta": {
+    "article_id": "SAT_001",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

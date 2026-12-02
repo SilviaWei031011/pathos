@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The fires of August 8, 2023, were among the deadliest natural disasters in modern American history.",
+      "why": "Neither the scaffold nor the human source article characterizes the fires as 'among the deadliest natural disasters in modern American history.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "displacing thousands of Maui residents overnight",
+      "why": "The word 'overnight' is not stated in the source materials, though it is a plausible embellishment given the nature of wildfires."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a measure aimed at gradually returning more units to the long-term rental market",
+      "why": "The source says the bill addresses housing supply; the specific framing of 'returning units to long-term rental market' is inferred."
+    },
+    {
+      "category": "embellishment",
+      "claim": "She rebuilt her life incrementally after the fires — from her car, to a couch, to a FEMA-rented apartment",
+      "why": "The narrative arc is supported by facts but the word 'incrementally' and the dramatic framing are editorial embellishment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "though one whose effects would not be felt for years",
+      "why": "The ban starts in 2029, so this is a reasonable inference, but not explicitly stated in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "staying on friends' couches",
+      "why": "The source says 'couch-surfing'; specifying 'friends'' is an unsupported detail."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "SOC_003",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

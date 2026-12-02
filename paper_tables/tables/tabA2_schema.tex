@@ -1,0 +1,19 @@
+\begin{table*}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{p{0.20\linewidth}p{0.76\linewidth}}
+\toprule
+Component & Fields \\
+\midrule
+Event Skeleton & event\_id; topic; headline\_event (one-sentence factual summary); date\_or\_period; primary\_location; secondary\_locations; core\_actors; trigger (proximate cause); key\_developments (ordered); institutional\_responses; human\_impact; unresolved \\
+SIP: event summary & event\_summary (2–4 neutral sentences; not a lede) \\
+SIP: reporting materials & key\_entities (people, organizations, locations with roles); timeline; key\_numbers (every figure with context); institutional\_statements; affected\_people (including interview material); expert\_viewpoints; background\_facts (only what the event requires); disputes\_and\_uncertainties \\
+SIP: constraints (stored, not rendered) & genre = reported journalistic article; factual\_boundary = no invented facts beyond what is provided; target\_word\_count = 700–1,600 envelope (prompts target 800–1,500); excluded\_modes = fiction, creative writing, personal essay \\
+Deliberately excluded & paragraph structure and ordering; sentence phrasing (quotes are paraphrased to content); rhetorical devices and distinctive word choices; emotional framing language; narrative-arc structure; editorial emphasis \\
+\bottomrule
+\end{tabular}}
+\caption{Fields of the Event Skeleton and the Shared Information Package (SIP), and what extraction deliberately leaves out. The constraints block is stored in the SIP file but is not rendered into the generation prompt; the genre, factual-boundary, and length instructions the models receive are those of the prompts in Appendix~\ref{app:B.1}.}
+\label{tab:schema}
+\end{table*}

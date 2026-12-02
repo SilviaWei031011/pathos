@@ -1,0 +1,200 @@
+{
+  "elements": [
+    {
+      "field": "headline_event",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "date_or_period",
+      "classification": "used_modified",
+      "note": "Says 'July 18, 2022' instead of mid-July range"
+    },
+    {
+      "field": "primary_location",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "secondary_locations[0]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "secondary_locations[1]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "secondary_locations[2]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "secondary_locations[3]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "secondary_locations[4]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "secondary_locations[5]",
+      "classification": "used_modified",
+      "note": "Mentioned only briefly, fires not detailed"
+    },
+    {
+      "field": "secondary_locations[6]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "secondary_locations[7]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "secondary_locations[8]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "secondary_locations[9]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "secondary_locations[10]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "secondary_locations[11]",
+      "classification": "omitted",
+      "note": "UK not mentioned at all"
+    },
+    {
+      "field": "core_actors[0]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "core_actors[1]",
+      "classification": "used_modified",
+      "note": "Named but role not elaborated beyond monitoring"
+    },
+    {
+      "field": "core_actors[2]",
+      "classification": "omitted",
+      "note": "Dr. Eunice Lo not mentioned"
+    },
+    {
+      "field": "core_actors[3]",
+      "classification": "omitted",
+      "note": "Manon Jacquart not mentioned"
+    },
+    {
+      "field": "core_actors[4]",
+      "classification": "omitted",
+      "note": "Ellen McCurdy not mentioned"
+    },
+    {
+      "field": "core_actors[5]",
+      "classification": "omitted",
+      "note": "Ashley Baker not mentioned"
+    },
+    {
+      "field": "core_actors[6]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "core_actors[7]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "trigger",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "key_developments[0]",
+      "classification": "used_modified",
+      "note": "47°C and 41°C not explicitly stated"
+    },
+    {
+      "field": "key_developments[1]",
+      "classification": "used_modified",
+      "note": "10,500 hectares figure omitted"
+    },
+    {
+      "field": "key_developments[2]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "key_developments[3]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "key_developments[4]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "key_developments[5]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "key_developments[6]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "key_developments[7]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "institutional_responses[0]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "institutional_responses[1]",
+      "classification": "used_modified",
+      "note": "Water-bombing aircraft not tied to Spain"
+    },
+    {
+      "field": "institutional_responses[2]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "institutional_responses[3]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "institutional_responses[4]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "institutional_responses[5]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "institutional_responses[6]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "institutional_responses[7]",
+      "classification": "omitted",
+      "note": "UK Met Office red warning not mentioned"
+    },
+    {
+      "field": "human_impact",
+      "classification": "used_modified",
+      "note": "Missing 30k hectares Portugal, infrastructure detail"
+    },
+    {
+      "field": "unresolved",
+      "classification": "used_modified",
+      "note": "UK heat records and specific predictions omitted"
+    }
+  ],
+  "counts": {
+    "used_faithfully": 24,
+    "used_modified": 8,
+    "omitted": 6,
+    "not_applicable": 0
+  },
+  "overall_faithfulness_0_to_100": 72,
+  "_meta": {
+    "article_id": "DAA_010",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "info_usage"
+  }
+}

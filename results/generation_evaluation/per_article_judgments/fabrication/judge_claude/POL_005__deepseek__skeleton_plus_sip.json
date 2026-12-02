@@ -1,0 +1,93 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Stratton told supporters she would 'take this fight directly to Donald Trump and his MAGA allies'",
+      "why": "The actual quote was 'bring this fight straight to Donald Trump's door.' 'MAGA allies' is fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Mark Kirk lost to Democrat Tammy Duckworth in 2016",
+      "why": "The source says 'a decade ago' without specifying 2016. While 2016 is factually correct, it's not in the provided materials explicitly."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Statewide turnout was just 19%... according to election officials",
+      "why": "The 19% figure refers to the 2024 primary, not the current primary. The article conflates the two."
+    },
+    {
+      "category": "embellishment",
+      "claim": "reclaim democratic control for the people",
+      "why": "The actual quote was 'take our democracy back into our own hands.' This is a paraphrase presented as a quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Krishnamoorthi said 'We must come together as Democrats and as Americans around our shared ideals of freedom and opportunity'",
+      "why": "Actual quote was about returning to 'principles that made us a beacon of freedom and opportunity for the world.' This is a fabricated quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "I don't want my tax dollars going to support Israel right now",
+      "why": "The actual quote was 'U.S. tax dollars shouldn't be used to support Israel.' The specific wording is fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Voters are looking for change. They're looking for a Congress that functions",
+      "why": "Actual Bean quote: 'People are ready for change, they want to see a functional Congress.' Wording altered while presented as direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Pritzker defeated by a wide margin in 2022",
+      "why": "Source says 'handily defeated' but 'wide margin' is the article's own characterization presented as fact - though close enough."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "control of the narrowly divided chamber a national backdrop",
+      "why": "The Senate being narrowly divided is not stated in source materials, though it's common knowledge."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the specter of the presidential election and former President Donald Trump will loom large",
+      "why": "Speculative framing not directly supported by source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "tensions that could influence voter enthusiasm this fall",
+      "why": "Speculative editorial commentary not in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Tracy will seek to rally a state GOP that has struggled in recent statewide elections",
+      "why": "Reasonable inference from the fact that no Republican senator in a decade, but not explicitly stated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "We've seen what a disaster a Trump presidency is for Illinois and for America",
+      "why": "Actual quote called it 'unmitigated disaster' - this is a fabricated version of the quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Bailey said 'Together, we can fix this state'",
+      "why": "This quote does not appear in the source article. Bailey said 'I want to work together to make Illinois government work again at all levels.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "Bailey said Democrats 'who feel they've been left behind'",
+      "why": "Actual quote was 'who felt left behind' - minor alteration but presented as direct quote."
+    }
+  ],
+  "counts": {
+    "fabrication": 10,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 42,
+  "_meta": {
+    "article_id": "POL_005",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

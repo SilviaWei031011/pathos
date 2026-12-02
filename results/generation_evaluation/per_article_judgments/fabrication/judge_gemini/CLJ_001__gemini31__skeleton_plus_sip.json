@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "According to the federal complaint... Balat and Kayumi arrived in the city in a 2010 Honda.",
+      "why": "The source attributes the information about the 2010 Honda to Commissioner Tisch, not the federal complaint, and says it was 'tied to' them, not how they arrived."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Balat threw two devices—one toward demonstrators and another near police officers",
+      "why": "The source states Balat threw the first device and 'dropped' the second near officers; summarizing this as throwing two devices is a reasonable generalization."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "By Saturday afternoon, both teenagers were in police custody.",
+      "why": "The incident occurred around 12:15 p.m. and they were arrested shortly after, making it a safe deduction that they were in custody by the afternoon."
+    },
+    {
+      "category": "embellishment",
+      "claim": "However, authorities are scrutinizing the pair's background and movements.",
+      "why": "Adds narrative flavor to transition into the facts about their lack of criminal history and recent international travel."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The attempted bombing punctuated an already tense and chaotic afternoon outside the mayoral residence.",
+      "why": "Stylistic narration that accurately reflects the reported violent skirmishes and disorder at the protest without introducing new facts."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 25,
+  "_meta": {
+    "article_id": "CLJ_001",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

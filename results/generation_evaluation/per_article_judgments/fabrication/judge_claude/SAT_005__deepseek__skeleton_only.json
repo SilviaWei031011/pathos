@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"The FBI's CART team was unable to perform a full data extraction from the iPhone due to Lockdown Mode being enabled,\" the agency stated in its court filing.",
+      "why": "This is presented as a direct quote from the court filing, but no such exact quote appears in the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The legal standoff was ultimately circumvented when the FBI paid a third-party vendor to find a way into that specific phone model.",
+      "why": "Neither the scaffold nor the source article mentions the FBI paying a third-party vendor to unlock the San Bernardino phone."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"While Lockdown Mode is designed for the very few users who face grave, targeted threats to their digital security, its effectiveness in this scenario underscores a core design philosophy...\" a technology security analyst noted.",
+      "why": "This quote from an unnamed 'technology security analyst' does not appear in the source article or scaffold; it is fabricated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "such as journalists, activists, and diplomats",
+      "why": "The source says it's for 'very few individuals' targeted due to who they are or what they do; specific examples like diplomats are not mentioned."
+    },
+    {
+      "category": "embellishment",
+      "claim": "prevents wired connections to other devices or computers when the phone is locked",
+      "why": "Source mentions restrictions on connecting to unsecure Wi-Fi and other computers/accessories but doesn't specify 'wired' or 'when locked'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Apple fiercely resisted a court order to create a custom, weakened version of its iOS operating system",
+      "why": "Source says Apple 'refused a request' and declined; characterizing it as 'fiercely resisted a court order' adds unsupported drama."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The episode arrives amid ongoing legal and political debates over 'going dark'",
+      "why": "The 'going dark' debate is not mentioned in the source but is a reasonable contextual inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "News organizations have increasingly advised reporters, especially those covering sensitive topics, to use tools like Lockdown Mode to protect sources and data from hacking.",
+      "why": "Not stated in the source article or scaffold; added narrative context without support."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The FBI and the U.S. Attorney's office involved in the underlying investigation into the Pentagon contractor have not commented publicly beyond the factual disclosures in the court filing.",
+      "why": "No information about FBI or U.S. Attorney's office declining comment appears in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Apple, which was not a party to the search, has also not commented on this specific case.",
+      "why": "The source does not mention Apple commenting or declining to comment on this specific case."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "seek a legal challenge to compel Natanson to disable the mode (if technically possible), or attempt to find another technical workaround",
+      "why": "Speculative but reasonable editorial inference about possible next steps."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 2,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "SAT_005",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

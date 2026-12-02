@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "The article's reporting does not independently resolve those competing frames",
+      "why": "Self-referential meta-commentary about 'the article' is an editorial framing choice, not a factual claim from sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "What followed, Ahern has said, was not recovery but silence.",
+      "why": "Characterizing it as 'not recovery but silence' is narrative embellishment; sources say she suppressed everything and it wasn't discussed."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The Ministry of Justice said it was working to implement the law 'as quickly and safely as possible'",
+      "why": "The human source says 'as swiftly and safely as possible', not 'as quickly and safely as possible'. The scaffold also uses 'quickly'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "every month without the law leaves children and carers exposed to the continued legal authority of a convicted parent",
+      "why": "Paraphrased campaigner argument with added specificity ('every month') not directly stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Her support for Jade's Law is rooted not in abstract policy but in what she says happened after the court case ended",
+      "why": "Editorial narrative framing not directly from sources, though consistent with the facts."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 5,
+  "_meta": {
+    "article_id": "CLJ_008",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

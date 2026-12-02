@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“If the fire did start in a vape shop, the lithium-ion batteries may matter more than the building design,” he said.",
+      "why": "Converts indirect speech from the source into a fabricated direct quote attributed to Guillermo Rein."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“These fires are highly resistant to suppression, they generate very high heat, they can reignite, and they become very difficult to control.”",
+      "why": "Alters Rein's actual direct quote from the source, creating a fabricated quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The fire at Glasgow School of Art showed that when you introduce modern, hazardous materials into a historic building, you get an elevated level of risk,”",
+      "why": "Invents a direct quote for Paul Sweeney based on his indirect statements in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "mandatory fire safety protocols",
+      "why": "The source only mentions Sweeney calling for 'stricter safety protocols,' not that they must be 'mandatory.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The primary responsibility for maintenance lies with the building owners,” he said.",
+      "why": "Invents a direct quote for Niall Murphy by paraphrasing his actual quote from the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We need to move from a culture of repair to a culture of preventive maintenance in the city centre.”",
+      "why": "Invents another direct quote for Niall Murphy, paraphrasing his actual quote about becoming proactive."
+    },
+    {
+      "category": "fabrication",
+      "claim": "While praising the council’s recent initiatives, including bringing long-abandoned listed tenements in the west end back into use as affordable homes, Murphy...",
+      "why": "Misattributes the praise for the west end tenements initiative to Niall Murphy instead of Rory Olcayto."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The fire lays bare the vulnerability of Glasgow’s historic architecture,” Olcayto said.",
+      "why": "Invents a direct quote for Rory Olcayto by paraphrasing his actual quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“When buildings are left to rot, the risks—both of collapse and of fire—increase,” he added.",
+      "why": "Invents a completely new direct quote for Rory Olcayto that does not appear in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "has been brought under control",
+      "why": "It is highly plausible that a fire from Sunday afternoon was brought under control by the time of reporting on Monday."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The smoke has cleared from beside Central Station",
+      "why": "A narrative flourish to conclude the article, not explicitly stated but plausible given the passage of time."
+    }
+  ],
+  "counts": {
+    "fabrication": 8,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "DAA_002",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

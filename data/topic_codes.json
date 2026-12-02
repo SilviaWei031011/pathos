@@ -1,0 +1,17 @@
+{
+  "description": "Canonical mapping from 3-letter topic codes to their full IPTC-style category names. Codes appear in article_id prefixes (e.g., CLJ_001) and in the 'topic' column of by_model_by_topic.csv and distance_evaluation/scores/distance_scores_final.csv. Full names appear in the 'news_type' column of cross_method article/segment CSVs.",
+  "source": "Adapted from IPTC News Codes (Media Topics) for 9-category benchmark partitioning.",
+  "mapping": {
+    "CLJ": "Crime, Law and Justice",
+    "DAA": "Disasters and Accidents",
+    "EBF": "Economy, Business and Finance",
+    "ENV": "Environmental Issues",
+    "HEA": "Health",
+    "POL": "Politics",
+    "SAT": "Science and Technology",
+    "SOC": "Social Issues",
+    "UCW": "Unrest, Conflicts and War"
+  },
+  "articles_per_topic": 10,
+  "total_topics": 9
+}

@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "The initiatives span multiple sectors, including web design.",
+      "why": "The source mentions labels appearing across 'websites,' making web design a plausible inference for the sector involved."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The Mise en scène Company is a UK-based film distributor.",
+      "why": "The source mentions organizations are based in the UK, Australia, and the US, making it a plausible inference that this specific company is UK-based."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The Velvet Sundown revelation served as a wake-up call for the music industry and fueled consumer skepticism.",
+      "why": "The source notes the band was revealed to be AI, but does not explicitly state it was a 'wake-up call' or that it 'fueled consumer skepticism'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Faber and Faber is a prestigious publishing company.",
+      "why": "The source refers to Faber and Faber as a 'publishing giant,' but 'prestigious' adds a subjective flavor not present in the text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "AI algorithms are embedded in tools ranging from basic spell-checkers to complex digital editing tools.",
+      "why": "The source mentions AI is integrated into 'everyday tools,' but does not specifically list spell-checkers or digital editing tools."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The tension remains unresolved as 2024 draws to a close.",
+      "why": "The source mentions the year 2024, but does not specify that the year is drawing to a close; this is added narrative framing."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "SAT_008",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

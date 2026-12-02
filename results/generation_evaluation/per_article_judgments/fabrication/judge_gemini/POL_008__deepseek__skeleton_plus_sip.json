@@ -1,0 +1,113 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "Lords Votes to Scrap Hereditary Seats",
+      "why": "The source mentions the passage of a new law; it is a reasonable inference that the House of Lords voted on it as part of the legislative process."
+    },
+    {
+      "category": "embellishment",
+      "claim": "characteristically British compromise",
+      "why": "Adds narrative flavor not found in the source text, but does not contradict it."
+    },
+    {
+      "category": "embellishment",
+      "claim": "intended as a temporary measure",
+      "why": "The source text does not state that the 1999 compromise was intended as a temporary measure, though it adds historical flavor."
+    },
+    {
+      "category": "fabrication",
+      "claim": "In exchange for the Lords not obstructing the legislation",
+      "why": "The source states the deal was in exchange for retiring existing Conservative life peers, not for preventing obstruction of the legislation."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Earl Howe, the Conservative deputy leader in the Lords",
+      "why": "The source text identifies Earl Howe as being on the Tory frontbench, but does not state he is the deputy leader."
+    },
+    {
+      "category": "fabrication",
+      "claim": "19th Earl of Devon",
+      "why": "The source text does not specify that Charles Courtenay is the 19th Earl of Devon."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“I don’t think hereditary peers should bargain for life peerages”",
+      "why": "This is a fake quote. The original was: 'I don't think we should be using the hereditary privilege we have in the Lords to haggle or negotiate...'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "“If the country has decided it rejects the hereditary principle, then we shouldn’t use the hereditary principle to preserve our own seats.”",
+      "why": "Fake quote. The original was: 'I'm quite conscious that if people think the hereditary principle is wrong... then we shouldn't be using that...'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "“not especially distressed”",
+      "why": "Fake quote. The original text said he was not 'unduly distressed by it'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“no point in resisting”",
+      "why": "Fake quote. The original text said: 'There's nothing to be gained by fighting progress.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "“I will not be seeking a place on the so-called hereditary lifeboat”",
+      "why": "Fake quote. The original was: 'I will not seek a place in the Hereditary Lifeboat'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Many have contributed significantly to the work of this House—to its debates, its scrutiny, and its institutional memory”",
+      "why": "Fake quote. The original was: 'who in many cases have contributed significantly to debate and scrutiny and to our institutional memory'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“about service, not party politics.”",
+      "why": "Fake quote. The original was: 'is not about party politics but acknowledging the value of service and commitment'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“There is no democratic justification for lawmakers holding seats because of who their parents were”",
+      "why": "Fake quote. The original was: 'There is no place in a modern democracy for people shaping our laws purely due to who their parents were'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“It is therefore disappointing that some hereditary peers may now return to the Lords as so-called life peers.”",
+      "why": "Fake quote. The original text paraphrased her saying it was disappointing to see them returning 'by the back door'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“makes a mockery of the reform in the eyes of the public”",
+      "why": "Fake quote. The original was: 'This will look farcical to the public'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“unelected peers have forced the government to weaken a clear manifesto commitment.”",
+      "why": "Fake quote. The original was: 'unelected peers have been able to force an elected government into watering down its clear manifesto pledge'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“very unhappy”",
+      "why": "Fake quote. The original quote from Lord Salisbury was that people are 'upset'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "not with a revolutionary bang, but with a negotiated whisper",
+      "why": "Adds narrative flavor and stylistic embellishment not found in the source text."
+    }
+  ],
+  "counts": {
+    "fabrication": 15,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "POL_008",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

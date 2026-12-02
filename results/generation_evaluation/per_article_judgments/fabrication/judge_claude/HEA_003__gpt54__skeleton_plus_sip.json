@@ -1,0 +1,28 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "experts said a more robust national role would normally be expected in an outbreak of this scale",
+      "why": "The source materials do not explicitly state experts said a more robust national role would 'normally be expected' at this scale."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Restoring money on paper, he said, does not necessarily mean it will be directed to the places where it is most needed",
+      "why": "Plough's actual quote was about 'money being restored and money being put into the right areas are two different things' — 'on paper' is added flavor."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 0,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 5,
+  "_meta": {
+    "article_id": "HEA_003",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

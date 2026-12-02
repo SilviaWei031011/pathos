@@ -1,0 +1,83 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Pakistani and Afghan troops remain deployed in strength",
+      "why": "No source mentions troop deployment levels or strength along the border."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Civilians on both sides, who have borne the brunt of the violence, wait in fear of the next eruption",
+      "why": "Narrative embellishment not supported by any quoted source or reported detail."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the Taliban government in Kabul, for all its ideological sympathy, cannot or will not sever its ties to the TTP",
+      "why": "Inference from Afghanistan's refusal to hand over TTP leaders, but 'sever ties' is editorial interpretation."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Pakistan's government, facing domestic pressure from relentless militant attacks, appears increasingly willing to use force across the border",
+      "why": "Reasonable inference from reported increase in attacks and Pakistan's military actions, but not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The path forward is obscure. Further mediation seems likely, but without a shift in either side's position on the TTP, the diplomatic rounds risk becoming a ritual held against the backdrop of an inevitable return to violence.",
+      "why": "Editorial/analytical embellishment not grounded in any source statement."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The United States, which spent two decades fighting the Afghan Taliban before their 2021 takeover, maintains a keen interest in preventing the border region from becoming a destabilized haven for terrorists that could threaten Western interests.",
+      "why": "Plausible inference but not stated in sources; sources only mention Trump's brief comment and TTP designation."
+    },
+    {
+      "category": "embellishment",
+      "claim": "where former allies now find their guns pointed at each other across a divide",
+      "why": "Narrative flourish; sources don't characterize Pakistan and Afghanistan as 'former allies.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "This fundamental disagreement caused the collapse of the second Istanbul talks and doomed the latest round.",
+      "why": "The second round collapse is attributed to TTP dispute in sources, but 'doomed the latest round' is inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "artillery shelling and gunfire erupted across the disputed 2,611-kilometer border",
+      "why": "Sources say 'shelling and shooting incidents'; 'artillery' is not specified. Border length is correct but 'disputed' is embellishment—it's the border itself that's not recognized by Afghanistan."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Pakistan has experienced a sharp increase in such assaults recently",
+      "why": "Source says 'increase in militant attacks... in recent months'; 'sharp' is not supported by the source language."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The region remains a nest for global jihadist organizations",
+      "why": "Sources mention al-Qaida and IS presence but 'nest for global jihadist organizations' is editorial characterization."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The failure to build on the ceasefire highlights the limits of regional mediation when core national security demands are diametrically opposed.",
+      "why": "Editorial analysis/inference not stated in sources."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Trump said he intended to \"resolve it quickly\"",
+      "why": "Source says Trump said he intended to resolve the conflict 'very quickly,' not just 'quickly.'"
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 5,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "UCW_003",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

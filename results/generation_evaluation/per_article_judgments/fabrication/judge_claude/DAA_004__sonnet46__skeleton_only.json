@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "By Monday, September 1, Taliban government officials had confirmed the scale of the disaster.",
+      "why": "No date of 'September 1' is mentioned in the scaffold or source article. This specific date is fabricated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Civil defense workers, army soldiers, and ordinary residents worked alongside one another to move injured survivors out of damaged buildings.",
+      "why": "Source mentions rescuers and people digging through rubble, but does not specifically mention 'civil defense workers' or 'army soldiers'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The terrain of Kunar province — steep, forested, and crossed by rivers — presented a formidable obstacle",
+      "why": "Source says it is mountainous and remote but does not describe it as 'forested' or 'crossed by rivers'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The Taliban government, which seized power in 2021, has faced international isolation and sanctions that have constrained the flow of international assistance",
+      "why": "Not stated in source or scaffold, but is widely known background context and a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Afghanistan sits in one of the world's most seismically active regions. The country lies near the collision zone of the Indian and Eurasian tectonic plates",
+      "why": "Geological background not in source or scaffold, though factually accurate; added as narrative embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The Hindu Kush mountain range, which runs through northeastern Afghanistan, is particularly prone to significant seismic activity",
+      "why": "Not mentioned in source or scaffold; added geological context as embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "whose mud-brick homes offer little resistance to ground shaking",
+      "why": "Source mentions mud bricks and wood and poorly built homes, but 'little resistance to ground shaking' is editorial embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For the families already searching through the wreckage of their homes, the arithmetic of the disaster was not measured in statistics. It was measured in the names they were calling out into the dust.",
+      "why": "Purely literary/narrative embellishment not based on any source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Afghanistan remains one of the world's most aid-dependent countries, its population already battered by decades of conflict, economic collapse, and recurring natural disasters.",
+      "why": "Not explicitly stated in source but is well-known context consistent with the humanitarian framing in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Sherine Ibrahim, country director for an aid agency operating in Afghanistan",
+      "why": "Source identifies her as 'International Rescue Committee country director for Afghanistan'; the article obscures the organization name."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 7
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "DAA_004",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

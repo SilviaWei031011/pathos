@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"A small number of companies should not set the boundaries for highly powerful AI tools,\" Jawando said",
+      "why": "The model converted an indirect paraphrase from the scaffold into a fabricated direct quote that does not match the human source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The challenge is the absence of a public governance framework for safe and responsible AI use.\"",
+      "why": "The model converted an indirect paraphrase from the scaffold into a fabricated direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"She helped recruit funders that had not been deeply engaged in AI,\" Kubzansky said",
+      "why": "The model converted an indirect paraphrase from the scaffold into a fabricated direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"People should feel they have agency rather than experiencing the technology as something imposed on them,\" she said",
+      "why": "The model converted an indirect paraphrase from the scaffold into a fabricated direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Companies are narrowed by the quarterly shareholder cycle,\" she said",
+      "why": "The model converted an indirect paraphrase from the scaffold into a fabricated direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"AI is speeding up while the most affected remain least protected,\" she said",
+      "why": "The model converted an indirect paraphrase from the scaffold into a fabricated direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Nonprofits cannot effectively address contemporary problems if funders do not understand AI and support people with lived experience in developing solutions,\" she said",
+      "why": "The model converted an indirect paraphrase from the scaffold into a fabricated direct quote."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "...states have been among the more active venues for technology regulation in recent years.",
+      "why": "Plausible context added to explain the significance of the executive order curtailing state-level AI guardrails."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "...institutions with deep community ties that have not traditionally been part of technology governance discussions.",
+      "why": "Plausible inference regarding the historical exclusion of HBCUs and African American churches from tech governance."
+    },
+    {
+      "category": "embellishment",
+      "claim": "...a measure that addresses one of the more immediate ways AI is already affecting workers in specific industries.",
+      "why": "Adds narrative flavor about the New York State law being an immediate way AI affects workers, which is not explicitly stated in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 7,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 50,
+  "_meta": {
+    "article_id": "SAT_003",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

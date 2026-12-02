@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Daniel Hayes said \"rivers right across much of Queensland are still high and will remain high for some time because of the amount of water that's already fallen.\"",
+      "why": "This is presented as a direct quote from Hayes but is not found in the source article. The similar statement was from a BoM written statement, not Hayes."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"A large part of Queensland is already flooding and most of the rest of the state remains under flood watch… some places that aren't flooding yet could still move into flood.\"",
+      "why": "Presented as a direct quote but the wording is altered from the source. Original: \"A very large portion\" and phrasing differs."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Please prioritise your safety, follow the flood warnings and updates from authorities, and never drive through floodwaters,\" he said.",
+      "why": "Presented as a direct quote from Albanese but this exact wording is not in the source. The source has different phrasing including \"If it's flooded, forget it.\""
+    },
+    {
+      "category": "fabrication",
+      "claim": "PowerWater described the dam flooding as \"unprecedented,\" stating, \"This volume of water we haven't seen there before.\"",
+      "why": "The actual quote is \"we have never seen this volume of water in the dam before\" — the generated version alters the direct quote."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Daniel Hayes, a senior bureau official",
+      "why": "The source does not describe Hayes as \"senior\" — he is identified only as a Bureau of Meteorology representative/official."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a city with a painful history of flooding",
+      "why": "The word \"painful\" is editorial color not in the source, though the source mentions anxiety from previous floods."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the Northern Territory grappled with a cascading infrastructure failure",
+      "why": "\"Cascading infrastructure failure\" is dramatic editorializing not supported by the source's more measured description."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The rainfall totals that fed these floods were extraordinary",
+      "why": "\"Extraordinary\" is editorial characterization not in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the emergency across northern Australia remains active and evolving",
+      "why": "Editorial narrative flourish not directly stated in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Scientists note that such extreme rainfall events are becoming more intense in a warming climate.",
+      "why": "The source states global heating makes Australia more vulnerable but doesn't attribute this to \"scientists\" specifically."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "DAA_001",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Her remarks represent one of the most direct attempts by a senior EU official to connect the bloc's environmental agenda to the increasingly urgent conversation about European defence.",
+      "why": "Editorial characterization not supported by source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The framing is striking at a moment when European governments are under intense pressure to prioritise hard security spending",
+      "why": "Contextual editorializing not present in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The argument that geography and landscape can be weaponised — or at least leveraged — in defence strategy is not new. Historically, rivers, marshes, and forests have shaped the outcomes of conflicts.",
+      "why": "Historical commentary added by the article, not from source materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "PFAS — per- and polyfluoroalkyl substances",
+      "why": "The full chemical name is not provided in the scaffold or source article; however this is accurate public knowledge, not a fabrication per se."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a formulation designed to rebut the argument that environmental ambition is in tension with economic growth",
+      "why": "Interpretive framing not stated in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "leaving the political question to others",
+      "why": "Characterization not explicitly stated in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "she is making a case that the green agenda and the security agenda are, in the end, the same agenda",
+      "why": "Editorial conclusion not directly stated in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Critics have suggested the bloc is backing away from ambitious targets to placate industry lobbies and nationalist political movements",
+      "why": "Source mentions 'rightwing populists' but 'industry lobbies' is an added inference not in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 6
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "ENV_001",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The target suggests officials are trying to balance caution about current economic headwinds with the need to project confidence during the high-profile parliamentary gathering.",
+      "why": "Interpretive narration not directly supported by source materials; editorializing about officials' motivations."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The document's language tied that priority directly to trade tensions and tariffs",
+      "why": "The source says the plan cites 'complex and challenging international environment' and tariffs are discussed separately; the direct tying is an inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "While the legislature does not function as an arena for open policy contest in the way many Western parliaments do",
+      "why": "The source calls it a 'rubber-stamp legislature' but the generated article's phrasing is an editorial embellishment of that characterization."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The C919 has become one of the clearest examples of that logic: a symbol of industrial ambition, but also a reminder of how reliance on foreign inputs can become a strategic weakness.",
+      "why": "Narrative framing not explicitly stated in source materials, though consistent with the facts presented."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the plans suggest a sequencing of priorities: near-term support for domestic demand to stabilize growth, combined with a sustained state-backed effort",
+      "why": "Reasonable editorial interpretation of the two plans' different orderings, but not explicitly stated in sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "If China can build stronger domestic capabilities in chips, aircraft components, advanced communications and other critical technologies, it may be less vulnerable to future export controls or supply disruptions.",
+      "why": "Logical inference from the source material but stated as analysis not present in the original article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Together, the documents presented in Beijing offer a picture of a government trying to manage two pressures at once",
+      "why": "Narrative summary/framing language not directly from sources but consistent with them."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "EBF_007",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "source_quotes": [
+    {
+      "quote": "It's so beautiful.",
+      "handling": "omitted",
+      "note": "Watson's first reaction quote not present in generated article"
+    },
+    {
+      "quote": "goes down as one of the three most important discoveries in the history of biology",
+      "handling": "converted_indirect",
+      "note": "Stillman's quote paraphrased without direct quotation marks"
+    },
+    {
+      "quote": "Francis Crick and I made the discovery of the century, that was pretty clear",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'stating that he and Crick had made the century's discovery'"
+    },
+    {
+      "quote": "There was no way we could have foreseen the explosive impact of the double helix on science and society.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'noting that they could not have predicted its sweeping effect'"
+    },
+    {
+      "quote": "probably the wisest thing I've done over the past decade",
+      "handling": "omitted",
+      "note": "Watson's quote about ethics research investment not present"
+    },
+    {
+      "quote": "inherently gloomy about the prospect of Africa",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'remarks about Africa, race, and intelligence'"
+    },
+    {
+      "quote": "all our social policies are based on the fact that their intelligence is the same as ours — where all the testing says not really",
+      "handling": "converted_indirect",
+      "note": "Summarized as 'suggested unequal intelligence among races'"
+    },
+    {
+      "quote": "people who have to deal with Black employees find this is not true",
+      "handling": "omitted",
+      "note": "This specific quote not present in generated article"
+    },
+    {
+      "quote": "I only wish that Jim's views on society and humanity could have matched his brilliant scientific insights.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased: 'wished Watson's understanding of society and humanity had been equal to his scientific insight'"
+    },
+    {
+      "quote": "No, not at all",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'stated that his views on race and intelligence had not changed'"
+    },
+    {
+      "quote": "reprehensible",
+      "handling": "preserved_direct",
+      "note": "Used within paraphrase: 'Watson's remarks were reprehensible'"
+    },
+    {
+      "quote": "unsupported by science",
+      "handling": "preserved_direct",
+      "note": "Used as 'entirely unsupported by science' — close but 'entirely' added"
+    }
+  ],
+  "invented_quotes": [],
+  "counts": {
+    "preserved_direct": 1,
+    "converted_indirect": 9,
+    "omitted": 2,
+    "altered": 0,
+    "invented": 0
+  },
+  "_meta": {
+    "article_id": "SAT_002",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "quotation"
+  }
+}

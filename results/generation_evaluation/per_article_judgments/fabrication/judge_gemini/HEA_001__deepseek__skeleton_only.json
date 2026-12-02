@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“The administration is committed to protecting children,” said Dr. Mehmet Oz",
+      "why": "This quote attributed to Dr. Mehmet Oz is completely invented and does not appear in the source text or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“This framing ignores the biological complexity we see in human development,” said Jess McLaughlin. “Sex chromosomes, hormone receptors, and gene expression...\"",
+      "why": "The entire quote attributed to Jess McLaughlin is fabricated and not found in the provided source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Removing this care isn’t a neutral act,” said McCreight. “It’s an intervention that will cause harm, and potentially lead to deaths among trans youth.”",
+      "why": "This is a fabricated quote. While it paraphrases McCreight's actual quote about trans kids possibly dying, the exact wording is invented."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "families, who may now face travel distances of hundreds of miles or the prospect of forgoing care altogether.",
+      "why": "A plausible inference based on the closure of major regional pediatric programs, though not explicitly stated in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "In states like Alaska and Utah, where specialized services were already limited...",
+      "why": "The source does not mention that specialized services were already limited in Alaska and Utah."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "HEA_001",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

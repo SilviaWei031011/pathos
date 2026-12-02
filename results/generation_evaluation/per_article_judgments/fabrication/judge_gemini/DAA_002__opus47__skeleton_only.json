@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "flames broke out in the building beside one of Scotland's busiest transport hubs.",
+      "why": "The source names Glasgow Central railway station, which is widely known to be one of Scotland's busiest transport hubs."
+    },
+    {
+      "category": "embellishment",
+      "claim": "pre-1900 buildings often share features — timber floor structures, concealed voids...",
+      "why": "The source mentions a lack of compartmentalisation but does not specifically list timber floor structures or concealed voids."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Sweeney and others contend that a more rigorous regime — covering inspection, sprinkler provision, compartmentation and the storage of hazardous goods...",
+      "why": "The source notes Sweeney called for stricter safety protocols but does not state he specifically proposed sprinklers, inspections, or storage rules."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Its proximity to the station itself meant that a sustained blaze had the potential to affect one of the city's key transport arteries, even if the immediate impact on services was limited.",
+      "why": "The source does not mention the fire's potential or actual impact on the railway station's transport services."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "DAA_002",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

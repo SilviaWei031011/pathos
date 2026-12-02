@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "a coastal city of over 80,000",
+      "why": "The source article says Bogo has 'about 90,000' people, not 'over 80,000'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"They were on the second floor,\" said Isagani Gelig, a relative of the victims",
+      "why": "This quote is fabricated. The source says remains were found in first-floor rubble. Gelig is the husband/father, not just 'a relative'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"He was a dedicated volunteer, always first to respond,\" said Gwendolyn Pang",
+      "why": "This quote is fabricated. Pang's actual quotes are about Ho shielding his son."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We cannot go back. We are still trembling,\" said one survivor",
+      "why": "This quote is entirely fabricated; no such quote appears in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The immediate concern is shelter,\" President Marcos said during his visit",
+      "why": "This quote is fabricated; the source does not attribute this quote to Marcos."
+    },
+    {
+      "category": "fabrication",
+      "claim": "damaged or destroyed thousands of homes",
+      "why": "The source says 87 buildings and nearly 600 houses were damaged or destroyed, not 'thousands'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "receiving treatment in overwhelmed local hospitals",
+      "why": "The source does not describe hospitals as 'overwhelmed'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the lines of people seeking aid and the sprawling patches of rubble where neighborhoods once stood",
+      "why": "Descriptive narration not supported by the source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The economic impact on a region reliant on agriculture and fishing is likely to be severe",
+      "why": "No mention of economic impact or agriculture/fishing reliance in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "clearing debris, restoring utilities, and rebuilding lives is in its earliest stages",
+      "why": "Restoring utilities is not mentioned in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "As tent cities begin to rise on Cebu's scarred landscape",
+      "why": "Marcos said tent clusters would be erected; calling them 'tent cities' is a reasonable inference."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The new fault line activity near Cebu serves as a stark reminder of the unpredictable geological forces",
+      "why": "Source says the fault hadn't moved in 400 years; calling it 'new activity' and 'unpredictable' is reasonable."
+    }
+  ],
+  "counts": {
+    "fabrication": 6,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 62,
+  "_meta": {
+    "article_id": "DAA_005",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

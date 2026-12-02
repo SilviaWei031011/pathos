@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "concluded a high-stakes four-day visit to China on Tuesday",
+      "why": "The source notes reporting on April 10 (Wednesday), making Tuesday a plausible end date for the four-day visit."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "industries like electric vehicles (EVs), solar panels, and lithium-ion batteries",
+      "why": "Lithium-ion batteries are a logical specific example of the 'other clean energy goods' mentioned in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“When the global market is flooded by artificially cheap Chinese products... I am urging that the Chinese government take action to address this issue.”",
+      "why": "This is a completely fabricated direct quote attributed to Janet Yellen."
+    },
+    {
+      "category": "fabrication",
+      "claim": "stems from “continuous technological innovation” and a robust supply chain",
+      "why": "Invents a direct quote ('continuous technological innovation') and adds 'robust supply chain' not present in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "He characterized U.S. and European concerns about overcapacity as a pretext for protectionism.",
+      "why": "The source says Wang called the claims baseless, but does not mention him calling them a pretext for protectionism."
+    },
+    {
+      "category": "fabrication",
+      "claim": "launched the first meeting of a U.S.-China “Exchange on Balanced Growth.”",
+      "why": "The source mentions talks on 'balanced growth', but the model invents a formal capitalized title for the dialogue."
+    },
+    {
+      "category": "fabrication",
+      "claim": "through legislation like the Inflation Reduction Act.",
+      "why": "The Inflation Reduction Act is a fabricated named entity not mentioned in the provided sources."
+    },
+    {
+      "category": "fabrication",
+      "claim": "attending a Peking Opera performance in Beijing.",
+      "why": "The source mentions the Forbidden City and a microbrewery in Beijing, but not a Peking Opera performance."
+    },
+    {
+      "category": "embellishment",
+      "claim": "cheaper Chinese solar panels have historically accelerated solar adoption worldwide, Western governments now fear... national security risks.",
+      "why": "Adds broader geopolitical and historical context about solar adoption and national security not found in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 6,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "EBF_010",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

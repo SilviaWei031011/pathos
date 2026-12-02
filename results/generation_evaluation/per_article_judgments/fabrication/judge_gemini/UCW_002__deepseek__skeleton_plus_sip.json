@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“It was the worst night,” said a resident of central Tehran... “Back-to-back explosions, fire, the whole building shaking. The city feels like the final stop before hell.”",
+      "why": "Combines quotes from different residents (including Niloufar in east Tehran), misattributes them to a central Tehran resident, and invents exact phrasing."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Ali Larijani said, “The United States cannot intimidate Iran... Mr. Trump should be careful; he himself could become a target.”",
+      "why": "Turns paraphrased information from the scaffold into direct quotes."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We heard several explosions in the past hour,” said Niloufar... “We don’t know where the blast was, but we felt it everywhere.”",
+      "why": "Misattributes a quote from a central Tehran resident to Niloufar, and alters her actual quote into a new fabricated direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Nader Farid said, “The first day, with the missile warnings, was frightening... But now, after more than a week, life seems mostly unchanged.”",
+      "why": "Turns paraphrased text from the scaffold into direct quotes."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Hegseth said the conflict would end “on a US timetable,” and operations would continue “until the opposing side is decisively defeated”",
+      "why": "Alters the actual quotes (\"our timeline\", \"the enemy is totally and decisively defeated\") by quoting paraphrased text from the scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Officials stated Iran would not agree to end the war until it had “imposed a painful cost” and Radan warned about anyone taking to the streets “at the enemy’s direction”",
+      "why": "Puts paraphrased text from the scaffold into direct quotes."
+    },
+    {
+      "category": "embellishment",
+      "claim": "as a US-Israeli air campaign entered a new, ferocious phase.",
+      "why": "Characterizing the campaign as entering a 'new, ferocious phase' is narrative flavor not strictly stated in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The overnight assault on Tehran and other Iranian targets marked a significant escalation in the air campaign",
+      "why": "Calling the overnight assault a 'significant escalation' is an embellishment of the reported intensity."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Inside Iran, the regime moved to preempt any internal dissent.",
+      "why": "Framing the police chief's warning as a move to preempt internal dissent is a plausible journalistic inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 6,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "UCW_002",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

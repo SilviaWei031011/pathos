@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Oren and Tal Alexander, 39 and 38 respectively",
+      "why": "The source states Oren is 38 and Tal is 39. The generated text swaps their ages, which also contradicts its later claim that Oren's twin Alon is 38."
+    },
+    {
+      "category": "fabrication",
+      "claim": "She told jurors she was not seeking the brothers' money but wanted them stopped from continuing to harm others.",
+      "why": "The Aspen victim testified she didn't want them to have the money; the testimony about stopping them from harming others was given by Lindsey Acree."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Defense lawyers, led by Marc Agnifilo",
+      "why": "The source names Agnifilo as a defense lawyer but does not state that he 'led' the defense team."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The defense's suggestion that women were fabricating or embellishing allegations... Espinosa argued, did not hold up against the evidence.",
+      "why": "This is a plausible paraphrase of Espinosa's argument countering the defense's claim that the accusers were financially motivated."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "CLJ_003",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“The price of a cup of coffee is not going down anytime soon,” Ford said... “These cost pressures are structural, not temporary.”",
+      "why": "Invented quote. Ford's actual quotes in the source material do not include these statements."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Compass Coffee, a 15-store chain known for its local sourcing and community focus.",
+      "why": "Flavor text describing Compass Coffee's reputation is not supported by the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Caffè Nero entered the U.S. market in late 2024 by buying Washington, D.C.–based Compass Coffee",
+      "why": "Contradicts the source, which states the Compass acquisition takes their total US outlets to 60, indicating they were already operating in the US."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Caffè Nero operates in ten countries, including Turkey, Poland, Brazil, and Colombia",
+      "why": "The source states Brazil and Colombia are coffee growing regions affected by climate issues, not countries where Caffè Nero operates retail stores."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We’ve been active on the acquisition front, but now is the time to consolidate,” a company spokesperson said. “Our priority is operational cohesion...”",
+      "why": "Invented quote attributed to an unnamed company spokesperson."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“They’re growing top-line revenue, but the bottom line is being squeezed hard,” said one London-based retail sector analyst who asked not to be named.",
+      "why": "Fabricated quote and invented unnamed retail sector analyst."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Costa Coffee, owned by Coca-Cola, has leaned into value offerings and loyalty programs to retain customers amid inflation.",
+      "why": "Invented strategic details for Costa Coffee. The source only mentions Costa's owner ditched plans for a sale after losses widened."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Starbucks, meanwhile, has continued aggressive global expansion but has also raised prices multiple times over the past two years.",
+      "why": "Contradicts the source, which explicitly notes that Starbucks has been closing outlets in North America and suffered from expanding too rapidly."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“It’s not just about the bean anymore,” Ford noted. “It’s rent, wages, electricity, transport—all of it feeding into the final price.”",
+      "why": "Invented quote attributed to Gerry Ford."
+    },
+    {
+      "category": "fabrication",
+      "claim": "As Ford put it: “We’re building for the long term. But the long term starts with surviving today’s pressures.”",
+      "why": "Invented quote attributed to Gerry Ford."
+    }
+  ],
+  "counts": {
+    "fabrication": 9,
+    "reasonable_inference": 0,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "EBF_001",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

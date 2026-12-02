@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Lamin Kongira recounted trying to use an extinguisher from a nearby hotel",
+      "why": "Source says he took a fire extinguisher from a nearby Subway sandwich shop, not a hotel."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We tried to put it out but it was getting worse, there were explosions,\" he said.",
+      "why": "This is a fabricated quote. His actual words were different: \"We tried to find a way to sort it out\" etc."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a Category B-listed structure designed by architect James Sellars and completed in 1890",
+      "why": "The architect and 1890 date are not in the source. The source says the building dates to 1851. Grade B-listed is mentioned but not architect."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Paul Sweeney described the building as a \"total write-off\" and called for a \"serious conversation about the regulation of these vape shops,\" which he suggested are often \"just stuffed full of flammable material.\"",
+      "why": "These quotes are fabricated. Sweeney's actual quotes in the source are entirely different."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Susan Aitken highlighted the building's historical significance, noting it was \"one of the great buildings of the city centre.\"",
+      "why": "This quote is fabricated. The source only says Aitken appealed for financial help on social media."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The event has starkly illustrated the vulnerability of critical transport infrastructure to adjacent disasters",
+      "why": "Editorial commentary not directly stated in source, though Sweeney's quotes touch on this theme."
+    },
+    {
+      "category": "embellishment",
+      "claim": "spread into the station complex",
+      "why": "Source says the fire gutted the Forsyth building surrounding a corner of the station, not that it spread into the station complex."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "thousands of commuters, office workers, and travelers have been unable to reach their destinations",
+      "why": "Source mentions commuters/office workers unable to reach destinations; 'thousands' is a reasonable inference given 25M annual passengers."
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 68,
+  "_meta": {
+    "article_id": "DAA_003",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

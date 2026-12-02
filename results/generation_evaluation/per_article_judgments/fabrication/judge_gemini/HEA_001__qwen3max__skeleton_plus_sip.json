@@ -1,0 +1,103 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "May 2025",
+      "why": "The source mentions a phrase originating in April 2025, making May 2025 a plausible date for the article's publication."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "bar federal payments to any health system that provides such care to minors—even if the care is funded privately.",
+      "why": "Plausible inference since the source states the rule blocks payments to any health system providing the care, implying a blanket penalty."
+    },
+    {
+      "category": "embellishment",
+      "claim": "federal and state correctional facilities",
+      "why": "The source only mentions 'correctional facilities' without specifying federal and state levels."
+    },
+    {
+      "category": "fabrication",
+      "claim": "clinicians and administrators acknowledged the chilling effect of federal policy shifts and the financial impossibility of maintaining services",
+      "why": "Invents specific acknowledgments and financial reasoning from clinicians and administrators not present in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“This isn’t just about trans kids,” said Jey McCreight... “When you weaponize bad science to restrict care for one group, you create a blueprint...”",
+      "why": "Fabricates a direct quote from Jey McCreight. While it paraphrases their views, the exact quote is invented."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a condition that, while rare, affects thousands of men annually",
+      "why": "Invents specific statistics about the prevalence of male breast cancer not found in the source text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "due to administrative confusion stemming from the new HHS definitions, which conflate sex, gender, and medical necessity in ways that disrupt standard diagnostic coding.",
+      "why": "Adds specific operational details about diagnostic coding and administrative confusion that are plausible but unsupported."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“There are no reproductive cells—sperm or eggs—in a fertilized egg,” explained Dr. Jess McLaughlin... “A zygote is a single cell... Sex isn’t ‘fixed’ at conception...”",
+      "why": "Fabricates a direct quote from Jess McLaughlin. The source explains this biology in the narrative, not as a quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Conditions like Klinefelter syndrome (XXY chromosomes) or androgen insensitivity illustrate natural variation",
+      "why": "Invents specific medical diagnoses (Klinefelter syndrome, androgen insensitivity) not mentioned in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "estimated to number 1.7% of the population",
+      "why": "Fabricates a specific statistical figure for the intersex population not provided in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Major medical associations, including the American Academy of Pediatrics and the Endocrine Society, recommend that genital surgeries...",
+      "why": "Invents named entities (AAP, Endocrine Society) and their specific medical guidelines not present in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Using an extreme, non-existent example to justify cutting off all care is not just misleading—it’s dangerous,” McCreight said. “For many trans youth...”",
+      "why": "Fabricates another direct quote from Jey McCreight."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Research published in journals such as Pediatrics and The Lancet has demonstrated...",
+      "why": "Fabricates named entities (specific medical journals) and attributes research to them not found in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "University of Utah Health confirmed it discontinued its pediatric gender services last month.",
+      "why": "Invents a specific timeline ('last month') for when the University of Utah Health ended its program."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Mary Bridge Children’s Hospital issued a brief statement saying it “paused” its program “in light of evolving regulatory guidance.”",
+      "why": "Fabricates a direct quote and a specific public statement from the hospital not present in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "civil rights groups have already signaled intent to sue",
+      "why": "Invents actions by civil rights groups regarding legal challenges not mentioned in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“When policymakers substitute ideology for evidence,” she said, “everyone’s healthcare becomes less safe.”",
+      "why": "Fabricates a direct quote and misgenders Jess McLaughlin by using 'she'; the source explicitly states McLaughlin uses they/them pronouns."
+    }
+  ],
+  "counts": {
+    "fabrication": 13,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "HEA_001",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

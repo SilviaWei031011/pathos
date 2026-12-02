@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The announcement, made at the Bank's Threadneedle Street headquarters",
+      "why": "No mention of the announcement location in the source or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Victoria Cleland, the Bank's chief cashier, presented the change as a direct response to the public's preferences",
+      "why": "Source mentions Cleland was interviewed by BBC and acknowledged feathers could be ruffled, not that she 'presented the change'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "what officials described as a multi-stage selection process",
+      "why": "No source mentions officials using the phrase 'multi-stage selection process'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Red squirrels, hedgehogs, robins, otters and stags have featured prominently in informal discussion",
+      "why": "Source mentions red squirrels and otters on Royal Bank of Scotland notes, but hedgehogs, robins, and stags in informal discussion are fabricated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Whether a pigeon on the £20 or a fox on the £10 will prove appetising",
+      "why": "Specific denomination assignments for pigeon and fox are invented illustrative examples not in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a stipulation that rules out dogs and cats",
+      "why": "Source says household pets not permitted; dogs and cats being ruled out is a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Criticism was swift and came from across the political spectrum",
+      "why": "Source doesn't describe timing as 'swift'; this is narrative embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The row underscores how much weight banknotes carry beyond their economic function",
+      "why": "Editorial commentary not present in source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Supporters of the change argue that wildlife is both uncontroversial and genuinely popular",
+      "why": "No specific supporters are quoted making this argument in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Critics counter that banknotes are precisely where difficult choices about national commemoration should be made, not avoided",
+      "why": "No source quotes critics making this specific argument."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 8
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "EBF_008",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

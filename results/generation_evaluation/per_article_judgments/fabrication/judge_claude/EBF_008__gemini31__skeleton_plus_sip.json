@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "The sweeping design change...marks the end of a tradition dating back more than 50 years",
+      "why": "The source says figures have been on notes for 50+ years; calling it 'the end of a tradition' is a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "has already ignited political backlash, alongside a spirited public debate",
+      "why": "Characterizing the debate as 'spirited' is editorial flavor not directly stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Much of the outrage has centered on the impending removal of former Prime Minister Sir Winston Churchill",
+      "why": "Using 'outrage' is embellishment; source says politicians were 'irked' and critical."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Farage framed the redesign as an active move to replace Churchill with an animal image, specifically citing a beaver",
+      "why": "Farage said 'They propose we replace people like him with a picture of a beaver' — he didn't frame it as an 'active move'; minor but the article says he 'specifically cited' a beaver as if deliberate, whereas the source notes no specific animals were chosen."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Sir Ed Davey...also condemned the move, questioning the timing of removing Britain's wartime leader from the currency while a war is ongoing in Europe",
+      "why": "Davey said 'I can't think of a worse time to do this with a war waging in Europe' — calling it 'condemning' is a slight escalation but reasonable."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "updating designs is a standard necessity for maintaining currency security",
+      "why": "The source says Churchill would 'eventually have to be replaced' for anti-counterfeiting; calling it 'standard necessity' is a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Churchill's own family appeared unperturbed by the development",
+      "why": "Only Emma Soames was quoted; generalizing to 'family' is a slight embellishment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a dispute that eventually led to Austen's inclusion",
+      "why": "The source mentions the 2013 criticism and Austen is on the £10; linking them causally is a reasonable inference but not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Animal welfare charity the RSPCA swiftly entered the fray",
+      "why": "'Swiftly' and 'fray' are narrative embellishments not supported by specific timing in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The transition away from human figures represents a major aesthetic shift for the central bank",
+      "why": "Characterizing it as a 'major aesthetic shift' is editorial embellishment."
+    },
+    {
+      "category": "fabrication",
+      "claim": "its novelty \"Cuthbert the Caterpillar\" cake",
+      "why": "The source does not describe Cuthbert the Caterpillar cake as a 'novelty' item; it's a regular product line."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 4,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "EBF_008",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

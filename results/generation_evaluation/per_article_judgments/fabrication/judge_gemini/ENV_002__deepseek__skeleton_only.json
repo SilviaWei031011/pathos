@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "a sprawling 9,000-acre property",
+      "why": "The source does not explicitly state the acreage, but it can be roughly calculated from the provided price per hectare (£8.85m at £2,351/ha = ~9,300 acres)."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The transaction involved the transfer of the PIUs and the underlying projects,” said Rich Stockdale, founder of Oxygen Conservation.",
+      "why": "The article invents a direct quote for Rich Stockdale. The source texts only paraphrase his beliefs and do not contain this quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The concern is that this is another example of a corporate model of land ownership,” Doble said... “There’s a real risk... or a tick-box exercise.”",
+      "why": "The article fabricates a quote for Josh Doble. While he is quoted in the source text, his actual words are completely different."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“There is a sense that the gold rush might be slowing,” said one market analyst...",
+      "why": "The article invents a quote and attributes it to an unnamed 'market analyst' not present in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "During a recent peak, prices soared, driven by corporate demand for offsets and speculative investment.",
+      "why": "Adds narrative flavor about a 'recent peak' and 'soaring prices' that is not explicitly detailed in the provided source texts."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The company has not publicly detailed its future carbon strategy post-Kinrara.",
+      "why": "Plausible narrative filler that is not explicitly stated in the source texts."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 75,
+  "_meta": {
+    "article_id": "ENV_002",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

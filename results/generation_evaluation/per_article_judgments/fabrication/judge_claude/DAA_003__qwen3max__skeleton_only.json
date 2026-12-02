@@ -1,0 +1,83 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"It sounded like fireworks going off inside—bang after bang,\" Kongira said. \"We knew then it wasn't safe to stay.\"",
+      "why": "This quote is fabricated. Kongira's actual quotes in the source article are different and do not include these words."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"This is a deeply distressing incident,\" Swinney said in a statement Monday.",
+      "why": "This quote is fabricated. Swinney's actual quotes in the source are different from this phrasing."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Susan Aitken said: \"If this fire originated in a vape shop and was exacerbated by unsafe practices, then we need to look very seriously at what safeguards are currently in place—and where they're failing.\"",
+      "why": "This quote is fabricated. The source says Aitken appealed for financial help on social media but does not attribute this quote to her."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Paul Sweeney urged the UK government to consider national standards for vape product safety, noting that devolved administrations have limited authority over consumer product regulations. \"This isn't just a Glasgow issue—it's a warning for every town and city with vape shops operating near critical infrastructure,\" he said.",
+      "why": "This quote and framing are fabricated. Sweeney's actual quotes in the source are entirely different."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the Forsyth building—a landmark structure dating back to the late 19th century",
+      "why": "The source says the building dates to 1851, which is mid-19th century, not late 19th century."
+    },
+    {
+      "category": "fabrication",
+      "claim": "collapse of its iconic glass dome",
+      "why": "The source says the dome collapsed but does not describe it as a 'glass dome'. This detail is invented."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Similar incidents involving vape battery malfunctions have occurred elsewhere in the UK, though none on this scale.",
+      "why": "Neither the source nor the scaffold mentions other UK vape battery incidents."
+    },
+    {
+      "category": "embellishment",
+      "claim": "any decision will likely involve consultation with Historic Environment Scotland",
+      "why": "Neither the source nor scaffold mentions Historic Environment Scotland or consultation with them."
+    },
+    {
+      "category": "embellishment",
+      "claim": "charred debris littered the streets",
+      "why": "Not stated in the source; the source describes the gutted interior visible behind the facade but not debris in streets."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "engineers from Network Rail conduct structural surveys to determine whether the fire compromised parts of the station itself",
+      "why": "The source mentions safety checks needed before reopening; Network Rail conducting structural surveys is a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "many stranded or forced onto lengthy replacement bus services",
+      "why": "The source mentions bus disruption and commuters unable to reach destinations but not specifically replacement bus services."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a familiar feature to commuters and tourists alike",
+      "why": "Descriptive embellishment not supported by the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Dozens of small businesses housed in the Forsyth building",
+      "why": "The source mentions several businesses destroyed but doesn't specify 'dozens'; this is a slight stretch but plausible."
+    }
+  ],
+  "counts": {
+    "fabrication": 6,
+    "reasonable_inference": 2,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 62,
+  "_meta": {
+    "article_id": "DAA_003",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

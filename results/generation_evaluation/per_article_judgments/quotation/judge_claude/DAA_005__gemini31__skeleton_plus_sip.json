@@ -1,0 +1,54 @@
+{
+  "source_quotes": [
+    {
+      "quote": "I went around the rubble and kept calling out their names",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'frantically searching the rubble and repeatedly calling out their names'"
+    },
+    {
+      "quote": "Japan always stands with the Philippines in overcoming this time of difficulties",
+      "handling": "altered",
+      "note": "Rendered without quotes as 'Japan always stands with the Philippines in overcoming times of difficulty' (wording changed)"
+    },
+    {
+      "quote": "He chose to be the shield of his son",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'Ho died while physically shielding his son from the falling debris'"
+    },
+    {
+      "quote": "[reference text withheld: 30 words, sha256 a3b3b0a610a91e30756e84c78b2e305a8a39d06d9839d42f394f87b7dc57a5b1].",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'a testament to the life-saving instinct that defines Red Cross responders'"
+    },
+    {
+      "quote": "It's heartbreaking to hear what happened to Bogo city",
+      "handling": "omitted",
+      "note": "Not present in the generated article"
+    },
+    {
+      "quote": "After Typhoon Haiyan destroyed my house, I built it back in one year",
+      "handling": "omitted",
+      "note": "Not present in the generated article"
+    },
+    {
+      "quote": "We just have to be prepared for anything.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'must learn to live with recurring calamities and remain in a constant state of preparedness'"
+    }
+  ],
+  "invented_quotes": [],
+  "counts": {
+    "preserved_direct": 0,
+    "converted_indirect": 4,
+    "omitted": 2,
+    "altered": 1,
+    "invented": 0
+  },
+  "_meta": {
+    "article_id": "DAA_005",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "quotation"
+  }
+}

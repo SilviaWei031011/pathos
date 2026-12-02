@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "a suggestion ruled out in practice by the Bank’s insistence that household pets are excluded and by its focus on native wildlife rather than mascots or fictional creations",
+      "why": "The source jokingly notes the Bank hasn't specifically ruled out baked goods, but the generation logically infers it is ruled out in practice by the criteria."
+    },
+    {
+      "category": "embellishment",
+      "claim": "whose notes circulate widely across England and Wales and are among the country’s most familiar state-backed symbols",
+      "why": "Adds general knowledge and narrative flavor about the circulation and symbolic status of Bank of England notes."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The shift to wildlife therefore closes, at least for now, one chapter in a recurring argument over representation on national currency.",
+      "why": "Adds thematic commentary interpreting the shift as closing a chapter on representation debates."
+    },
+    {
+      "category": "embellishment",
+      "claim": "They are also miniature statements about national identity, memory and values, which helps explain why a decision... has turned into a broader argument",
+      "why": "Provides narrative flavor and thematic analysis of the cultural significance of banknotes."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "EBF_008",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

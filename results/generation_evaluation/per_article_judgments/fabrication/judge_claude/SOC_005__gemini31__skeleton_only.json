@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "providing security",
+      "why": "The source article does not mention security as a responsibility of service contractors."
+    },
+    {
+      "category": "embellishment",
+      "claim": "delivering the social services necessary to support the residents",
+      "why": "The source mentions 'housing pod service contractors' but does not specify they deliver social services."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a much safer and more dignified shelter option compared to the streets or traditional congregate shelters",
+      "why": "Source says 'safe and clean living situations' but does not mention 'dignified' or compare to 'congregate shelters'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the impending costs of site preparation, utilities, and contractor services",
+      "why": "Source mentions $750K/year upkeep but does not break it into site preparation, utilities, and contractor services specifically."
+    },
+    {
+      "category": "embellishment",
+      "claim": "contractual, and zoning hurdles",
+      "why": "The source article does not mention zoning hurdles as a specific obstacle."
+    },
+    {
+      "category": "embellishment",
+      "claim": "keeping neighborhoods in wait-and-see mode",
+      "why": "Narrative embellishment not directly stated in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the June 2026 target date looms nearly two years in the distance",
+      "why": "Minor embellishment; the article was published in late October 2024, so it's roughly 20 months, not 'nearly two years'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The gap between the recent enforcement actions clearing encampments and the distant opening of the pod community means many individuals currently have fewer places to go",
+      "why": "Reasonable inference from enforcement actions and timeline, though not explicitly stated in source."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 7
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "SOC_005",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

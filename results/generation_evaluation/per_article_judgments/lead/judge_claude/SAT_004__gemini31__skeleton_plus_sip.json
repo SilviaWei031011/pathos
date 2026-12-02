@@ -1,0 +1,22 @@
+{
+  "lead_type": "soft",
+  "five_w_one_h": {
+    "who": false,
+    "what": true,
+    "when": false,
+    "where": false,
+    "why": false,
+    "how": true
+  },
+  "matches_human_lead_type": true,
+  "differences_vs_human": "Generated lead is longer and more descriptive, listing specific platforms. Human lead is concise and poses a direct question about rules/etiquette, which is the article's core focus. Generated lead lacks the question hook.",
+  "quality_0_to_100": 48,
+  "notes": "Overly long for a lead; reads more like background context. Misses the article's central angle about etiquette/rules.",
+  "_meta": {
+    "article_id": "SAT_004",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "a move expected to substantially lower the published number of children in poverty",
+      "why": "Sources say figures will be 'revised down' but don't characterize the change as 'substantial'; the scale is explicitly unknown."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a common issue in household surveys known as 'measurement error'",
+      "why": "The source says 'respondent misreporting, which is a common problem for surveys' — the term 'measurement error' is not used in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Incorporating administrative records will improve the accuracy of poverty statistics,\" a DWP statement said, emphasising that the methodological shift \"does not alter the government's commitment to reducing poverty.\"",
+      "why": "Presented as a direct quote from a DWP statement, but the source only paraphrases this; the exact wording is fabricated as a quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The key issue is that hardship among families with children has worsened in recent years and policy should respond to that reality,\" she said.",
+      "why": "This is presented as a direct quote from Lucy Schonegevel but is actually a paraphrase from the scaffold's expert_viewpoints, not her actual words."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Correcting benefit amounts with administrative records would be a major improvement in the quality of the official income and poverty data,\" he said",
+      "why": "Wernham's actual quote uses different phrasing: 'correct benefit amounts is going to be a big improvement to the quality of the data'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"there was substantial uncertainty over how much measured poverty would fall because survey-data issues affect estimates.\"",
+      "why": "Presented as a direct IFS quote but actual quote says 'considerable uncertainty over how large a reduction in measured poverty these policies will ultimately deliver'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the controversial two-child limit on certain benefits",
+      "why": "The word 'controversial' is not used in the source material; this is editorial characterization."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The revision arrives at a politically sensitive moment",
+      "why": "Not stated in sources but reasonably inferred from the political context described."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Children who were materially deprived yesterday remain so today, even if their household's measured position relative to the median income line shifts on paper.",
+      "why": "Rhetorical flourish not directly stated in sources, though consistent with the overall message."
+    },
+    {
+      "category": "embellishment",
+      "claim": "now on a revised—and arguably firmer—factual foundation",
+      "why": "Editorial commentary not directly from sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "link anonymised survey responses",
+      "why": "The word 'anonymised' is not mentioned in the source; the 2018 law allowed linking records but anonymisation is not specified."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 1,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "SOC_007",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "source_quotes": [
+    {
+      "quote": "\"neutral\"",
+      "handling": "converted_indirect",
+      "note": "Quotation marks removed; used as 'neutral conditions' in the generated text."
+    },
+    {
+      "quote": "\"upwell\"",
+      "handling": "converted_indirect",
+      "note": "Quotation marks removed; adapted to the word 'upwelling' in the generated text."
+    },
+    {
+      "quote": "\"El Niño de Navidad\"",
+      "handling": "preserved_direct",
+      "note": "Preserved exactly within double quotes and attributed to Peruvian fishermen."
+    }
+  ],
+  "invented_quotes": [],
+  "counts": {
+    "preserved_direct": 1,
+    "converted_indirect": 2,
+    "omitted": 0,
+    "altered": 0,
+    "invented": 0
+  },
+  "_meta": {
+    "article_id": "ENV_009",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "quotation"
+  }
+}

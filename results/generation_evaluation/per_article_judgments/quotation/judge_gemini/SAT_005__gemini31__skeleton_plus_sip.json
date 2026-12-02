@@ -1,0 +1,78 @@
+{
+  "source_quotes": [
+    {
+      "quote": "could not extract",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'unable to retrieve data' without quotation marks."
+    },
+    {
+      "quote": "optional, extreme",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'optional, extreme-security setting' without quotation marks."
+    },
+    {
+      "quote": "extremely rare and highly sophisticated cyberattacks.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'rare and highly sophisticated digital cyberattacks' without quotation marks."
+    },
+    {
+      "quote": "very few individuals",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'small number of people' without quotation marks."
+    },
+    {
+      "quote": "Most people will never be targeted by attacks of this nature,",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'most users are unlikely to ever face the types of attacks' without quotation marks."
+    },
+    {
+      "quote": "brute force",
+      "handling": "converted_indirect",
+      "note": "Integrated as 'brute-force' without quotation marks."
+    },
+    {
+      "quote": "It would be wrong to intentionally weaken our products with a government-ordered backdoor,",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'it would be fundamentally wrong to weaken its products by building a government-mandated backdoor.'"
+    },
+    {
+      "quote": "could not compel her to provide her passcodes,",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'could not legally force her to provide the passcodes' without quotation marks."
+    },
+    {
+      "quote": "to use Natanson's biometrics, such as facial recognition or fingerprints, to open her devices.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'explicitly allow them to use her biometrics to attempt to open the seized devices.'"
+    },
+    {
+      "quote": "certain complex web technologies.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'strictly regulates complex web-browsing technologies' without quotation marks."
+    }
+  ],
+  "invented_quotes": [
+    {
+      "quote": "attack surface",
+      "why_flagged": "The phrase is placed in quotation marks but does not appear in the human source text."
+    },
+    {
+      "quote": "backdoors",
+      "why_flagged": "The word is placed in quotation marks, whereas the source text uses 'so-called backdoor' without quotes."
+    }
+  ],
+  "counts": {
+    "preserved_direct": 0,
+    "converted_indirect": 10,
+    "omitted": 0,
+    "altered": 0,
+    "invented": 2
+  },
+  "_meta": {
+    "article_id": "SAT_005",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "quotation"
+  }
+}

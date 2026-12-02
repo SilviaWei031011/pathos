@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "families weigh the risks of dropping off their children in a hostile environment",
+      "why": "Inferred from the scaffold stating the childcare center lost customers due to unidentified people gathering outside."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Kawther Musa... and other local advocates have been at the forefront of navigating the fallout from the federal operations and activist intimidation.",
+      "why": "Adds narrative flavor about Musa's role being 'at the forefront', which is not explicitly stated in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The federal designation, which offers protection from deportation and grants work authorization to individuals from countries experiencing ongoing armed conflict or environmental disasters",
+      "why": "Accurate external knowledge defining Temporary Protected Status, but not provided in the source text or scaffold."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "SOC_002",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

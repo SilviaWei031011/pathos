@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "audiences were greeted with an unusual disclaimer",
+      "why": "The source says the disclaimer was in closing credits but doesn't describe audience reaction or characterize it as 'unusual'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the *Heretic* credits disclaimer that drew widespread attention",
+      "why": "The source does not state the disclaimer drew 'widespread attention'; this is unsupported characterization."
+    },
+    {
+      "category": "embellishment",
+      "claim": "one of Britain's most storied literary publishers",
+      "why": "The source does not describe Faber and Faber as 'one of Britain's most storied literary publishers'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the imperfect science of AI detection",
+      "why": "The source doesn't explicitly call AI detection 'imperfect science' but this is a reasonable inference from the described difficulties."
+    },
+    {
+      "category": "embellishment",
+      "claim": "from grammar checkers and search engines to photo editing software and email clients",
+      "why": "The source says AI is 'integrated into different platforms and services' but doesn't list these specific examples."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For creative professionals, the episode was less a curiosity than a warning",
+      "why": "This characterization is not stated in the source; it is editorial narration."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Proudly Human has announced plans to expand its certification beyond books",
+      "why": "The source says Proudly Human 'plans to move into music, photography, film and animation' but doesn't say it 'announced' this publicly."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "who reportedly requested the designation herself",
+      "why": "The source says Hall 'requested the stamp be added'; 'reportedly' is a reasonable journalistic hedge."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "SAT_008",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

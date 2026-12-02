@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "\"The army is less ready for action than before the Russian attack on Ukraine,\" said Colonel Andre Wuestner",
+      "why": "This specific quote is not found in the source article. Wuestner gave readiness figures but this exact phrasing appears fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "which represents military personnel",
+      "why": "The source does not describe the German Armed Forces Association as representing military personnel; this characterization is added."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Scholz proclaimed 'Zeitenwende' in February 2022",
+      "why": "The source says it was after Russia's invasion but doesn't specify the month Scholz made the Zeitenwende speech, though February 2022 is accurate."
+    },
+    {
+      "category": "embellishment",
+      "claim": "bureaucratic inertia",
+      "why": "Source says 'lack of a sense of urgency' and 'dysfunctional procurement'; 'bureaucratic inertia' is an embellished paraphrase."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Even if we placed all orders today, we could not get this division ready by 2027\"",
+      "why": "Gaedechens' actual quote was 'Even if we were to order everything now, we would not get it equipped in time' — not 'ready by 2027'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Pistorius has stated that 2% is a 'minimum'",
+      "why": "The source doesn't quote Pistorius calling 2% a 'minimum' explicitly, though it's a reasonable inference from his 3% statement."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"would be used up in a matter of months\"",
+      "why": "Kiesewetter's actual quote was 'the Bundeswehr will be bled out within months' — 'used up in a matter of months' is a fabricated quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"a considerable number of brigades because of the length of the front line...That would be an additional demand on top of the existing NATO obligations.\"",
+      "why": "Weingarten's actual quotes were different: 'how many brigades will we have to provide?' and 'This would come on top of everything.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "moving backwards while threats accelerate",
+      "why": "Editorial characterization not directly stated in the source, though consistent with the overall tone."
+    },
+    {
+      "category": "embellishment",
+      "claim": "falling dangerously behind",
+      "why": "The word 'dangerously' is editorial embellishment not found in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "which financed a surge in orders",
+      "why": "The source doesn't explicitly say the fund financed 'a surge in orders' but this is a reasonable inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 2,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "UCW_010",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

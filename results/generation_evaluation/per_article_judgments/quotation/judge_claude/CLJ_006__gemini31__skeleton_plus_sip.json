@@ -1,0 +1,49 @@
+{
+  "source_quotes": [
+    {
+      "quote": "anti-state activities",
+      "handling": "altered",
+      "note": "Changed to 'anti-state conduct' in the generated article, not preserved exactly"
+    },
+    {
+      "quote": "a self-coup",
+      "handling": "preserved_direct",
+      "note": "Preserved in quotes as 'self-coup' and attributed to Cho's team"
+    },
+    {
+      "quote": "frenzied",
+      "handling": "omitted",
+      "note": "Yoon's characterization of investigations as 'frenzied' is not present in the generated article"
+    },
+    {
+      "quote": "manipulation",
+      "handling": "converted_indirect",
+      "note": "Converted to indirect description: 'characterizing it as distorted, manipulative, and politically driven'"
+    },
+    {
+      "quote": "distortion",
+      "handling": "converted_indirect",
+      "note": "Converted to indirect: 'distorted' without direct quotation marks"
+    },
+    {
+      "quote": "excessive",
+      "handling": "omitted",
+      "note": "Yoon's lawyers' characterization of the sentence as 'excessive' is not present in the generated article"
+    }
+  ],
+  "invented_quotes": [],
+  "counts": {
+    "preserved_direct": 1,
+    "converted_indirect": 2,
+    "omitted": 2,
+    "altered": 1,
+    "invented": 0
+  },
+  "_meta": {
+    "article_id": "CLJ_006",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "quotation"
+  }
+}

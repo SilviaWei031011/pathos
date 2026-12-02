@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Even as investigators work to establish whether the batteries played a definitive role",
+      "why": "No mention of investigators actively working on the battery question in source materials; plausible but not stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "speaking on Monday",
+      "why": "Source says 'Yesterday' which implies Monday, but the generated article specifies 'speaking on Monday' more precisely than supported."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "becoming severe fire risks in the first place",
+      "why": "Murphy discussed preventive maintenance culture but didn't explicitly link dereliction to 'severe fire risks' in those terms."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The contrast between the city's architectural legacy and its current vulnerabilities will likely be heavily scrutinized",
+      "why": "Source says global media will be focused on the city; the 'heavily scrutinized' contrast is editorial inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the blaze has already succeeded in reigniting a vital debate",
+      "why": "Editorializing language not directly from source, though the debate is clearly described in the materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "No casualties or evacuations have been reported",
+      "why": "The scaffold says 'no casualties or evacuations were reported in the article' but the human source never mentions evacuations at all."
+    },
+    {
+      "category": "embellishment",
+      "claim": "As the Scottish Fire and Rescue Service and relevant authorities continue their assessments",
+      "why": "No mention of ongoing assessments by SFRS or other authorities in the source materials."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "DAA_002",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

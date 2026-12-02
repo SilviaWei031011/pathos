@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "driving oil prices to their highest level in nearly three years",
+      "why": "The source states it is the highest price since summer 2022, but does not provide a current date that supports the 'nearly three years' calculation."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a passage roughly 21 miles wide at its narrowest point between Iran and Oman",
+      "why": "The specific width of 21 miles and the mention of Oman are external facts not provided in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "supertankers carrying crude oil and liquefied natural gas from Saudi Arabia, Iraq, Kuwait, the United Arab Emirates, and Iran itself",
+      "why": "The specific countries and the inclusion of liquefied natural gas are external facts not mentioned in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the toxic combination of stagnant output and rising prices that plagued the 1970s",
+      "why": "The source defines stagflation but does not reference the 1970s."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "raising interest rates to combat inflation risks deepening any economic slowdown, while cutting them to support growth risks making inflation worse",
+      "why": "A plausible and accurate explanation of why central banks have 'no good tools' to fix stagflation."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Tens of millions of workers hold their long-term savings in 401(k) accounts",
+      "why": "Adds a specific but plausible magnitude to the number of workers with 401(k)s for narrative effect."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the global financial crisis of 2008",
+      "why": "The source mentions the 'global financial crisis'; adding the year 2008 is a widely known historical fact that a careful editor would allow."
+    },
+    {
+      "category": "fabrication",
+      "claim": "investors under 59½ typically face a 10% early-withdrawal penalty",
+      "why": "The specific age threshold of 59½ is an external fact not provided in the source text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a body of water that most Americans could not locate on a map",
+      "why": "Flavor text adding narrative color about Americans' geographical knowledge, which is neither supported nor contradicted."
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "EBF_004",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

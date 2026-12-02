@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "from around 10 million credits annually today to nearly 200 million.",
+      "why": "The source mentions a 19-fold increase but does not provide the baseline of 10 million or the target of 200 million credits."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "These include reforestation, renewable energy, and community-based conservation efforts across multiple African countries.",
+      "why": "Plausible inference based on the source mentioning projects like 'planting trees, or switching to cleaner fuels'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Africa holds immense potential to lead the world in nature-based solutions,” said President Ruto... “But we cannot do it alone. We need predictable...\"",
+      "why": "This is a fabricated quote. The source provides a different quote from Ruto about green growth and economic opportunities."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Carrying signs reading “Polluters Pay” and “Debt Cancellation Now,”",
+      "why": "The specific text on the protesters' signs is invented; the source only mentions they marched and argued for direct compensation and debt relief."
+    },
+    {
+      "category": "fabrication",
+      "claim": "despite contributing only about 3% of historical greenhouse gas emissions",
+      "why": "This specific statistic about Africa's historical emissions is not present in the provided sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "from prolonged droughts in the Horn of Africa to devastating floods in West and Southern Africa.",
+      "why": "The source mentions floods and droughts generally, but the specific regional examples are added flavor not found in the text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Bogolo Kenewendo... emphasized that “innovative finance mechanisms are not optional—they are essential”",
+      "why": "This is a fabricated quote. The source quotes Kenewendo saying there hasn't been success in attracting climate finance."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Patricia Scotland... calling for “a fundamental reset in how climate finance is structured, accessed, and delivered.” She pointed to the Debt Relief...",
+      "why": "Fabricated quote and action. The source quotes her on the private sector and renewable energy, and does not link her to the Debt Relief project."
+    },
+    {
+      "category": "fabrication",
+      "claim": "ACMI has developed principles for high-integrity credits—including requirements for additionality, permanence, and community benefit",
+      "why": "The specific principles of additionality, permanence, and community benefit are not mentioned in the sources."
+    },
+    {
+      "category": "fabrication",
+      "claim": "unresolved nature of carbon market governance under Article 6 of the Paris Agreement",
+      "why": "Article 6 of the Paris Agreement is not mentioned in the provided sources."
+    },
+    {
+      "category": "fabrication",
+      "claim": "As President Ruto put it in his opening remarks: “Africa is not asking for charity. We are offering partnership—but on terms that recognize our rights...\"",
+      "why": "This is another fabricated quote attributed to President Ruto."
+    }
+  ],
+  "counts": {
+    "fabrication": 9,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "ENV_010",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

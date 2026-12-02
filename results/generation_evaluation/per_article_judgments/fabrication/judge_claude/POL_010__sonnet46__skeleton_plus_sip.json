@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "a procession that analysts say reflects both genuine economic calculation and the disorienting pressures of a world reshaped by US-China rivalry",
+      "why": "The scaffold/source don't attribute this specific framing to 'analysts' collectively; it's editorial embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The message was unambiguous: settle the embassy question first, then the diary can be confirmed.",
+      "why": "Dramatized paraphrase; the source says officials 'warned' but doesn't characterize the message as 'unambiguous' in this way."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "China...is no longer a country that feels compelled to accommodate others' procedural preferences. It sets the terms, and others adapt.",
+      "why": "Editorial inference from the embassy precondition episode; not directly stated in source but plausible interpretation."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Canada's previous relationship with Beijing had been frozen for close to a decade following a bitter dispute over the detention of a Huawei executive.",
+      "why": "The source mentions a decade-long freeze but never mentions Huawei or the detention of an executive as the cause."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The decision to go to Beijing — and to approve a Chinese embassy project in London as the price of admission",
+      "why": "Characterizing embassy approval as 'price of admission' is inference, but reasonably supported by the source's account."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Starmer himself has reached for the language of meteorology to describe where things stand",
+      "why": "Stylistic flourish not in the source, though the 'ice age' quote is supported."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The UK is no longer negotiating from a position of comparable economic weight.",
+      "why": "Not explicitly stated but reasonably inferred from Dr Yu Jie's comments about shifted economic parity."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The government is attempting to hold these security concerns in one hand while extending a commercial handshake with the other",
+      "why": "Metaphorical embellishment not in the source, though the underlying tension is supported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "forming connections that outlasted the political weather",
+      "why": "Narrative flourish not in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The cumulative effect is of a diplomatic queue forming outside China's door",
+      "why": "Colorful editorial characterization not present in source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the UK has concluded that the costs of continued estrangement from China outweigh the risks of re-engagement",
+      "why": "Not explicitly stated but a plausible editorial inference from the facts presented."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 4,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "POL_010",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

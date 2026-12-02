@@ -1,0 +1,133 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "By [News Service], January 2026",
+      "why": "The date 'January 2026' is fabricated; no specific publication date is given in the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "In recent weeks, a coalition of environmental organizations, researchers, and industry representatives has offered new guidance",
+      "why": "No specific timeframe of 'recent weeks' is mentioned in the sources."
+    },
+    {
+      "category": "fabrication",
+      "claim": "grading them based on three key criteria: use of recycled fiber (particularly postconsumer content), bleaching methods, and sourcing practices related to virgin wood pulp",
+      "why": "The source mentions these factors but doesn't explicitly state they are 'three key criteria' of the grading system."
+    },
+    {
+      "category": "embellishment",
+      "claim": "\"People want to make better choices, but it's not always clear what 'better' means when you're standing in the grocery aisle\"",
+      "why": "This quote attributed to Ashley Jordan is not found in the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"That's why we launched our annual toilet paper scorecard—to cut through the greenwashing.\"",
+      "why": "Fabricated quote attributed to Ashley Jordan; not in the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"When we started, there were only a handful of truly sustainable options widely available...Now, dozens of brands meet high environmental standards—and many are accessible in mainstream retailers.\"",
+      "why": "Fabricated quote attributed to Jordan; source says she 'noticed dozens of sustainable toilet paper brands have emerged.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Virgin fiber isn't inherently bad if it's responsibly sourced, but recycled content reduces pressure on forests and cuts down on waste\"",
+      "why": "Fabricated quote attributed to Gary Bull; not found in the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"For the average shopper, looking for products with high postconsumer recycled content and credible certifications is the most practical step.\"",
+      "why": "Fabricated quote attributed to Gary Bull; not in the source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "environmental advocates caution that these labels alone don't guarantee low environmental impact",
+      "why": "Not stated in the source; Bull actually endorses FSC/SFI labels positively."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Certifications are helpful, but they don't address the full life cycle...Recycled content generally has a lower footprint across the board.\"",
+      "why": "Fabricated quote attributed to Kory Russel; not in the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the American Forest & Paper Association...which represents major tissue manufacturers including Procter & Gamble and Georgia-Pacific",
+      "why": "Source says members include Kimberly-Clark and Georgia-Pacific, not Procter & Gamble."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Our members are committed to continuous improvement in sustainability\"",
+      "why": "Fabricated quote attributed to Mark Pitts; not in the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the U.S. tissue industry already uses more than 4 million tons of recovered paper annually",
+      "why": "This statistic is not found in any source material; appears fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Bamboo sounds great in theory, but if it's processed using fossil fuels and shipped thousands of miles, it might not be the greener choice\"",
+      "why": "Fabricated quote attributed to Gonzalez; not in the source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "long-distance shipping",
+      "why": "Shipping is not mentioned as a factor in the study; coal-based electricity was the primary reason cited."
+    },
+    {
+      "category": "embellishment",
+      "claim": "sales have risen steadily in recent years, driven by both environmental awareness and hygiene concerns",
+      "why": "No sales trend data for bidets is mentioned in the sources."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The question now is whether increased demand will drive prices down and spur wider industry change...We've seen it happen with other green products—like LED lightbulbs or plant-based milks. The same could happen here, but it depends on consumer choices.\"",
+      "why": "Fabricated quote attributed to Jordan; not in the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"If consumers consistently choose products with higher recycled content or lower emissions, companies will adapt\"",
+      "why": "Fabricated quote attributed to Pitts; not in the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"It's easy to dismiss this as trivial...But when millions of people make slightly better choices every day, it adds up to real environmental impact.\"",
+      "why": "Fabricated quote attributed to Russel; not in the source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "With the 2026 shopping season underway",
+      "why": "No mention of a '2026 shopping season' in the sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "potentially saving money over time",
+      "why": "Not stated in sources but a plausible inference from reduced toilet paper use."
+    },
+    {
+      "category": "embellishment",
+      "claim": "bamboo's rapid growth and minimal need for pesticides",
+      "why": "Source says bamboo is 'fast-growing' but doesn't mention pesticide use."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "contributing to greenhouse gas emissions, water pollution, and deforestation concerns",
+      "why": "Deforestation and water pollution are reasonable inferences from the source's discussion of tree use and chlorine bleaching."
+    }
+  ],
+  "counts": {
+    "fabrication": 13,
+    "reasonable_inference": 2,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 62,
+  "_meta": {
+    "article_id": "ENV_007",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

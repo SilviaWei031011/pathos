@@ -1,0 +1,83 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "negotiations can continue until 2026, after which the agreement would expire",
+      "why": "The correct year is 2036, not 2026. Both the scaffold and source article state 2036."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the trilateral framework that has governed North American commerce for the past five years",
+      "why": "USMCA took effect July 1, 2020; NAFTA governed since 1994. 'Five years' is roughly correct for USMCA but the trilateral framework is ~30 years."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "A U.S. withdrawal would be legally and economically disruptive, and analysts have noted that it would leave American businesses, farmers, and consumers exposed to tariffs and supply chain disruptions",
+      "why": "Plausible inference from the source material but not directly stated by any cited analyst."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Chinese manufacturers have increasingly invested in Mexican production facilities to gain access to the North American market",
+      "why": "Not stated in the scaffold or source article, though widely reported; added as background color."
+    },
+    {
+      "category": "fabrication",
+      "claim": "U.S. farmers rely on preferential access to Mexican and Canadian markets for exports of corn, soybeans, pork, and other agricultural products",
+      "why": "Corn, soybeans, and pork are not mentioned in the source or scaffold. Specific commodities are fabricated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Auto parts, steel, aluminum, copper, and trucks flow back and forth across borders multiple times before reaching their final form",
+      "why": "'Multiple times' crossing borders is not stated in the source; it's added narrative embellishment."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The outcome of these talks, analysts like Wallach have noted, will test whether the USMCA's dispute-settlement framework is strong enough to constrain unilateral action",
+      "why": "Wallach is not quoted or paraphrased saying this in the source. Her actual quote is about manufacturing and balanced trade."
+    },
+    {
+      "category": "embellishment",
+      "claim": "President Claudia Sheinbaum's government has framed its approach as defensive but firm: protect what exists while seeking improvements at the margins",
+      "why": "Characterization not directly supported by any quote or statement in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Mexico's expectation that Canada will join the talks later suggests the two countries may be coordinating their approaches",
+      "why": "Speculative inference; the source does not mention coordination between Mexico and Canada."
+    },
+    {
+      "category": "embellishment",
+      "claim": "In the original NAFTA renegotiation, Canada and Mexico at times pursued parallel strategies, though they also negotiated separately with Washington on certain issues",
+      "why": "Background context not present in the source or scaffold."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "or revert to World Trade Organization baseline tariffs",
+      "why": "Not stated in source but a plausible inference about what withdrawal would mean."
+    },
+    {
+      "category": "embellishment",
+      "claim": "trade analysts and business groups have warned that prolonged uncertainty is itself damaging",
+      "why": "No specific analysts or business groups are cited in the source making this claim."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Trump pursued a similar strategy during the original renegotiation of NAFTA that produced the USMCA in 2018 and 2019",
+      "why": "Not in the source article but widely known historical context; reasonable background."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 4,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "EBF_003",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

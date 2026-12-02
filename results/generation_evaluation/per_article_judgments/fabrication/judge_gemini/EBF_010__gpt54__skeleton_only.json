@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "the United States is trying to build up its own clean-energy manufacturing base",
+      "why": "The source mentions protecting U.S. producers, but the specific goal of building up a domestic clean-energy base is inferred from broader context."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The issue has become especially sensitive because it sits at the intersection of economic policy, industrial strategy and climate goals.",
+      "why": "This is analytical framing added by the model to provide context; it is not explicitly stated in the source texts but does not contradict them."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "China is signaling that it sees those accusations as an attempt to contain its industries.",
+      "why": "While the source notes China called the claims 'baseless' and 'outrageous', the specific phrasing about 'containment' is a plausible analytical inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "EBF_010",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

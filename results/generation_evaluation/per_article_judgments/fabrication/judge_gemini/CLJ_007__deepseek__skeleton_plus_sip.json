@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“The shooting had such a strong local impact that prosecutors agreed local publicity and community effects justify selecting jurors from another county,” according to court discussions.",
+      "why": "The article fabricates a direct quote attributed to \"court discussions\" by placing quotation marks around descriptive text from the provided materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“after receiving enough warning that the teen could harm others.”",
+      "why": "The article places quotation marks around a paraphrase from the scaffold instead of using the actual quote provided in the human source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Nikolas Cruz, who killed 17 people at Marjory Stoneman Douglas High School",
+      "why": "The specific number of people killed in the Parkland shooting is not mentioned in the provided materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Gainesville, the Hall County seat",
+      "why": "The provided materials do not state that Gainesville is the county seat of Hall County."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "As potential jurors were questioned Monday",
+      "why": "The materials state jury selection began Monday; questioning potential jurors is the standard process for jury selection."
+    },
+    {
+      "category": "embellishment",
+      "claim": "These cases collectively form a legal backdrop for the Gray trial, testing the boundaries of parental responsibility and the duty to prevent foreseeable harm.",
+      "why": "Adds narrative synthesis and thematic flavor not explicitly stated in the source text, though consistent with the facts."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For the families of the victims... the trial represents a search for accountability beyond the alleged shooter himself.",
+      "why": "Adds concluding narrative flavor about the trial's broader meaning and impact, which is not explicitly in the source text."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 45,
+  "_meta": {
+    "article_id": "CLJ_007",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

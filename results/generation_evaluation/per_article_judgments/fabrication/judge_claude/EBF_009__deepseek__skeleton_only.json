@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"These are contracts based on war, terrorism, and assassination,\" said Craig Holman... \"They are not only in extraordinarily bad taste, but we also believe they violate CFTC rules.\"",
+      "why": "This quote is fabricated. Holman's actual quote was about gambling on the death of a head of state, not this specific wording."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"These are gambling platforms, full stop,\" said Ben Schiffrin... He argues the CFTC is enabling \"legalized gambling on steroids\"",
+      "why": "Both quotes are fabricated. Schiffrin's actual quote was about things that are gambling being regulated as gambling."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Allowing betting on events like terrorist attacks or assassinations is dangerous and could allow individuals with advance knowledge—including bad actors—to profit from sensitive information,\" the lawmakers warned.",
+      "why": "This quote from lawmakers is fabricated; no such quote appears in the source article or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Michael Selig, who served as CFTC chairman under former President Donald Trump, has argued that event contracts can be structured to serve a legitimate economic purpose.",
+      "why": "Selig is described as current Trump CFTC chairman, not former. Also his actual quote was about 'legitimate economic functions.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"It felt a bit strange to be betting on it… but the market was there.\"",
+      "why": "This quote attributed to a bettor is fabricated. Stew's actual quotes in the source are different."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Polymarket, which operates outside traditional CFTC oversight by using cryptocurrency",
+      "why": "The source says Polymarket 'operates on a limited basis in the US' but doesn't mention cryptocurrency as the mechanism."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Public Citizen filed a formal complaint to the CFTC",
+      "why": "The source says Public Citizen filed a complaint but doesn't specify it was directed to the CFTC specifically."
+    },
+    {
+      "category": "embellishment",
+      "claim": "whether the U.S. or Israel would strike specific targets in Iran",
+      "why": "Source mentions 'when US forces will enter Iran' but not betting on striking specific targets."
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 52,
+  "_meta": {
+    "article_id": "EBF_009",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

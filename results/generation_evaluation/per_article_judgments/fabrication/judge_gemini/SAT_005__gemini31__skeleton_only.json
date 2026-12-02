@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "For years, the FBI and the Department of Justice have argued that impenetrable consumer encryption creates a 'going dark' problem...",
+      "why": "Introduces a new named entity (Department of Justice) and a specific quoted phrase ('going dark') not found in the source text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The legal battle ended only when the FBI announced it had purchased a tool from a third-party vendor to unlock the San Bernardino device, rendering the court fight moot.",
+      "why": "Adds specific historical details about the resolution of the 2016 San Bernardino case that are not mentioned in the source text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Because journalists, human rights defenders, and dissidents are frequently targeted by advanced spyware...",
+      "why": "Specifies types of targeted individuals (journalists, dissidents) not explicitly listed in the source text."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The company has long maintained that creating a tool to bypass encryption... would inevitably be exploited by malicious actors...",
+      "why": "A plausible expansion of Apple's quoted reasoning that it would be 'wrong to intentionally weaken our products.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "standard forensic tools used to extract data through wired connections or software vulnerabilities were rendered ineffective.",
+      "why": "Logical deduction from the source stating Lockdown Mode restricts wired connections and prevented data extraction."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "SAT_005",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

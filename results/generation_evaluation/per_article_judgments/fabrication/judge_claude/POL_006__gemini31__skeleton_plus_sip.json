@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Appearing in the Oval Office on Monday, March 16, 2026, Trump reiterated his demands.",
+      "why": "No source mentions a specific date of March 16, 2026, or an Oval Office appearance on Monday. This is an invented detail."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Thune told reporters at the Capitol that the prolonged debate is intended to force Democrats to publicly take a position",
+      "why": "Sources say Thune said debate would 'put Democrats on the record' but don't specify he said this to reporters at the Capitol."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Thune acknowledged following a Republican luncheon at the Capitol",
+      "why": "No source mentions a Republican luncheon. This setting detail is invented."
+    },
+    {
+      "category": "embellishment",
+      "claim": "warned of 'serious consequences' if the legislation does not pass",
+      "why": "Trump's actual quote was 'big trouble' not 'serious consequences'. The scaffold paraphrased it but the article uses a different fabricated quote."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The decision to force the issue to the Senate floor represents a sharp pivot for Republican leadership",
+      "why": "Reasonable characterization given that the Senate had previously set the bill aside, though 'sharp pivot' is editorial."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Bowing to intense pressure from President Donald Trump",
+      "why": "Characterizing it as 'bowing' is editorial framing not directly stated in sources, though pressure is well-documented."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "POL_006",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

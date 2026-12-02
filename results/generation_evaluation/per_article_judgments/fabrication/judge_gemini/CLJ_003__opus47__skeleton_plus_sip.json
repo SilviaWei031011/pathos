@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"We will continue fighting the case,\" he said.",
+      "why": "The generation converted an indirect paraphrase from the scaffold into a direct quote, resulting in a fabricated quote."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the beaches of the Hamptons, the slopes of Aspen",
+      "why": "The source materials mention the Hamptons and Aspen, but adding 'beaches' and 'slopes' is added narrative flavor."
+    },
+    {
+      "category": "embellishment",
+      "claim": "parties in glittering apartments",
+      "why": "The sources mention Zac Efron's apartment and an opulent lifestyle, but 'glittering' is an added descriptive flourish."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "pointing to gaps in recollection they tied to the passage of time and, in some cases, alcohol or drug use",
+      "why": "The sources state the defense argued the accusers had 'faulty memories'; tying this to time and alcohol/drugs is a plausible inference given the case details."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "CLJ_003",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

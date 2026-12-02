@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "the UK-based film distributor The Mise en scène Company",
+      "why": "The source materials do not specify that The Mise en scène Company is based in the UK, though the UK is listed as one of the primary locations."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The UK publisher Faber and Faber",
+      "why": "The source materials do not explicitly state that Faber and Faber is a UK publisher."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Its founder, Alan Finkel",
+      "why": "The source materials identify Alan Finkel as the 'head' or 'boss' of Proudly Human, but do not explicitly state that he is the founder."
+    },
+    {
+      "category": "embellishment",
+      "claim": "from word processors to editing software to search tools",
+      "why": "The source materials mention AI is embedded in 'everyday tools' but do not specifically list word processors, editing software, or search tools."
+    },
+    {
+      "category": "embellishment",
+      "claim": "effectively permitting the spell-checkers and editing tools that writers have used for years",
+      "why": "The source materials do not specifically mention spell-checkers or traditional editing tools as examples of permitted non-generative AI."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "SAT_008",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

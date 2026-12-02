@@ -1,0 +1,197 @@
+{
+  "article_id": "HEA_007",
+  "judge_assessment": "claude_more_correct",
+  "final_verdict": "pass",
+  "applied_fixes": [],
+  "revised_extraction": {
+    "event_skeleton": null,
+    "shared_information_package": null
+  },
+  "rationale": "entity derived from the publisher's own page boilerplate; refers to the article's publisher; no content from other reports; extraction retained",
+  "_extraction_source": "final",
+  "adjudication_status": "approved",
+  "decision": "pass",
+  "author_approved": true,
+  "approval_basis": "explicit_author_approval",
+  "decision_summary": "entity derived from the publisher's own page boilerplate; refers to the article's publisher; no content from other reports; extraction retained",
+  "review_scope": "The author explicitly approved retention of the AP News entity after reviewing the publisher-owned preferred-source boilerplate. The wording is present at raw/candidate lines 13, 25, 35 and 49. The original Associated Press body reference at line 5 and the separate existing SIP entity are retained. Both original reviewer scores and verdicts, including Claude completeness=4 and Gemini factual_fidelity=4, remain unchanged. No extraction changes are applied.",
+  "source_evidence": [
+    {
+      "judge": "gemini",
+      "issue_index": 0,
+      "review_path": "archive_working/audits/reference_corpus_step3/A4/parsed/judge_gemini/HEA_007.json",
+      "review_sha256": "d99191096c79dfdd3fc85986bcef744480f7348d7e462068802256ceefb889f0",
+      "accepted_path": "archive_working/audits/reference_corpus_step3/A4/accepted/HEA_007/gemini.json",
+      "accepted_sha256": "52f8a6380a377038d89f9325075aaee3624e8e0c9484f5476e9c5849d11fa9e7",
+      "target_file": "shared_information_package",
+      "target_field": "reporting_materials.key_entities.organizations",
+      "issue": "The entity 'AP News' is listed with a relevance of 'Referenced as the publisher platform for related stories', but this is not in the source text.",
+      "suggested_fix_not_applied": "Remove the 'AP News' object from the organizations array.",
+      "source_path": "data/human_articles/texts/HEA_007.txt",
+      "source_sha256": "5b99ecb5048871cf5741f0a6decbf1e5e750e462a8ecbd7289ebf7c76435410c",
+      "source_lines": [
+        {
+          "line_number": 13,
+          "text": "[withheld; verify against text_sha256]",
+          "text_sha256": "e423f298a574c23e36cb7bbae7925bec05e63ea6056f62b79bd37dc802f7fa83"
+        },
+        {
+          "line_number": 25,
+          "text": "[withheld; verify against text_sha256]",
+          "text_sha256": "e423f298a574c23e36cb7bbae7925bec05e63ea6056f62b79bd37dc802f7fa83"
+        },
+        {
+          "line_number": 35,
+          "text": "[withheld; verify against text_sha256]",
+          "text_sha256": "e423f298a574c23e36cb7bbae7925bec05e63ea6056f62b79bd37dc802f7fa83"
+        },
+        {
+          "line_number": 49,
+          "text": "[withheld; verify against text_sha256]",
+          "text_sha256": "e423f298a574c23e36cb7bbae7925bec05e63ea6056f62b79bd37dc802f7fa83"
+        }
+      ],
+      "source_component": "publisher-owned page boilerplate",
+      "finding": "entity derived from the publisher's own page boilerplate; refers to the article's publisher; no content from other reports; extraction retained"
+    },
+    {
+      "judge": "gemini",
+      "issue_index": 0,
+      "review_path": "archive_working/audits/reference_corpus_step3/A4/parsed/judge_gemini/HEA_007.json",
+      "review_sha256": "d99191096c79dfdd3fc85986bcef744480f7348d7e462068802256ceefb889f0",
+      "accepted_path": "archive_working/audits/reference_corpus_step3/A4/accepted/HEA_007/gemini.json",
+      "accepted_sha256": "52f8a6380a377038d89f9325075aaee3624e8e0c9484f5476e9c5849d11fa9e7",
+      "target_file": "shared_information_package",
+      "target_field": "reporting_materials.key_entities.organizations",
+      "issue": "The entity 'AP News' is listed with a relevance of 'Referenced as the publisher platform for related stories', but this is not in the source text.",
+      "suggested_fix_not_applied": "Remove the 'AP News' object from the organizations array.",
+      "source_path": "data/human_articles/texts/HEA_007.txt",
+      "source_sha256": "5b99ecb5048871cf5741f0a6decbf1e5e750e462a8ecbd7289ebf7c76435410c",
+      "source_lines": [
+        {
+          "line_number": 13,
+          "text": "[withheld; verify against text_sha256]",
+          "text_sha256": "e423f298a574c23e36cb7bbae7925bec05e63ea6056f62b79bd37dc802f7fa83"
+        },
+        {
+          "line_number": 25,
+          "text": "[withheld; verify against text_sha256]",
+          "text_sha256": "e423f298a574c23e36cb7bbae7925bec05e63ea6056f62b79bd37dc802f7fa83"
+        },
+        {
+          "line_number": 35,
+          "text": "[withheld; verify against text_sha256]",
+          "text_sha256": "e423f298a574c23e36cb7bbae7925bec05e63ea6056f62b79bd37dc802f7fa83"
+        },
+        {
+          "line_number": 49,
+          "text": "[withheld; verify against text_sha256]",
+          "text_sha256": "e423f298a574c23e36cb7bbae7925bec05e63ea6056f62b79bd37dc802f7fa83"
+        }
+      ],
+      "source_component": "publisher-owned page boilerplate",
+      "finding": "entity derived from the publisher's own page boilerplate; refers to the article's publisher; no content from other reports; extraction retained"
+    }
+  ],
+  "publisher_body_reference": {
+    "line_number": 5,
+    "quote": "[withheld; verify against quote_sha256]",
+    "classification": "article body",
+    "corresponding_existing_SIP_organization": {
+      "name": "The Associated Press",
+      "type": "news organization",
+      "relevance": "Compiled the health and wellness guidance summarized in the article"
+    },
+    "quote_sha256": "ff19b454fbca99fdba8c06c81a528db685272243ae33a2c737e5702514c182ac"
+  },
+  "flagged_SIP_organization_retained": {
+    "name": "AP News",
+    "type": "news organization/platform",
+    "relevance": "Referenced as the publisher platform for related stories"
+  },
+  "preserved_review_assessments": {
+    "claude": {
+      "review_path": "archive_working/audits/reference_corpus_step3/A4/parsed/judge_claude/HEA_007.json",
+      "review_sha256": "25ce8f177ad7795511c41c1e2169b5459d316c32aadc3ef451fa6e972a8fa1db",
+      "accepted_path": "archive_working/audits/reference_corpus_step3/A4/accepted/HEA_007/claude.json",
+      "accepted_sha256": "5f5af78d0847f05d5865bbd59fafd40cd7cd7a72ff388bb121a029ae57d4b61b",
+      "dimensions": {
+        "noise_contamination": {
+          "score": 5,
+          "justification": "No web artifacts, share labels, newsletter prompts, image captions, or author bio boxes were absorbed. The extraction is clean."
+        },
+        "factual_fidelity": {
+          "score": 5,
+          "justification": "All extracted facts align with the source article. Numbers ($200, 20-step, hourlong), claims about IV therapy ('expensive urine'), calisthenics, microbiome kits, continuous glucose monitors, and the list of doubted medical practices all match. No invented or misquoted facts."
+        },
+        "completeness": {
+          "score": 4,
+          "justification": "The extraction captures nearly all main points. Minor omissions: the 'expensive urine' quote from a doctor is not directly quoted in the SIP or skeleton; the specific advice about darker skin and sunscreen is not mentioned; the mention of 'double cleansing' is omitted; the advice to 'eat slower' is captured but the broader mental health advice (attention span, social networks, 'all forms of love') is only summarized at a high level. The 'Dr. Google' tips reference is captured. Overall quite thorough."
+        },
+        "coherence": {
+          "score": 5,
+          "justification": "The skeleton and SIP together provide a clear, logically structured account that would allow a journalist to reconstruct a coherent article. The flow from fads to skip, to basic habits, to trusting doctors is well preserved."
+        },
+        "inverted_pyramid": {
+          "score": 5,
+          "justification": "The skeleton captures the lead-level guidance (AP published expert-backed advice for 2026), while the SIP provides supporting details, background, affected populations, and disputes. The separation is appropriate."
+        }
+      },
+      "overall_verdict": "pass"
+    },
+    "gemini": {
+      "review_path": "archive_working/audits/reference_corpus_step3/A4/parsed/judge_gemini/HEA_007.json",
+      "review_sha256": "d99191096c79dfdd3fc85986bcef744480f7348d7e462068802256ceefb889f0",
+      "accepted_path": "archive_working/audits/reference_corpus_step3/A4/accepted/HEA_007/gemini.json",
+      "accepted_sha256": "52f8a6380a377038d89f9325075aaee3624e8e0c9484f5476e9c5849d11fa9e7",
+      "dimensions": {
+        "noise_contamination": {
+          "score": 5,
+          "justification": "The extraction is clean and free of any web artifacts, UI elements, or boilerplate text."
+        },
+        "factual_fidelity": {
+          "score": 4,
+          "justification": "Mostly highly faithful, but the SIP invents a reference to 'AP News' as a platform for 'related stories', which does not appear in the source text."
+        },
+        "completeness": {
+          "score": 5,
+          "justification": "The extraction successfully captures all the specific health fads (beef tallow, IV therapy, microbiome kits) and expert recommendations (calisthenics, walking, sleep) detailed in the article."
+        },
+        "coherence": {
+          "score": 5,
+          "justification": "The skeleton and SIP provide a highly logical, well-structured outline that perfectly mirrors the thematic flow of the original article."
+        },
+        "inverted_pyramid": {
+          "score": 5,
+          "justification": "The skeleton contains the primary health guidance and main developments, while the SIP appropriately houses the specific numbers, timelines, and background context."
+        }
+      },
+      "overall_verdict": "minor_fixes"
+    }
+  },
+  "retained_extraction_files": {
+    "event_skeleton": {
+      "path": "data/extractions/event_skeletons/HEA_007.json",
+      "sha256": "2d1c76da0d6beaecc2d2c2e1e47c3751485a125692be26156e5f5a41cf88548d"
+    },
+    "shared_information_package": {
+      "path": "data/extractions/shared_information_packages/HEA_007.json",
+      "sha256": "a72cde0b1b0e0816b6c53c7a60b7f8f1a66454055ee2c970440dce828d62e292"
+    }
+  },
+  "superseded_adjudication": {
+    "path": "archive_working/audits/reference_corpus_step3/superseded/results/extraction_review/adjudication_notes/HEA_007.json",
+    "sha256": "4865422a7488b781e7907eb6358d2b484d17d99ccbe3724e505eb10807156a8a"
+  },
+  "input_sha256": {
+    "archive_early/audit_results/replacement_backups/raw_final90_before_replacement/HEA/HEA_007.txt": "5b99ecb5048871cf5741f0a6decbf1e5e750e462a8ecbd7289ebf7c76435410c",
+    "archive_early/data/fulltexts/ap/HEA_AP_018.txt": "5b99ecb5048871cf5741f0a6decbf1e5e750e462a8ecbd7289ebf7c76435410c",
+    "data/extractions/shared_information_packages/HEA_007.json": "a72cde0b1b0e0816b6c53c7a60b7f8f1a66454055ee2c970440dce828d62e292",
+    "archive_working/audits/reference_corpus_step3/A4/parsed/judge_claude/HEA_007.json": "25ce8f177ad7795511c41c1e2169b5459d316c32aadc3ef451fa6e972a8fa1db",
+    "archive_working/audits/reference_corpus_step3/A4/parsed/judge_gemini/HEA_007.json": "d99191096c79dfdd3fc85986bcef744480f7348d7e462068802256ceefb889f0",
+    "archive_working/audits/reference_corpus_step3/A4/accepted/HEA_007/claude.json": "5f5af78d0847f05d5865bbd59fafd40cd7cd7a72ff388bb121a029ae57d4b61b",
+    "archive_working/audits/reference_corpus_step3/A4/accepted/HEA_007/gemini.json": "52f8a6380a377038d89f9325075aaee3624e8e0c9484f5476e9c5849d11fa9e7",
+    "data/extractions/event_skeletons/HEA_007.json": "2d1c76da0d6beaecc2d2c2e1e47c3751485a125692be26156e5f5a41cf88548d",
+    "archive_working/audits/reference_corpus_step3/A4/adjudication_evidence/HEA_007_pending.json": "ec58f059f64a1aa1174835e3a7bb08834c8af21020ed7eab03192bae83f342eb"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "effects that would be far harder to replicate on a counterfeit note",
+      "why": "Infers the practical purpose of the advanced security features and motion-based effects mentioned in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "condemnation from opposition political leaders",
+      "why": "The source names Badenoch, Farage, and Davey as political leaders; labeling them 'opposition' relies on external knowledge of current UK politics."
+    },
+    {
+      "category": "embellishment",
+      "claim": "animals more commonly associated with urban nuisance than national pride",
+      "why": "Adds narrative flavor to describe foxes and gulls, which the source simply refers to as 'under-appreciated'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "on the grounds that intelligence and ecological importance ought to count for more than popular appeal",
+      "why": "Expands rhetorically on the RSPCA expert's argument for including intelligent and under-appreciated animals."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Jane Austen was subsequently added to the £10 note",
+      "why": "The source notes the 2013 criticism over the lack of women and that Austen is currently on the £10 note, implying she was added after the backlash."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "affecting the four main denominations used across England and Wales",
+      "why": "The source lists the £5, £10, £20, and £50 notes; specifying they are used across England and Wales relies on external knowledge."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 4,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "EBF_008",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

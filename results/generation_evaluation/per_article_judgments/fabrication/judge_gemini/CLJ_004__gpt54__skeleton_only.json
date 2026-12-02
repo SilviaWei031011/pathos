@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "National Rally is a party that has spent years trying to broaden its appeal and present itself as a governing alternative.",
+      "why": "The source text mentions the party's recent rise in polls, but does not explicitly discuss its strategy to broaden its appeal or present as a governing alternative."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Between 2004 and 2016, the party was building its position in French and European politics, led in part through Le Pen's rise.",
+      "why": "The provided text does not explicitly detail the party's political growth or Le Pen's rise specifically during the 2004-2016 timeframe."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The appeals court is not bound to follow the prosecution's requested penalties.",
+      "why": "It is standard legal knowledge that judges are not bound by prosecutor sentencing requests, though this is not explicitly stated in the source text."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "CLJ_004",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

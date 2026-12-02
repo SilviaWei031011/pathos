@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "After more than 700 years in which bloodline alone could secure a seat",
+      "why": "The source mentions the Lords has existed for 'hundreds of years', but does not specify 'more than 700 years'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "pending a 'second stage' of reform that never materialised",
+      "why": "The source mentions the 1999 compromise but does not mention a pending 'second stage' of reform."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Government officials argue the arrangement is pragmatic... some of them active frontbenchers or committee chairs",
+      "why": "The source does not mention government officials arguing the deal is pragmatic, nor does it mention 'committee chairs'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Charles Courtenay, the Earl of Devon, who sits as a crossbencher",
+      "why": "The source does not state that the Earl of Devon sits as a crossbencher."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Lord Salisbury... has been among those involved in the negotiations over how the transition is handled.",
+      "why": "The source states Lord Salisbury retired in 2017 and commented on the deal, not that he was involved in the negotiations."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Ministers argue that... more ambitious reform — including questions of overall size, appointments process and regional representation — can follow.",
+      "why": "The source does not mention ministers arguing this, nor does it mention reforms regarding overall size, appointments, or regional representation."
+    },
+    {
+      "category": "embellishment",
+      "claim": "new letters patent are issued",
+      "why": "The source does not mention the issuance of new letters patent."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 0,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "POL_008",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

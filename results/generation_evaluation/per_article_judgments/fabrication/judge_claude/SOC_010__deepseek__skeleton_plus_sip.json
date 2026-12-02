@@ -1,0 +1,93 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"The medieval period is really key,\" Swami says",
+      "why": "This direct quote is not found in the human source article or the scaffold. It is fabricated as a direct quotation."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"With industrialization, you get the breakdown of traditional agricultural communities, increasing alienation,\" he explains. \"The idea of one person who can rescue you emotionally becomes very powerful.\"",
+      "why": "Fabricated direct quote. The source paraphrases Swami but uses different wording for his actual quotes."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The destiny framework says relationships are either meant to be or they're not. You find the right person, and then it's easy,\" Carroll explains. \"The growth framework says relationships are made, not found. They are built through effort, adaptation, and perseverance over time.\"",
+      "why": "Fabricated direct quote attributed to Carroll. The source article has different actual quotes from him."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"If you believe it's all preordained, then any friction becomes a sign of a fatal flaw,\" says Carroll.",
+      "why": "Fabricated direct quote. Carroll's actual quotes in the source are different."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"I see clients who describe a relationship as incredibly intense, 'on-again, off-again,' with high drama. They'll say, 'The connection was just so deep, it must be destiny,'\" Pavitt says. \"But often, that intensity is actually inconsistency.\"",
+      "why": "Fabricated direct quote. Pavitt's actual quotes in the source article are different."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"It's not that you've found your missing half,\" she cautions. \"It's that you've found someone who replicates an old wound.\"",
+      "why": "Fabricated direct quote attributed to Pavitt not found in the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The model suggests that for most people, there isn't just one person out there you could build a happy life with,\" Leo says. \"There are likely many potential partners with whom you could form a stable, fulfilling relationship.\"",
+      "why": "Fabricated direct quote. The source article contains no direct quotes from Greg Leo."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"A soulmate isn't someone you find,\" Carroll concludes. \"It's someone you choose, and then work with every day to become a team. That's what the research on lasting happiness actually shows.\"",
+      "why": "Fabricated direct quote attributed to Carroll not found in the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "In his *Symposium*, the philosopher describes original humans as spherical beings",
+      "why": "The word 'Symposium' and 'spherical' are not mentioned in the source article or scaffold. The Symposium reference may be accurate but is not sourced."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "sexual satisfaction was higher when both partners' preferences aligned with the woman's contraceptive status",
+      "why": "The source says women's satisfaction was higher when current contraceptive status matched what it was when they chose their partner—slightly different framing."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a woman's attraction to her partner's scent and other biological cues can shift",
+      "why": "The source doesn't mention scent specifically; this is an inference about the mechanism behind contraceptive effects on attraction."
+    },
+    {
+      "category": "embellishment",
+      "claim": "This phenomenon is supported by clinical research on traumatic bonding",
+      "why": "The source doesn't characterize Dutton and Painter's work as 'clinical research' specifically."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Pavitt notes that for individuals with childhood experiences of unstable caregiving, this dynamic can feel eerily familiar",
+      "why": "The source doesn't mention childhood experiences or unstable caregiving specifically from Pavitt."
+    },
+    {
+      "category": "embellishment",
+      "claim": "each with a set of randomly assigned traits",
+      "why": "The source doesn't specify that traits were 'randomly assigned' in Leo's model."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the odds of there being only one perfect person among billions also seem mathematically slim",
+      "why": "Not explicitly stated in source but is a reasonable inference from Leo's model findings."
+    }
+  ],
+  "counts": {
+    "fabrication": 9,
+    "reasonable_inference": 3,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 62,
+  "_meta": {
+    "article_id": "SOC_010",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

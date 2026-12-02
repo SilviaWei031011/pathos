@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Tommy Robinson, the far-right activist who backs Advance UK, was also part of the wider constellation of support around the emerging project.",
+      "why": "The source says Robinson backs Advance UK but does not say he was part of support around Restore Britain specifically."
+    },
+    {
+      "category": "embellishment",
+      "claim": "That approach could allow Lowe to test support without immediately forcing every campaign into a single national identity.",
+      "why": "Speculative editorial analysis not directly supported by source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "His organization's description of Great Yarmouth First as a pilot suggests that similar local labels could emerge elsewhere if the strategy takes hold.",
+      "why": "Plausible inference from the umbrella/pilot structure described in the source, but not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Their presence in Lowe's orbit points to the way his politics intersects not only with insurgent right-wing parties but also with elements of the Conservative debate on crime, migration and social order.",
+      "why": "Editorial interpretation; the source only says the Tory MPs were involved in Lowe's grooming gangs inquiry."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a new organization drawing support from former Reform backers, anti-establishment activists and online influencers could complicate the right-wing vote in local and parliamentary contests",
+      "why": "Reasonable inference from the source's discussion of thin margins and vote-splitting, but stated as original analysis."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "POL_004",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

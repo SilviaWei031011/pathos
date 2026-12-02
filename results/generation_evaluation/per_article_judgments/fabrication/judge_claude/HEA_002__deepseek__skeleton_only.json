@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Senator Ron Johnson (R-Wis.), chair of the Permanent Subcommittee on Investigations",
+      "why": "The source does not name the specific subcommittee as the 'Permanent Subcommittee on Investigations'; this is a specific named entity claim."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The authors of this study have been terrified to come forward,\" Siri said",
+      "why": "This direct quote is not found in the source article. The source says Siri claimed authors feared losing jobs, but this exact quote appears fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Dr. Scott stated the study was methodologically \"unreliable\"",
+      "why": "The source quotes Scott calling the study 'fundamentally flawed,' not 'unreliable.' This is a fabricated quote attribution."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"You have more opportunity to be diagnosed,\" Dr. Scott stated.",
+      "why": "This direct quote is not in the source article. The source paraphrases Scott's argument but does not use this exact wording."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"This is the largest study ever done on this topic,\" Dr. Scott said, highlighting the transparency of its public data. \"It should give parents tremendous reassurance.\"",
+      "why": "These direct quotes are not found in the source article. They appear to be fabricated quotes attributed to Scott."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"This hearing… will be used as a megaphone for misinformation that is literally causing death and disease,\" he [Blumenthal] said.",
+      "why": "This direct quote attributed to Blumenthal is not in the source article. The source only mentions Blumenthal asking Rogers about Holocaust comparisons."
+    },
+    {
+      "category": "embellishment",
+      "claim": "with Republicans alleging scientific censorship and Democrats and public health experts warning the session was fueling dangerous misinformation",
+      "why": "The partisan framing as Republicans vs Democrats is embellished; the source doesn't frame it this explicitly along party lines."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "published in July 2025",
+      "why": "Source says 'published this July' without specifying 2025; given the hearing context in 2025, this is a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Senator Johnson questioned why there was more focus on measles outbreaks than on other causes of child death",
+      "why": "Not stated in the source article; this specific claim about Johnson's questioning is unsupported."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Michigan's Henry Ford Health system",
+      "why": "The source doesn't specify Michigan, but Henry Ford Health is indeed based in Michigan; this is common knowledge."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Siri, representing the anti-vaccine nonprofit Informed Consent Action Network (ICAN)",
+      "why": "Source says Siri 'has represented RFK Jr and' ICAN; it doesn't say he was representing ICAN at this hearing specifically."
+    },
+    {
+      "category": "fabrication",
+      "claim": "including autism, ADHD, and autoimmune disorders",
+      "why": "The source mentions ADHD, autism, asthma, food allergies and eczema for the Danish study conditions; 'autoimmune disorders' is not mentioned."
+    }
+  ],
+  "counts": {
+    "fabrication": 7,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 52,
+  "_meta": {
+    "article_id": "HEA_002",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

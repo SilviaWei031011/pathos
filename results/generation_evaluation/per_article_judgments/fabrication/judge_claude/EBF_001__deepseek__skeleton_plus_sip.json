@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"Prices usually go up, they don't go down,\" Ford said. \"As the year goes on, we'll see how it develops, but I don't see the retail price of a cup of coffee falling.\"",
+      "why": "This is a fabricated composite quote. Ford's actual words were different; the article stitches together paraphrases into a direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We've done a number of acquisitions… and that's increased our borrowing and our finance costs,\" he explained.",
+      "why": "This direct quote is not found in the source article; it appears to be fabricated from paraphrased context."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We don't want to be a business that pursues indiscriminate global scale,\" Ford said. \"We prefer growth at a pace we can manage over the long term.\"",
+      "why": "These direct quotes are not in the source article. Ford's actual quotes were different (e.g., 'We don't want to take over the world')."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Ford said the business would pursue \"controlled\" growth",
+      "why": "The word 'controlled' in quotes is not attributed to Ford in the source; his actual phrasing was 'steady pace' and 'our own rhythm'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "business rates—a property tax on commercial premises",
+      "why": "This parenthetical definition is accurate but not stated in the source materials; it's general knowledge and a reasonable editorial addition."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the relentless climb in costs",
+      "why": "Editorializing language ('relentless') not found in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "A major wildcard is energy",
+      "why": "Characterizing energy as a 'major wildcard' is editorial framing not in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "resilient expansion tempered by pragmatic caution",
+      "why": "Editorial characterization not supported by specific source language."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "without drastically curbing consumer demand",
+      "why": "Not explicitly stated in source but reasonably inferred from continued sales growth and expansion plans."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a strategic buying spree",
+      "why": "Characterizing acquisitions as a 'buying spree' is editorial color not in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "EBF_001",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

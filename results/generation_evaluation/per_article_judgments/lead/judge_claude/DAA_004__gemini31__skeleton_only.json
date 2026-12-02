@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": true,
+    "where": true,
+    "why": false,
+    "how": true
+  },
+  "matches_human_lead_type": true,
+  "differences_vs_human": "Generated lead adds technical details (magnitude 6.0, shallow), specifies Kunar province, mentions Sunday night timing. Omits attribution to Taliban government. Two sentences vs one.",
+  "quality_0_to_100": 72,
+  "notes": "Solid hard lead but lacks source attribution for casualty figures. Kunar province specificity may be inaccurate (Paktika was hardest hit in 2022 quake).",
+  "_meta": {
+    "article_id": "DAA_004",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The debate in Spain is also unfolding against a wider European backdrop. Questions around self-identification, age thresholds and the interaction between gender recognition law and sex-based legal protections have surfaced in several countries.",
+      "why": "The source only mentions Scotland specifically; the broader 'several countries' European backdrop framing is not supported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "What might otherwise have been a technical parliamentary step now carries major political consequences",
+      "why": "Editorial narration/framing not directly stated in the source, though not contradicted."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Instead of moving quietly through committee",
+      "why": "Characterizing the committee process as 'quiet' is editorial embellishment not in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the procedural loss is significant not only because it may delay the bill, but because it exposes the fragility of consensus around one of the government's socially progressive initiatives",
+      "why": "Plausible inference from the coalition tensions described, but not explicitly stated in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the Socialists have faced pressure from competing constituencies inside and outside parliament",
+      "why": "Reasonable inference from the described coalition tensions and opposition, but not explicitly stated."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "CLJ_010",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

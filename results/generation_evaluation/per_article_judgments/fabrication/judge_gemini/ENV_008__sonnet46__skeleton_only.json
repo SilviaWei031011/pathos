@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Tehran is already one of the most air-polluted major cities in the world, its geography — ringed by mountains that trap emissions — compounding the effects of heavy vehicle traffic and industrial activity.",
+      "why": "Introduces external facts about Tehran's geography, vehicle traffic, and baseline pollution rankings that are not present in the provided source texts."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The mixture can cause immediate irritation to the eyes, nose and throat, trigger asthma attacks... pregnant women and people with pre-existing respiratory or cardiovascular conditions... chronic obstructive pulmonary disease",
+      "why": "The source mentions immediate lung impacts and risks to those with pre-existing conditions; specifying asthma, COPD, and pregnant women is a plausible medical inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Children whose lungs are still developing, elderly residents with diminished respiratory reserve...",
+      "why": "Adds narrative flavor explaining the physiological reasons for the vulnerability of children and the elderly, which is not explicitly detailed in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "ENV_008",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

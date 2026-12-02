@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Anna Verghese... has described the process as one designed to help organizations think at a scale that can attract unusually large commitments.",
+      "why": "The source notes the collaborative helps sharpen pitches for larger projects, but does not attribute this description to Anna Verghese."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the collaborative has positioned itself as a venue for what it calls “big, bold” ideas.",
+      "why": "The phrase \"big, bold\" is presented as a direct quote or slogan used by the collaborative, but it does not appear in the provided sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Supporters of the model say that can help nonprofits that are accustomed to piecing together funding from many smaller grants...",
+      "why": "Adds narrative flavor about what 'supporters of the model say' regarding piecing together smaller grants, which is not in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "an approach that has drawn growing attention as communities struggle with rising housing costs and persistent homelessness.",
+      "why": "Adds external context about rising housing costs and persistent homelessness drawing growing attention, which is not mentioned in the sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the approach concentrates decision-making in a relatively small circle of wealthy donors, whose priorities can shape which issues and interventions are elevated.",
+      "why": "A plausible analytical inference based on the fact that 35 major donor families are deciding how to allocate $1.03 billion."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "SOC_004",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

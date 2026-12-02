@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "In Nashville, Tennessee, for example, a Department of Transportation truck was photographed on Jan. 22 applying salt brine to a roadway...",
+      "why": "The specific event, location, date, and photograph involving a Nashville DOT truck are entirely invented and not present in the source materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "calcium magnesium acetate",
+      "why": "The source materials specifically name 'calcium manganese acetate'. Although 'calcium magnesium acetate' is the correct real-world chemical (CMA), it contradicts the provided text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "If snow is allowed to compact under foot or vehicle traffic, it can bond more firmly to pavement and become harder to remove.",
+      "why": "This specific detail about snow compacting and bonding to pavement is not in the source text, though it adds plausible context to the shoveling advice."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Tirado said people choosing among products should account not only for air temperature, but also for the surface conditions, the product’s moisture behavior...",
+      "why": "The source lists these factors immediately after a quote from Tirado, making it a plausible editorial choice to attribute the general advice to him."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The Nashville Department of Transportation’s use of salt brine ahead of an expected storm illustrates another strategy...",
+      "why": "This claim relies on and repeats the fabricated Nashville DOT event."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "ENV_006",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

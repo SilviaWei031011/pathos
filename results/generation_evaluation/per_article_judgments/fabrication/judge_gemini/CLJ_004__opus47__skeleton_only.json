@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Le Pen — the National Rally's standard-bearer in three presidential campaigns",
+      "why": "The source mentions she was in the runoff twice (2017 and 2022), but does not state she has run in exactly three presidential campaigns."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Jordan Bardella, the young president of the National Rally",
+      "why": "The source identifies Bardella as a National Rally politician and Le Pen's protege, but does not state that he is the president of the party."
+    },
+    {
+      "category": "embellishment",
+      "claim": "positioning itself as a credible contender for the presidency for the first time in its history",
+      "why": "The source notes the party is topping polls, but does not claim this is the first time in its history it has been a credible contender."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a notable silence from a politician who has spent much of her career pushing back vocally against... attempts to sideline her movement",
+      "why": "The source does not discuss Le Pen's career history of vocally pushing back against perceived judicial attempts to sideline her movement."
+    },
+    {
+      "category": "embellishment",
+      "claim": "It suggested a calculation that... further public commentary would serve little purpose before the judges announce their decision.",
+      "why": "The text invents a strategic psychological motive for Le Pen's decision to leave the courthouse without speaking to the press."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 0,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "CLJ_004",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

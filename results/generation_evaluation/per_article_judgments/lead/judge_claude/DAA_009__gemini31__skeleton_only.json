@@ -1,0 +1,22 @@
+{
+  "lead_type": "soft",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": true,
+    "where": true,
+    "why": false,
+    "how": false
+  },
+  "matches_human_lead_type": false,
+  "differences_vs_human": "Generated lead uses a soft, narrative style with scene-setting, while human lead is a concise hard news lead. Generated lead adds specific details (date, company name, county) but is much longer and less direct.",
+  "quality_0_to_100": 38,
+  "notes": "Overly dramatic and verbose for a news lead. Three sentences where one would suffice. Reads more like a feature article opening than a news report.",
+  "_meta": {
+    "article_id": "DAA_009",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

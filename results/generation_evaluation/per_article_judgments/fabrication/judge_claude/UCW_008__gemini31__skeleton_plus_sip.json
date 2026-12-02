@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "BBC Persian, which boasts an audience of 24 million people worldwide—the majority of them inside Iran—is entirely blocked and routinely jammed by Iranian authorities.",
+      "why": "Neither the scaffold nor the human source article mentions BBC Persian's audience size of 24 million, its being blocked, or jammed."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The consequences are draconian",
+      "why": "Editorializing language not present in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a government on high alert",
+      "why": "Characterization not directly stated in source materials, though implied."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "framing domestic dissent as acts of war",
+      "why": "The sources describe officials treating protesters as 'enemies' but do not explicitly frame dissent as 'acts of war.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "would be classified and treated as an enemy combatant",
+      "why": "Source says 'enemy' not 'enemy combatant'; the added word 'combatant' is an inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "As a war that erupted on 28 February continues to rage",
+      "why": "'Continues to rage' is narrative embellishment not stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "as the war grinds on",
+      "why": "Narrative embellishment not directly supported by source language."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "many residents avoid using them for organizing, fearing they are monitored",
+      "why": "Source says 'some' fear they may not be as secure; 'many' and 'monitored' slightly extends this."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The mobilization is highly visible in the capital",
+      "why": "Characterization not directly stated; sources describe loudspeakers and flag-bearers but don't call it 'highly visible.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "place secure communication out of reach for many",
+      "why": "Reasonable inference from the salary-to-cost comparison but not explicitly stated in sources."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Fars News Agency reported that Israeli drone strikes hit four checkpoints",
+      "why": "The human source says 'Israeli strikes' not specifically 'drone strikes' on the four checkpoints; drone strikes are mentioned separately regarding road checkpoints."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a fragile grip on the streets",
+      "why": "Editorial characterization not present in source materials."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 4,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "UCW_008",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

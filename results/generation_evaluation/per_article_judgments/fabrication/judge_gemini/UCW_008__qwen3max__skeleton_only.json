@@ -1,0 +1,88 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“You don’t know who’s watching,” said one Tehran resident... “People are dressing more conservatively, avoiding gatherings, even changing their routes to work.”",
+      "why": "The quote and specific details about avoiding gatherings and changing routes are entirely invented."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Prime Minister Benjamin Netanyahu has repeatedly warned of retaliatory actions against Iranian targets",
+      "why": "The source only mentions Netanyahu urging the Iranian people to stand up against the establishment, not warning of retaliatory strikes."
+    },
+    {
+      "category": "fabrication",
+      "claim": "charged him with undermining national security",
+      "why": "The specific legal charge of 'undermining national security' is not mentioned in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Foreign Minister Abbas Araghchi... has accused Israel and its Western allies of seeking to exploit Iran’s wartime vulnerabilities to foment regime change",
+      "why": "The source only mentions Araghchi defending his use of Zoom by claiming he is the 'voice of all Iranians.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "since the 2017–2018 and 2022–2023 protest waves",
+      "why": "These specific historical protest waves are not mentioned in the provided sources."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The internet blackout has disrupted banking, education, healthcare coordination",
+      "why": "The specific disruptions to banking, education, and healthcare are not supported by the sources."
+    },
+    {
+      "category": "fabrication",
+      "claim": "pay steep premiums—sometimes hundreds of dollars—for temporary Starlink access",
+      "why": "The source mentions a price of $6 for 1GB of data, not hundreds of dollars for Starlink access."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Others rely on sporadic, localized Wi-Fi hotspots or messaging via Bluetooth",
+      "why": "These specific technological workarounds are invented and not in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Human Rights Activists News Agency (Hrana)... has documented rising cases of digital surveillance and arbitrary detentions linked to online activity.",
+      "why": "The source only mentions Hrana confirming the killing of 7,000 civilians during January's protests."
+    },
+    {
+      "category": "fabrication",
+      "claim": "protests akin to those in January—which erupted after the death of a young conscript during mandatory military training",
+      "why": "The cause of the January protests is completely fabricated; it is not mentioned in the sources."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The absence of protests doesn’t mean consent,” said one civil society observer... “People are calculating risks differently now... the cost of showing up is higher than ever.”",
+      "why": "The quote and the 'civil society observer' persona are completely fabricated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "convoys of vehicles adorned with national and religious symbols have paraded through neighborhoods",
+      "why": "The source mentions supporters carrying flags moving through streets, but not convoys of adorned vehicles."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Analysts note that wartime conditions often suppress protest in the short term...",
+      "why": "Adds narrative flavor and general analysis not explicitly in the source but not contradicting it."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "March 15, 2024",
+      "why": "The year 2024 is not in the text, but it's a reasonable inference for a news article date based on the context."
+    }
+  ],
+  "counts": {
+    "fabrication": 11,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 90,
+  "_meta": {
+    "article_id": "UCW_008",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

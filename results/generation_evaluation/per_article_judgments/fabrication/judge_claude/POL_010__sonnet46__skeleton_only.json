@@ -1,0 +1,98 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Chancellor George Osborne pursued an ambitious policy of economic engagement with China",
+      "why": "George Osborne is not mentioned in the scaffold or source article; his role is added by the generator."
+    },
+    {
+      "category": "fabrication",
+      "claim": "President Xi Jinping visited London that year to considerable fanfare",
+      "why": "The source mentions Xi meeting Cameron at a pub in 2015 but does not say Xi visited London specifically with 'fanfare'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the deterioration of conditions in Hong Kong following Beijing's crackdown on the pro-democracy movement",
+      "why": "Hong Kong is not mentioned in the scaffold or source article as a factor in the relationship's decline."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the treatment of Uyghur Muslims in Xinjiang",
+      "why": "Xinjiang/Uyghurs not mentioned in the scaffold or source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Relations under Boris Johnson and Liz Truss were particularly cool",
+      "why": "Neither Boris Johnson nor Liz Truss is mentioned in the scaffold or source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Rishi Sunak, who sought a more calibrated approach, described China as an 'epoch-defining challenge'",
+      "why": "Rishi Sunak and this quote are not in the scaffold or source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The last British prime minister to visit Beijing was Theresa May in 2018",
+      "why": "Source says Starmer is first in 8 years but does not specify it was Theresa May in 2018; the source mentions May only as a predecessor Xi met."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the UK seeking new sources of growth and investment following Brexit and the disruptions of the pandemic era",
+      "why": "Brexit and pandemic are not mentioned in sources but are widely known context for UK economic policy."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "deep security ties to Washington through NATO and the Five Eyes intelligence alliance",
+      "why": "NATO and Five Eyes not mentioned in sources but are well-known facts about UK alliances."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a diplomatic milestone that has been years in the making",
+      "why": "Sources don't characterize the visit as 'years in the making'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The message, delivered as a condition rather than a request",
+      "why": "Sources say China 'warned' counterparts but don't characterize it as 'a condition rather than a request'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Human rights advocates and China-watchers will be watching closely to see how Starmer navigates the issues... Hong Kong, Xinjiang, Taiwan",
+      "why": "Taiwan is not mentioned in the scaffold or source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "transnational repression — Beijing's alleged efforts to monitor, intimidate and in some cases forcibly return dissidents living abroad",
+      "why": "Source mentions threats to Chinese nationals in UK but not 'forcibly return' or 'transnational repression' terminology."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a pandemic widely believed to have originated in China",
+      "why": "The pandemic is not mentioned in the scaffold or source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a war in Europe",
+      "why": "Not mentioned in the scaffold or source article."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "restrictions on technology exports",
+      "why": "Not in sources but widely known US-China context."
+    }
+  ],
+  "counts": {
+    "fabrication": 7,
+    "reasonable_inference": 3,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 42,
+  "_meta": {
+    "article_id": "POL_010",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

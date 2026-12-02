@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Supporters of reform have long argued that force boundaries can impede intelligence sharing, specialist capability and consistent standards.",
+      "why": "The source article doesn't specifically mention intelligence sharing or specialist capability as arguments for reform."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The debate is also likely to resonate beyond England and Wales because changes to policing structures in the largest parts of the UK often influence wider discussions",
+      "why": "Not stated in source; speculative editorial framing about broader UK impact."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "structural change risks becoming a substitute for addressing the day-to-day realities of policing",
+      "why": "A reasonable editorial inference from the Police Federation's criticisms, though not explicitly stated in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "That line of attack suggests the opposition will try to cast the package as a bureaucratic shake-up whose practical benefits are uncertain",
+      "why": "Reasonable inference from Conservative questioning of evidence, but not explicitly stated in source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the material released ahead of Monday's announcement does not set out a detailed response from him",
+      "why": "The source article actually notes Rowley argued for these changes on the BBC programme months ago; the generated article omits this."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "CLJ_009",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

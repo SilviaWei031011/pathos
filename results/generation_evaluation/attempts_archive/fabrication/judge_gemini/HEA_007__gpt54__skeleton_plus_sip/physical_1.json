@@ -1,0 +1,36 @@
+{
+  "call": {
+    "article_id": "HEA_007",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  },
+  "route": "vertex",
+  "request_sha256": "8323fc1287b00a43c7ac2d861dd2e9ce2ad0cb1738bb70ad8af4acbc074436b7",
+  "input_sha256": {
+    "data/human_articles/texts/HEA_007.txt": "81ca6ee2c5689d2b27ace00d0a45ec5c2ab3a334a0a7ccf9effd1d806d8e660a",
+    "data/generations/skeleton_plus_sip/gpt54/HEA_007.txt": "e9afb3aea44096f62d954a57ec4f531fa0a4d8443b9f06b38a3286f5f355402e",
+    "data/extractions/event_skeletons/HEA_007.json": "2d1c76da0d6beaecc2d2c2e1e47c3751485a125692be26156e5f5a41cf88548d",
+    "data/extractions/shared_information_packages/HEA_007.json": "a72cde0b1b0e0816b6c53c7a60b7f8f1a66454055ee2c970440dce828d62e292"
+  },
+  "physical_attempt": 1,
+  "started_utc": "2026-09-22T09:13:53.696869+00:00",
+  "response_model": null,
+  "usage": {},
+  "finish_reason": null,
+  "response_text": null,
+  "response": null,
+  "parsed": null,
+  "status": "transient_error",
+  "error_type": "TooManyRequests",
+  "http_status": 429,
+  "server_error": {
+    "code": null,
+    "type": null,
+    "message": "POST https://aiplatform.googleapis.com/v1/projects/[REDACTED]/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent[REDACTED] Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details."
+  },
+  "ended_utc": "2026-09-22T09:13:57.856111+00:00",
+  "elapsed_seconds": 4.159315417000016,
+  "raw_contains_redaction_marker": false
+}

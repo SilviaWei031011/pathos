@@ -1,0 +1,80 @@
+{
+  "inputs": [
+    {
+      "path": "data/human_articles/sources.csv",
+      "sha256": "83398fb845d8c22ff3543bafbe9e4ca1afa165a39ccab6b67dfac85d94ee5446"
+    },
+    {
+      "path": "results/emotion_dynamics/cross_method/article_metrics/K8_full_corpus/emotion_dynamics_article_level_K8.csv",
+      "sha256": "559123ee8a472b8092fca054635c6c363d0281bd433e8277f9ef59c164ba4b98"
+    },
+    {
+      "path": "results/emotion_dynamics/cross_method/article_metrics/K8_human_corpus/emotion_dynamics_article_level_K8.csv",
+      "sha256": "33ad2905df83d39bcc189b0dea21f9c06c0739d192fa590810acd0bc0a84ea0c"
+    },
+    {
+      "path": "results/emotion_dynamics/llm_judge/by_source_headline_K8.csv",
+      "sha256": "17cd23126bb5a7fb735ce4242cbc2fa2d7ba8733afe3ee42696eed4e7a7086f0"
+    },
+    {
+      "path": "results/distance_evaluation/scores/distance_scores_final.csv",
+      "sha256": "32a5b3f54a9df82a103437cfc0f0ebc8e06ae5a97db157a8cf31d901a345a770"
+    },
+    {
+      "path": "results/robustness/by_outlet/by_outlet_means.csv",
+      "sha256": "d81872d53316a54130cb6f873426c2d35b50b999ab37e21aa0f4403bc7efd0f4"
+    }
+  ],
+  "script": {
+    "path": "scripts/robustness/paired_by_outlet.py",
+    "sha256": "3523c6cb038928f2c473fbaa0861c74578d3e850ef1106d0f39a0484cd16cb0f"
+  },
+  "started_at_utc": "2026-11-27T21:52:39.916959+00:00",
+  "completed_at_utc": "2026-11-27T21:52:40.175170+00:00",
+  "verification": {
+    "max_abs_difference_outlet_human_means_vs_saved": 5.551115123125783e-17,
+    "outlet_metric_means_checked": 33
+  },
+  "outlets": {
+    "AP": 37,
+    "BBC": 26,
+    "The Guardian": 22
+  },
+  "outlet_not_tested": {
+    "Reuters": 5
+  },
+  "condition": "skeleton_only",
+  "metrics": [
+    "emotional_entropy",
+    "peak_position_V",
+    "peak_position_A",
+    "peak_position_D",
+    "variability_V",
+    "variability_A",
+    "variability_D",
+    "D1_positioning",
+    "D2_abstraction",
+    "D3_temporal",
+    "D4_framing"
+  ],
+  "tests": "scipy.stats.ttest_rel on the outlet's reference articles; scipy.stats.false_discovery_control(method='bh') over the six LLMs of an outlet and metric",
+  "bootstrap": "percentile 95% interval of the mean difference; the outlet's reference articles resampled with replacement; one index matrix per outlet, drawn in the order AP, BBC, The Guardian from one generator",
+  "seed": 20261128,
+  "n_resamples": 10000,
+  "random_generator": "numpy.random.RandomState (MT19937)",
+  "models": [
+    "gpt54",
+    "opus47",
+    "sonnet46",
+    "gemini31",
+    "deepseek",
+    "qwen3max"
+  ],
+  "reference_count": 90,
+  "environment": {
+    "python": "3.9.6",
+    "numpy": "2.0.2",
+    "scipy": "1.13.1",
+    "platform": "macOS-26.5.1-arm64-arm-64bit"
+  }
+}

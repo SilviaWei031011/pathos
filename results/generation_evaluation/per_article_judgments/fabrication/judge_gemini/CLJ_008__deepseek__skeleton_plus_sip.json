@@ -1,0 +1,83 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Jade Ward, 27",
+      "why": "Jade Ward's age is not provided in the source material or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "accepted the actions were “wholly out of character” and described him as appearing to be “a decent young man.”",
+      "why": "The text turns unquoted scaffold paraphrases into direct quotes and adds the word 'wholly'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“I started to question everything,” she said.",
+      "why": "This is a fabricated quote created by putting a scaffold paraphrase into direct quotation marks."
+    },
+    {
+      "category": "fabrication",
+      "claim": "nearly two years after Jade’s killing",
+      "why": "Jade was killed in 2021, and the law was passed in 2024. The timeline is mathematically incorrect and misinterprets the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We are calling for the urgent implementation of Jade’s Law,” said Sarah Burrows",
+      "why": "This is a fabricated quote. Burrows' actual quote in the source is 'Jade's Law must be implemented urgently...'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "said it would “protect children by stopping killers from exercising undue influence over their lives.”",
+      "why": "The text turns an unquoted scaffold paraphrase into a direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "stating it is working to implement the law “as quickly and safely as possible”",
+      "why": "The text turns an unquoted scaffold paraphrase into a direct quote, misquoting the actual source ('swiftly')."
+    },
+    {
+      "category": "fabrication",
+      "claim": "unless a separate, often lengthy and costly, family court application is made to remove those rights.",
+      "why": "The scaffold and source do not mention the process, length, or cost of family court applications to remove parental rights."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“I emotionally suppressed it,” she said of her childhood.",
+      "why": "This is a fabricated quote created by putting a scaffold paraphrase into direct quotation marks."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The law, once active, will apply only to future convictions",
+      "why": "The source material does not state that the law will apply only to future convictions."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "which supports children with a parent in prison.",
+      "why": "The charity is called 'Children Heard and Seen' and the CEO discusses children whose parent receives a prison sentence."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "emphasised the complexities of implementation.",
+      "why": "Plausible inference from the Ministry's statement that they are implementing it 'as swiftly and safely as possible'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "This week, Ahern, now 36, has spoken publicly",
+      "why": "The source does not specify that she spoke 'this week', though it is a common journalistic framing."
+    }
+  ],
+  "counts": {
+    "fabrication": 10,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "CLJ_008",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

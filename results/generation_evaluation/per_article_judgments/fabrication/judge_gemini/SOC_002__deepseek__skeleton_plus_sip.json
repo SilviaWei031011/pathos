@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "former President Donald Trump",
+      "why": "The source refers to Trump as the current US president, as his administration is actively ending TPS in the article's timeframe."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"I was shocked that racial hostility like this could happen in the United States,\" Mohammed said.",
+      "why": "Fabricated quote. The source quote is: \"I never thought that in America there would be racial things, that this could happen in America. I was shocked.\""
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"They insulted me, claimed I had bought things with public money. I feel afraid to go outside.\"",
+      "why": "Fabricated quote. The source contains similar sentiments from Mohammed, but this exact wording is invented."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"In recent weeks, I received death threats and racist voicemails,\" Omar said. \"They used racist abuse and told me to return to Somalia.\"",
+      "why": "Fabricated quote. The generation converted paraphrased background information from the source into a direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"When leaders use that kind of language, it gives permission for others to act,\" she said",
+      "why": "Fabricated quote. Musa warned leaders \"must be careful not to inflame tensions,\" but this exact quote is not in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"They have families here, homes here. And now they would have to go back,\" he said.",
+      "why": "Fabricated quote. The source quote is \"imagine somebody who lived here for 36 or 37 years [and now] has to go back.\""
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We have been building this community for decades,\" Hassan Omar said. \"We are part of Columbus. This fear, these threats—they are trying to take that away.\"",
+      "why": "Completely fabricated quote not found in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The break-in at 161 Child Care has been repaired, the new security cameras installed.",
+      "why": "The source mentions a new \"security system\" but does not specify \"cameras\" or explicitly state the break-in damage was \"repaired.\""
+    }
+  ],
+  "counts": {
+    "fabrication": 7,
+    "reasonable_inference": 0,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 80,
+  "_meta": {
+    "article_id": "SOC_002",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

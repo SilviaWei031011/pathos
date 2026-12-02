@@ -1,0 +1,103 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"We are going to take this time to make the case to the American people,\" Senate Majority Leader John Thune (R-S.D.) said after the vote. \"The House did its work. Now it's time for the Senate to have this debate, and for every senator to be on the record.\"",
+      "why": "This is a fabricated direct quote. The source only quotes Thune saying debate will 'put Democrats on the record' and 'how it ends remains to be seen.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We need this bill. It's about the integrity of our elections,\" Trump said at a rally last week, reiterating his unfounded claims of widespread fraud in the 2024 election.",
+      "why": "Fabricated quote attributed to Trump at a rally. The source quotes Trump saying 'It'll guarantee the midterms' and 'If you don't get it, big trouble.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Any Republican who isn't willing to fight for it shouldn't expect a fight from me.\"",
+      "why": "Fabricated Trump quote. The real quote was 'I WILL NEVER (EVER!) ENDORSE ANYONE WHO VOTES AGAINST SAVE AMERICA!!!' posted on social media."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The president has made his priorities clear,\" said Senator Mike Lee (R-Utah). \"This is about responding to the concerns of millions of Americans about election security.\"",
+      "why": "Fabricated quote from Mike Lee. The source quotes Lee differently about 'aggressive effort' and things being 'determined in real time.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"This isn't about security; it's about suppression,\" said Senate Democratic leader Chuck Schumer",
+      "why": "Fabricated Schumer quote. The source quotes Schumer saying 'this is about purging the voter rolls in a massive way.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "Schumer said...\"It will make it harder for millions of Americans to vote—young people voting for the first time, married women who have changed their names, seniors, and people who can't take a day off work to travel and present documents in person.\"",
+      "why": "Fabricated quote attributed to Schumer. These concerns are described in the source but not as a Schumer quote, and 'seniors' and 'day off work' are added."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The Department of Homeland Security, under the current administration, has repeatedly stated that the 2024 election was 'the most secure in American history'",
+      "why": "Completely fabricated claim. No such DHS statement is mentioned in the source. This echoes a 2020 CISA statement about a different election."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We're going to put a spotlight on this, and on who stands where,\" a senior Republican aide said.",
+      "why": "Fabricated quote from an unnamed source not present in the human source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "she cited concerns about the bill's impact on voting access in remote Alaskan communities",
+      "why": "No reason for Murkowski's vote is given in the source article. This rationale is invented."
+    },
+    {
+      "category": "fabrication",
+      "claim": "several other Republicans who are skeptical of the bill voted to begin debate, viewing it as a concession to the president and an opportunity to amend the legislation",
+      "why": "Not supported by the source. No mention of skeptical Republicans' motivations for voting yes or desire to amend."
+    },
+    {
+      "category": "fabrication",
+      "claim": "which passed the House on a largely party-line vote",
+      "why": "The source does not describe the House vote margin. This detail is fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "reiterating his unfounded claims of widespread fraud in the 2024 election",
+      "why": "Source says Trump claims Democrats can only win midterms if they cheat; no reference to '2024 election' fraud claims specifically."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Trump has made election integrity a central plank of his post-presidency",
+      "why": "Trump is currently president per the source, not in a 'post-presidency.' This is contradictory."
+    },
+    {
+      "category": "embellishment",
+      "claim": "which followed weeks of private lobbying and public threats from the president",
+      "why": "The source mentions Trump's pressure but 'weeks of private lobbying' is not specifically supported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Many have expressed reservations about the bill's specific provisions",
+      "why": "Source doesn't mention many Republicans expressing reservations about specific provisions."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "limitations on mail-in balloting",
+      "why": "Source says Trump wants new provisions including a ban on most mail-in ballots; calling it 'limitations' in the bill itself is a slight stretch."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Republican candidates across the country have echoed his rhetoric",
+      "why": "Not mentioned in the source article."
+    }
+  ],
+  "counts": {
+    "fabrication": 13,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 72,
+  "_meta": {
+    "article_id": "POL_006",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

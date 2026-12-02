@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "most notably during the 2019 protests, when a near-total internet shutdown was imposed for several days",
+      "why": "Neither the scaffold nor the source mentions the 2019 protests or a previous near-total internet shutdown lasting several days."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Fars News Agency, a semi-official Iranian outlet",
+      "why": "The source and scaffold describe Fars as a 'hardline' news agency, while Mehr is described as 'semi-official'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "though the specific content of his wartime communications was not immediately detailed in available reports.",
+      "why": "Contradicts the human source, which explicitly details Foreign Minister Araghchi's wartime communications during a CBS interview via Zoom."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The strikes, attributed to Israel, have not been officially confirmed in detail by Iranian authorities, and the casualty figures remain unverified.",
+      "why": "Plausibly inferred from the source stating that the casualty counts were 'unofficial'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "by characterizing potential demonstrators as agents of a foreign adversary... authorities were signaling that the legal and physical consequences... could be more severe",
+      "why": "A logical deduction from the police chief's warning that individuals would be treated as 'enemies' rather than 'protesters'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The crackdown has drawn comparisons to previous moments of heightened state control",
+      "why": "Adds narrative flavor about comparisons to previous moments that is not found in the provided texts."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The mobilization of supporters is a familiar feature of the Iranian government's crisis management playbook.",
+      "why": "Adds analytical commentary about the government's historical playbook that is not supported by the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 45,
+  "_meta": {
+    "article_id": "UCW_008",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

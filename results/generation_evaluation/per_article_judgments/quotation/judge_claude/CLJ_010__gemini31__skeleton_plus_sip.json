@@ -1,0 +1,54 @@
+{
+  "source_quotes": [
+    {
+      "quote": "torpedo",
+      "handling": "converted_indirect",
+      "note": "Used 'undermine' instead of preserving the direct quote 'torpedo'"
+    },
+    {
+      "quote": "We need a law that doesn't oblige our loved ones to undergo a medical treatment so that someone can tell them who they are – only they know who they are",
+      "handling": "preserved_direct",
+      "note": "Exact wording preserved with attribution to Laguna"
+    },
+    {
+      "quote": "[reference text withheld: 28 words, sha256 7a3b721e1788fd9a48e1d0b422012f12ff652f7c9220bca8d27eaf6d097c7e28].",
+      "handling": "converted_indirect",
+      "note": "Paraphrased without direct quotes in the generated article"
+    },
+    {
+      "quote": "[reference text withheld: 25 words, sha256 31daf6810adb27d4d38389eb89b9af8c34b411bda5e578c0a84fc53414cf64b3]",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as weakening feminist gains achieved over 'hundreds of years'"
+    },
+    {
+      "quote": "Being trans isn't a decision, or a whim or a choice – it's a condition of life",
+      "handling": "preserved_direct",
+      "note": "Exact wording preserved with attribution to Laguna"
+    },
+    {
+      "quote": "My son doesn't have any problem because he's trans – he has it because of the transphobic society in which he lives.",
+      "handling": "preserved_direct",
+      "note": "Exact wording preserved with attribution"
+    }
+  ],
+  "invented_quotes": [
+    {
+      "quote": "hundreds of years",
+      "why_flagged": "Placed in quotes but this is a fragment from Redondo's longer quote, not a standalone direct quote in source"
+    }
+  ],
+  "counts": {
+    "preserved_direct": 3,
+    "converted_indirect": 3,
+    "omitted": 0,
+    "altered": 0,
+    "invented": 1
+  },
+  "_meta": {
+    "article_id": "CLJ_010",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "quotation"
+  }
+}

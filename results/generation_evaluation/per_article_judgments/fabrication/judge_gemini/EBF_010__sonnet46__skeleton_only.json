@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "The Biden administration has invested heavily, through legislation including the Inflation Reduction Act...",
+      "why": "Introduces a specific named legislative act (Inflation Reduction Act) that is not mentioned in the input scaffold or human source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "That argument has found some sympathy in developing countries... gained little traction... among U.S. allies in Europe",
+      "why": "Adds geopolitical context about the specific reactions of developing countries and European allies not present in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Unlike earlier battles over steel or technology...",
+      "why": "References past trade disputes over steel and technology which are not mentioned in the provided text."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "...arguing that the world needs more clean-energy production, not less, and that Chinese manufacturing capacity serves global decarbonization goals...",
+      "why": "Plausible expansion of China's defense of its green energy sector, though not explicitly detailed in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "President Joe Biden faces pressure from labor unions... electoral consequences in key industrial states.",
+      "why": "Logical deduction from the source's mention of protecting workers during a hotly contested election year."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Yellen has built a reputation as a careful, institution-minded economist who tends to favor engagement over confrontation.",
+      "why": "Adds background characterization of Yellen's career and reputation not included in the source text."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "EBF_010",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

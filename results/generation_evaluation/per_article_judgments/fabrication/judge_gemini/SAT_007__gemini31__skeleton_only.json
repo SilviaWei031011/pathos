@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "...and research networks extending to Stockholm, Sweden.",
+      "why": "Stockholm is mentioned in the source only as the location of the 2013 Nobel Prize announcement, not as a node in the affected research networks."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "A senior scientist formerly involved with the STFC publicly disputed the council's reasoning...",
+      "why": "The source states the scientist spoke to a journalist ('told me'), which implies making the dispute public, though the word 'publicly' isn't explicitly used."
+    },
+    {
+      "category": "embellishment",
+      "claim": "During a series of closely watched hearings...",
+      "why": "The text adds flavor by describing the hearings as 'closely watched', which is not mentioned in the source material."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 25,
+  "_meta": {
+    "article_id": "SAT_007",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

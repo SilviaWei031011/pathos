@@ -1,0 +1,74 @@
+{
+  "source_quotes": [
+    {
+      "quote": "a piece of shit",
+      "handling": "omitted",
+      "note": "Quote omitted; generated text only mentions she is an 'outspoken anti-Trump congresswoman'."
+    },
+    {
+      "quote": "bleach blond bad-built butch body",
+      "handling": "omitted",
+      "note": "Quote omitted; generated text mentions the 'viral clash mocking' MTG but drops the specific insult."
+    },
+    {
+      "quote": "woke indoctrination",
+      "handling": "preserved_direct",
+      "note": "Preserved exactly in double quotes."
+    },
+    {
+      "quote": "anti-American ideology",
+      "handling": "preserved_direct",
+      "note": "Preserved exactly in double quotes."
+    },
+    {
+      "quote": "We are trying to fundamentally change our politics, and it’s working.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'attempting to change politics at a basic level...'"
+    },
+    {
+      "quote": "Love thy Neighbor",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'invoking care for one's neighbor'."
+    },
+    {
+      "quote": "top versus bottom",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'rooted in economic and social hierarchy'."
+    },
+    {
+      "quote": "I can’t tell you [how many people] have come up to me, whispering that they’re not a Democrat.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'voters had privately told him they were not Democrats'."
+    },
+    {
+      "quote": "a top-notch hater",
+      "handling": "omitted",
+      "note": "Quote omitted; generated text mentions removing the journalist but drops the insult."
+    },
+    {
+      "quote": "Texas is primed to turn blue and we must remain united because this is bigger than any one person...",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'urged Democrats to remain united behind the effort to turn Texas blue...'"
+    }
+  ],
+  "invented_quotes": [
+    {
+      "quote": "Make America Great Again",
+      "why_flagged": "Expands the source's 'Maga' acronym and places it in direct quotes, which does not appear in the source."
+    }
+  ],
+  "counts": {
+    "preserved_direct": 2,
+    "converted_indirect": 5,
+    "omitted": 3,
+    "altered": 0,
+    "invented": 1
+  },
+  "_meta": {
+    "article_id": "POL_003",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "quotation"
+  }
+}

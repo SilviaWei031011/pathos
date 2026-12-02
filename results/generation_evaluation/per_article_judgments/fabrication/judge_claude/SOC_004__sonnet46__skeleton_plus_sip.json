@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The project sits at the intersection of biology and artificial intelligence",
+      "why": "The source material mentions a 'virtual cell model' but does not explicitly reference artificial intelligence."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Few places could raise a billion dollars in two days,\" she said.",
+      "why": "The actual quote is \"Nowhere that I know of can you raise a billion dollars in two days.\" This is paraphrased as a direct quote."
+    },
+    {
+      "category": "embellishment",
+      "claim": "\"This isn't just a temporary philanthropic boost,\" McCormick indicated.",
+      "why": "The actual quote was \"It's not just a philanthropic investment and then a cliff.\" This is presented as a direct quote but is reworded."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Among the most closely watched grants",
+      "why": "No source material indicates which grants are 'most closely watched' — this is editorial embellishment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a shift that organizers say reflects a maturing philosophy about what it means to be a genuine partner",
+      "why": "Verghese discussed partnership reasoning but didn't use the phrase 'maturing philosophy'; this is a reasonable editorial inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "digital mapping, and child protection",
+      "why": "While Humanitarian OpenStreetMap Team and Thorn are listed, their specific focus areas aren't described in the source as 'digital mapping' and 'child protection'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "aims to give researchers a new tool for understanding how diseases develop and how they might be disrupted",
+      "why": "Plausible inference from 'virtual cell model' and 'identify treatments for complex diseases' but not explicitly stated."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "SOC_004",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

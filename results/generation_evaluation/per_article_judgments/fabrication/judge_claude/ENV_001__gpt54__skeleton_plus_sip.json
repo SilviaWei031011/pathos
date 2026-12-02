@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Her comments place environmental policy inside a broader debate about European preparedness at a time of war on the continent",
+      "why": "The source doesn't frame this as a 'broader debate about European preparedness' or reference 'war on the continent' in general terms."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The idea reflects a wider shift in European policymaking, where climate adaptation, infrastructure protection and civil defense are increasingly discussed together rather than as separate policy silos.",
+      "why": "This broader trend claim is not stated in the source or scaffold but is a plausible editorial inference from Roswall's comments."
+    },
+    {
+      "category": "embellishment",
+      "claim": "That leaves a central tension in the debate. The principle that polluters should pay is politically attractive and widely invoked, but contamination that has built up over time can be hard to trace.",
+      "why": "Analytical framing not directly stated in source, though consistent with the facts presented."
+    },
+    {
+      "category": "embellishment",
+      "claim": "That position avoids entering one of the UK's most contentious domestic policy disputes",
+      "why": "Characterizing water nationalization as 'one of the UK's most contentious domestic policy disputes' is editorial color not in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "That remark appeared designed to downplay suggestions of a widening UK-EU split on environmental ambition.",
+      "why": "Interpretive framing; the source says she 'played down rows' which supports this inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "By presenting restoration, water security and pollution control as contributors to competitiveness and defense, Roswall is attempting to strengthen the case for environmental policy at a time when it is often challenged as costly or secondary",
+      "why": "Editorial analysis not directly stated in source materials, though consistent with context."
+    },
+    {
+      "category": "fabrication",
+      "claim": "countries should 'invest in nature and use it as a form of border protection'",
+      "why": "Roswall's actual quote was 'Investing in nature and using nature as a natural border control is necessary'. The quoted text is from the scaffold, not her actual words, presented as a direct quote."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "ENV_001",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "ended without agreement late Friday",
+      "why": "The source states the third round of talks stalled on the night of Nov. 7 and ended without a result; it does not say they ended late Friday."
+    },
+    {
+      "category": "fabrication",
+      "claim": "including in Kandahar",
+      "why": "Kandahar is not mentioned anywhere in the provided text as a location for Pakistani strikes or any other event."
+    },
+    {
+      "category": "embellishment",
+      "claim": "nuclear-armed Pakistani state",
+      "why": "Pakistan's nuclear-armed status is a true external fact added for narrative flavor, but it is not supported by the provided source material."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 0,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "UCW_003",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

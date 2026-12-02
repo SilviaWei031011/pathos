@@ -1,0 +1,83 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Fars News Agency described as 'semi-official'",
+      "why": "Fars News Agency is described as 'hardline' in both the scaffold and source article, not 'semi-official'. Mehr is the semi-official one."
+    },
+    {
+      "category": "embellishment",
+      "claim": "which erupted over economic hardship and political repression before being violently suppressed",
+      "why": "The source article does not specify the causes of the January protests or describe them as 'violently suppressed'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Users say the service allows them to bypass state filters and access encrypted platforms like WhatsApp and Signal",
+      "why": "WhatsApp and Signal are not mentioned in the source or scaffold; these specific platforms are invented details."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Authorities consider it an illegal circumvention of state controls",
+      "why": "The source says using Starlink carries up to two years in prison but doesn't use the phrase 'illegal circumvention of state controls'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "treated not as a protester but as an enemy combatant",
+      "why": "Source says 'enemy', not 'enemy combatant'. Adding 'combatant' changes the meaning."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "implying that diplomatic functions justified privileged connectivity",
+      "why": "This is an editorial inference from Araghchi's quote, not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "creating a visible counter-narrative to any potential dissent",
+      "why": "Interpretive framing not directly stated in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "history suggests that prolonged blackouts and militarized urban control can fuel resentment as much as compliance",
+      "why": "Editorial commentary not supported by the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "literally and figuratively",
+      "why": "Rhetorical flourish not in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "whether new forms of resistance will emerge from the shadows of censorship",
+      "why": "Speculative editorial language not in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "fear appears to be a more potent force than mobilization",
+      "why": "Editorial interpretation not stated in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "nightly appearances of flag-bearing supporters",
+      "why": "Source says 'at night' not necessarily 'nightly'; slight embellishment of frequency."
+    },
+    {
+      "category": "embellishment",
+      "claim": "patriotic songs",
+      "why": "Source says 'chants and songs supporting the establishment', not specifically 'patriotic songs'."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 11
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 25,
+  "_meta": {
+    "article_id": "UCW_008",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

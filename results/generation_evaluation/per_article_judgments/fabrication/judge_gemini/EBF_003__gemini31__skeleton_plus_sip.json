@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "Ebrard has argued that deep economic integration... is essential for the United States to remain competitive against global rivals like China and the European Union",
+      "why": "The source attributes the need to compete with China and the EU to previous administrations, but it is a reasonable inference to connect it to Ebrard's point."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "electronically sold items such as software, video games, and music",
+      "why": "The source materials specify 'games'; specifying 'video games' is a highly plausible and reasonable inference for digital commerce."
+    },
+    {
+      "category": "embellishment",
+      "claim": "face a U.S. withdrawal that would fundamentally fracture the North American economy",
+      "why": "The phrase 'fundamentally fracture the North American economy' adds dramatic flair not explicitly stated in the source, though it aligns with the stakes."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "EBF_003",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

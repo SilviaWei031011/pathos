@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "not just through military spending and surveillance technology",
+      "why": "Adds specific examples of traditional security approaches not mentioned in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Her remarks represent one of the most direct attempts by a senior EU official to connect the bloc's environmental agenda to... European defence.",
+      "why": "Journalistic framing that characterizes the historical significance of her remarks without direct support from the source text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Historically, rivers, marshes, and forests have shaped the outcomes of conflicts.",
+      "why": "Adds historical context about geography in warfare that is not present in the provided materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "urban planning approaches that use permeable surfaces, green spaces, and natural water absorption",
+      "why": "Provides a technical definition of 'sponge-city design' that was not included in the source text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "per- and polyfluoroalkyl substances",
+      "why": "Spells out the acronym for PFAS, which is factually correct but was not provided in the source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "placate industry lobbies",
+      "why": "Adds 'industry lobbies' to the list of groups pressuring the EU, whereas the source only mentioned rightwing populists."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 0,
+    "embellishment": 6
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "ENV_001",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The outbreak has also highlighted the difficulty of managing a fast-moving health scare in a university community, where students may live in multiple private addresses rather than in a single hall of residence, making epidemiological links harder to spot in the early stages.",
+      "why": "The source mentions different private addresses but the broader editorial commentary about university community management is not directly supported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "students responding to symptoms and rumours in an atmosphere of mounting alarm",
+      "why": "The source mentions panic and 999 calls but 'rumours' and 'mounting alarm' are narrative embellishments not explicitly stated."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Such a review is likely to focus on how quickly hospitals notified UKHSA, how rapidly UKHSA escalated its response, and whether communication with students and the public was timely enough.",
+      "why": "Streeting said he'd ask questions after containment; the specific focus areas are inferred but not stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a case study in how difficult it can be to recognize and communicate a dangerous cluster of infections before it becomes unmistakable",
+      "why": "Editorial framing/narration not directly supported by source material."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "HEA_010",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

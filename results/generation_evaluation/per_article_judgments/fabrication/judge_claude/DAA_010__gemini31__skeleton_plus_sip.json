@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "BBC weather forecaster Ben Rich explained the meteorological patterns trapping the extreme heat over Europe",
+      "why": "Ben Rich is not mentioned in the scaffold or the human source article. This is an invented named entity and attributed action."
+    },
+    {
+      "category": "embellishment",
+      "claim": "From the pine forests of south-west France",
+      "why": "The type of forest (pine) is not specified in the scaffold or human source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "commended the bravery of the firefighters",
+      "why": "Source says Darmanin praised 'remarkable courage'; 'bravery' is a paraphrase but slightly different wording, acceptable."
+    },
+    {
+      "category": "embellishment",
+      "claim": "where a severe drought has left stretches of the vital Po River drastically depleted",
+      "why": "Source says 'no more than a trickle in some places'; 'drastically depleted' is a mild embellishment but not contradicted."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 0,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 25,
+  "_meta": {
+    "article_id": "DAA_010",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

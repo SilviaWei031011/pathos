@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"These types of fires can be extremely difficult to suppress,\" he said. \"They burn intensely, can reignite hours later, and resist conventional firefighting methods.\"",
+      "why": "Fake quote attributed to Guillermo Rein. The source contains a different direct quote from him."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"This appears to be a tragic accident... But it reflects a deeper structural problem: we treat care for people and care for buildings as if they’re competing priorities...\"",
+      "why": "Fake quote attributed to Rory Olcayto. The generation paraphrased his actual quotes and enclosed them in quotation marks."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Olcayto pointed to the Egyptian Halls... as emblematic of the crisis.",
+      "why": "The source introduces the Egyptian Halls as an example of the council's \"active care,\" not as something Olcayto pointed to as emblematic of the crisis."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"There’s a misconception that the council should step in automatically... But the real issue is fostering a culture of preventive maintenance among owners...\"",
+      "why": "Fake quote attributed to Niall Murphy, including invented details about commercial tenants not coordinating with residential occupants."
+    },
+    {
+      "category": "embellishment",
+      "claim": "widely regarded as one of Britain’s most important modernist structures",
+      "why": "The source does not describe the Mackintosh Building's architectural significance in these specific terms, though it is a plausible stylistic addition."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We need stricter fire safety protocols for any structure built before 1900... These buildings weren’t designed with modern electrical loads...\"",
+      "why": "Fake quote attributed to Paul Sweeney, including invented reasoning about modern electrical loads."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"This isn’t just about one vape shop... It’s about whether we value our shared urban fabric enough to protect it.\"",
+      "why": "Another fake quote attributed to Rory Olcayto that does not appear in the source material."
+    }
+  ],
+  "counts": {
+    "fabrication": 6,
+    "reasonable_inference": 0,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 75,
+  "_meta": {
+    "article_id": "DAA_002",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

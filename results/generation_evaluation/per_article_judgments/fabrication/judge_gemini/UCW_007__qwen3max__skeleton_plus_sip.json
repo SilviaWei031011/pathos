@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“Peace is not assured—but without this kind of coordination, it would be impossible.”",
+      "why": "This quote attributed to Jared Kushner is fabricated and altered from the original source quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We identified which countries are ready to lead security guarantee components—on land, in the air, at sea, and in reconstruction,” he said. “We also discussed force requirements, operational methods, and command structures.”",
+      "why": "This quote attributed to Volodymyr Zelenskyy is fabricated and altered from the exact quote provided in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“This declaration sends a clear message: Ukraine will not be left alone,” Macron said.",
+      "why": "This is a completely fabricated quote attributed to Emmanuel Macron that does not appear in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Russia must compromise for peace to happen,” Starmer said. “Putin is not showing readiness for that—but we must prepare for every scenario.”",
+      "why": "This quote attributed to Keir Starmer is fabricated and includes invented phrases not found in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The United States strongly supports the idea of security guarantees for Ukraine,” Witkoff said.",
+      "why": "This quote is fabricated; the source text only states that Witkoff said the U.S. \"strongly stands behind\" security guarantees."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Peace requires Russian compromise,” Starmer reiterated. “So far, we see none.”",
+      "why": "This is another completely fabricated quote attributed to Keir Starmer."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Current Ukrainian forces number around 700,000, including reserves, but sustaining such a large standing force would require massive, sustained investment in pay, housing, equipment, and infrastructure—much of it expected to come from Western partners.",
+      "why": "The 700,000 figure and the specific details about investment in pay, housing, and infrastructure are invented and not in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Progress doesn’t mean peace is here. But without progress, peace never arrives.”",
+      "why": "This is a completely fabricated quote attributed to Jared Kushner."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "ending Russia’s two-year invasion",
+      "why": "The specific duration of the invasion (two years) is not mentioned in the source text, though it is a plausible real-world inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a figure significantly larger than current estimates of active personnel.",
+      "why": "The comparison between the 800,000 figure and current estimates of active personnel is an added narrative detail not supported by the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 8,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "UCW_007",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

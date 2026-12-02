@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "backing Kalshi in legal disputes with states like Montana",
+      "why": "The source mentions Montana only as the home state of a bettor, not as a state involved in a legal dispute with Kalshi or the CFTC."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“These aren’t just speculative instruments—they’re markets built on human suffering,” said Craig Holman... “When you allow people to profit from predictions...\"",
+      "why": "This is a completely fabricated quote. The source provides a different quote for Holman regarding gambling on the death of a head of state."
+    },
+    {
+      "category": "fabrication",
+      "claim": "urges the CFTC to investigate whether platforms like Polymarket and Kalshi have violated the Commodity Exchange Act",
+      "why": "The source does not mention the Commodity Exchange Act or specify that the complaint urged the CFTC to investigate these specific violations."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The group contends that even indirect formulations—such as “Will Country X launch a military strike by Date Y?”—can functionally amount to wagers...",
+      "why": "The article invents specific arguments and hypothetical examples and attributes them to Public Citizen's complaint."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Prediction markets operate in a gray zone,” he said. “Without clear rules, we risk normalizing financial instruments that commodify violence and instability.”",
+      "why": "This is a fabricated quote attributed to Ben Schiffrin. His actual quote in the source was about regulating gambling as gambling."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "tools for price discovery and risk management",
+      "why": "A plausible financial paraphrase of the source stating that event contracts allow businesses to 'hedge against risks'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "critics worry that turning war into a tradable commodity could desensitize the public to real-world violence or even distort diplomatic incentives",
+      "why": "Adds narrative flavor that expands on the source's mention of 'national security risks' without directly contradicting it."
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "EBF_009",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

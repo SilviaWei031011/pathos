@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": false,
+    "what": true,
+    "when": false,
+    "where": true,
+    "why": true,
+    "how": false
+  },
+  "matches_human_lead_type": false,
+  "differences_vs_human": "Generated text is a headline, not a lead paragraph. Missing WHO mention, satellite imagery detail, and specific timing (Monday). Lacks proper sentence structure for a lead.",
+  "quality_0_to_100": 10,
+  "notes": "This is a headline/title, not a lead paragraph. Cannot be properly evaluated as a lead. Missing most 5W1H elements.",
+  "_meta": {
+    "article_id": "ENV_008",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The development has sparked a complex conversation here in the nation's capital and across major medical research institutions",
+      "why": "The scaffold lists D.C. as dispatch origin, but no specific conversation in D.C. is described in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Anthropic soon followed suit",
+      "why": "The source does not indicate Anthropic followed OpenAI; it simply states both offer similar features without implying temporal sequence."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Because artificial intelligence often presents information with a tone of absolute authority, a fabricated medical answer poses a unique and severe danger",
+      "why": "The source mentions hallucinations and bad advice but does not describe AI's 'tone of absolute authority' or call it a 'unique and severe danger'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the AI can help patients explain complex laboratory test results, summarize long-term health patterns gleaned from wearable devices",
+      "why": "Source says 'summarize and explain complicated test results' and 'analyze important health trends'; 'laboratory' and 'long-term' are minor inferences."
+    },
+    {
+      "category": "embellishment",
+      "claim": "granting them a measure of control over their digital health footprint",
+      "why": "Editorializing language not present in the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The researchers found that the AI systems often successfully recognized and correctly identified the medical conditions described in the written scenarios",
+      "why": "Source says chatbots correctly identified conditions 95% of the time; the generated article omits this specific figure, but 'often' understates it. Not a major fabrication but the key 95% stat is missing/replaced."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The consensus among healthcare providers is that while AI might help summarize a chronic health pattern, it is not equipped to triage a life-threatening crisis",
+      "why": "Source quotes specific experts recommending skipping AI for emergencies but does not describe a broad 'consensus among healthcare providers'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "these new chatbot systems can process a user's specific data to provide highly individualized information",
+      "why": "Reasonable paraphrase of Wachter's point that AI info is 'more likely to be personalized and specific' than Google searches."
+    },
+    {
+      "category": "embellishment",
+      "claim": "As ChatGPT Health and Anthropic's comparable Claude features enter the consumer market",
+      "why": "ChatGPT Health is on a waiting list, not yet broadly in the consumer market; calling it 'entering the consumer market' is slightly embellished."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "HEA_004",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

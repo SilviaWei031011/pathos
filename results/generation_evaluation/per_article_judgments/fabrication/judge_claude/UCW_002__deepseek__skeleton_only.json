@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Ali Larijani, head of Iran's Supreme National Security Council",
+      "why": "The source says 'head of Iran's national security council' — the article adds 'Supreme' which is not in the scaffold or source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Residents of Iran's capital described a night of terror",
+      "why": "The phrase 'night of terror' is editorial embellishment not found in the source article."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The US strategy, as outlined by Gen. Caine, appears to be one of systematic degradation of Iranian military assets",
+      "why": "Reasonable inference from Gen. Caine's description of targeting 5,000+ sites to degrade capabilities."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a war locked in a punishing cycle of escalation without a decisive military or political outcome",
+      "why": "Editorial characterization not directly stated in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the regime's primary warning, however, was directed inward, with the police chief's threat signaling acute fear that the trauma of the bombing could reignite the kind of popular unrest that has shaken Iran in recent years",
+      "why": "Inference about regime fear of unrest; source only reports the warning itself."
+    },
+    {
+      "category": "embellishment",
+      "claim": "In Tehran, emergency services contended with fires and casualties amid blackouts",
+      "why": "Emergency services responding is implied but not explicitly stated in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a move that would dramatically expand the ground dimension of a conflict that has so far been dominated by aerial warfare",
+      "why": "Characterization of the conflict as dominated by aerial warfare is inference, not stated in source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The only consensus is that the region's most destructive conflict in decades is entering an even more brutal phase",
+      "why": "Editorial conclusion not supported by any source statement."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "By sustaining attacks on Gulf states, it aims to pressure Washington's regional partners to distance themselves from US strategy",
+      "why": "Source says Iran's strategy is to 'inflict pain on Gulf allies and world economy to raise the price of war' — distancing is inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The violence directly impacted humanitarian workers early Tuesday",
+      "why": "Source says the ambulance strike was Monday night, not early Tuesday."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The violence directly impacted humanitarian workers early Tuesday when an Israeli strike injured two Lebanese Red Cross ambulance workers",
+      "why": "Source says the strike was 'on Monday night,' not early Tuesday."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "between a political desire to declare victory and exit, and a military assessment that stated objectives...require further, intensified action",
+      "why": "Analytical framing inferred from the conflicting Trump/Hegseth statements."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 5,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "UCW_002",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

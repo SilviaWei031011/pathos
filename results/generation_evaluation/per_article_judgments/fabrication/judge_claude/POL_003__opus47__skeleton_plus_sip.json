@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "which dogged her in the closing stretch",
+      "why": "The source doesn't specify the Atlantic incident dogged Crockett in the 'closing stretch' specifically."
+    },
+    {
+      "category": "embellishment",
+      "claim": "allegations of corruption and infidelity that he has largely brushed off as politically motivated",
+      "why": "The source mentions the allegations but does not say Paxton characterized them as 'politically motivated.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "CBS did not offer a public explanation",
+      "why": "The source says Colbert gave the explanation; the article doesn't explicitly state CBS offered no public explanation, but it's implied."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a region where Republicans have made striking gains in recent elections",
+      "why": "The source does not mention Republican gains in the Rio Grande Valley in recent elections."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Hunt's candidacy pulled enough support away from both front-runners to force the runoff",
+      "why": "The source says Hunt's presence meant neither could surpass 50%, which supports this inference, though it's slightly more specific."
+    },
+    {
+      "category": "embellishment",
+      "claim": "its enormous media markets",
+      "why": "The source does not mention Texas's media markets as a distinguishing factor."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Paxton remains competitive and has a devoted base within the party's activist wing",
+      "why": "Source implies Paxton is competitive but doesn't specifically mention 'devoted base within the party's activist wing.'"
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "POL_003",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

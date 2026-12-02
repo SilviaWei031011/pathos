@@ -1,0 +1,74 @@
+{
+  "source_quotes": [
+    {
+      "quote": "[reference text withheld: 26 words, sha256 dfa398206cb2bd40fa760e2f57b385f17a2008fe4a713a60cf9888998bf56bdb]",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as Agnifilo maintaining belief in innocence and confirming appeal plans, no direct quote."
+    },
+    {
+      "quote": "[reference text withheld: 27 words, sha256 457b818f7f58a636737a199f4bbd60aa8fce0f21eeed975e729e4c3ed163ee46]",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as Clayton emphasizing persistent issue across sectors not adequately eradicated."
+    },
+    {
+      "quote": "I don't want to have sex with you",
+      "handling": "converted_indirect",
+      "note": "Converted to indirect: 'Despite telling him that she did not want to have sex'"
+    },
+    {
+      "quote": "Haha, you already did",
+      "handling": "altered",
+      "note": "Changed to indirect paraphrase 'it had already happened' — placed in quotes but wording differs meaningfully."
+    },
+    {
+      "quote": "laughed in my face",
+      "handling": "omitted",
+      "note": "Not present in the generated article."
+    },
+    {
+      "quote": "I don't want their money. I just don't want them to have it",
+      "handling": "converted_indirect",
+      "note": "Paraphrased: she did not want the brothers' money but wanted to ensure they were prevented from keeping it."
+    },
+    {
+      "quote": "never need their money",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'not out of financial need'."
+    },
+    {
+      "quote": "kept calling us gold diggers, shake down artists, con artists",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'the brothers labeling their accusers as opportunists'."
+    },
+    {
+      "quote": "If there's a kid with a stick who keeps hitting people, you take their stick away",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'likened the effort to strip the brothers of their wealth to taking a weapon away'."
+    },
+    {
+      "quote": "Money is their stick, so you take it away so they can't hurt people anymore",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as part of the weapon analogy description."
+    }
+  ],
+  "invented_quotes": [
+    {
+      "quote": "already happened",
+      "why_flagged": "Source says 'you already did'; generated article puts 'already happened' in quotes — altered wording presented as quote."
+    }
+  ],
+  "counts": {
+    "preserved_direct": 0,
+    "converted_indirect": 8,
+    "omitted": 1,
+    "altered": 1,
+    "invented": 1
+  },
+  "_meta": {
+    "article_id": "CLJ_003",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "quotation"
+  }
+}

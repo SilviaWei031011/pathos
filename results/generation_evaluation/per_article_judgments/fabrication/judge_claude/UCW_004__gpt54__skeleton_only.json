@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The timing reflected the diplomatic urgency around a fragile opening created by the ceasefire in Gaza",
+      "why": "\"fragile opening\" is editorial characterization not directly stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "That divide could prove important in the coming days. The Security Council can shape diplomatic pressure and international legitimacy...",
+      "why": "Analytical commentary not present in source material, though not contradicted."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Any such deployment would depend on political agreement and an operational framework that do not yet exist",
+      "why": "Reasonable but unsupported editorial addition about conditions for Indonesia's deployment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "though overshadowed in some capitals by Thursday's Washington gathering",
+      "why": "Editorial characterization not explicitly stated in sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the structure and authority of the board itself remain unsettled ahead of the Washington meeting",
+      "why": "Inferred from skepticism and countries not joining, but not explicitly stated in source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "experts and advocates including Hiba Qasas...and Nadav Tamir...have been part of the wider conversation",
+      "why": "Source says they briefed the council; \"wider conversation\" is vague embellishment."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 5
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "UCW_004",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

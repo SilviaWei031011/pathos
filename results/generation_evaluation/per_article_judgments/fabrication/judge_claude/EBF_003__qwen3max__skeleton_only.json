@@ -1,0 +1,93 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Washington, D.C., April 7, 2025",
+      "why": "The specific date 'April 7, 2025' is not stated in the scaffold or source article; this is an invented specific date."
+    },
+    {
+      "category": "fabrication",
+      "claim": "talks, which opened Monday in Washington",
+      "why": "The location 'Washington' for the talks is not specified in the source article or scaffold; only that talks began Monday."
+    },
+    {
+      "category": "fabrication",
+      "claim": "requires the three signatory nations to assess the pact's terms six years after implementation",
+      "why": "The 'six years after implementation' detail for the review trigger is not stated in the scaffold or source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "In December 2024, the U.S. Trade Representative signaled",
+      "why": "Source says 'top U.S. trade negotiator told Politico in December'; specifying 'December 2024' and 'U.S. Trade Representative' adds specificity not in source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Mexico's immediate goal is to maintain free trade with the United States,\" said a spokesperson for President Claudia Sheinbaum's administration, \"We are committed to constructive dialogue but will not accept changes that undermine our sovereignty or economic stability.\"",
+      "why": "The second half of this quote is entirely fabricated; no such statement appears in the source or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Lori Wallach...said. \"The USMCA was sold as a modernized NAFTA with stronger labor and environmental provisions, but its real-world impact has been mixed...Now, depending on how these talks unfold, we could see either a more balanced agreement—or a unraveling that triggers economic instability across the continent.\"",
+      "why": "This quote is fabricated. Wallach's actual quote in the source is about improvements needed for high-wage manufacturing."
+    },
+    {
+      "category": "embellishment",
+      "claim": "heightened tensions and starkly divergent priorities",
+      "why": "Characterization not directly supported by source; adds dramatic framing."
+    },
+    {
+      "category": "embellishment",
+      "claim": "what was designed as a routine evaluation",
+      "why": "Source doesn't characterize the review as 'routine'; this is editorial framing."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "U.S. officials argue that lax enforcement has allowed Chinese products to be minimally processed in Mexico or Canada before entering the U.S. market tariff-free",
+      "why": "Source mentions U.S. wants stronger rules against Chinese goods slipping in under USMCA; 'minimally processed' is a plausible inference."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Mexico expects Canada to join the talks in the coming weeks",
+      "why": "Source says Mexico anticipates Canada will join later; 'coming weeks' is a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "diplomats on both sides of the border are walking a tightrope—seeking compromise without capitulation, and renewal without rupture",
+      "why": "Colorful editorial language not supported by source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Ottawa has historically resisted U.S. pressure to open its dairy market, which operates under a supply management system that limits imports and guarantees prices for producers",
+      "why": "Source mentions Canada's 'protected dairy market'; supply management details are common knowledge but not in source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "In Mexico, the Sheinbaum administration—newly in office following the 2024 election",
+      "why": "Source doesn't mention 2024 election but Sheinbaum being new is inferable from context."
+    },
+    {
+      "category": "embellishment",
+      "claim": "prolonged uncertainty could still deter investment and complicate long-term business planning",
+      "why": "Plausible but not stated in source; editorial commentary."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "U.S. farmers rely heavily on exports of commodities like corn, soybeans, and pork to Mexico and Canada",
+      "why": "Source mentions $31B and $28B in ag exports but doesn't specify corn, soybeans, and pork."
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 5,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 55,
+  "_meta": {
+    "article_id": "EBF_003",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

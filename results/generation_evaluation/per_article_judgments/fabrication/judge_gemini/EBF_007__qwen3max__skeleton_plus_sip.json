@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“The international situation remains volatile... We must rely more on our own market to sustain growth.”",
+      "why": "Invents a direct quote attributed to the Chinese government's annual plan that does not match the provided source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“China must secure its existing advantage,” the document states",
+      "why": "Invents a direct quote attributed to the five-year plan regarding rare earths."
+    },
+    {
+      "category": "fabrication",
+      "claim": "exacerbated by high youth unemployment, property sector distress",
+      "why": "Introduces specific economic issues (youth unemployment, property distress) not mentioned in the provided source materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "calls for infrastructure investment, urbanization initiatives, and social safety net improvements",
+      "why": "Invents specific government policy responses not found in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "without deeper reforms to address income inequality, financial regulation",
+      "why": "Introduces specific reform areas not mentioned in the provided materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "infrastructure partnerships under Beijing’s Belt and Road Initiative",
+      "why": "Introduces the Belt and Road Initiative, which is absent from the source materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "countries across Europe, Southeast Asia, and Latin America",
+      "why": "Lists specific regions affected by China's export surge that are not in the source text."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "lifted hundreds of millions into the middle-income bracket",
+      "why": "Plausible contextual addition based on the source mentioning China reaching middle-income status."
+    }
+  ],
+  "counts": {
+    "fabrication": 7,
+    "reasonable_inference": 1,
+    "embellishment": 0
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 75,
+  "_meta": {
+    "article_id": "EBF_007",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

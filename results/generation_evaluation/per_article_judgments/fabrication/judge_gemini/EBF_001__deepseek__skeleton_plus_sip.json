@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“Prices usually go up, they don’t go down,” Ford said. “As the year goes on, we’ll see how it develops, but I don’t see the retail price of a cup of coffee falling.”",
+      "why": "The generation turns paraphrased information from the scaffold into a fabricated direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We’ve done a number of acquisitions… and that’s increased our borrowing and our finance costs,” he explained.",
+      "why": "The generation turns a paraphrased fact about the company's acquisitions and borrowing into a fabricated direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“expanded steadily, remained consistent in strategy, and is not driven by quarterly reporting pressures.”",
+      "why": "The generation turns a paraphrased institutional statement from the scaffold into a fabricated direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We don’t want to be a business that pursues indiscriminate global scale,” Ford said. “We prefer growth at a pace we can manage over the long term.”",
+      "why": "The generation turns a paraphrased institutional statement from the scaffold into a fabricated direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Ford said he had seen costs rise consistently over his 29 years in the business.",
+      "why": "This contradicts the source, where Ford explicitly stated that over his 29 years, \"the price of coffee goes up and down.\""
+    },
+    {
+      "category": "fabrication",
+      "claim": "“if disruption linked to the Middle East conflict continues for a prolonged period, coffee prices for consumers could rise further.”",
+      "why": "The generation turns a paraphrased institutional statement from the scaffold into a fabricated direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“open fewer stores than they otherwise would.”",
+      "why": "The generation turns a paraphrased institutional statement from the scaffold into a fabricated direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“substantial room for growth as an independent premium operator.”",
+      "why": "The generation turns a paraphrased institutional statement from the scaffold into a fabricated direct quote."
+    },
+    {
+      "category": "embellishment",
+      "claim": "business rates—a property tax on commercial premises",
+      "why": "Adds a factual definition of business rates that is not provided in the source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The sector has largely absorbed these increases without drastically curbing consumer demand",
+      "why": "The source mentions the industry has absorbed costs, but does not explicitly discuss the impact on consumer demand, making this an inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 8,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "EBF_001",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

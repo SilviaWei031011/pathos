@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "a policy aimed at minimizing classroom distractions",
+      "why": "Infers the standard rationale for restricting smartphones in schools, though the specific reasoning is not explicitly stated in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "where north-south travel has often been slow and fragmented, leaving different regions feeling disconnected.",
+      "why": "Adds geographical and historical context about Welsh infrastructure challenges that is not mentioned in the provided texts."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Rather than entering into formal, binding coalitions that might dilute the party's platform, he intends to seek cooperation from other parties on a case-by-case basis",
+      "why": "Plausibly infers the mechanics of the proposed minority government and the avoidance of formal coalitions based on the source's mention of seeking common ground."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The choice of Newport... signals a clear intent to broaden the party's appeal beyond its traditional western and northern heartlands",
+      "why": "Adds strategic political analysis regarding Plaid Cymru's traditional geographical base and the significance of Newport, which is absent from the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "POL_002",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

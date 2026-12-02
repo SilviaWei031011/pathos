@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "the Socialist party added amendments to the draft legislation that raised the minimum age for self-determination without parental consent... from 12 to 14",
+      "why": "The source states the amendment raised the age of self-determination to 14, but explicitly notes that 14- to 16-year-olds still require parental consent."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For political observers such as Silvia Claveria... the intense infighting... underscore the fragile dynamics within the parliament",
+      "why": "The source attributes comments about the delay and elections to Claveria, but does not state she commented on the coalition's infighting or fragile dynamics."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "A full plenary debate requires more extensive parliamentary time, allowing for broader speeches, procedural hurdles, and heightened public scrutiny.",
+      "why": "The sources do not detail the specific procedural differences of a plenary debate, though it is a plausible explanation for why the process would be slowed."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Scotland, where lawmakers have also been embroiled in deeply polarizing debates over the removal of medical requirements for legal gender changes.",
+      "why": "The source mentions a similar bill is being debated in Scotland, but does not explicitly describe the debate there as deeply polarizing."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "CLJ_010",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

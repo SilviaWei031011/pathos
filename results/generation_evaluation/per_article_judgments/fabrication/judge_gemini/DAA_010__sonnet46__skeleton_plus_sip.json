@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "In France, the worst-affected country",
+      "why": "The source does not state France is the worst-affected country; Portugal had more land burned and heat-related deaths, though France had more evacuations."
+    },
+    {
+      "category": "embellishment",
+      "claim": "stretching firefighting resources across the country",
+      "why": "The source notes fires in multiple Spanish provinces but does not explicitly state that firefighting resources were stretched."
+    },
+    {
+      "category": "embellishment",
+      "claim": "according to widely cited scientific assessments",
+      "why": "The source states the 1.1C warming figure as a fact without attributing it to 'widely cited scientific assessments'."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 0,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "DAA_010",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

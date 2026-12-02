@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "a death penalty demand for a former president is extraordinary even in a country with a history of prosecuting ex-leaders",
+      "why": "The source says Yoon is the first since Chun Doo-hwan in 1996 to face a potential death penalty, making this a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "raising immediate alarm over whether civilian institutions could continue to function freely",
+      "why": "Not explicitly stated in source or scaffold, but a plausible narrative embellishment consistent with the events described."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the sight of soldiers near core democratic institutions shook confidence at home and abroad",
+      "why": "Source mentions rattled financial markets and political turmoil but doesn't specifically say confidence was shaken 'abroad'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "appeals almost certain if Yoon is convicted or acquitted",
+      "why": "Scaffold says either side 'could' appeal; calling appeals 'almost certain' is an editorial embellishment, though plausible."
+    },
+    {
+      "category": "embellishment",
+      "claim": "That step has given the investigations a degree of separation from regular prosecutorial channels",
+      "why": "Not stated in source or scaffold; editorial characterization of the independent counsel structure."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "CLJ_006",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

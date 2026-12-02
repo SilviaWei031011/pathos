@@ -1,0 +1,108 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "an 80-kilometre walking trail through the rugged sandstone plateau west of Katoomba",
+      "why": "The 80-kilometre distance is not mentioned in either the scaffold or the human source article. This is an invented detail."
+    },
+    {
+      "category": "fabrication",
+      "claim": "less than one hectare across the entire 53,000-hectare reserve",
+      "why": "The 53,000-hectare figure for the reserve is not mentioned in the scaffold or the source article. Fabricated number."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Its designation followed years of pressure to shield the region from coal mining and other industrial threats.",
+      "why": "Neither the scaffold nor the source article mentions coal mining or industrial threats as reasons for the designation."
+    },
+    {
+      "category": "fabrication",
+      "claim": "who has campaigned for the area's protection since the 1980s",
+      "why": "The source article does not state Muir has campaigned since the 1980s. This is an invented biographical detail."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Once you start building permanent structures like this in a conservation area, you erode the wild character that makes these places special. It's a slippery slope.",
+      "why": "This is a fabricated quote. Muir's actual words differ; he called it a resort and said you could develop one anywhere."
+    },
+    {
+      "category": "fabrication",
+      "claim": "no clearing of native vegetation would occur, access would be restricted to guided groups only, and all waste would be removed from site",
+      "why": "These specific claims about guided-only access and waste removal are not in the source article or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "internal documents and industry sources point to Wild Bush Luxury",
+      "why": "The source article does not mention internal documents or industry sources; it directly names Wild Bush Luxury."
+    },
+    {
+      "category": "fabrication",
+      "claim": "which recently announced its acquisition of the company",
+      "why": "Source says Intrepid is 'in the process of acquiring' — no announcement is mentioned. Minor but unsupported."
+    },
+    {
+      "category": "fabrication",
+      "claim": "those who can't carry heavy packs or navigate unmarked trails",
+      "why": "Lynch's actual quote mentions 'experience, confidence or physical capability' — 'navigate unmarked trails' is fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "National parks and reserves are meant to protect biodiversity and natural processes, not to serve as venues for high-end tourism",
+      "why": "This is a fabricated quote attributed to Bob Brown not found in the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "When you introduce private profit motives into public wilderness, you inevitably compromise ecological integrity.",
+      "why": "Fabricated quote attributed to Bob Brown; his actual quotes in the source are different."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Nowhere else in the world do we see this scale of commercial development inside national parks",
+      "why": "Fabricated quote attributed to Buckley. His actual statement was that Australia is 'at the forefront,' not this phrasing."
+    },
+    {
+      "category": "fabrication",
+      "claim": "it's about governance, equity, and what kind of relationship we want between people and nature",
+      "why": "Fabricated quote attributed to Buckley; not found in the source article."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Without new revenue streams, parks agencies struggle to maintain infrastructure, combat invasive species, and manage growing visitor numbers.",
+      "why": "Mitchell mentions parks are 'severely underfunded'; invasive species and visitor management are inferred, not stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Unlike older parks where tourism infrastructure was grandfathered in, this is a greenfield conservation declaration",
+      "why": "This framing is not in the source; it's editorial commentary not supported by the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Gardens of Stone was saved from mines... Now we must ensure it isn't lost to resorts masquerading as conservation.",
+      "why": "Fabricated quote attributed to Muir. Neither the scaffold nor the source contains this quote."
+    },
+    {
+      "category": "embellishment",
+      "claim": "June 2024",
+      "why": "No date of June 2024 is specified in the scaffold or source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "rare plant communities",
+      "why": "Source mentions wildflowers and old growth banksia but does not specifically describe 'rare plant communities.'"
+    }
+  ],
+  "counts": {
+    "fabrication": 12,
+    "reasonable_inference": 1,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 62,
+  "_meta": {
+    "article_id": "ENV_003",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

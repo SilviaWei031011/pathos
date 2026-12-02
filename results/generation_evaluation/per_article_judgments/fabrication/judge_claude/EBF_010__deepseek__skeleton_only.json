@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"When the global market is flooded by artificially cheap Chinese products, the viability of American and other foreign firms is put into question,\" Yellen said in a speech in Guangzhou on Friday",
+      "why": "This direct quote is not found in the source article or scaffold. It appears to be a fabricated quote attributed to Yellen."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"I am urging that the Chinese government take action to address this issue.\"",
+      "why": "This direct quote attributed to Yellen is not found in the source article or scaffold. Fabricated quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Wang Wentao characterized U.S. and European concerns about overcapacity as a pretext for protectionism",
+      "why": "The source says Wang called claims 'baseless' and cited innovation, but does not mention him referencing European concerns or calling it 'protectionism'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "attending a Peking Opera performance in Beijing",
+      "why": "The source mentions a private after-hours tour of the Forbidden City, not a Peking Opera performance. This is invented."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Wang Wentao, meeting with Yellen on Monday",
+      "why": "The source says Wang made statements on Monday but does not say he met with Yellen directly. The scaffold also does not confirm a direct meeting."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Yellen concluded a high-stakes four-day visit to China on Tuesday",
+      "why": "The specific day 'Tuesday' for conclusion is not stated in the source or scaffold."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "through legislation like the Inflation Reduction Act",
+      "why": "The IRA is not mentioned in the source or scaffold, though it is a well-known fact about Biden's clean-energy policy."
+    },
+    {
+      "category": "embellishment",
+      "claim": "lithium-ion batteries",
+      "why": "The source and scaffold mention EVs and solar panels but do not specifically mention lithium-ion batteries as part of the overcapacity concern."
+    },
+    {
+      "category": "fabrication",
+      "claim": "He characterized U.S. and European concerns... Wang stated that the competitive advantage stems from 'continuous technological innovation' and a robust supply chain",
+      "why": "The exact phrase 'continuous technological innovation' and 'robust supply chain' are not in the source. Source says 'innovation, not subsidies'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a speech in Guangzhou on Friday, setting the tone for the visit",
+      "why": "No speech on Friday is mentioned in the source or scaffold. The timing and format are not supported."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "cheaper Chinese solar panels have historically accelerated solar adoption worldwide",
+      "why": "Not in the source but is widely known general knowledge; a reasonable editorial inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a more confrontational phase of this green trade war begins",
+      "why": "The phrase 'green trade war' is editorial framing not found in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 6,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 55,
+  "_meta": {
+    "article_id": "EBF_010",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

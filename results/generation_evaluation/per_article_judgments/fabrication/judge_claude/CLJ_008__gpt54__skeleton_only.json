@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "implementing Jade's Law \"as quickly and safely as possible\"",
+      "why": "The actual MoJ quote was \"as swiftly and safely as possible\", not \"as quickly and safely as possible\"."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "ministers confirmed that the measure...will not begin operating until the end of 2026",
+      "why": "The MoJ said it \"will come into force by the end of 2026\" — the article frames this as a confirmed delay, which is a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The issue cuts across criminal justice and family law...It is that gap between conviction and family-law consequences that Jade's Law seeks to narrow.",
+      "why": "This analytical framing is not stated in the source but is a plausible editorial interpretation, not contradicted by the facts."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Rather than treating the reform as an abstract legal update, Ahern has framed it around what it meant to live through the consequences",
+      "why": "Narrative characterization not directly stated in sources but consistent with the facts."
+    },
+    {
+      "category": "embellishment",
+      "claim": "every month before commencement is another period in which the old arrangements remain in place",
+      "why": "Editorial commentary not directly from sources, though logically implied."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "CLJ_008",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

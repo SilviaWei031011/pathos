@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "The result was a modern expectation that a partner should be not only a spouse but also a best friend, confidant and source of fulfillment.",
+      "why": "The scaffold/source says people look for 'one other individual to save them' but doesn't specify best friend/confidant/fulfillment roles explicitly."
+    },
+    {
+      "category": "embellishment",
+      "claim": "That process can widen choice while also making the search feel impersonal and emotionally draining.",
+      "why": "Source says it's 'a really soulless experience' and 'relation-shopping'; 'widen choice' is not explicitly stated but is a reasonable inference from the context."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For people navigating modern romance — especially on dating apps, where searching can feel like endless comparison",
+      "why": "'Endless comparison' is not a phrase or concept explicitly in the source; it's editorial embellishment of the 'relation-shopping' idea."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Matching models do not capture the full complexity of human relationships",
+      "why": "This caveat is not stated in the source material but is a plausible editorial inference."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Several pairings may be stable, workable and mutually satisfying.",
+      "why": "Source says 'multiple stable compatible matches'; 'workable and mutually satisfying' is a reasonable elaboration but not explicitly stated."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "SOC_010",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

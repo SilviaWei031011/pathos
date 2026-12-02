@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "Recognizing the deep scars left on the local population, the defense requested that the jury pool process be moved away from the area...",
+      "why": "The source states the defense argued publicity might taint jurors, while prosecutors noted the community impact; attributing the latter to the defense is a minor conflation."
+    },
+    {
+      "category": "embellishment",
+      "claim": "In the immediate aftermath of the shooting, the Georgia Bureau of Investigation spearheaded a sweeping inquiry into the massacre.",
+      "why": "While the GBI's involvement is supported, describing them as having 'spearheaded a sweeping inquiry' adds narrative flavor not explicitly in the text."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The decision to charge a parent... remains a relatively rare legal strategy, aimed at enforcing strict accountability for firearm storage and access.",
+      "why": "The source notes he is one of a 'handful' of parents charged, making it rare; the specific aim of the strategy is a plausible deduction by the writer."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "CLJ_007",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

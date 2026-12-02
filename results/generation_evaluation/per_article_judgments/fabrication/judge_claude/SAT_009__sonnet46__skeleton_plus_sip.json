@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "inched across the Florida coastline at little more than walking pace on Tuesday",
+      "why": "The day of the week ('Tuesday') is not stated in the source material or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Originally conceived as the vehicle to return Americans to the Moon within a decade, the programme has accumulated years of delays and cost overruns",
+      "why": "'cost overruns' and 'within a decade' framing are not mentioned in the source or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Artemis I, an uncrewed test flight of the Space Launch System and Orion, launched in November 2022 and completed a successful lunar flyby.",
+      "why": "Neither the scaffold nor the human source mentions Artemis I or its November 2022 launch date."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Artemis II was initially projected to follow within a couple of years, but technical issues, safety reviews, and supply-chain challenges have repeatedly pushed back the schedule.",
+      "why": "Specific causes of delay (technical issues, supply-chain challenges) and the 'couple of years' projection are not in the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "critics would say, slowed the programme",
+      "why": "No critics or criticism of institutional caution are mentioned in the source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "tested both public and political patience",
+      "why": "Neither source mentions public or political patience being tested."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The south pole is of particular scientific and strategic interest because of evidence of water ice in permanently shadowed craters, a resource that could eventually support a sustained human presence on the Moon.",
+      "why": "Water ice and sustained presence are not mentioned in the sources, though this is widely known background about the south pole."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "including the development of a lunar lander",
+      "why": "A lunar lander for Artemis III is not mentioned in the sources, though it is a well-known requirement."
+    },
+    {
+      "category": "embellishment",
+      "claim": "NASA has not wavered from its position that no external pressure — political, budgetary, or reputational — will accelerate a launch",
+      "why": "The specific types of pressure (political, budgetary, reputational) are not enumerated in the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "built not in the United States but in northern Germany",
+      "why": "Bremen is described but 'northern Germany' characterization and the contrast with 'not in the United States' are editorial embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "before the spacecraft fires its engines and heads outward",
+      "why": "The engine firing detail is not explicitly described in the sources, though it is implied by the mission profile."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 7
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 28,
+  "_meta": {
+    "article_id": "SAT_009",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

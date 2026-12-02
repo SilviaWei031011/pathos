@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "the lakeside city of Pokhara",
+      "why": "The source material mentions the city of Pokhara but does not describe it as 'lakeside', adding external geographic flavor."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "stranded above the Khumbu icefall",
+      "why": "The source mentions the 'icefall team below' Camp 1; naming it the Khumbu icefall relies on accurate external geographic knowledge."
+    },
+    {
+      "category": "embellishment",
+      "claim": "with the weather unsettled",
+      "why": "The provided text mentions aftershocks and avalanches, but does not explicitly state that the weather was unsettled."
+    },
+    {
+      "category": "embellishment",
+      "claim": "On the less-visited northern side of the mountain",
+      "why": "The source notes the north side is 'relatively better off' but does not state it is 'less-visited', adding external context."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Sikkim, in northern India",
+      "why": "The source mentions Sikkim; specifying that it is in northern India relies on accurate external geographic knowledge."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "reopen roads blocked by landslides",
+      "why": "The source mentions paying for bulldozers to re-open roads; inferring they were blocked by landslides is highly plausible after a major earthquake."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "communications patchy",
+      "why": "The source notes that one group of 13 had not been contacted and another person had no power, making patchy communications a logical deduction."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 4,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "DAA_008",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

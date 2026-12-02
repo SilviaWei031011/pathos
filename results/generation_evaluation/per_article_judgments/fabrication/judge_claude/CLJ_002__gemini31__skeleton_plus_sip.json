@@ -1,0 +1,88 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "placing unprecedented pressure on the nation's justice system",
+      "why": "The word 'unprecedented' is not used in the source materials; it adds unsupported emphasis."
+    },
+    {
+      "category": "embellishment",
+      "claim": "described a judiciary under siege",
+      "why": "The phrase 'under siege' is not used in the sources; it is dramatic embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "has transformed local logistics hubs into battlegrounds",
+      "why": "Metaphorical language not found in the source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The sheer audacity of the trafficking networks was violently illustrated",
+      "why": "Editorializing language not present in the sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "sometimes up to €250,000",
+      "why": "Source says 'more than €250,000'; saying 'up to' slightly understates the figure but is a minor reframing."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "if they are caught or injured",
+      "why": "Source says gangs 'are not interested in what happens with those people'; 'caught or injured' is a plausible inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the investigation's staggering yield",
+      "why": "The word 'staggering' is editorializing not found in the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "to pull Belgium back from the brink of becoming a narco-state",
+      "why": "Dramatic phrasing not directly used in the source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "connected local operations to international hubs like Dubai",
+      "why": "Source says the network stretched 'from Dubai to South America'; calling Dubai an 'international hub' is a reasonable inference."
+    },
+    {
+      "category": "fabrication",
+      "claim": "sometimes up to €250,000",
+      "why": "Source says 'more than €250,000'; 'up to' implies €250k was the maximum, but the source says it exceeded that amount."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "immediate action on chronic prison overcrowding",
+      "why": "Source says 'tackling endemic prison overcrowding'; 'immediate action' and 'chronic' vs 'endemic' are minor rewordings."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Speaking in 2025",
+      "why": "The scaffold says 'Reported in 2025' but doesn't explicitly confirm the interview took place in 2025, though it's a reasonable assumption."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the neighboring Dutch port of Rotterdam",
+      "why": "Calling Rotterdam 'neighboring' to Antwerp is geographically accurate but not stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "vastly broader and more severe",
+      "why": "Source says 'even worse than we thought'; 'vastly broader' adds emphasis not in the original quote."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 5,
+    "embellishment": 7
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "CLJ_002",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

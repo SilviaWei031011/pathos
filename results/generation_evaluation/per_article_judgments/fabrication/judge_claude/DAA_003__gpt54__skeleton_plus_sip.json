@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "The site sits at the intersection of heritage, transport infrastructure and city-centre commerce",
+      "why": "Analytical framing not explicitly stated in sources but reasonably inferred from the facts provided."
+    },
+    {
+      "category": "embellishment",
+      "claim": "surrounded by businesses dependent on passing trade and weekday footfall",
+      "why": "Plausible characterization of city-centre businesses but not explicitly stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the task was shifting from emergency response to the more difficult work of investigation, recovery and deciding what, if anything, can be salvaged",
+      "why": "Narrative framing/editorializing not directly supported by any source statement."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The fundraising reflected both the scale of the losses and the number of livelihoods tied to the building",
+      "why": "Interpretive commentary not stated in sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "His intervention pointed to a broader concern now likely to shape the investigation",
+      "why": "Speculative inference about the investigation's direction, not stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "some of whom wore face masks against the smoke",
+      "why": "Wait - this IS in the human source article. Not an issue."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "DAA_003",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

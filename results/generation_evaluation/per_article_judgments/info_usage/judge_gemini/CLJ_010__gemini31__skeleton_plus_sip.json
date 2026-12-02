@@ -1,0 +1,105 @@
+{
+  "elements": [
+    {
+      "field": "event_skeleton.headline_event",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "event_skeleton.date_or_period",
+      "classification": "used_modified",
+      "note": "Omitted Nov. 24"
+    },
+    {
+      "field": "event_skeleton.primary_location",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "event_skeleton.secondary_locations",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "event_skeleton.core_actors",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "event_skeleton.trigger",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "event_skeleton.key_developments",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "event_skeleton.institutional_responses",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "event_skeleton.human_impact",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "event_skeleton.unresolved",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "shared_information_package.event_summary",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "shared_information_package.reporting_materials.key_entities.people",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "shared_information_package.reporting_materials.key_entities.organizations",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "shared_information_package.reporting_materials.key_entities.locations",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "shared_information_package.reporting_materials.timeline",
+      "classification": "used_modified",
+      "note": "Changed late 2023 to late next year"
+    },
+    {
+      "field": "shared_information_package.reporting_materials.key_numbers",
+      "classification": "used_modified",
+      "note": "Changed late 2023 to late next year"
+    },
+    {
+      "field": "shared_information_package.reporting_materials.institutional_statements",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "shared_information_package.reporting_materials.affected_people",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "shared_information_package.reporting_materials.expert_viewpoints",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "shared_information_package.reporting_materials.background_facts",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "shared_information_package.reporting_materials.disputes_and_uncertainties",
+      "classification": "used_faithfully"
+    }
+  ],
+  "counts": {
+    "used_faithfully": 18,
+    "used_modified": 3,
+    "omitted": 0,
+    "not_applicable": 0
+  },
+  "overall_faithfulness_0_to_100": 95,
+  "_meta": {
+    "article_id": "CLJ_010",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "info_usage"
+  }
+}

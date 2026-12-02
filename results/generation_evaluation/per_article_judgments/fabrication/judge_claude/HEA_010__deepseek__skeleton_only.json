@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"By Sunday morning, we had activated a full outbreak response,\" said Dr Gayatri Amirthalingam",
+      "why": "This quote is fabricated. Dr Amirthalingam's actual quotes in the source are about teams working rapidly and difficulty ascertaining timelines."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The difficulty with meningococcal disease is that the early symptoms are non-specific...By the time you get the classic rash...the person is often very seriously ill. This makes early detection and prophylactic treatment of contacts absolutely vital.\"",
+      "why": "This quote attributed to Prof Hunter is fabricated. His actual quote was about suspected cases needing immediate notification and not delaying."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Dr Pandora Frost described: \"There is always a sense of dread with meningitis. When cases cluster like this, it triggers our most urgent protocols. The priority is getting prophylaxis to those who may have been exposed...\"",
+      "why": "This quote is fabricated. Dr Frost's actual quote was about it being a 'shambles' and being 'totally in the dark' about guidance."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The bacteria, *Neisseria meningitidis*, can cause meningitis (inflammation of the brain and spinal cord lining) or septicaemia (blood poisoning).",
+      "why": "The specific bacterium name and spinal cord detail are not in the source or scaffold, though medically accurate background info."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The bacteria spread through close respiratory contact, making shared living spaces like university accommodations a particular concern.",
+      "why": "Not stated in source or scaffold; general medical knowledge added as embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The MenACWY vaccine, which protects against several key strains of meningococcal bacteria, is offered to teenagers in school years 9 and 10 and to first-time university students up to the age of 25.",
+      "why": "Vaccine details not mentioned in source or scaffold. While factually accurate public health info, it is unsupported by given materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "East Kent Hospitals NHS Trust...has faced well-documented challenges in recent years.",
+      "why": "No mention of prior challenges at the trust in the source or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The deaths of two young people from a vaccine-preventable disease add a layer of tragedy.",
+      "why": "Source does not characterize these deaths as from a 'vaccine-preventable disease' or discuss vaccination status."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The swift public health action may have prevented a wider catastrophe",
+      "why": "Plausible inference but not stated in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Symptoms like fever, headache, and a stiff neck can be mistaken for severe flu, but the disease can progress with terrifying speed.",
+      "why": "Medical background not in source or scaffold, added for narrative context."
+    },
+    {
+      "category": "embellishment",
+      "claim": "creating a secondary crisis of panic, straining emergency services",
+      "why": "Source mentions 40 emergency calls but does not describe it as 'straining emergency services'."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 1,
+    "embellishment": 7
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 72,
+  "_meta": {
+    "article_id": "HEA_010",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

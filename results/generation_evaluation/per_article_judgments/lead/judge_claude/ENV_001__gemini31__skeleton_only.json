@@ -1,0 +1,22 @@
+{
+  "lead_type": "soft",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": false,
+    "where": true,
+    "why": true,
+    "how": false
+  },
+  "matches_human_lead_type": false,
+  "differences_vs_human": "Human lead is hard news with direct quotes and specific examples (rewilding, Poland, Finland). Generated lead is vague, editorializing ('significant policy pivot', 'era of overlapping crises'), lacks concrete details and quotes.",
+  "quality_0_to_100": 38,
+  "notes": "Overly abstract and editorializing. Lacks specifics like rewilding, wetlands, tanks. 'Significant policy pivot' is interpretive. No direct quotes.",
+  "_meta": {
+    "article_id": "ENV_001",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“The volatility we’re seeing is extreme, but historically, these episodes tend to be short-lived,” said Anthony Saglimbene... “More often than not, they’ve created attractive long-term buying opportunities rather than reasons to sell.”",
+      "why": "The generated text alters the wording of Saglimbene's actual quote provided in the source material, presenting a paraphrase as a direct quotation."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Stagflation is the nightmare scenario,” said one economist familiar with central bank deliberations, speaking on background. “You can’t solve an oil shortage with monetary policy.”",
+      "why": "The article invents an anonymous economist and a direct quote that do not exist in the provided source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Retirees may need to temporarily reduce spending or adjust withdrawal rates to preserve capital,” Saglimbene noted. “The goal is to avoid depleting the portfolio too early...”",
+      "why": "The article fabricates a direct quote and falsely attributes general advice from the source text to Anthony Saglimbene."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "benchmark Brent crude",
+      "why": "The source only mentions 'oil,' but specifying Brent crude as the benchmark is a plausible inference for global oil prices."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "traditional tools like interest rate hikes may do little to alleviate supply-driven inflation",
+      "why": "Plausible explanation of why central banks 'have no good tools to fix' stagflation, as stated in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Will oil producers elsewhere—such as the U.S., Saudi Arabia, or members of OPEC+—ramp up output to compensate?",
+      "why": "Naming specific major oil producers not mentioned in the text is a reasonable inference to provide context on global oil production."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The immediate market reaction was swift and turbulent.",
+      "why": "Adds narrative flavor to describe the market drops without introducing new unsupported facts."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For everyday Americans, the turmoil hits closest to home through retirement accounts.",
+      "why": "Narrative transition that frames the impact on 401(k)s without contradicting the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For now, the focus remains on developments in the Persian Gulf.",
+      "why": "A stylistic concluding transition that adds flavor but no new factual claims."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 3,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "EBF_004",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

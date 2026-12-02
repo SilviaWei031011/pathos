@@ -1,0 +1,93 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "New York, NY — April 17, 2024",
+      "why": "The specific date 'April 17, 2024' is not stated in the scaffold or source article and may be incorrect."
+    },
+    {
+      "category": "fabrication",
+      "claim": "who has led the organization since 2018",
+      "why": "Neither the scaffold nor the source article states when Kubzansky became CEO."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"AI is reshaping every aspect of our lives—from health care to labor markets to democratic institutions...\"",
+      "why": "This quote is fabricated; it does not appear in the source article or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Michele has been instrumental in building bridges across sectors and bringing new voices into the room...\"",
+      "why": "This is a fabricated quote attributed to Kubzansky; his actual quotes in the source differ."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Earlier this year, President Donald Trump issued an executive order",
+      "why": "The timing 'earlier this year' is not specified in the scaffold or source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a growing concern as generative AI tools make deepfakes increasingly accessible and realistic",
+      "why": "This editorializing about deepfakes is not in the source or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Philanthropy has a unique role to play—not just in funding alternatives, but in centering those who have been excluded from tech development...Michele's elevation sends a strong signal...\"",
+      "why": "This quote attributed to Shannon Farley is fabricated; her actual quotes in the source are different."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We're not naive about the power asymmetries...But history shows that sustained, strategic investment in civil society can create leverage...\"",
+      "why": "This quote attributed to Jawando is fabricated; not found in the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Founded in 2004 by Pierre Omidyar",
+      "why": "The founding year 2004 is not stated in the scaffold or source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Jawando, a former vice president at the Center for American Progress and a veteran of Capitol Hill",
+      "why": "The source says she is a civil rights lawyer and former Google executive; CAP and Capitol Hill roles are not mentioned."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Under Kubzansky's tenure, it narrowed its focus to four core areas, including responsible technology, and began divesting from ventures inconsistent with its equity goals.",
+      "why": "These specific details (four core areas, divesting) are not in the source or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The window to shape AI's future is narrowing...We need action now—grounded in values, informed by communities, and backed by serious investment.\"",
+      "why": "This quote attributed to Jawando is fabricated; not found in the source article."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a nonprofit technology accelerator that partners with Omidyar Network",
+      "why": "The source doesn't explicitly say Fast Forward partners with Omidyar Network, though it's a plausible inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "particularly following the rise of platform economies and algorithmic decision-making",
+      "why": "This contextual detail is not in the source or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "As Congress remains gridlocked on comprehensive AI legislation and federal agencies scramble to interpret existing laws",
+      "why": "Congressional gridlock on AI legislation is not mentioned in the source or scaffold."
+    }
+  ],
+  "counts": {
+    "fabrication": 10,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 62,
+  "_meta": {
+    "article_id": "SAT_003",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"What happens in people who naturally have these genes switched off gives us a real-world indication of what might happen...\" said Nissen",
+      "why": "The generation turns a paraphrase from the scaffold into a fabricated direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Both companies use tiny lipid nanoparticles to ferry the CRISPR components into liver cells.",
+      "why": "The source materials only mention \"tiny particles,\" not specifically \"lipid nanoparticles.\""
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We need much larger and longer studies,\" he said.",
+      "why": "The generation turns a paraphrase about Musunuru's views into a fabricated direct quote."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Eli Lilly's expansion of Verve's research into U.S. sites will allow American patients to participate for the first time.",
+      "why": "Plausible deduction since the text notes initial trials were overseas and U.S. sites are just now opening."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The results so far... are striking enough to have generated significant scientific attention",
+      "why": "Adds narrative flavor about the level of scientific attention not explicitly stated in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 45,
+  "_meta": {
+    "article_id": "HEA_005",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

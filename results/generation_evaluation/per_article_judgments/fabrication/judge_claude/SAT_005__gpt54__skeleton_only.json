@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "a rare public example of the company's most restrictive security setting frustrating U.S. law enforcement",
+      "why": "The characterization as 'rare public example' is a plausible inference but not explicitly stated in the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "tools originally marketed as protections against spyware and other sophisticated cyberattacks can have consequences in ordinary federal searches",
+      "why": "Framing the search as 'ordinary' and editorializing about 'consequences' is narrative embellishment not in the sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The available information does not indicate that Natanson was the target of that underlying accusation",
+      "why": "Plausible inference from the sources, which don't say she was accused, but this is not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The seizure of a journalist's devices in a federal investigation can raise concerns about press freedoms and source protection",
+      "why": "Editorial commentary not present in the source material, though not contradicted."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "journalists, dissidents and public-interest researchers",
+      "why": "Source says 'very few individuals' targeted by digital threats; 'dissidents and public-interest researchers' is inferred, not stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The case became a national flashpoint over privacy, public safety and whether technology companies should be required to help law enforcement gain access to locked devices",
+      "why": "Characterizing San Bernardino as a 'national flashpoint' is editorial narration not in the sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "whose work may place her in categories of users Apple had in mind when designing the tool",
+      "why": "Reasonable inference connecting journalist status to Apple's intended user base, but not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For Apple, the incident may be seen as evidence that its security features work as designed, even under pressure from government investigators",
+      "why": "Speculative editorial framing not supported by any Apple statement in the sources."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 4,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "SAT_005",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

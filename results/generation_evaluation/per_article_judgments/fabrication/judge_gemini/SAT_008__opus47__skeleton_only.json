@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "...a technology whose reach now extends from screenplay drafts to cover design, and from ghostwriting to dubbing.",
+      "why": "Adds specific examples of AI applications in creative fields for narrative flavor, which are not explicitly detailed in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Consumers are starting to ask questions about where things come from and how they are made,\" said Dr Amna Khan...",
+      "why": "The quote is completely invented. The source provides different quotes for Dr. Khan regarding AI disruption and the need for a universal definition."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The appearance of \"human-made\" or \"AI-free\" markings, she suggested, parallels the rise of other provenance labels... from organic produce to fair-trade...",
+      "why": "Falsely attributes the fair-trade comparison to Dr. Khan (the source attributes it to BBC News) and invents the mention of organic produce."
+    },
+    {
+      "category": "embellishment",
+      "claim": "...resisted a technology already being deployed by rivals to generate imagery, voices and even entire scenes.",
+      "why": "Adds specific examples of how AI is used by rivals in the film industry (imagery, voices, scenes) not mentioned in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Paul Yates... argues that standardised, transparent categories are needed if audiences are to make informed choices...",
+      "why": "Plausibly infers his rationale based on the fact that his company published a classification system they hope others in the industry will follow."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Must a human have written every word, or is AI-assisted spellchecking permitted? What about AI used in translation, marketing, or cover art?",
+      "why": "Uses rhetorical questions to illustrate the lack of shared rules, adding flavor not found in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "...a \"human-washed\" equivalent of greenwashing.",
+      "why": "Introduces a colorful comparison to greenwashing that is not present in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "...from illustrators and copywriters to voice actors, translators and junior editors...",
+      "why": "Lists specific creative professions fearing displacement, expanding on the source's general mention of industries."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 1,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 50,
+  "_meta": {
+    "article_id": "SAT_008",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

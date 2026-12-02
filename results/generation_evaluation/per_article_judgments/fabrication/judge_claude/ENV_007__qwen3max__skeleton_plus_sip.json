@@ -1,0 +1,88 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "By January 2026, a growing number of Americans are confronting an unlikely environmental dilemma",
+      "why": "The scaffold and source article reference 2025, not January 2026. No basis for this specific date."
+    },
+    {
+      "category": "embellishment",
+      "claim": "\"People don't think about it much because it's used for just a few seconds before being flushed away...But collectively, those moments add up to massive resource use.\"",
+      "why": "This quote is attributed to Kory Russel but does not appear in the source article or scaffold. The 'few seconds' idea is from the source but not as Russel's quote."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Shoppers face a crowded marketplace filled with vague claims like 'eco-friendly' or 'green,' many of which lack independent verification.",
+      "why": "Not stated in source or scaffold; plausible but unsupported editorial commentary."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Using fiber that's already been through the system once avoids logging, reduces water use, and cuts emissions.\"",
+      "why": "This specific quote is not in the source article. Bull said paper is easy to recycle but this exact phrasing is fabricated."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "neither [FSC nor SFI] guarantees recycled content",
+      "why": "Not explicitly stated in source or scaffold, but a reasonable inference from the described certification standards."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Bamboo grows quickly and doesn't require replanting, which sounds great...But if it's processed using fossil fuels, those advantages disappear. Recycled paper made locally with cleaner energy is often the better choice.\"",
+      "why": "This quote attributed to Gonzalez is not in the source article; it is fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "He added that bamboo's sustainability could improve if production shifted to regions powered by renewables",
+      "why": "While the study finding is supported, attributing this as a direct statement by Gonzalez ('He added') fabricates a quote context."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Sustainability is central to our industry's future,\" Pitts told The Associated Press. \"We're investing in efficiency, responsible sourcing, and innovation to meet both regulatory requirements and customer expectations.\"",
+      "why": "This specific quote is not in the source article. Pitts's actual words differ; 'regulatory requirements' is not mentioned."
+    },
+    {
+      "category": "embellishment",
+      "claim": "most mainstream brands continue to rely primarily on virgin fiber. While some now blend in small amounts of recycled content or use elemental chlorine-free bleaching",
+      "why": "Not stated in source or scaffold; editorial characterization without support."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Popular across Europe and parts of Asia",
+      "why": "Source mentions Europe but not Asia as a region where bidets are popular."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Many people use a small amount of toilet paper after washing with water, but that's still far less than typical usage...It avoids the entire chain of logging, pulping, and shipping.\"",
+      "why": "This quote attributed to Russel is fabricated; his actual bidet quote in the source is different."
+    },
+    {
+      "category": "embellishment",
+      "claim": "simpler clip-on versions fit most standard toilets without professional help",
+      "why": "Plausible but not stated in source or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "At stores in Alexandria and Arlington, Virginia, recycled rolls often retail for 20–50% more than leading national brands.",
+      "why": "Specific locations and price differential percentages are completely invented; not in source or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"When enough people choose greener options, manufacturers respond with larger-scale production, which drives costs down...Consumer purchasing power is a real lever for change.\"",
+      "why": "This specific quote attributed to Russel is fabricated; his actual quote in the source is different wording."
+    }
+  ],
+  "counts": {
+    "fabrication": 8,
+    "reasonable_inference": 1,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 52,
+  "_meta": {
+    "article_id": "ENV_007",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

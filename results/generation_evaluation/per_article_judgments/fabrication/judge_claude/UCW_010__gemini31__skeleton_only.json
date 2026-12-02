@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Germany's constitutionally enshrined debt restrictions, a highly contentious issue in domestic politics",
+      "why": "The source mentions 'tight restrictions on debt' but does not explicitly call them 'constitutionally enshrined' or 'highly contentious'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Trump historically critical of European defense spending levels",
+      "why": "The source describes Trump pushing Europe to shoulder more defense but doesn't use the phrase 'historically critical'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "pressing for simpler, faster procurement rules to bypass the bureaucracy that has choked military modernization",
+      "why": "Wadephul called for easier procurement standards; 'bypass the bureaucracy that has choked military modernization' is editorial color."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "lawmakers have warned that the 20,000-troop shortage means Germany could struggle to sustain its current forces",
+      "why": "The source discusses troop shortages and ceasefire concerns separately; linking the 20,000 figure directly to ceasefire struggles is inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "leaving ground troops exposed in the interim",
+      "why": "Not explicitly stated in source; inferred dramatic characterization of the air-defense gap."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Such targets could require the formation of additional brigades, placing further strain on an already stretched force",
+      "why": "Source says Germany expected to be asked for at least two more brigades; 'placing further strain' is reasonable inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "UCW_010",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

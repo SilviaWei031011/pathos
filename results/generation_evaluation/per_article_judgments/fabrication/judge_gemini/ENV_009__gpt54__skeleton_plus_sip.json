@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "That event remains one of the clearest examples of how a Pacific climate pattern can translate into a global humanitarian problem.",
+      "why": "The source notes the 60 million people affected, but calling it 'one of the clearest examples' is added narrative flavor."
+    },
+    {
+      "category": "embellishment",
+      "claim": "That outlook gives governments, forecasters and sectors sensitive to climate variability a signal to watch.",
+      "why": "The source does not explicitly mention governments or forecasters watching the signal, though it is a natural journalistic framing."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The current La Niña began after a year in which El Niño amplified already exceptional global heat.",
+      "why": "The source says La Niña began in mid-to-late 2024 and 2024 was the hottest year; phrasing it as 'after a year' implies a preceding 12-month period."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "ENV_009",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

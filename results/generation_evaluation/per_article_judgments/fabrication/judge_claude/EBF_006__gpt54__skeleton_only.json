@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "governments have moved from market monitoring to active demand-management",
+      "why": "The source doesn't mention a progression from 'market monitoring' to 'active demand-management'; this framing is added narrative."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Energy is not only a commodity traded on exchanges; it is a daily input into transport, electricity, cooking, manufacturing and public services",
+      "why": "General editorial commentary not present in source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The current crisis has also revived a broader question about how much resilience the global economy has built against commodity shocks",
+      "why": "While the source mentions resilience, this broader framing is editorial embellishment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "markets remain highly sensitive to any sign that the disruption could persist or widen",
+      "why": "Not explicitly stated in source but a plausible inference from the price volatility and uncertainty described."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The immediate market panic may have eased from its early Monday high",
+      "why": "The word 'panic' is not used in the source; this is added dramatic framing."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "A prolonged closure or repeated interruptions could still tighten supplies, increase shipping uncertainty and keep prices volatile",
+      "why": "Plausible inference from the source's discussion of uncertainty and price impacts, but not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The response has been defined by improvisation",
+      "why": "The source does not characterize government responses as 'improvisation'; this is editorial color."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The institution has long warned that geopolitical fragmentation and supply shocks can undermine growth",
+      "why": "General IMF stance not explicitly stated in source, but a reasonable characterization of IMF positions."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Kristalina Georgieva...has been among the international officials focused on how conflicts can transmit through trade and commodity markets",
+      "why": "Source quotes her specific statistic but doesn't describe her broader focus in this way."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "alternative supplies may be harder to secure quickly",
+      "why": "Implied by the source's discussion of no excess capacity but not stated in these terms for Asia/Europe specifically."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 4,
+    "embellishment": 6
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "EBF_006",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

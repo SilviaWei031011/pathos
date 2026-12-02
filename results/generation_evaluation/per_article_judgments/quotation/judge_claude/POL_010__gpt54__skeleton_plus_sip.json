@@ -1,0 +1,69 @@
+{
+  "source_quotes": [
+    {
+      "quote": "If the two sides could move ahead with a reasonable trading relationship, that is already an achievement",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'simply sustaining a practical and reasonable trade relationship would count as a success'"
+    },
+    {
+      "quote": "Beijing will be realistic… rather than think they can pivot the UK away from the US.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'Beijing was likely to be realistic and not expect to pull the UK away from the US'"
+    },
+    {
+      "quote": "ice age",
+      "handling": "preserved_direct",
+      "note": "Used in quotes and attributed to Starmer"
+    },
+    {
+      "quote": "point of rupture",
+      "handling": "altered",
+      "note": "Changed to 'breaking point' without quotes rather than preserving original wording"
+    },
+    {
+      "quote": "new strategic partnership with China",
+      "handling": "preserved_direct",
+      "note": "Attributed to Carney, preserved in quotes"
+    },
+    {
+      "quote": "golden era",
+      "handling": "preserved_direct",
+      "note": "Used in quotes throughout the article as in the source"
+    },
+    {
+      "quote": "The beer is everything for me",
+      "handling": "omitted",
+      "note": "Wang's quote about beer not included"
+    },
+    {
+      "quote": "Wow, British beer is so good, I want to bring it back to China in the future",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'he decided he wanted to bring British beer back to China'"
+    },
+    {
+      "quote": "wishful thinking",
+      "handling": "omitted",
+      "note": "Dr Yu Jie's characterization of a return to golden era omitted"
+    }
+  ],
+  "invented_quotes": [
+    {
+      "quote": "golden era",
+      "why_flagged": "Source uses 'golden age' and 'golden era' — article uses both, consistent with source, not truly invented"
+    }
+  ],
+  "counts": {
+    "preserved_direct": 3,
+    "converted_indirect": 3,
+    "omitted": 2,
+    "altered": 1,
+    "invented": 0
+  },
+  "_meta": {
+    "article_id": "POL_010",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "quotation"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": true,
+    "where": true,
+    "why": true,
+    "how": false
+  },
+  "matches_human_lead_type": false,
+  "differences_vs_human": "Human lead is soft/analytical with editorial tone ('Never write off the voter'); generated lead is a straightforward hard news summary. Generated lead is more concise and factual, omitting the editorial framing and broader context.",
+  "quality_0_to_100": 72,
+  "notes": "Well-structured hard lead covering key results. Accurately captures both races. Lacks the editorial/analytical tone of the original but is factually solid.",
+  "_meta": {
+    "article_id": "POL_003",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

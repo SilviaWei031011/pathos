@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Powell told Morgan McSweeney... that he had 'serious reservations'",
+      "why": "The article invents a direct quote ('serious reservations') not found in the source material, which only states he raised concerns."
+    },
+    {
+      "category": "fabrication",
+      "claim": "'There was no proper vetting exchange,' Powell is quoted as saying",
+      "why": "The article invents a direct quote from Powell. The missing vetting exchange is noted by the journalist, not quoted from Powell's call."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Mandelson maintains his relationship with Epstein was 'centered on philanthropy and global policy discussions'",
+      "why": "The source does not state Mandelson claimed their relationship was centered on philanthropy and global policy discussions."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Matthew Rycroft appears in the files 'primarily in administrative capacities related to the transition and dismissal process.'",
+      "why": "The source states Rycroft wrote a memo in 2002 briefing Tony Blair about Epstein, not that he was involved in the 2024/2025 transition/dismissal."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The documents do not specify the agenda of the meeting",
+      "why": "The source explicitly states the memo suggested discussing 'a) science and b) international economic and monetary trends.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "Karen Pierce... is not directly implicated in the documents but has been referenced in broader discussions",
+      "why": "The source explicitly states an email in the documents shows Pierce provided a report of her call with Mike Waltz."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Opposition MPs have called for a full parliamentary inquiry",
+      "why": "Neither the scaffold nor the source article mentions opposition MPs calling for a full parliamentary inquiry."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Government ministers counter that transparency has been prioritized within legal and investigative constraints.",
+      "why": "The source does not mention government ministers making this specific counter-argument regarding transparency."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "MPs invoked parliamentary privilege to force their release",
+      "why": "The source says MPs forced the disclosure; invoking parliamentary privilege is the standard UK mechanism for this."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Mike Waltz, had reportedly expressed openness to working with Mandelson",
+      "why": "Inferred from the source stating there was 'no suggestion that Peter's nomination was an issue' following a call with Waltz."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The missing vetting exchange 'would normally contain security assessments, background checks, and risk evaluations.'",
+      "why": "The source only describes the missing exchange as involving three specific questions about Epstein, without detailing standard vetting contents."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The severance demand was 'inconsistent with standard practice for special advisers or political appointees.'",
+      "why": "The source says the demand was deemed 'inappropriate and unacceptable,' but doesn't explicitly compare it to standard practice."
+    }
+  ],
+  "counts": {
+    "fabrication": 8,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "POL_009",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

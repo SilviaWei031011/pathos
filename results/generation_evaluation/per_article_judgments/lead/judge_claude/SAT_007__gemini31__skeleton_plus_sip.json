@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": false,
+    "where": true,
+    "why": true,
+    "how": true
+  },
+  "matches_human_lead_type": false,
+  "differences_vs_human": "Human lead uses a soft, narrative opening about the Nobel Prize announcement; generated lead is a hard news lead about UK research funding cuts. Different framing and focus entirely.",
+  "quality_0_to_100": 35,
+  "notes": "Generated lead covers a different angle/topic than the human lead. It reads like a competent hard lead but doesn't match the article's apparent framing.",
+  "_meta": {
+    "article_id": "SAT_007",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

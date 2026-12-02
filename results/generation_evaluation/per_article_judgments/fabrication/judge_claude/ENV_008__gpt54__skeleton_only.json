@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "in a city already vulnerable to poor air quality",
+      "why": "Neither the scaffold nor the source article mentions Tehran being already vulnerable to poor air quality."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Whatever the final attribution of each strike, the environmental and public health effects have become one of the clearest consequences visible inside the capital.",
+      "why": "Editorial commentary not present in source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the strikes have turned strategic energy infrastructure into a source of urban environmental harm",
+      "why": "Editorial framing/narration not directly stated in source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Smoke drifting across the city means exposure can spread far beyond the strike sites themselves.",
+      "why": "Reasonable inference from WHO warnings and expert comments about pollution, but not explicitly stated in source."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "ENV_008",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

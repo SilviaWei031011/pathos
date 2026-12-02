@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Europe's second-largest port",
+      "why": "The source describes Antwerp as a vast port and a main entry point for cocaine, but does not specifically rank it as Europe's second-largest."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "require international cooperation, translation, specialist analysis",
+      "why": "The source mentions the international scope of the cases, making translation and specialist analysis highly plausible requirements, though unstated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Judges, a profession that typically avoids public protest",
+      "why": "The source notes that judges held street protests but does not explicitly characterize the profession as one that typically avoids such actions."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "CLJ_002",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

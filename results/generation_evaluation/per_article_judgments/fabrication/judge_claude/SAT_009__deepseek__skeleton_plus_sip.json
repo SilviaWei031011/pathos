@@ -1,0 +1,83 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Under the Florida dawn",
+      "why": "The rollout began at 07:04 local time, but 'dawn' is an embellishment not stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "on Tuesday",
+      "why": "No specific day of the week is mentioned in the scaffold or source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We are going,\" said NASA astronaut Christina Koch... \"We are going to the Moon.\"",
+      "why": "This quote is not found in the source article or scaffold. Koch's actual quotes are different."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"My hope is that when we go to the Moon, people look at the Moon differently,\" Hansen said. \"They look up and they see that potential destination, a place where we can learn to live and work so we can go on to Mars and beyond.\"",
+      "why": "This is a fabricated quote. Hansen's actual quotes in the source are substantially different."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"It is the powerhouse of the Orion spacecraft,\" explained Sian Cleaver",
+      "why": "This quote is fabricated. Cleaver's actual quotes in the source are different."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Without the service module, we wouldn't be able to get to the Moon and back safely.\"",
+      "why": "Fabricated quote. Cleaver's actual quote is 'we basically can't get to the Moon without it.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"My responsibility is to ensure the safe return of all four Artemis II astronauts,\" Honeycutt said. \"We will launch only when we are ready, with crew safety as the top priority.\"",
+      "why": "Paraphrased content presented as a direct quote. Actual quote uses different wording ('I've got one job')."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a vehicle that dates back to the Apollo and Space Shuttle programs",
+      "why": "The crawler-transporter's history is not mentioned in the source or scaffold, though it is true."
+    },
+    {
+      "category": "embellishment",
+      "claim": "budget overruns",
+      "why": "The source mentions 'years of delays' but does not specifically mention budget overruns."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We feel ready because we have trained for this mission,\" Koch said.",
+      "why": "Altered quote. Koch's actual words: 'we're just so ready to fulfil the mission... that we've trained to do.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "bathed in pad floodlights",
+      "why": "Not mentioned in source materials; atmospheric embellishment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Canadian Space Agency astronaut Jeremy Hansen",
+      "why": "Source says 'Canadian astronaut' but does not specify 'Canadian Space Agency'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "engineering nostalgia and modern ambition",
+      "why": "Editorial flavor not supported by source materials."
+    }
+  ],
+  "counts": {
+    "fabrication": 6,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 55,
+  "_meta": {
+    "article_id": "SAT_009",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

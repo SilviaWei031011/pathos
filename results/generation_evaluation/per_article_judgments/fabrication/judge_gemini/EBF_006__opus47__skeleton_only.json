@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "a move designed both to curb fuel consumption and to reduce electricity demand from office buildings",
+      "why": "Infers the specific logistical reasons behind the Philippines' decision to implement a four-day work week during an energy crisis."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "threaten to widen external deficits",
+      "why": "Infers the macroeconomic impact of rising energy import costs on Pakistan's trade balance, which aligns with the source's note on economic damage."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Farmers, already squeezed by higher diesel costs for tractors and irrigation pumps",
+      "why": "Adds specific narrative details about tractors and irrigation pumps to illustrate the broader point about higher fuel costs."
+    },
+    {
+      "category": "embellishment",
+      "claim": "From gas stations in the American Midwest to rice paddies in Vietnam, from restaurant kitchens in New Delhi to power plants in Karachi",
+      "why": "Uses evocative, specific locations (Midwest, rice paddies, power plants) to add narrative flavor to the supported countries and impacts."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "EBF_006",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

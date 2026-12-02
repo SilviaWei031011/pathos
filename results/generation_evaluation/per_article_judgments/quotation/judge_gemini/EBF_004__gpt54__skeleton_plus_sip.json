@@ -1,0 +1,44 @@
+{
+  "source_quotes": [
+    {
+      "quote": "\"Liberation Day\"",
+      "handling": "preserved_direct",
+      "note": "Preserved exactly within double quotes."
+    },
+    {
+      "quote": "\"Although volatility may feel uncomfortable, could rise from here, and possibly cause a near-term drawdown in stocks...\"",
+      "handling": "altered",
+      "note": "Wording was meaningfully changed but presented as a direct quote."
+    },
+    {
+      "quote": "\"And, more often than not, the extreme volatility provides investors with a solid long-term entry point to buy stocks...\"",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as an indirect statement without quotes."
+    },
+    {
+      "quote": "\"stagflation.\"",
+      "handling": "converted_indirect",
+      "note": "The term was used as 'stagflationary' without double quotes."
+    },
+    {
+      "quote": "\"correction.\"",
+      "handling": "converted_indirect",
+      "note": "The term was used without double quotes."
+    }
+  ],
+  "invented_quotes": [],
+  "counts": {
+    "preserved_direct": 1,
+    "converted_indirect": 3,
+    "omitted": 0,
+    "altered": 1,
+    "invented": 0
+  },
+  "_meta": {
+    "article_id": "EBF_004",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "quotation"
+  }
+}

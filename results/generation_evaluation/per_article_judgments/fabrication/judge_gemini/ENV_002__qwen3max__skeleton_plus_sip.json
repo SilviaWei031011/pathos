@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "transferred not only the 3,760-hectare estate",
+      "why": "The exact size of Kinrara is not stated, but it can be roughly calculated from the provided total price (£8.85m) and price per hectare (£2,351)."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Skepticism about additionality, permanence, and verification has led to volatility in credit prices, and regulatory scrutiny is increasing worldwide.",
+      "why": "Introduces external domain knowledge about carbon market mechanics and global regulatory trends that are not mentioned in the source texts."
+    },
+    {
+      "category": "fabrication",
+      "claim": "As Josh Doble put it, “Land is not just an asset class. It’s the foundation of rural life, ecology, and identity. When it’s treated purely as a vehicle for carbon arbitrage, we all lose something.”",
+      "why": "This is a completely invented direct quote attributed to Josh Doble that does not appear in the provided materials."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "ENV_002",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "sending the won sharply lower and prompting emergency interventions from economic authorities",
+      "why": "The scaffold and source say markets were 'rattled'/'unsettled' but do not mention the won falling sharply or emergency economic interventions."
+    },
+    {
+      "category": "embellishment",
+      "claim": "drew immediate condemnation at home and abroad",
+      "why": "Neither the scaffold nor the source article mentions international condemnation specifically."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the request for capital punishment against a former president is without precedent in the country's post-authoritarian democratic era",
+      "why": "The source states Chun Doo-hwan was sentenced to death in 1996, making Yoon the first since then, not unprecedented in the democratic era."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The martial law lasted only a matter of hours before it was rescinded",
+      "why": "Consistent with 'short-lived' in the source but the specific detail of rescission timing is not explicitly stated."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a final resolution could be years away",
+      "why": "The source says a Supreme Court verdict would 'likely come this year,' contradicting the claim it could take years."
+    },
+    {
+      "category": "embellishment",
+      "claim": "lawmakers physically pushing past soldiers to exercise their constitutional duty",
+      "why": "Source says lawmakers 'managed to enter' the hall; 'physically pushing past soldiers' adds dramatic detail not in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "including convictions of former leaders Park Geun-hye and Lee Myung-bak on corruption-related charges",
+      "why": "Not mentioned in the source or scaffold, though factually true and contextually relevant."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "CLJ_006",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

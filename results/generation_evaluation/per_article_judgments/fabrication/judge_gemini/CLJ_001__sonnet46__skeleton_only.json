@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Mamdani, who took office earlier this year",
+      "why": "Neither the scaffold nor the source article states when Mayor Mamdani took office."
+    },
+    {
+      "category": "embellishment",
+      "claim": "TATP... has been used in a number of high-profile terrorist attacks internationally.",
+      "why": "The source notes TATP is highly volatile and known as the 'mother of Satan,' but does not mention its history in international attacks."
+    },
+    {
+      "category": "embellishment",
+      "claim": "targeting a mayor who has spoken openly about his Muslim faith.",
+      "why": "The source mentions Mamdani is the city's first Muslim mayor, but does not state that he has spoken openly about his faith."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Police Commissioner Tisch also praised the officers on the scene",
+      "why": "The source states the Mayor praised the specific officers, while Tisch praised the NYPD's general counter-terrorism work and vigilance."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The Joint Terrorism Task Force... has handled a range of ISIS-inspired cases in recent years.",
+      "why": "This historical context about the task force's past cases is not provided in the source texts."
+    },
+    {
+      "category": "embellishment",
+      "claim": "As of the time of reporting, no attorney information for either defendant had been made public.",
+      "why": "This is standard journalistic boilerplate that is neither supported nor contradicted by the source texts."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 25,
+  "_meta": {
+    "article_id": "CLJ_001",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

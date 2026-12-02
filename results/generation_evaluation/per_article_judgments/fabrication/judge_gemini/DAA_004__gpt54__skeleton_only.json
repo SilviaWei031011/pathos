@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Civil defense workers, army soldiers and residents joined the effort",
+      "why": "The source texts mention medical teams, aid workers, and residents, but do not mention civil defense workers or army soldiers participating in the rescue."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Aftershocks also complicated rescue efforts, raising fears of further collapses while people were still searching through unstable debris.",
+      "why": "The source mentions several aftershocks occurred, making it a plausible inference that they complicated rescues and raised fears of further collapses."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The night-time timing of the quake likely added to the toll, catching people inside their homes as structures failed.",
+      "why": "The source notes the quake hit just before midnight, making it a reasonable inference that people were caught sleeping inside their homes."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The deployment reflected the pressure on local health services as hospitals and clinics in eastern Afghanistan faced a sudden influx of patients...",
+      "why": "With over 2,500 injured and medical teams deploying from other provinces, it is a plausible inference that local health services faced immense pressure."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 3,
+    "embellishment": 0
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "DAA_004",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

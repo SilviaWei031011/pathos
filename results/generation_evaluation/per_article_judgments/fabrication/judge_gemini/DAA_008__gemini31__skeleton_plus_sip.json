@@ -1,0 +1,28 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "structural instability of buildings have left many sleeping outdoors",
+      "why": "The source mentions power outages and advice to stay in place, but does not state that people are sleeping outdoors due to structural instability."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the BBC has set up a WhatsApp number, +44 7525 900971, to gather accounts and information from people affected in the region",
+      "why": "The BBC and its WhatsApp number are entirely absent from the provided scaffold and human source article."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 0,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 60,
+  "_meta": {
+    "article_id": "DAA_008",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

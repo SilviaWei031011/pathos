@@ -1,0 +1,87 @@
+{
+  "source_quotes": [
+    {
+      "quote": "\"incredibly difficult\"",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'extremely difficult'."
+    },
+    {
+      "quote": "\"It's going to be very, very hard for people to avoid inhaling, in this analogy.\"",
+      "handling": "omitted",
+      "note": "The specific quote about inhaling is omitted, though the smog analogy itself is paraphrased."
+    },
+    {
+      "quote": "\"tuner\"",
+      "handling": "converted_indirect",
+      "note": "Used without quotes as 'recommendation tuner'."
+    },
+    {
+      "quote": "\"Now, users can dial down the AI and add more of a human touch,\"",
+      "handling": "altered",
+      "note": "Quoted as 'feel more human' instead of the original wording."
+    },
+    {
+      "quote": "\"highly prone to AI modification or generation\"",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'especially susceptible to AI generation or alteration'."
+    },
+    {
+      "quote": "\"refine your recommendations.\"",
+      "handling": "omitted",
+      "note": "The specific settings path and quote are omitted entirely."
+    },
+    {
+      "quote": "\"[reference text withheld: 29 words, sha256 80d7f1fcbe162d498054c57d26ac725401ce5475971aad28c1968bdd2a30b119],\"",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as an explanation of how the feature works for users."
+    },
+    {
+      "quote": "\"Deezer has been really, really pushing the anti-AI generation music narrative,\"",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as taking a 'notably strong public stance'."
+    },
+    {
+      "quote": "\"access human ideas\"",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'seeking human-created ideas'."
+    },
+    {
+      "quote": "\"escape the flood of AI slop.\"",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'avoid the broader surge of AI-generated content.'"
+    },
+    {
+      "quote": "\"No AI Slop\"",
+      "handling": "altered",
+      "note": "Quoted as 'AI slop' instead of the full original phrase 'No AI Slop'."
+    }
+  ],
+  "invented_quotes": [
+    {
+      "quote": "\"feel more human.\"",
+      "why_flagged": "Altered from the source quote 'add more of a human touch'."
+    },
+    {
+      "quote": "\"For You\"",
+      "why_flagged": "Feature name is quoted in the generation but was not quoted in the source text."
+    },
+    {
+      "quote": "\"AI slop\"",
+      "why_flagged": "Altered from the source quote 'No AI Slop'."
+    }
+  ],
+  "counts": {
+    "preserved_direct": 0,
+    "converted_indirect": 7,
+    "omitted": 2,
+    "altered": 2,
+    "invented": 3
+  },
+  "_meta": {
+    "article_id": "SAT_006",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "quotation"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "measures that restrain inflation can also weaken growth, while steps to support the economy can risk adding to price pressure.",
+      "why": "Plausible explanation of why central banks have 'no good tools' to fix stagflation, as mentioned in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Oil shocks can ripple through nearly every part of the economy, raising transportation, manufacturing and household costs while eroding consumer purchasing power.",
+      "why": "Standard economic context explaining how high oil prices impact the economy, logically expanding on the stagflation risk."
+    },
+    {
+      "category": "embellishment",
+      "claim": "many newer investors entered the market through smartphone trading apps during calmer years",
+      "why": "The source notes new app investors 'may not be used to such wild swings,' making 'during calmer years' a harmless narrative addition."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "suggests a market struggling to price a rapidly changing geopolitical shock rather than settling on a clear direction.",
+      "why": "A plausible journalistic interpretation of the repeated 900-point intraday swings described in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "EBF_004",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

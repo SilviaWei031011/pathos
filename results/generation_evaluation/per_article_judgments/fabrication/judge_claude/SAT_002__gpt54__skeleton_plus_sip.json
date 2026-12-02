@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Reporting materials say his support for the human gene project was motivated in part by the hospitalization of his son",
+      "why": "Breaking the fourth wall by referencing 'reporting materials' is an unusual meta-reference, but the fact itself is supported."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Franklin's omission from the Nobel was sharpened by the fact that she died in 1958, before the prize was awarded",
+      "why": "The source says Franklin died in 1958 and the Nobel was shared among Watson, Crick, Wilkins; the inference about timing is plausible but not stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "His death closes a chapter in the history of modern science, but not the questions attached to it",
+      "why": "Narrative flourish not directly supported by source material but not contradicted either."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The contrast between Watson's scientific importance and his later isolation became one of the defining features of his final years",
+      "why": "Characterization of 'isolation' and 'defining features' is editorial narration not in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "scientific brilliance and public disgrace became inseparably entwined",
+      "why": "Editorial/narrative characterization not directly stated in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "His remarks on race were not treated as peripheral controversies but as statements that major scientific bodies and leaders rejected outright",
+      "why": "Characterization beyond what sources explicitly state, though consistent with the facts provided."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 5
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "SAT_002",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

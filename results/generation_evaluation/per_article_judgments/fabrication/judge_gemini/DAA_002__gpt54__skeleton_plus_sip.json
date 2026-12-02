@@ -1,0 +1,28 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "made the incident one of the most visible fires in Glasgow in recent memory",
+      "why": "The source notes the skyline was blurred with smoke, but calling it one of the most visible fires in recent memory is an added narrative flourish."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "restoring them can require major capital, lengthy legal processes and difficult technical work",
+      "why": "Inferred from mentions of construction cost inflation, compulsory purchase powers, and the difficulty of retrofitting older buildings."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 5,
+  "_meta": {
+    "article_id": "DAA_002",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

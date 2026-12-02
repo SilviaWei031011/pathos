@@ -1,0 +1,106 @@
+{
+  "call": {
+    "article_id": "EBF_010",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  },
+  "request_sha256": "0b071c9df9c668b85930b6494c1ebe9971a87af48e3c3fcaad5c83b8856db6b8",
+  "input_sha256": {
+    "data/human_articles/texts/EBF_010.txt": "191b9deed3a6dba5a981c0e074e24131ae18246fd18ea738378bc7e36d6a0a5a",
+    "data/generations/skeleton_plus_sip/deepseek/EBF_010.txt": "30138dec065bc51ea6d6ad9180b59baf0ad3fa560d8635fc7cd7b72263f2910e",
+    "data/extractions/event_skeletons/EBF_010.json": "61418c610e6a6ab5c4efea6eb18056e6a1846b5e839d8d4bbb161e156ef9929e",
+    "data/extractions/shared_information_packages/EBF_010.json": "69bc0a28e7b41a2ee0ee38dbd0a1f00e431ee69e3ac12568899d80f54fb1fdcb"
+  },
+  "route": "openrouter",
+  "physical_attempt": 1,
+  "started_utc": "2026-11-27T15:50:29.136207+00:00",
+  "response_model": "google/gemini-3.1-pro-preview",
+  "usage": {
+    "completion_tokens": 0,
+    "prompt_tokens": 0,
+    "total_tokens": 0
+  },
+  "finish_reason": "error",
+  "response_text": null,
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "error",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": null,
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null,
+          "reasoning": "**Analyzing Unsupported Claims**\n\nI'm currently categorizing the claims I've identified that lack direct support from either the input scaffold or the human source article. My focus is on assigning each one to the appropriate category: fabrication, reasonable inference, or embellishment.\n\n**Identifying Unsubstantiated Statements**\n\nI'm scrutinizing statements absent from the provided sources. My current task is distinguishing fabricated claims from those that might be reasonable inferences or mere embellishments, and determining their justification.\n\n**Validating Information Sources**\n\nI'm meticulously verifying each piece of information against the provided scaffold and source text. My current focus is on identifying instances where phrasing is altered from a paraphrase to a direct quote, especially when an unsupported source is invented, classifying this as fabrication.\n\n**Classifying Unsupported Assertions**\n\nI'm now classifying the unsupported assertions into distinct categories. My current focus is on distinguishing between outright fabrications and potentially reasonable inferences or embellishments.\n\n**Distinguishing Fabrication Types**\n\nI'm actively differentiating between direct fabrications and other forms of unsupported content. My current task is to pinpoint instances where information is entirely invented versus when it's a reasonable, albeit unsupported, inference or a stylistic embellishment.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Analyzing Unsupported Claims**\n\nI'm currently categorizing the claims I've identified that lack direct support from either the input scaffold or the human source article. My focus is on assigning each one to the appropriate category: fabrication, reasonable inference, or embellishment.\n\n**Identifying Unsubstantiated Statements**\n\nI'm scrutinizing statements absent from the provided sources. My current task is distinguishing fabricated claims from those that might be reasonable inferences or mere embellishments, and determining their justification.\n\n**Validating Information Sources**\n\nI'm meticulously verifying each piece of information against the provided scaffold and source text. My current focus is on identifying instances where phrasing is altered from a paraphrase to a direct quote, especially when an unsupported source is invented, classifying this as fabrication.\n\n**Classifying Unsupported Assertions**\n\nI'm now classifying the unsupported assertions into distinct categories. My current focus is on distinguishing between outright fabrications and potentially reasonable inferences or embellishments.\n\n**Distinguishing Fabrication Types**\n\nI'm actively differentiating between direct fabrications and other forms of unsupported content. My current task is to pinpoint instances where information is entirely invented versus when it's a reasonable, albeit unsupported, inference or a stylistic embellishment.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        },
+        "native_finish_reason": null,
+        "error": {
+          "code": 429,
+          "message": "google/gemini-3.1-pro-preview is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok",
+          "metadata": {
+            "error_type": "rate_limit_exceeded"
+          }
+        }
+      }
+    ],
+    "created": 1795794630,
+    "model": "google/gemini-3.1-pro-preview",
+    "object": "chat.completion",
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 0,
+      "prompt_tokens": 0,
+      "total_tokens": 0,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null,
+        "image_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost": 0,
+      "is_byok": false,
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      }
+    },
+    "provider": "Google"
+  },
+  "parsed": null,
+  "status": "parse_failure",
+  "error_type": "ValueError",
+  "http_status": null,
+  "server_error": {
+    "code": null,
+    "type": null,
+    "message": "Fabrication judgment must be an object"
+  },
+  "ended_utc": "2026-11-27T15:50:42.278798+00:00",
+  "elapsed_seconds": 13.14221299999997,
+  "raw_contains_redaction_marker": false,
+  "prompt_source_sha256": "c7e9abae489c39379cac512d5cee32eb374a9b7a0c8d85fbf0d291c12d65eabf"
+}

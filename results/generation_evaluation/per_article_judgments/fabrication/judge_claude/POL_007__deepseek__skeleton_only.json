@@ -1,0 +1,98 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"The president has listened to concerns and nominated a respected senator who understands the legislative process,\" a Republican aide said.",
+      "why": "This quote from a \"Republican aide\" does not appear in the source article or scaffold. It is a fabricated quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"His entire pitch is going to be, 'I can work with these people. Confirm me so we can get the department funded and functioning,'\" said a person familiar with the nomination strategy.",
+      "why": "This quote from an unnamed source does not appear in the source article or scaffold. It is a fabricated quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The tragedy in Minneapolis was a wake-up call,\" said Sen. Blumenthal. \"We cannot continue with business as usual. Accountability and changes to operational guidelines are non-negotiable.\"",
+      "why": "This Blumenthal quote is fabricated. The source quotes him differently, about Mullin failing to realize importance of reform."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The department is caught between a White House demanding aggressive enforcement and a Congress, along with the public, increasingly alarmed by what that looks like on the ground,\" Sandweg said.",
+      "why": "This Sandweg quote is fabricated. The source quotes him about \"numbers or quality,\" not this statement."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"States are waiting on funds they've been promised, for projects that are ready to go,\" said Karen Langdon... \"Every delay compounds the suffering for communities trying to recover.\"",
+      "why": "This Langdon quote is fabricated. The source says she discussed hoping for quick repeal and release of grant funding."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"FEMA needs steady, experienced leadership and efficient processes. Right now, it has neither,\" said Sarah Labowitz",
+      "why": "This Labowitz quote is fabricated. The source quotes her about \"predictability\" and \"reearn trust,\" not this."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"He's qualified, he knows the issues, and the department needs a confirmed leader,\" Kennedy said. \"The politics are toxic, but the necessity is clear.\"",
+      "why": "This Kennedy quote is fabricated. The source quotes him about \"serious management problems\" and needing a full audit."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a conservative two-term senator and former business owner",
+      "why": "The source describes Mullin as a former MMA fighter with 13 years in Congress; \"two-term senator\" and \"former business owner\" are not stated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "reports from the department's internal watchdog",
+      "why": "No mention of an internal watchdog or inspector general reports in the source article or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "FEMA has been without a confirmed administrator for over a year",
+      "why": "The source says FEMA lacks a permanent administrator but does not specify \"over a year.\""
+    },
+    {
+      "category": "fabrication",
+      "claim": "Sen. John Kennedy (R-La.), a member of the committee overseeing the hearing, predicted a partisan battle but ultimate confirmation.",
+      "why": "Kennedy's committee membership and prediction of \"partisan battle but ultimate confirmation\" are not in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "He is expected to receive unified support from Republicans, who hold a narrow majority.",
+      "why": "Plausible inference from context but not explicitly stated in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "climate change is driving more frequent and intense disasters",
+      "why": "Not mentioned in source but is widely accepted context; reasonable editorial inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a perfect storm of crises",
+      "why": "Dramatic framing not in the source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "what one former official called 'structural uncertainty'",
+      "why": "This attributed phrase to an unnamed former official is not in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "That criticism turned to outrage following the shooting deaths of two protesters in Minneapolis by federal officers during an operation last month.",
+      "why": "\"Last month\" timing is not specified in the source; \"turned to outrage\" is embellished framing."
+    }
+  ],
+  "counts": {
+    "fabrication": 11,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 72,
+  "_meta": {
+    "article_id": "POL_007",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

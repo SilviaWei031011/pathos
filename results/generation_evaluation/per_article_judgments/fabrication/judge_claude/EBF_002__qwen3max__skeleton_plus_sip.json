@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "according to regional security sources",
+      "why": "No specific attribution to 'regional security sources' appears in the scaffold or human source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "G7 finance ministers were reported to be convening virtually",
+      "why": "Neither the scaffold nor the human source says the G7 ministers were convening 'virtually'; this detail is invented."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Unlike that episode, which stemmed from sanctions and logistical bottlenecks, today's disruption is rooted in active warfare directly targeting energy assets and maritime transit—a scenario that carries higher risks of prolonged and cascading failures.",
+      "why": "This comparative analysis is not in the source materials but is a plausible editorial inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "according to local accounts cited by regional media",
+      "why": "The human source mentions 'apocalyptic' accounts but does not attribute them to 'regional media' specifically."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Lee Jae Myung described the crisis as 'a major burden'",
+      "why": "The human source quotes him saying 'a significant burden on our economy', not 'a major burden'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "oil prices would fall rapidly once Iran's nuclear threat was 'neutralized'",
+      "why": "The human source uses the phrase 'destruction of the Iran nuclear threat is over'; 'neutralized' is a fabricated rewording presented as a quote."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Markets have stopped giving the Trump administration the benefit of the doubt",
+      "why": "The source says 'The grace period given by the market to the Trump administration expired'; this is a reasonable paraphrase."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Hundreds of tankers idled offshore, awaiting safe passage",
+      "why": "Source says hundreds halted but 'idled offshore, awaiting safe passage' adds narrative color not explicitly stated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "tapping the U.S. Strategic Petroleum Reserve",
+      "why": "The source says 'emergency US crude reserves' / 'US emergency crude reserves' — naming it specifically as the 'Strategic Petroleum Reserve' is an added specific name not in the sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the Strait of Hormuz—the world's most critical oil transit chokepoint",
+      "why": "Sources call it 'one of the world's most important trade arteries'; calling it 'most critical oil transit chokepoint' is a reasonable inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 3,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 25,
+  "_meta": {
+    "article_id": "EBF_002",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

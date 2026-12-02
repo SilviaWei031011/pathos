@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": false,
+    "what": true,
+    "when": false,
+    "where": true,
+    "why": true,
+    "how": true
+  },
+  "matches_human_lead_type": true,
+  "differences_vs_human": "Generated lead reads like a headline rather than a proper lead paragraph. Uses bold formatting. Says 'underground checkpoints' which is inaccurate. Mentions 'war' not in human lead. Missing Iran as actor (who).",
+  "quality_0_to_100": 18,
+  "notes": "This is a headline, not a lead paragraph. Contains factual issues ('underground checkpoints'). Bold formatting inappropriate for a lead.",
+  "_meta": {
+    "article_id": "UCW_008",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

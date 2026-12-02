@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "After more than 700 years in which bloodline alone could secure a seat in the British legislature",
+      "why": "The 700-year timeframe is not stated in the source or scaffold; it's an embellishment of historical context."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Charles Courtenay, the Earl of Devon, who sits as a crossbencher",
+      "why": "The source does not identify the Earl of Devon as a crossbencher; his party affiliation is not specified."
+    },
+    {
+      "category": "embellishment",
+      "claim": "some of them active frontbenchers or committee chairs",
+      "why": "The source mentions frontbench roles but 'committee chairs' is not mentioned in the source or scaffold."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the party has agreed to retire a matching group of existing Conservative life peers",
+      "why": "Source says 'retire some' life peers but doesn't specify the number matches or is equivalent to 15."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Lord Salisbury...has been among those involved in the negotiations over how the transition is handled",
+      "why": "Source quotes Salisbury commenting on the deal but doesn't say he was involved in negotiations."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The choices made by senior figures on the Conservative benches will help shape which names ultimately go forward",
+      "why": "Reasonable inference from the process described but not explicitly stated in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the Lords remains the only fully appointed upper house in a major democracy",
+      "why": "Not stated in the source or scaffold; editorial claim added for context."
+    },
+    {
+      "category": "embellishment",
+      "claim": "including questions of overall size, appointments process and regional representation — can follow",
+      "why": "No mention of these specific future reform topics in the source or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "before new letters patent are issued",
+      "why": "Letters patent not mentioned in the source or scaffold; procedural detail added."
+    },
+    {
+      "category": "embellishment",
+      "claim": "pending a 'second stage' of reform that never materialised",
+      "why": "Not mentioned in the source article, though historically accurate context."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Sir Keir Starmer's administration has now moved to finish the job",
+      "why": "Starmer is not named in the source or scaffold, though he is the current PM — reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Government officials argue the arrangement is pragmatic",
+      "why": "No government officials are quoted or paraphrased making this argument in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 3,
+    "embellishment": 8
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "POL_008",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

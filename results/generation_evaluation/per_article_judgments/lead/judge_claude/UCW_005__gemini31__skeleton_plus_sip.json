@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": true,
+    "where": true,
+    "why": false,
+    "how": false
+  },
+  "matches_human_lead_type": true,
+  "differences_vs_human": "Generated lead lacks specific figures ($7 billion, nine members, five countries). Adds editorial context about fragile ceasefire and Hamas demilitarization not in human lead.",
+  "quality_0_to_100": 58,
+  "notes": "Missing key specifics ($7B, 9 members, 5 countries). Second sentence adds analysis/context that editorializes rather than reports facts.",
+  "_meta": {
+    "article_id": "UCW_005",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

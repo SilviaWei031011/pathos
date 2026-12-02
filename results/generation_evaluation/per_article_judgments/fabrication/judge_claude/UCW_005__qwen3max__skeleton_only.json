@@ -1,0 +1,88 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "former President Donald Trump",
+      "why": "The source article refers to Trump as President, not former President. He is the sitting president in this context."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Today, we take a historic step toward peace—not just for Gaza, but for the entire region... Hamas must lay down its arms.\"",
+      "why": "This quote is fabricated. The source article contains different Trump quotes; this specific statement does not appear."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Speaking at the U.S. Department of State",
+      "why": "The source article does not specify the venue as the State Department. This is an invented detail."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Rafah will be our beachhead for recovery... Security must precede reconstruction, and reconstruction must precede normalization.\"",
+      "why": "This Rubio quote is fabricated. The source article quotes Rubio differently (\"long ways to go\")."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Demilitarization is not a phase—it is the foundation,\" Saar told reporters in Jerusalem.",
+      "why": "Fabricated quote and location. Source quotes Saar saying \"there must be a fundamental deradicalization process\" at Thursday's gathering."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Turkey, represented by Foreign Minister Hakan Fidan, attended the meeting but did not announce new commitments.",
+      "why": "Source says Fidan stated Turkey was \"prepared to contribute troops to the stabilization force.\" The article contradicts this."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Tehran must understand: if it continues to destabilize the region or threaten American interests, it will face overwhelming military response\"",
+      "why": "Fabricated Trump quote. Source quotes Trump saying \"We have to make a meaningful deal. Otherwise bad things happen.\""
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"You don't wait for perfect conditions to build peace—you create the architecture so that when the moment comes, the tools are ready,\" said a senior State Department official.",
+      "why": "This quote from a senior State Department official is fabricated; it does not appear in the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Plans are paper without implementation. Our work begins the day boots hit the ground.\"",
+      "why": "Fabricated Jeffers quote. Source quotes him saying \"With these first steps, we help bring the security that Gaza needs.\""
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Humanitarian and peacekeeping operations in conflict zones should remain under multilateral frameworks with broad legitimacy,\" a French diplomat said",
+      "why": "Fabricated quote. Source cites French FM Barrot's X post about the European Commission lacking mandate, not this statement."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Humanitarian organizations operating in Gaza describe conditions on the ground as catastrophic. With much of Rafah reduced to rubble and basic infrastructure—water, electricity, healthcare—either damaged or nonfunctional",
+      "why": "Specific details about water, electricity, healthcare infrastructure are not in the source article, though general devastation is mentioned."
+    },
+    {
+      "category": "embellishment",
+      "claim": "aid workers stress that immediate relief is needed regardless of political negotiations. Yet access remains constrained",
+      "why": "No mention of aid workers or access constraints in the source article."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Analysts caution that the group, which governs Gaza and has long defined itself through armed resistance, may view demilitarization as tantamount to surrender.",
+      "why": "Not in source but a plausible analytical inference given Hamas's known positions."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Hamas has not issued a clear public statement agreeing to disarmament",
+      "why": "Source says Hamas has \"provided little confidence\" on willingness to disarm; no public statement is a reasonable inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 10,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 72,
+  "_meta": {
+    "article_id": "UCW_005",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

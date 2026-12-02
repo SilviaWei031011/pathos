@@ -1,0 +1,83 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "a region of scientific interest due to evidence of water ice in permanently shadowed craters",
+      "why": "The source mentions the south pole but does not mention water ice or permanently shadowed craters."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a structure so large it has its own internal weather system",
+      "why": "The source does not state that the Vehicle Assembly Building has its own internal weather system."
+    },
+    {
+      "category": "fabrication",
+      "claim": "cost overruns since its inception, and the agency has been under sustained scrutiny from Congress and outside observers over its pace and expense",
+      "why": "The source mentions delays and pressure, but not cost overruns or scrutiny from Congress and outside observers."
+    },
+    {
+      "category": "fabrication",
+      "claim": "contributed it as part of a broader agreement linking European participation in the Artemis program to access for European astronauts on future missions",
+      "why": "The source does not mention an agreement linking European participation to future astronaut access."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The European Service Module represents a significant departure from the Apollo program, in which all hardware was American-built.",
+      "why": "The source does not state that all Apollo hardware was American-built."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Reid Wiseman, who serves as commander, is a former naval aviator and test pilot who previously served as chief of NASA's astronaut office.",
+      "why": "The source does not provide Wiseman's background as a naval aviator, test pilot, or chief of the astronaut office."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Victor Glover, the pilot, became the first Black astronaut to serve as a long-duration crew member on the International Space Station...",
+      "why": "The source does not mention Glover's previous ISS mission or his status as the first Black long-duration crew member."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Christina Koch set the record for the longest single spaceflight by a woman during her 328-day stay on the station",
+      "why": "The source does not mention Koch's spaceflight record or her 328-day stay on the ISS."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Jeremy Hansen... will become the first Canadian to travel beyond low Earth orbit.",
+      "why": "The source notes Hansen is Canadian but does not state he will be the first Canadian to travel beyond low Earth orbit."
+    },
+    {
+      "category": "fabrication",
+      "claim": "trajectory will bring the spacecraft to within a few thousand miles of the lunar surface",
+      "why": "The source does not specify that the trajectory will bring the spacecraft within a few thousand miles of the lunar surface."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a moment that for them marked the transition from training and preparation to the tangible reality of a rocket being readied for their flight",
+      "why": "Adds narrative flavor about the astronauts' feelings that is not directly stated, though Koch mentions being ready to fulfill the mission."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Its inclusion reflects the increasingly international character of modern human spaceflight and the logistical and financial realities...",
+      "why": "Adds thematic commentary on international cooperation and financial realities not present in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The mission will validate the performance of the Space Launch System and the Orion crew capsule under crewed conditions for the first time...",
+      "why": "Plausibly infers that laying the groundwork for a future landing involves validating the rocket and capsule under crewed conditions."
+    }
+  ],
+  "counts": {
+    "fabrication": 10,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "SAT_009",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

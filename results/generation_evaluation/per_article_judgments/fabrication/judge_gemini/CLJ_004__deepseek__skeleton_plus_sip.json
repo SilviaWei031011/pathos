@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Her lawyer, Rodolphe Bosselut, had earlier argued the case rested on a misinterpretation of “gray” European Parliament rules.",
+      "why": "The source attributes the 'gray area' argument to the party's lawyer, David Dassa-Le Deist, not Le Pen's lawyer Rodolphe Bosselut."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We are in the presence of a set of clues that do not make proof,” he told the court",
+      "why": "This is a completely fabricated quote not found in the provided source material or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Prosecutor Stéphane Madoz-Blanchet argued that “public funds were steadily diverted through a concealed system directed by Marine Le Pen,”",
+      "why": "This is a fabricated quote. The source provides different exact quotes for the prosecutor."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Nothing was hidden,” she has asserted",
+      "why": "The source quotes her as saying 'We have never concealed anything,' making this a fake quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "A confirmed ban from office would abruptly end her third presidential bid",
+      "why": "The source notes she was in the runoff in 2017 and 2022, but does not state 2027 would be her third bid (it would actually be her fourth)."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Jordan Bardella, the 30-year-old National Rally president",
+      "why": "The source identifies Bardella as a politician and Le Pen's protege, but does not state he is the party president."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The European Parliament, which has since tightened its rules",
+      "why": "The claim that the European Parliament has since tightened its rules is external information not found in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Any ban from elected office would apply to all levels, from municipal to national.",
+      "why": "This specific detail about the scope of the ban is external knowledge not provided in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Le Pen could still attempt a final appeal to the Court of Cassation... such a process would likely extend deep into 2026",
+      "why": "The mention of the Court of Cassation and the timeline extending into 2026 are invented facts from outside the provided text."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the National Rally party itself, which faces a financial penalty.",
+      "why": "The party was convicted of siphoning 2.9 million euros, making it a reasonable inference that they face a financial penalty."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a tense three-month pause",
+      "why": "With the verdict set for July 7 and the trial ending in spring, a three-month pause is a plausible inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "quiet Parisian courthouse",
+      "why": "A descriptive flourish that adds flavor without contradicting the source material."
+    }
+  ],
+  "counts": {
+    "fabrication": 9,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "CLJ_004",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

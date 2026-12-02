@@ -1,0 +1,83 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "completed over nearly 12 hours on Wednesday",
+      "why": "The source texts do not specify the day of the week the rollout occurred."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“This is a huge milestone,” said NASA astronaut Christina Koch... “We’ve trained for this moment for years, and seeing the rocket roll out brings it all into focus.”",
+      "why": "This is a fabricated quote. Koch's actual quotes in the source text are different."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We will not compromise on safety,” said John Honeycutt... “My responsibility is to ensure the safe return of all four astronauts. We will launch only when we are ready.”",
+      "why": "Fabricated quote. The text synthesizes paraphrased information and alters Honeycutt's actual words into a direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“It provides everything the crew needs to survive and operate in deep space—oxygen, water, electrical power, and the thrust to get them to the Moon and back,” Cleaver said.",
+      "why": "Fabricated quote. Cleaver's actual statements were paraphrased and condensed into an invented direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the first non-American on a NASA lunar mission",
+      "why": "External knowledge. The source texts do not state that Hansen is the first non-American on a NASA lunar mission."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“I hope people look up at the Moon after this mission and see it differently—not just as a destination, but as a place where humanity can come together,” he said.",
+      "why": "Fabricated quote. Hansen's actual quote in the source text is completely different."
+    },
+    {
+      "category": "fabrication",
+      "claim": "budget overruns",
+      "why": "External knowledge. The source mentions years of delays, but does not mention budget overruns."
+    },
+    {
+      "category": "fabrication",
+      "claim": "given the complexity of developing new lunar landing systems and spacesuits",
+      "why": "External knowledge. The source does not mention landing systems or spacesuits as the reason for the 2028 estimate."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the same launch complex used for Apollo and Space Shuttle missions",
+      "why": "External knowledge. The source does not mention Pad 39B's history with the Apollo and Space Shuttle programs."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "minus ignition",
+      "why": "A plausible inference of what a 'wet dress rehearsal' entails, even though it is not explicitly defined this way in the text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Reid Wiseman (mission commander), Victor Glover (pilot), Koch (mission specialist), and Hansen (mission specialist)",
+      "why": "External knowledge. The specific crew roles (commander, pilot, mission specialist) are not provided in the source texts."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“This mission will demonstrate that we can safely send crews to deep space and bring them home,” Honeycutt said. “It’s the foundation for everything that comes after.”",
+      "why": "Fabricated quote. Honeycutt did not say this in the provided text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "beneath Florida’s coastal sky",
+      "why": "Flavor text adding atmospheric detail not present in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 11,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "SAT_009",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

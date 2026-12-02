@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Lowe, the MP for Great Yarmouth who was elected as a Reform candidate before quitting the party last autumn to sit as an independent",
+      "why": "The source says he 'parted ways' with Reform last year but does not say he is MP for Great Yarmouth or that he sits as an independent."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We are going to take this nationwide,\" Lowe told hundreds of supporters",
+      "why": "This direct quote is not found in the source article or scaffold; it appears to be fabricated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Within hours, Ben Habib...said his party would 'consider a merger'",
+      "why": "The source does not specify the timeline as 'within hours'; the scaffold says parties 'moved quickly' but no precise timeframe is given."
+    },
+    {
+      "category": "embellishment",
+      "claim": "suggesting a deliberate effort to forge a new alliance",
+      "why": "Editorializing not directly supported by the source; the source describes rallying but not a 'deliberate effort to forge a new alliance'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "It echoes tactics used by other insurgent groups across Europe",
+      "why": "No comparison to European groups is made in the source article or scaffold."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "being bankrolled and guided by a national party structure",
+      "why": "The source describes an umbrella structure but does not explicitly say the local party is 'bankrolled' by the national one."
+    },
+    {
+      "category": "fabrication",
+      "claim": "his work on a parliamentary inquiry into grooming gangs",
+      "why": "The source calls it a self-styled 'inquiry', not a parliamentary inquiry. The source explicitly distinguishes it from an official parliamentary process."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The public backing from figures like Tommy Robinson...alongside Habib's merger offer, illustrates the potential for Restore Britain to become a hub for elements that Reform has sometimes sought to distance itself from",
+      "why": "Robinson backs Advance UK, not Restore Britain directly. The inference about Reform distancing is editorial interpretation."
+    },
+    {
+      "category": "embellishment",
+      "claim": "on the windswept Britannia Pier",
+      "why": "The source says 'cold night' and 'dilapidated theatre' but does not describe it as 'windswept'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the defection of councillors like Maria Bowtell...from Reform to supporting Lowe's circle suggests a gradual migration of local figures",
+      "why": "The source describes Bowtell attending but does not explicitly say she defected to Lowe's party; she expressed interest in independents."
+    },
+    {
+      "category": "embellishment",
+      "claim": "providing the fledgling party with a global publicity boost no traditional launch could match",
+      "why": "Editorial embellishment not stated in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "and by securing instant endorsement from both tech billionaires and grassroots activists",
+      "why": "Characterization as 'instant endorsement' and framing as 'tech billionaires' (plural) is embellishment; only Musk is mentioned."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 3,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "POL_004",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

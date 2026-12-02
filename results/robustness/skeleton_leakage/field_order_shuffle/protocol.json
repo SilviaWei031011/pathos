@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "condition": "skeleton_only",
+  "arms": [
+    "field_order_shuffle"
+  ],
+  "model": {
+    "model_key": "qwen3max",
+    "request_model": "qwen3-max-2026-01-23",
+    "expected_response_model": "qwen3-max-2026-01-23",
+    "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+    "endpoint": "https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions",
+    "temperature": 0.7,
+    "max_tokens": 4096,
+    "enable_thinking": false,
+    "sdk_max_retries": 0
+  },
+  "subset": {
+    "path": "results/robustness/subset_18/subset_ids.csv",
+    "sha256": "b08dfdfc9d4634290965f79391945c0e82950a19dbe5e2887fd4187c8d634876",
+    "ids": [
+      "CLJ_003",
+      "CLJ_010",
+      "DAA_006",
+      "DAA_010",
+      "EBF_005",
+      "EBF_009",
+      "ENV_001",
+      "ENV_004",
+      "HEA_003",
+      "HEA_006",
+      "POL_006",
+      "POL_009",
+      "SAT_009",
+      "SAT_010",
+      "SOC_004",
+      "SOC_010",
+      "UCW_007",
+      "UCW_008"
+    ]
+  },
+  "acceptance": {
+    "word_count": "len(text.split())",
+    "minimum_words": 800,
+    "maximum_words": 1500,
+    "bounds_inclusive": true,
+    "accepted_drafts_per_article": 1,
+    "maximum_content_attempts": 12,
+    "selection": "First in-range response with matching model and complete metadata; no content selection.",
+    "finish_reason": "Recorded, not an additional length acceptance criterion, as in generation_stability.py.",
+    "archive": "All content responses, including rejected lengths, as exact untrimmed UTF-8 bytes.",
+    "smoke": "One content response for CLJ_003 in the selected arm; an accepted draft is reused by batch.",
+    "exhausted": "Immediately stop if 12 content responses produce no accepted draft."
+  },
+  "transient_error_policy": {
+    "eligible": [
+      "HTTP 429",
+      "HTTP 500–599",
+      "APITimeoutError",
+      "APIConnectionError"
+    ],
+    "cumulative_scope": [
+      "variant",
+      "article_id"
+    ],
+    "backoff_seconds": [
+      60,
+      120,
+      240,
+      480,
+      600
+    ],
+    "stop_on_error_number": 6,
+    "reset_after_success": false,
+    "consumes_content_attempt": false,
+    "other_errors": "Stop the run on other errors."
+  },
+  "prompt_hashes": {
+    "field_order_shuffle": {
+      "CLJ_003": {
+        "system_sha256": "a8813b9f2ef283c5933ac53d66d837a04addc955a3ec7afde91f2049b394268a",
+        "user_sha256": "cf230cda1c7fafe3af277435c5fe6155118ae102de48508cfde58635382957e9",
+        "request_sha256": "07dde9fac2315988d6c72cf378a9c97db39e4b559d7659b371ead2ced4c63b6f"
+      },
+      "CLJ_010": {
+        "system_sha256": "a8813b9f2ef283c5933ac53d66d837a04addc955a3ec7afde91f2049b394268a",
+        "user_sha256": "98294239292f7254e17392c976ca41550d43f15608c2f2087db3871647743d11",
+        "request_sha256": "68984c380aa53b3ff2682534d8762b74522c768fe953227936d751cb387731cf"
+      },
+      "DAA_006": {
+        "system_sha256": "a8813b9f2ef283c5933ac53d66d837a04addc955a3ec7afde91f2049b394268a",
+        "user_sha256": "ec5fc86032cc5e1eec8ba32ea9b6293e9a95ec403a3a3b054fbf7499e72dcc9e",
+        "request_sha256": "8a8d28ebbc20d9c8a257e55bdde83db2021178a9440b756b56ab3e8ac0b91349"
+      },
+      "DAA_010": {
+        "system_sha256": "a8813b9f2ef283c5933ac53d66d837a04addc955a3ec7afde91f2049b394268a",
+        "user_sha256": "d44ad2a137a367f505b339db59e1a24f61d370debbcdb56651e992d01f6bf52a",
+        "request_sha256": "028149c5d0ec26ef036030c24c783e0999d76454a161c21d109c519f2c95bff5"
+      },
+      "EBF_005": {
+        "system_sha256": "a8813b9f2ef283c5933ac53d66d837a04addc955a3ec7afde91f2049b394268a",
+        "user_sha256": "55694b178888996f3de948b90f0f727212026b67272120245977b4e3485a532e",
+        "request_sha256": "61e2e2721ab1d68dd2ace7ec1516e58fee8c9c399b657d2bde47622d709b6454"
+      },
+      "EBF_009": {
+        "system_sha256": "a8813b9f2ef283c5933ac53d66d837a04addc955a3ec7afde91f2049b394268a",
+        "user_sha256": "a347e6ddb13bda399dfcc1f503836066de0549c4bd3d44bc6876cf788043c8e9",
+        "request_sha256": "ae181ae4391c0ab92d09ec571aae915e92f3fcae615b20e521ab678eef4b34c1"
+      },
+      "ENV_001": {
+        "system_sha256": "a8813b9f2ef283c5933ac53d66d837a04addc955a3ec7afde91f2049b394268a",
+        "user_sha256": "7a919e97b924c42935954de5b207c6bccc3fd19014e723ef5c2abeefcf77e37a",
+        "request_sha256": "5fe94351c8d0300c6e9da24f59b274673f83764fd64b1aa3b4484b0f01fcc6ff"
+      },
+      "ENV_004": {
+        "system_sha256": "a8813b9f2ef283c5933ac53d66d837a04addc955a3ec7afde91f2049b394268a",
+        "user_sha256": "8489886fd1c16167206100a478ac21b0e2dcf2da956f67985c396ba1137b0049",
+        "request_sha256": "8d276975422f35b34e5456fd5c8bc79dadf03ad3f52353ca78274f992af51a43"
+      },
+      "HEA_003": {
+        "system_sha256": "a8813b9f2ef283c5933ac53d66d837a04addc955a3ec7afde91f2049b394268a",
+        "user_sha256": "7c5a7023bdfe69380d2bbc13f055411ee9383f7ac7f41c8afd570c1683157bed",
+        "request_sha256": "450f3a936a62c6f72cc27fa5cde75faf879225d9d2e8fa51329c2daacc969013"
+      },
+      "HEA_006": {
+        "system_sha256": "a8813b9f2ef283c5933ac53d66d837a04addc955a3ec7afde91f2049b394268a",
+        "user_sha256": "a0610dca7cd045f65dccc7c527d646985c6573ad9b7591a8ce28ce195ed364f3",
+        "request_sha256": "8956bf4a745a579256471ef648567fd3efeff5002478333e634082e100a3bc8b"
+      },
+      "POL_006": {
+        "system_sha256": "a8813b9f2ef283c5933ac53d66d837a04addc955a3ec7afde91f2049b394268a",
+        "user_sha256": "0d779ffffc164fa2b3d64db7bac3cca49f1abb61db85a7365a7d49abe6c98997",
+        "request_sha256": "1a65a9ebd6f2ea98a2022acc57730001365536f3654bfb5f7e0c4be6e71125f9"
+      },
+      "POL_009": {
+        "system_sha256": "a8813b9f2ef283c5933ac53d66d837a04addc955a3ec7afde91f2049b394268a",
+        "user_sha256": "e22d4f8585c698a625e1a4b9033c79c98c0bdd852cef40679147452ca04f38ae",
+        "request_sha256": "d9339cbfc268fe1157e3b7c21263b0ad4534e482cc7989b26eb69ae34a0b8b99"
+      },
+      "SAT_009": {
+        "system_sha256": "a8813b9f2ef283c5933ac53d66d837a04addc955a3ec7afde91f2049b394268a",
+        "user_sha256": "418d470f09ef228d42068b05cef5b6aebb9e88b955d07570fd4d392cae7f1e7d",
+        "request_sha256": "5b875713f44118c785c60f4b40a5c4c5b7b497952574d2d95712721ba762a4ef"
+      },
+      "SAT_010": {
+        "system_sha256": "a8813b9f2ef283c5933ac53d66d837a04addc955a3ec7afde91f2049b394268a",
+        "user_sha256": "7be6dd03fc1fb774d58fd17e4aed775166e30b9a795dfdf8bd02b8ca94360fef",
+        "request_sha256": "0f3a11431b53760edbad037e1aa9b0a7a4cd6eb265a36042784d9f6e0a34ca39"
+      },
+      "SOC_004": {
+        "system_sha256": "a8813b9f2ef283c5933ac53d66d837a04addc955a3ec7afde91f2049b394268a",
+        "user_sha256": "e781818dbd1416bf0562ed0cae04e58e5374794321e03908babf6394d5997529",
+        "request_sha256": "368141281c983b7729a1d4f6dc04a23f8bd66d4e3b080af472faa2a49ed919ff"
+      },
+      "SOC_010": {
+        "system_sha256": "a8813b9f2ef283c5933ac53d66d837a04addc955a3ec7afde91f2049b394268a",
+        "user_sha256": "23e4cafee7abb2ba6a88e1cd5ce9a099d8a4393cea20e478517cfd00252bf6f0",
+        "request_sha256": "da823f02c794203e8cf688e93a0c3450fe73fcce6a0dd3f946658a724feb1a70"
+      },
+      "UCW_007": {
+        "system_sha256": "a8813b9f2ef283c5933ac53d66d837a04addc955a3ec7afde91f2049b394268a",
+        "user_sha256": "36d91f4bee6e9651a5c0856782e8e4ea8fe3e43864d6b63fbd92217732631d13",
+        "request_sha256": "c37d9d808fc78e5ed5cc26d2e34a934394f30867d9d9dd043e0f0e645f1621a5"
+      },
+      "UCW_008": {
+        "system_sha256": "a8813b9f2ef283c5933ac53d66d837a04addc955a3ec7afde91f2049b394268a",
+        "user_sha256": "8c022b4db45b08e07b2e24e36eb96912ec82c4c41ee1a4c18709604b6978c9fa",
+        "request_sha256": "d2fdc4512f5a7d6c85bb34d4a9391fe8a209cb6ca68ba316dca85366bda2fdea"
+      }
+    }
+  },
+  "experiment_name": "Skeleton field-order shuffle",
+  "manipulation": {
+    "name": "Skeleton content-field order shuffle",
+    "fixed_prefix_fields": [
+      "event_id",
+      "topic"
+    ],
+    "content_fields_before_shuffle": [
+      "headline_event",
+      "date_or_period",
+      "primary_location",
+      "secondary_locations",
+      "core_actors",
+      "trigger",
+      "key_developments",
+      "institutional_responses",
+      "human_impact",
+      "unresolved"
+    ],
+    "permutation_algorithm": "random.Random('20260920:' + article_id).shuffle(fields)",
+    "empty_fields": "All ten fields participate in the permutation; fields omitted by render_skeleton remain omitted.",
+    "byte_validation": "Each original and shuffled rendered block must equal the single-field render_skeleton output byte for byte.",
+    "prompts": "Unchanged main-study SYSTEM_PROMPT and build_prompts; substitute only the reordered render_skeleton block."
+  }
+}

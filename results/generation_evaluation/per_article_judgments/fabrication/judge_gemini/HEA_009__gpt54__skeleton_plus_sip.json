@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Their account has resonated with other families because it highlights a feature of the current policy that is not always widely understood.",
+      "why": "Adds narrative flavor about the account resonating with other families, which is not explicitly stated in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The spike in demand reflects both fear and uncertainty.",
+      "why": "A stylistic addition to explain the psychological drivers behind the increased demand for private vaccines."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "University settings, with shared accommodation and close social contact, can heighten concern when cases emerge.",
+      "why": "Plausible context for why university settings are particularly concerning for meningitis outbreaks, though not explicitly detailed in the inputs."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The episode has also exposed a wider communication challenge in the UK’s meningitis vaccination system.",
+      "why": "A fair synthesis of Lee Draper's quote about communication being 'really, really poor over the years.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "...have turned what is often a technical discussion about cost-effectiveness and strain coverage into an urgent public health test.",
+      "why": "Journalistic framing that dramatizes the situation without introducing new factual claims."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "HEA_009",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

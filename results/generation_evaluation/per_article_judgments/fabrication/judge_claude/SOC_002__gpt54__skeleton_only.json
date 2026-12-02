@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "daily life narrowed under a mix of federal immigration enforcement, public hostility and organized intimidation",
+      "why": "\"daily life narrowed\" and \"organized intimidation\" are editorial characterizations not directly stated in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "A childcare facility, especially one serving immigrant families, is not only a business but also a point of trust for parents.",
+      "why": "Editorial commentary/narration not present in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "owners must harden spaces that were built for care",
+      "why": "Narrative embellishment not found in source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "It created pressure not just on undocumented people, but on Somali Americans more broadly, including citizens and long-settled residents",
+      "why": "Reasonable but editorial expansion; source doesn't explicitly distinguish pressure on citizens vs. undocumented."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Somali migration to Ohio has long been tied to both resettlement and secondary migration from other U.S. cities, including Minneapolis",
+      "why": "Source mentions Minneapolis in context of fraud claims, not migration patterns to Ohio. Inference is plausible but not stated."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "That history has helped build business networks, mosques, childcare centers and advocacy groups",
+      "why": "Mosques are not mentioned in the source; businesses and associations are. Mosques are a plausible inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Families who pull children from school or daycare do not necessarily return immediately. Customers who avoid Somali-owned businesses...may stay away.",
+      "why": "Speculative editorial commentary not in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Business owners who pay for alarms, cameras or guards absorb costs that can be difficult to recover",
+      "why": "Source mentions security system but not cameras/guards specifically; editorial extrapolation."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "For people with TPS, uncertainty over legal status can affect work, travel, family stability and willingness to seek help from institutions",
+      "why": "General inference about TPS effects not explicitly stated in source, though source discusses TPS concern."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The article's reporting indicates",
+      "why": "Self-referential phrasing that treats the generated article as if it were the source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Whether at a daycare, a community association office or businesses dependent on neighborhood foot traffic",
+      "why": "\"neighborhood foot traffic\" is an editorial characterization not in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 8
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "SOC_002",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

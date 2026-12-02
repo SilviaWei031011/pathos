@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "insights of unnamed medical experts, including primary care doctors",
+      "why": "The source and scaffold only specify 'doctors'; specifying 'primary care doctors' is a plausible inference given the general health advice provided."
+    },
+    {
+      "category": "embellishment",
+      "claim": "These products often promise total bodily optimization",
+      "why": "The provided text does not state that IV therapy and microbiome kits promise 'total bodily optimization,' adding narrative flavor."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "fitness enthusiasts seeking real-time metabolic data",
+      "why": "The source mentions continuous glucose monitors but does not explicitly state fitness enthusiasts use them for 'real-time metabolic data,' though it is a logical deduction."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "HEA_007",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

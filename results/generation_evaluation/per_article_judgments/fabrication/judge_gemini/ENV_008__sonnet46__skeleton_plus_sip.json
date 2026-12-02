@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"People in Tehran are exposed to a huge range of substances in this black rain — not just oil,\" he [Akshay Deoras] said",
+      "why": "This quote was actually spoken by Doug Weir, not Akshay Deoras."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Crucially, he [Deoras] added, those pollutants do not simply disappear when the rain hits the ground. They can contaminate waterways...",
+      "why": "The information about pollutants contaminating waterways was a general background fact in the source, not a statement made by Deoras."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Satellite images reviewed on Monday showed two major oil facilities... still burning",
+      "why": "The satellite images showing the facilities burning were captured and reviewed on 9 March (Sunday), while Monday was when smoke was seen drifting."
+    },
+    {
+      "category": "embellishment",
+      "claim": "two of the largest: the Shahran oil depot... and the Tehran oil refinery",
+      "why": "The source describes them as 'major' facilities, but does not state they are 'two of the largest'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the groups least able to withstand additional toxic burden.",
+      "why": "Adds narrative flavor to describe the vulnerable groups mentioned by the WHO without changing the factual meaning."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 0,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "ENV_008",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

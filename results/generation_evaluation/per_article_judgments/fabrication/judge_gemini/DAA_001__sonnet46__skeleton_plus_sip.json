@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "while hundreds of kilometres to the north, flooding at Darwin's main water source prompted a boil-water alert",
+      "why": "The source text does not specify the distance between Bundaberg and Darwin (which is actually over 2,000 kilometres, making 'hundreds' an understatement)."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Further upstream, the North Burnett Regional Council issued a flood emergency warning for Gayndah",
+      "why": "The source text does not state that Gayndah is upstream of Mundubbera. In reality, Gayndah is downstream, making this an invented and incorrect geographic link."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Katherine, a town further south in the Northern Territory",
+      "why": "The source text does not mention Katherine's geographic location relative to Darwin, although it is factually correct that it is further south."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 0,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 25,
+  "_meta": {
+    "article_id": "DAA_001",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

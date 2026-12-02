@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "a rural stretch of northeast Georgia still reckoning with the loss of four of its own",
+      "why": "Describing Barrow County as 'a rural stretch' is not supported by sources; characterization is embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The attack ranked among the deadliest school shootings of 2024",
+      "why": "Neither the scaffold nor the source article makes this comparative ranking claim."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the school and the surrounding area have struggled through the familiar but wrenching cycle of vigils, funerals and reopening",
+      "why": "Vigils, funerals, and reopening are not mentioned in the source or scaffold; narrative embellishment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "He is not expected to testify in his father's trial",
+      "why": "Neither source nor scaffold states whether Colt Gray will or won't testify; plausible inference but unsupported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "roughly an hour's drive northeast of Atlanta",
+      "why": "The source says 'northeast of Atlanta' but does not specify travel time; the hour estimate is added detail."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the eventual resolution of his case is likely to hinge on a different set of legal questions about culpability, intent and mental state",
+      "why": "Plausible legal inference but not stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Prosecutors will seek to convince jurors that a reasonable parent, possessed of the information Colin Gray had, would not have allowed a troubled teenager to possess a firearm",
+      "why": "This characterizes the prosecution's argument in language not found in sources; editorial framing."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The defense is expected to contest both the extent of what the father knew and whether his conduct...meets the legal thresholds",
+      "why": "Speculative characterization of defense strategy not stated in sources."
+    },
+    {
+      "category": "fabrication",
+      "claim": "some distance from Winder",
+      "why": "The source specifies Hall County is about 25 miles (40 km) away; 'some distance' is vague but not wrong. However, omitting the specific distance is not a fabrication per se."
+    },
+    {
+      "category": "embellishment",
+      "claim": "whether as neighbors of the victims, parents of Apalachee students, or members of a community that has absorbed the attack into its collective memory",
+      "why": "Narrative embellishment not found in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a case that has drawn national attention for seeking to hold a parent criminally responsible",
+      "why": "Source mentions similar cases nationally but doesn't explicitly say this case 'drew national attention'; reasonable but unsupported."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 8
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "CLJ_007",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

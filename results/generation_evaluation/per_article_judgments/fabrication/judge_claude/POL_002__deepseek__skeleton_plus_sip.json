@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "With the Welsh parliament elections two months away",
+      "why": "The scaffold says 'this spring' and 'May' but does not specify exactly two months away; this is an assumption about timing."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a potential Celtic alliance in the ongoing debate over the British constitution",
+      "why": "The phrase 'Celtic alliance' is not used in the source or scaffold; this is editorial embellishment."
+    },
+    {
+      "category": "fabrication",
+      "claim": "as ap Iorwerth noted, Plaid 'does not have the wealthy financial backers that Labour and Reform are said to have'",
+      "why": "The source does not attribute this observation to ap Iorwerth; it is the journalist's narration about volunteers shaking buckets."
+    },
+    {
+      "category": "embellishment",
+      "claim": "As the conference concluded",
+      "why": "Neither the scaffold nor the source article states the conference had concluded at the time of reporting."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a direct response to longstanding grievances over internal connectivity",
+      "why": "The express coach proposal is in the source, but characterizing it as a response to 'longstanding grievances' is inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a mix of pragmatic crisis management and longer-term nation-building",
+      "why": "Editorial characterization not found in source materials."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "POL_002",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

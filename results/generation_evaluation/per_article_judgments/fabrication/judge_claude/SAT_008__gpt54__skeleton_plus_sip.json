@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "labels meant to tell audiences that a product was made without AI",
+      "why": "Minor framing embellishment; source says 'products and services', not just 'a product'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Critics of weak certification, however, warn that a label without transparent standards can become little more than reassurance branding",
+      "why": "No source explicitly uses the term 'reassurance branding' or attributes this warning to 'critics'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "At one end are marks that function largely as declarations by the creator or publisher. At the other are paid certification systems trying to establish themselves as trusted third-party verifiers.",
+      "why": "This spectrum framing is a reasonable inference from the described range of labeling approaches, though not stated explicitly."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "What unites them is a belief that human origin itself is becoming a marketable attribute.",
+      "why": "Reasonable inference from Paul Yates's comments about 'economic premium' on human-made content, but not explicitly stated as unifying belief."
+    },
+    {
+      "category": "embellishment",
+      "claim": "while AI companies compete to make machine-generated content more widespread and more convincing, another set of organizations is competing to certify the opposite",
+      "why": "The 'race' framing and characterization of AI companies competing is editorial narration not in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "For publishers and readers alike, she argued, disclosure is becoming more important as the technology improves.",
+      "why": "The 'as the technology improves' clause is inferred but not directly stated by Dennys in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "SAT_008",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

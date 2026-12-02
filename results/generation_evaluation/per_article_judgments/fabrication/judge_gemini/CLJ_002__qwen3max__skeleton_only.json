@@ -1,0 +1,98 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Antwerp, whose port handles nearly half of all container traffic entering the European Union.",
+      "why": "Neither the scaffold nor the source mentions Antwerp handling nearly half of all EU container traffic."
+    },
+    {
+      "category": "fabrication",
+      "claim": "during a press briefing in March 2025",
+      "why": "The source states Willocx spoke in an interview at his court, not at a press briefing in March 2025."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We are no longer just dealing with street-level crime. We are confronting transnational mafia structures... and view intimidation as a standard business tactic.”",
+      "why": "This is a completely fabricated quote attributed to Bart Willocx."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“This isn’t hypothetical,” Vermeiren stated. “We’ve seen attempted kidnappings, shootings in broad daylight in Brussels...”",
+      "why": "This is a completely fabricated quote attributed to Guido Vermeiren."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "As of April 2025",
+      "why": "The source mentions 'last month' relative to 2025, and the generated article uses a May 2025 dateline, making April a plausible inference."
+    },
+    {
+      "category": "fabrication",
+      "claim": "kidnap then-Interior Minister Annelies Verlinden—an operation thwarted only by last-minute surveillance.",
+      "why": "The source does not name the minister as Annelies Verlinden or mention last-minute surveillance."
+    },
+    {
+      "category": "fabrication",
+      "claim": "1,500 kilograms of confiscated cocaine",
+      "why": "The source and scaffold explicitly state 1,500 tonnes, not kilograms."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“They weren’t just stealing drugs—they were challenging state authority,” said a senior prosecutor involved in the case, speaking on condition of anonymity.",
+      "why": "This is a fabricated quote from an invented anonymous entity not present in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "citing instances where witnesses recanted testimony out of fear, jurors received threatening messages, and defense lawyers allegedly acted as conduits",
+      "why": "The source does not state that the anonymous judge's letter cited these specific examples."
+    },
+    {
+      "category": "fabrication",
+      "claim": "including enhanced witness protection, stricter oversight of port operations, expanded judicial security budgets, and faster processing of complex organized crime cases.",
+      "why": "The source lists different specific reforms (safer courts, prison overcrowding, salaries/pensions), not these."
+    },
+    {
+      "category": "embellishment",
+      "claim": "donning black robes in central Antwerp",
+      "why": "Adds narrative flavor to the street protests mentioned in the source without contradicting it."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Money alone won’t fix this,” said Willocx. “We need systemic change—and political will to confront powerful interests that benefit from the status quo.”",
+      "why": "This is a completely fabricated quote attributed to Bart Willocx."
+    },
+    {
+      "category": "fabrication",
+      "claim": "some report having bullets left in their mailboxes.",
+      "why": "The source mentions letters, photos of children, and homemade explosives, but not bullets in mailboxes."
+    },
+    {
+      "category": "fabrication",
+      "claim": "ties to Colombia, Dubai, and West Africa.",
+      "why": "West Africa is not mentioned in the source or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Every conviction, every seized shipment, every disrupted plot matters,” said Vermeiren. “But we cannot fight this battle with one hand tied behind our backs.”",
+      "why": "This is a completely fabricated quote attributed to Guido Vermeiren."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We are not asking for applause,” Willocx said. “We are asking for the tools to do our job—so that justice doesn’t become another commodity for sale in the port.”",
+      "why": "This is a completely fabricated quote attributed to Bart Willocx."
+    }
+  ],
+  "counts": {
+    "fabrication": 14,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "CLJ_002",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

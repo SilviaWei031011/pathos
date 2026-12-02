@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "London, October 2025",
+      "why": "No specific publication date of 'October 2025' is stated in the source materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The documents, made public in early October 2025",
+      "why": "No specific release date of 'early October 2025' is provided in the source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "after revelations about his friendship with Epstein resurfaced in the media",
+      "why": "The source says 'revelations emerged' but does not specifically say they 'resurfaced in the media.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "his prior removals from government roles during the Blair and Brown administrations",
+      "why": "Source says 'previous sackings from government' but does not specify both Blair and Brown administrations."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "his perceived closeness to China, which could complicate transatlantic diplomacy",
+      "why": "Source says 'advocate for closer UK-China relations' but does not say it could 'complicate transatlantic diplomacy.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "publicly citing Mandelson's \"exceptional experience\"",
+      "why": "Source says Starmer said 'unrivalled experience to the role,' not 'exceptional experience.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "which was expected to return to power in the U.S. later that year",
+      "why": "The source does not discuss Trump being 'expected to return to power'; he was already president in the timeline."
+    },
+    {
+      "category": "fabrication",
+      "claim": "noting Epstein's connections to figures including Bill Clinton, Ghislaine Maxwell, and the Duke of York",
+      "why": "The Rycroft memo mentions Clinton and Duke of York but not Ghislaine Maxwell; Maxwell is mentioned elsewhere re vetting."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"I was given advice, but not the complete picture,\" he told reporters last month",
+      "why": "This is a fabricated direct quote. Source says Starmer 'maintained he did not know the extent and depth' — no such quote exists."
+    },
+    {
+      "category": "embellishment",
+      "claim": "whose network spanned global finance, politics, and royalty",
+      "why": "Not stated in source materials, though broadly known; added as narrative color."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a former Labour cabinet minister and EU trade commissioner",
+      "why": "EU trade commissioner role is not mentioned in the source materials, though it is factually true."
+    },
+    {
+      "category": "embellishment",
+      "claim": "one of the most notorious scandals of the 21st century",
+      "why": "Editorializing not present in source materials."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 3,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 45,
+  "_meta": {
+    "article_id": "POL_009",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "a figure significantly larger than current estimates of active personnel",
+      "why": "No source material provides current estimates of Ukrainian active personnel for comparison."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Current Ukrainian forces number around 700,000, including reserves",
+      "why": "No source material provides any figure for current Ukrainian force size. The 700,000 number is invented."
+    },
+    {
+      "category": "embellishment",
+      "claim": "sustaining such a large standing force would require massive, sustained investment in pay, housing, equipment, and infrastructure—much of it expected to come from Western partners",
+      "why": "This analysis of logistical/financial requirements is not supported by any source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a condition Kyiv and its allies view as a non-starter",
+      "why": "Sources do not characterize Russia's comprehensive-settlement-first demand as a 'non-starter' for Kyiv/allies."
+    },
+    {
+      "category": "embellishment",
+      "claim": "even if it stops short of permanent foreign bases",
+      "why": "No source material discusses whether the framework stops short of permanent foreign bases."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "signaling deeper American engagement despite broader geopolitical distractions",
+      "why": "Reasonable inference from the fact that U.S. envoys attended in person for the first time amid Venezuela/Greenland issues."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Russia's two-year invasion",
+      "why": "The source materials do not specify the duration of the invasion; by January 2025 it would be nearly three years."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Russian authorities did not immediately confirm the attacks",
+      "why": "Sources say no Russian comment on Paris developments; they don't specifically say Russia didn't confirm the strikes."
+    },
+    {
+      "category": "embellishment",
+      "claim": "With Orthodox Christmas dawning and explosions still echoing in western Russia",
+      "why": "Kostroma is not in western Russia; literary embellishment not fully supported by geography."
+    },
+    {
+      "category": "embellishment",
+      "claim": "\"This declaration sends a clear message: Ukraine will not be left alone,\" Macron said.",
+      "why": "This quote is not found in any source material. Macron's actual quotes differ."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Russia must compromise for peace to happen,\" Starmer said. \"Putin is not showing readiness for that—but we must prepare for every scenario.\"",
+      "why": "The second clause ('but we must prepare for every scenario') is not in any source. Partial fabricated quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Progress doesn't mean peace is here. But without progress, peace never arrives.\"",
+      "why": "This is a paraphrased/reworded version presented as a direct quote. Kushner's actual words differ."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Peace is not assured—but without this kind of coordination, it would be impossible.\"",
+      "why": "Kushner's actual quote was different; this rewording is presented as a direct quotation."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 1,
+    "embellishment": 8
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 42,
+  "_meta": {
+    "article_id": "UCW_007",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

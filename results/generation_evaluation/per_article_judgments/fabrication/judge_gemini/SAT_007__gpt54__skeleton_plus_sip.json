@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "In principle, the new model is meant to clarify how public money is used.",
+      "why": "The source materials state the new system aims to drive economic growth, but do not explicitly say it was meant to clarify how public money is used."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Researchers are warning of... weakened confidence in whether the UK can still offer stable support for long-horizon scientific work.",
+      "why": "While not explicitly stated as 'weakened confidence', it is a highly plausible inference from scientists warning of 'existential threats' and 'catastrophic' cuts."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "For fields that rely on decades-long planning and multinational collaboration, temporary funding gaps can have lasting consequences.",
+      "why": "A plausible journalistic synthesis of the facts that these are long-term international projects and that current funding cuts are causing researchers to leave."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "SAT_007",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

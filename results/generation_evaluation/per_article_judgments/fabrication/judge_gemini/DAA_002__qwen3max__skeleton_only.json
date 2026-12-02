@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "The affected building, situated on Gordon Street... stands in close proximity to several historically significant structures, including the Category A–listed Central Hotel",
+      "why": "Neither Gordon Street nor the Central Hotel are mentioned in the provided source text or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Niall Murphy described the fire as a 'sobering reminder' and said 'When they’re vacant or repurposed without adequate safety upgrades, they become ticking time bombs.'",
+      "why": "This is a completely fabricated quote. The source provides different quotes for Murphy."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Rory Olcayto noted 'We’ve seen too many near-misses in recent years' and said Glasgow's legacy 'requires proactive stewardship, not just reactive crisis management.'",
+      "why": "These are fabricated quotes not found in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Paul Sweeney said 'This fire didn’t result in loss of life, but we can’t rely on luck forever' and called for 'mandatory retrofitting standards'.",
+      "why": "This is a fabricated quote. The source only states he called for stricter safety protocols."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Prof Guillermo Rein said lithium-ion fires 'burn at extremely high temperatures, which can compromise structural integrity quickly.'",
+      "why": "This is a fabricated quote. The source quote from Rein does not mention compromising structural integrity."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Rory Olcayto observed, 'The absence of tragedy today shouldn’t obscure the warning signs. Next time, we might not be so fortunate.'",
+      "why": "This is another fabricated quote attributed to Olcayto."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Commuters passing through Central Station on Monday morning glanced upward at the soot-streaked windows and boarded trains beneath skies still faintly hazy...",
+      "why": "Narrative flavor and scene-setting that is not supported by the source text."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "critical transport operations at Glasgow Central were unaffected.",
+      "why": "A plausible deduction since the source mentions no station closures or transport disruptions, though not explicitly stated."
+    }
+  ],
+  "counts": {
+    "fabrication": 6,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "DAA_002",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "\"We have commitments from all over the world,\" Trump told participants",
+      "why": "This specific quote is not found in the source article. The scaffold and source contain different Trump quotes."
+    },
+    {
+      "category": "embellishment",
+      "claim": "significant portions of the city sit closer to Israeli-controlled access routes and because reconstruction there could, in theory, allow displaced residents to return",
+      "why": "The rationale for choosing Rafah is not stated in the source or scaffold; this is invented reasoning."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Several of those governments — notably Saudi Arabia, Qatar and the UAE — have been central to behind-the-scenes negotiations over post-war governance in Gaza",
+      "why": "Neither the source nor scaffold mentions these countries' behind-the-scenes negotiation roles specifically."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Rubio, who has been one of the administration's leading voices on the plan, helped shepherd foreign delegations through the day's proceedings",
+      "why": "The source says Rubio spoke but does not describe him 'shepherding' delegations through proceedings."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Netanyahu and Foreign Minister Gideon Saar represented Israel's position [at the meeting]",
+      "why": "Source says Netanyahu spoke at a dusty army base in southern Israel, not at the Board of Peace meeting in Washington."
+    },
+    {
+      "category": "embellishment",
+      "claim": "basic services are degraded, and aid delivery continues to strain against the realities on the ground",
+      "why": "Source mentions fragile humanitarian situation but not specifically degraded basic services or strained aid delivery."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The juxtaposition was striking: even as Trump celebrated a diplomatic coalition assembled to stabilize Gaza, he telegraphed the possibility of a new military confrontation",
+      "why": "Editorial commentary/narration not present in source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a Congress that has shown appetite for scrutiny of overseas spending",
+      "why": "Source only says congressional authorization is needed; does not characterize Congress's appetite for scrutiny."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a territory where Hamas has held power for nearly two decades",
+      "why": "True factual background but not stated in source or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "negotiated after two years of devastating war in the enclave — was moving from diplomacy to implementation",
+      "why": "Characterization of 'moving from diplomacy to implementation' is not stated in source."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 3,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 25,
+  "_meta": {
+    "article_id": "UCW_005",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

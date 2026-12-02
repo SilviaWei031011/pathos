@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "That record-breaking heat in 2024 was amplified by lingering El Niño conditions... NOAA noted.",
+      "why": "The source states 2024 heat was amplified by El Niño and climate change, but does not attribute this specific observation to NOAA."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“What we do know is that when El Niño occurs on top of a warming baseline, its impacts are magnified,” said a NOAA spokesperson. “The 2023–2024 El Niño contributed significantly to record global temperatures, even though it was not among the strongest on instrumental record.”",
+      "why": "This is a completely invented quote attributed to a NOAA spokesperson, containing details not present in the source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "even during the current La Niña, global temperatures remain exceptionally high due to the accumulated heat trapped by rising carbon dioxide levels.",
+      "why": "A plausible inference derived from the source's mention of long-term human-caused climate change driving record heat."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "La Niña typically brings... increased rainfall to Indonesia, northern Australia...",
+      "why": "The source mentions 'parts of Australia'; specifying 'northern Australia' is a plausible geographical inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "they inform seasonal forecasting and preparedness efforts across sectors from agriculture to energy.",
+      "why": "Adds narrative flavor about how weather tendencies are used for preparedness, which is not explicitly in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Early warning systems, adaptive agricultural practices, and resilient infrastructure are increasingly vital...",
+      "why": "Adds flavor about specific adaptation and preparedness strategies not mentioned in the source text."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 75,
+  "_meta": {
+    "article_id": "ENV_009",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

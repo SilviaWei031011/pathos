@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "On a cold night in a dilapidated theatre... The atmosphere at the pier underscored the momentum Lowe hopes to harness",
+      "why": "The article adds narrative about 'atmosphere' and 'momentum' not directly stated in sources, though the scaffold mentions hundreds attended."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "A merger between Habib's faction and Lowe's newly nationalized movement could consolidate a formidable bloc of activists and voters disillusioned with Farage's leadership",
+      "why": "Plausible inference from the source material about merger discussions and Reform defections, but not explicitly stated."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Advance UK's willingness to publicly entertain a merger suggests a recognition that a fragmented hard-right vote will struggle to win seats under Britain's first-past-the-post electoral system",
+      "why": "Reasonable inference but not stated in sources; the source discusses vote-splitting but doesn't attribute this reasoning to Advance UK."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Musk's intervention on his platform provides Lowe with immense digital visibility and underscores the international interest in Britain's shifting populist right",
+      "why": "Editorial commentary not directly supported by source material, though Musk's repost is confirmed."
+    },
+    {
+      "category": "fabrication",
+      "claim": "illustrating the institutional leakage Farage's party is currently experiencing",
+      "why": "Bowtell attended the event but the article doesn't say she 'openly backed Lowe's new venture' as a party member; she expressed interest in independents."
+    },
+    {
+      "category": "embellishment",
+      "claim": "dismissing the long-term electoral threat posed by Lowe's splinter group",
+      "why": "Reform sources said they'd win again, but 'dismissing the long-term electoral threat' is editorial characterization."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Buckley's performance will serve as a crucial real-world stress test... If Buckley manages to capture a significant share of the vote, it may accelerate efforts to unite the factions",
+      "why": "Speculative analysis not in sources, though the byelection is identified as an early test."
+    },
+    {
+      "category": "fabrication",
+      "claim": "even as he builds a populist alternative from bases in Great Yarmouth and Crowborough",
+      "why": "Crowborough is mentioned only re: Advance UK protest flags, not as a base for Lowe's movement."
+    },
+    {
+      "category": "embellishment",
+      "claim": "This dual approach—stoking grassroots populism on the coast while collaborating with Conservative lawmakers in London—paints a picture of a highly calculated political operation",
+      "why": "Editorial characterization not supported by source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "drew a diverse coalition of right-wing figures",
+      "why": "The word 'diverse' adds editorial flavor; the source describes the attendees but doesn't characterize them as a 'diverse coalition.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The defection of key personnel and supporters is already underway",
+      "why": "Sources describe individual departures but don't characterize a systematic 'defection' of 'key personnel.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "bringing a degree of cultural recognition and traditional anti-establishment sentiment to the project",
+      "why": "Editorial characterization of Bannatyne and Cleese's support not in sources."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 4,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 22,
+  "_meta": {
+    "article_id": "POL_004",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "as her train pulled away from London",
+      "why": "The source does not specify when during the journey the suitcase fell; it says 'on the way home to Cardiff'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "she had no way of knowing the blow would save her life",
+      "why": "Narrative framing not present in source material; the source doesn't characterize the accident as 'saving her life'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"In a strange way, it explained a lot,\" she has since told followers on Instagram",
+      "why": "This is not a direct quote from the source. The source quotes her differently about the discovery explaining her symptoms."
+    },
+    {
+      "category": "embellishment",
+      "claim": "She will now have scans every three months for the rest of her life",
+      "why": "Source says 'every three months' but does not specify 'for the rest of her life'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Zak, had private healthcare cover through his work",
+      "why": "Source says 'Zak's healthcare cover' but does not specify it was through his work; this is a plausible inference."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "That final decision will shape access not only in Wales but across England and Northern Ireland",
+      "why": "Reasonable inference from the fact that NICE guidance applies to Wales, England, and Northern Ireland, though not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a drug available in Glasgow is not routinely available in Cardiff, Belfast or London",
+      "why": "Specific cities used for rhetorical effect; source discusses countries/regions, not specific cities in this context."
+    },
+    {
+      "category": "embellishment",
+      "claim": "not a schedule",
+      "why": "Editorial characterization not in the source material."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "HEA_008",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

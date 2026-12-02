@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "a patchwork that has remained broadly untouched for more than half a century",
+      "why": "The source says 'since the police was founded two centuries ago' per Mahmood's framing; 'half a century' is unsupported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "from organised retail theft to moped-enabled street robbery",
+      "why": "Moped-enabled street robbery is not mentioned in the source article or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "particularly in the Metropolitan Police under Commissioner Sir Mark Rowley",
+      "why": "The source mentions Met scandals but does not single out Rowley's tenure as the period that battered confidence; Rowley is described as supporting the reforms."
+    },
+    {
+      "category": "embellishment",
+      "claim": "notably the right to strike",
+      "why": "The source says 'industrial rights' but does not specifically mention the right to strike."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Conservative spokespeople have pressed ministers to produce the research showing that consolidation improves operational outcomes",
+      "why": "The source says Conservatives questioned the evidence, but 'pressed ministers to produce the research' is not stated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "only to collapse in the face of resistance from chief constables, local politicians and parts of the public",
+      "why": "Source says 'some forces, opposition politicians'; 'chief constables' and 'parts of the public' are not mentioned as sources of resistance."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Scotland took a different path, consolidating its eight regional forces into a single national body, Police Scotland, in 2013",
+      "why": "The source mentions Scotland's merger of eight forces but does not name 'Police Scotland' or give the year 2013, though both are factually correct."
+    },
+    {
+      "category": "embellishment",
+      "claim": "reforms of this scale have historically run into turbulence in the House of Lords",
+      "why": "The source mentions a 'long journey through Parliament' but does not specifically mention the House of Lords."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Officers are overworked and under-supported",
+      "why": "This is presented as a direct quote from the federation but does not appear in the source; the actual quote uses different wording."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Morale, it says, is at a historic low",
+      "why": "The source mentions low morale but does not describe it as 'historic low'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "particularly in large metropolitan areas such as the West Midlands where force identity and local accountability are closely guarded",
+      "why": "West Midlands is mentioned in the source re: scandals, but 'force identity closely guarded' is inferred, not stated."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 2,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 28,
+  "_meta": {
+    "article_id": "CLJ_009",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“The water came so fast we had no time to save anything,” said Tomaz Antonio Mlau... “We lost our tools, our home, everything.”",
+      "why": "This is a fabricated quote. The source provides different quotes from Mlau regarding his evacuation and belongings."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Francisco Fernando Chivindzi... “My fields are underwater. Even if the rain stops today, it will take months before I can plant again—if ever.”",
+      "why": "This quote is entirely invented. The source contains different quotes from Chivindzi about losing his belongings and livestock."
+    },
+    {
+      "category": "embellishment",
+      "claim": "While South African authorities have not confirmed any recent discharges",
+      "why": "The source mentions worries about discharges from a South African dam, but does not state whether authorities have confirmed them or not."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The supply chain is broken,” said João Matlombe... “Until the waters recede and roads are cleared, we cannot guarantee consistent delivery of goods...”",
+      "why": "This is a fabricated quote. The source only paraphrases Matlombe explaining that the N1 highway was flooded."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Using boats and helicopters, they are working alongside Mozambican emergency personnel",
+      "why": "The use of helicopters is not mentioned in the provided text, only boats."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We are grateful for the support, but the situation is overwhelming,” Sidat said. “We still have people cut off, and our resources are stretched thin.”",
+      "why": "This is a fabricated quote attributed to Mayor Sidat."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“People are sharing what little they have, but it’s not sustainable.” (attributed to Aninha Vicente Mivinga)",
+      "why": "This is a fabricated quote. Mivinga's actual quotes in the source describe the lack of food and her children sleeping hungry."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Children’s education is important, but so is their immediate safety and shelter,” Tovela said. “We must balance both priorities.”",
+      "why": "This is a fabricated quote attributed to Education Minister Samaria Tovela."
+    },
+    {
+      "category": "embellishment",
+      "claim": "if tropical systems develop in the Indian Ocean",
+      "why": "The source does not mention warnings about tropical systems developing in the Indian Ocean."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Mozambique... has faced repeated disasters in recent years, including Cyclones Idai and Kenneth in 2019, which killed more than 600 people...",
+      "why": "This historical context about Cyclones Idai and Kenneth is external knowledge not supported by the provided source text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Humanitarian organizations are mobilizing food, clean water, and medical supplies",
+      "why": "The mobilization of clean water and medical supplies by humanitarian organizations is not mentioned in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We just want to go home,” said Chivindzi. “But right now, home is under water.”",
+      "why": "This is a fabricated quote. In the source, Chivindzi says, 'We'll restart life from scratch.'"
+    }
+  ],
+  "counts": {
+    "fabrication": 7,
+    "reasonable_inference": 0,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "DAA_006",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

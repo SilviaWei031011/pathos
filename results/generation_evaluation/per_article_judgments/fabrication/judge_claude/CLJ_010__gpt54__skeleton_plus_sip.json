@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "The move does not kill the legislation, but it is widely seen as a setback",
+      "why": "\"widely seen as a setback\" is a reasonable inference from the sources but not explicitly stated in those terms."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Supporters view the maneuver as an attempt to use parliamentary procedure to run down the clock",
+      "why": "Reasonable inference from the concern about timing and elections, but not explicitly stated in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a measure suspended between momentum and obstruction",
+      "why": "Narrative flourish not directly supported by source material, though not contradicted."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Whether that wider debate leads to passage or becomes the mechanism that stalls the bill may depend less on the principle at issue than on the shrinking time left in the parliamentary calendar",
+      "why": "Editorial/analytical embellishment not found in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "even if Jorge is still below the proposed minimum age of 14",
+      "why": "Reasonable inference since Jorge is 10, but this specific framing is not in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "one of the most divisive social-policy fights in Spain",
+      "why": "Characterization not explicitly stated in source materials, though plausible from context."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The controversy has sharpened scrutiny of any legislation touching on sex, gender and criminal law",
+      "why": "Reasonable inference from Claveria's comments about caution, but not explicitly stated this broadly."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 4,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "CLJ_010",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

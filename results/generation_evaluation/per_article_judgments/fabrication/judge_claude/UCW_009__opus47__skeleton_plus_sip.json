@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Europe's self-styled 'Big Three'",
+      "why": "The source says 'The continent's Big Three' without 'self-styled' — the characterization as self-styled is added editorial color."
+    },
+    {
+      "category": "embellishment",
+      "claim": "places British territory directly in the machinery of the campaign",
+      "why": "Dramatic phrasing not found in source materials; embellishes the factual claim about base usage."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "where personnel were affected by the attack",
+      "why": "The scaffold's affected_people section mentions personnel at the French base were affected, so this is supported by scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "an orderly and credible political transition in Iran",
+      "why": "The word 'orderly' is not in von der Leyen's statement in either the source or scaffold. Source says 'A credible transition in Iran is urgently needed.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Russia's war in Ukraine, now into its fourth year",
+      "why": "The source says the full-scale invasion began four years ago, so 'fourth year' is a reasonable inference, though technically it would be the fifth year."
+    },
+    {
+      "category": "embellishment",
+      "claim": "have quietly approached France",
+      "why": "The word 'quietly' is not in the source; the source says they 'directly approached France' — 'quietly' adds unsupported connotation."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a recurring lesson",
+      "why": "Editorial framing not present in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the latest and perhaps most revealing test",
+      "why": "Evaluative language not found in source materials."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "UCW_009",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

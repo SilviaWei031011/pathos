@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "a kitchen stocked with ingredients that did not easily suggest a plan",
+      "why": "The source says she asked ChatGPT to plan meals 'with what she had in the pantry' but doesn't say ingredients didn't easily suggest a plan."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The result, she said, felt transformative in its simplicity",
+      "why": "Source says her 'most transformative AI moment' happened in the kitchen; calling it 'transformative in its simplicity' is a reasonable paraphrase."
+    },
+    {
+      "category": "embellishment",
+      "claim": "giving structure to a task that might otherwise have consumed time and mental energy",
+      "why": "Plausible inference from the source but not directly stated by Durbha."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Some suggestions did not fit Indian preferences or context",
+      "why": "Source describes cucumber/salad incident; this is a fair generalization of that anecdote."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Small decisions, repeated across a week, can create a persistent mental burden",
+      "why": "Not directly stated by any source; editorial narration expanding on Bhasin's point about cumulative stress."
+    },
+    {
+      "category": "embellishment",
+      "claim": "A user asking for help with...a travel plan or a meal plan tied to allergies may be entering identifiable personal data",
+      "why": "Travel plans and allergies are not mentioned in the source material; these are invented examples of sensitive data."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For the women interviewed, the promise of AI was not that it solved everything. It was that it took enough off their minds to make the rest feel more manageable.",
+      "why": "Editorial summary/narration not directly stated by any interviewee, though consistent with their sentiments."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the personal or domestic-use exemption no longer applies in the same way",
+      "why": "Singh's actual quote says 'that exemption doesn't apply anymore' — 'in the same way' softens it slightly but is a fair paraphrase."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 5
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "SAT_010",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

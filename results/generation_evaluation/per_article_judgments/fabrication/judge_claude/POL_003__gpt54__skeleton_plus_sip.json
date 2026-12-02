@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The results, settled Tuesday night and into Wednesday",
+      "why": "The scaffold says primary was Tuesday and concession Wednesday, but 'settled Tuesday night and into Wednesday' adds timing detail not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "entrenched systems of economic and social hierarchy",
+      "why": "Source says 'top versus bottom'; 'entrenched systems' is an embellishment of the scaffold's 'economic and social hierarchy' language."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The materials provided do not include a confirming explanation from CBS",
+      "why": "This is a meta-commentary accurately reflecting the scaffold's dispute note; reasonable editorial transparency."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Democrats chose the candidate who most explicitly argued for expanding the map rather than simply maximizing partisan intensity",
+      "why": "Analytical framing not directly stated in sources but consistent with the facts provided."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Republicans, meanwhile, did not hand victory to the candidate most closely identified with the party's most combative Trump-aligned instincts, but neither did they reject him; they postponed the decision",
+      "why": "Reasonable editorial inference from the runoff outcome described in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Crockett's campaign was also shadowed by controversy",
+      "why": "'Shadowed' is narrative embellishment; sources describe the incident but don't characterize its overall effect on the campaign this way."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 5,
+  "_meta": {
+    "article_id": "POL_003",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

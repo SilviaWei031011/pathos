@@ -1,0 +1,28 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Franklin’s omission from the Nobel was sharpened by the fact that she died in 1958, before the prize was awarded.",
+      "why": "The sources state Franklin died in 1958 but do not mention when the Nobel Prize was awarded or that her death preceded the award."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Reporting materials say his support for the human gene project was motivated in part by the hospitalization of his son...",
+      "why": "The article inappropriately references the prompt's internal JSON structure ('reporting materials') as a journalistic source."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 0,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "SAT_002",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "source_quotes": [
+    {
+      "quote": "some cases of British nationals unaccounted for",
+      "handling": "converted_indirect",
+      "note": "Paraphrased into indirect speech without direct quotation marks"
+    },
+    {
+      "quote": "who may have been caught up in the terrible events",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'who may have been affected' without quotes"
+    },
+    {
+      "quote": "It is a very slow process because thousands and thousands of people are missing...",
+      "handling": "converted_indirect",
+      "note": "Partially paraphrased; 'thousands and thousands' kept in quotes but rest converted to indirect"
+    },
+    {
+      "quote": "It will be some time before there is some clarity on the whereabouts of some people unaccounted for.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'identifying missing people will take time'"
+    },
+    {
+      "quote": "but clearly at any time there are a lot of British people travelling around in Japan",
+      "handling": "converted_indirect",
+      "note": "Converted to indirect speech about some individuals travelling"
+    },
+    {
+      "quote": "That's why our ambassador and British staff are on the ground...",
+      "handling": "omitted",
+      "note": "This extended quote from Hague about embassy staff and Sendai is not directly reproduced"
+    },
+    {
+      "quote": "So we are trying to establish how many British people are unaccounted for...",
+      "handling": "converted_indirect",
+      "note": "Converted to indirect paraphrase about urging Britons to report safe"
+    },
+    {
+      "quote": "Of course, it often turns out that people have been travelling and not got in touch...",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'some individuals may simply be travelling and unable to make contact'"
+    },
+    {
+      "quote": "They are youngish students - they need help",
+      "handling": "omitted",
+      "note": "Not present in the generated article"
+    },
+    {
+      "quote": "Alice called us, but still the British embassy had no idea where they were even though we tried to tell them.",
+      "handling": "omitted",
+      "note": "Not present in the generated article"
+    },
+    {
+      "quote": "Unless you are missing and presumed dead, they are not interested.",
+      "handling": "preserved_direct",
+      "note": "Preserved with correct attribution to Rosie Caffyn"
+    },
+    {
+      "quote": "around the clock",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'operating continuously'"
+    },
+    {
+      "quote": "[reference text withheld: 28 words, sha256 519cd91881cfefaa8d7fec20408b99703a8858e92a051fa78b08b65ab73c40b5]",
+      "handling": "altered",
+      "note": "Reworded significantly: 'We will move quickly to locations where there is still a realistic chance...'"
+    },
+    {
+      "quote": "main element",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'main swath of tsunami destruction'"
+    }
+  ],
+  "invented_quotes": [
+    {
+      "quote": "We will move quickly to locations where there is still a realistic chance of finding survivors and continue until those prospects are gone",
+      "why_flagged": "Significantly reworded from Crook's actual quote but presented in quotation marks as direct speech"
+    }
+  ],
+  "counts": {
+    "preserved_direct": 1,
+    "converted_indirect": 9,
+    "omitted": 3,
+    "altered": 1,
+    "invented": 1
+  },
+  "_meta": {
+    "article_id": "DAA_007",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "quotation"
+  }
+}

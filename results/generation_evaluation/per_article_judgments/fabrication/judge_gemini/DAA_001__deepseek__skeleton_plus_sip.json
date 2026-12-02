@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“rivers right across much of Queensland are still high and will remain high for some time because of the amount of water that’s already fallen.”",
+      "why": "Converts an indirect BoM statement into a direct quote and misattributes it to Daniel Hayes."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“A large part of Queensland is already flooding and most of the rest of the state remains under flood watch… some places that aren’t flooding yet could still move into flood.”",
+      "why": "Converts indirect speech from the scaffold into a direct quote, altering the exact wording from the human source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“This volume of water we haven’t seen there before.”",
+      "why": "Converts indirect speech into a direct quote, altering the exact wording from the human source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Please prioritise your safety, follow the flood warnings and updates from authorities, and never drive through floodwaters,”",
+      "why": "Converts indirect speech from the scaffold into a fabricated direct quote by Anthony Albanese."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Daniel Hayes, a senior bureau official",
+      "why": "The source materials do not state that Daniel Hayes is a 'senior' official, only that he is a representative or official."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 0,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "DAA_001",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

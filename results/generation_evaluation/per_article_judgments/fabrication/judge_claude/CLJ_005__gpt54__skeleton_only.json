@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "a trial saturated with evidence of his financial crimes",
+      "why": "\"Saturated\" is editorializing not directly supported by the source, though extensive financial evidence is documented."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Her guilty plea was not for jury tampering in Murdaugh's murder trial",
+      "why": "The source says Hill pled guilty for showing sealed exhibits to a reporter and lying about it, not jury tampering. This is a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "whose criminal cases have exposed both personal misconduct and institutional failures",
+      "why": "\"Institutional failures\" is editorial characterization not explicitly stated in the source article."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "It could uphold the convictions, order a new trial, or address one or both of the issues in a narrower way",
+      "why": "Possible outcomes are not discussed in the source but are a reasonable legal inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The justices' questions suggested they are not treating the appeal as routine",
+      "why": "Editorial characterization not directly stated in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a charged with safeguarding the integrity of the proceedings",
+      "why": "Characterization of the clerk's role not explicitly stated in the source, though reasonable."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "CLJ_005",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

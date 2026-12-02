@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "As missiles and drones crossed the skies of the Middle East",
+      "why": "Dramatic narration not directly stated in sources; sources mention missile/drone capabilities but not this specific imagery."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a stance consistent with the close defence relationship Britain has maintained with Washington since Brexit",
+      "why": "The source doesn't link UK's decision to post-Brexit defence alignment; this is editorial inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a direct provocation that left Paris with little choice but to respond with a visible show of force",
+      "why": "Characterizing it as leaving 'little choice' is editorial narration not in the sources."
+    },
+    {
+      "category": "fabrication",
+      "claim": "one NATO member had effectively told another that it would not be a staging ground for this conflict",
+      "why": "The source does not frame Spain's action as one NATO member telling another; Spain's NATO membership context is present but this specific framing is added."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The EU has no unified military command, no single foreign policy with binding force, and no mechanism to compel member states to align their responses",
+      "why": "Not stated in sources but is a well-known factual description of EU structure; reasonable inference from coordination failures described."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Governments that had not anticipated this scenario were now racing to assess the potential scale of the economic fallout",
+      "why": "Source says governments 'worry' about impact; 'had not anticipated' and 'racing' are embellishments."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The continent's governments have different legal interpretations of the strikes",
+      "why": "Source says Big Three stopped short of questioning legality while Spain called it outside international law; 'different legal interpretations' is a slight embellishment of this contrast."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The United Kingdom, no longer an EU member, has aligned closely with the United States",
+      "why": "Supported by the base-sharing agreement but 'aligned closely' is an inference beyond what's explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Their economies are absorbing the early shocks of a war that could widen",
+      "why": "Source mentions rising gas prices but 'early shocks of a war that could widen' is editorial embellishment."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 3,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "UCW_009",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

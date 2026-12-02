@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "merging eight separate forces into a single Police Scotland",
+      "why": "The specific name 'Police Scotland' is not in the source text, though it is factually correct external knowledge based on the Scottish merger mentioned."
+    },
+    {
+      "category": "embellishment",
+      "claim": "resistance from forces, local politicians, and communities protective of their local constabularies",
+      "why": "The source mentions objections from forces and opposition politicians, but does not explicitly mention communities protecting local constabularies."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Officers would be required to demonstrate ongoing fitness to practise",
+      "why": "The source mentions renewing licences like doctors or lawyers, but does not explicitly use the specific medical/legal phrase 'fitness to practise'."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "CLJ_009",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "lead_type": "soft",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": false,
+    "where": true,
+    "why": true,
+    "how": true
+  },
+  "matches_human_lead_type": false,
+  "differences_vs_human": "Generated lead is much longer (3 sentences vs 1), uses more descriptive/narrative tone, lacks temporal context ('more than 50 years'), omits 'when' element, and reads more like a feature than a hard news lead.",
+  "quality_0_to_100": 52,
+  "notes": "Overly verbose and descriptive for a news lead. Buries the key significance (first crewed Moon mission in 50+ years). Too many sentences.",
+  "_meta": {
+    "article_id": "SAT_009",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "chair of the Permanent Subcommittee on Investigations",
+      "why": "The specific name of the subcommittee is not mentioned in the source or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Michigan’s Henry Ford Health system",
+      "why": "The location 'Michigan' is not provided in the source or scaffold, though it is factually accurate."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The authors of this study have been terrified to come forward,” Siri said",
+      "why": "This is a fabricated quote not found in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "testified that the study was methodologically “unreliable”",
+      "why": "The source quotes Scott saying the study was 'fundamentally flawed', not 'unreliable'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“You have more opportunity to be diagnosed,” Dr. Scott stated.",
+      "why": "This is a fabricated quote not found in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "stating it “was not published because it failed to meet the organization’s scientific standards for publication.”",
+      "why": "This is a fabricated quote. The source provides a different exact quote from Henry Ford Health."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The institution reiterated that “vaccines are safe, effective, and our best defense against the spread of dangerous infectious diseases.”",
+      "why": "This is a fabricated quote. The source provides a different exact quote regarding vaccine safety."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“This is the largest study ever done on this topic,” Dr. Scott said... “It should give parents tremendous reassurance.”",
+      "why": "These quotes attributed to Dr. Scott are completely fabricated and not in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Senator Johnson questioned why there was more focus on measles outbreaks than on other causes of child death.",
+      "why": "This specific question or claim by Senator Johnson is not in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“This hearing… will be used as a megaphone for misinformation that is literally causing death and disease,” he [Blumenthal] said.",
+      "why": "This quote attributed to Senator Blumenthal is completely fabricated."
+    }
+  ],
+  "counts": {
+    "fabrication": 9,
+    "reasonable_inference": 0,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "HEA_002",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

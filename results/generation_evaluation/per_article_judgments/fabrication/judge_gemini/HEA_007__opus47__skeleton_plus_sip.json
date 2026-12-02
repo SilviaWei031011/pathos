@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Grocery aisles now feature protein-enhanced cereals, pastas, drinks and snacks",
+      "why": "The source mentions protein-enhanced products but does not specifically list cereals, pastas, drinks, and snacks."
+    },
+    {
+      "category": "embellishment",
+      "claim": "bodyweight exercises such as push-ups, squats and lunges",
+      "why": "The source mentions calisthenics and bodyweight workouts but does not specifically list push-ups, squats, and lunges."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "hydration and rest will do",
+      "why": "The source mentions getting vitamins in pill form instead of IV therapy for overindulging; hydration and rest is a plausible inference for recovery."
+    },
+    {
+      "category": "embellishment",
+      "claim": "risk turning normal physiological fluctuations into sources of anxiety",
+      "why": "The source notes CGMs are unnecessary for non-diabetics, but does not specifically mention they cause anxiety over normal physiological fluctuations."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "HEA_007",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

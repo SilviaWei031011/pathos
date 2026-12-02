@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "launching a high-stakes legal bid",
+      "why": "Stylistic narration adding dramatic flair not explicitly stated in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "sprawling legal and criminal saga",
+      "why": "Flavorful description of the case's history that goes slightly beyond the provided facts."
+    },
+    {
+      "category": "embellishment",
+      "claim": "pushed back aggressively against the defense's narrative",
+      "why": "The word 'aggressively' adds a dramatic characterization of the prosecutor's arguments not found in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "financial evidence was used to paper over holes in the state's case",
+      "why": "A colorful phrasing to describe the defense's argument regarding the lack of physical evidence."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 0,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "CLJ_005",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

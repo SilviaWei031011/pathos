@@ -1,0 +1,383 @@
+{
+  "article_id": "HEA_002",
+  "judge_assessment": "both_partly_right",
+  "final_verdict": "minor_fixes",
+  "applied_fixes": [
+    {
+      "target_file": "event_skeleton",
+      "target_field": "date_or_period",
+      "issue": "The phrase 'reported in September 2025' is not stated in the cleaned article text. Only 'Tuesday' and '2025' (from CDC data and measles deaths) are present.",
+      "action": "custom_fix",
+      "final_value": "Tuesday (exact date not specified in article); events discussed span 2020–2025"
+    },
+    {
+      "target_file": "shared_information_package",
+      "target_field": "reporting_materials.timeline[7]",
+      "issue": "The entry for '12 September 2025' about an article amendment is not present in the cleaned source article and constitutes hallucinated information.",
+      "action": "apply_claude_fix",
+      "final_value": "__REMOVE__"
+    },
+    {
+      "target_file": "shared_information_package",
+      "target_field": "reporting_materials.timeline[8]",
+      "issue": "The entry for '23 September 2025' about an article amendment is not present in the cleaned source article and constitutes hallucinated information.",
+      "action": "apply_claude_fix",
+      "final_value": "__REMOVE__"
+    }
+  ],
+  "revised_extraction": {
+    "event_skeleton": {
+      "event_id": "HEA_002",
+      "topic": "Health",
+      "headline_event": "A US Senate subcommittee hearing focused on vaccine skepticism centered on claims about an unpublished 2020 study of vaccinated and unvaccinated children, while other witnesses challenged the study's validity and cited published research finding no increased risk from childhood vaccines.",
+      "date_or_period": "Tuesday (exact date not specified in article); events discussed span 2020–2025",
+      "primary_location": "US Congress",
+      "secondary_locations": [
+        "United States",
+        "Denmark"
+      ],
+      "core_actors": [
+        "Senator Ron Johnson, chair of the hearing subcommittee",
+        "Aaron Siri, lawyer and hearing witness",
+        "Marcus Zervos, lead author of the unpublished study and Henry Ford Health researcher",
+        "Henry Ford Health, healthcare and research institution",
+        "Jake Scott, clinical associate professor of infectious diseases at Stanford and hearing witness",
+        "Informed Consent Action Network, anti-vaccination nonprofit",
+        "Senator Richard Blumenthal, ranking member of the hearing subcommittee",
+        "Toby Rogers, fellow at the Brownstone Institute and hearing witness",
+        "Centers for Disease Control and Prevention, US public health agency"
+      ],
+      "trigger": "A congressional hearing was convened to examine alleged corruption in vaccine science and its effect on public views and policy.",
+      "key_developments": [
+        "The hearing centered on an unpublished study completed in 2020 that compared chronic illnesses in vaccinated and unvaccinated children and has never been submitted for publication or publicly released.",
+        "Ron Johnson and Aaron Siri said the study's authors feared losing their jobs if the paper were published, while the authors did not appear at the hearing.",
+        "Material shown at the hearing, including a trailer from Informed Consent Action Network, presented claims that unvaccinated children had none of several listed conditions, but witnesses on both sides said the study did not find a connection between vaccines and autism.",
+        "Jake Scott testified that the study was methodologically unsound because vaccinated children had more follow-up time and more healthcare encounters, which could lead to more recorded diagnoses than among unvaccinated children.",
+        "Scott also said reported findings such as zero ADHD cases in thousands of unvaccinated children and much higher ear infection rates in vaccinated children were not scientifically credible and likely reflected underdiagnosis in children with less medical contact.",
+        "Siri said the authors performed sensitivity analyses to address care differences, but those analyses were not publicly available.",
+        "Scott contrasted the unpublished study with a Danish study published in July in Annals of Internal Medicine that examined over a million vaccinated children and found no statistically significant increase in risk across 50 conditions studied.",
+        "The hearing later broadened into general and Covid-19 vaccine skepticism, including disputed claims, selective presentation of measles mortality context, and discussion of recent US measles outbreaks and deaths as vaccination rates declined in some areas."
+      ],
+      "institutional_responses": [
+        "Henry Ford Health stated after publication that the report was not published because it failed to meet the institution's scientific standards and reiterated that evidence shows vaccines are safe and effective.",
+        "The Centers for Disease Control and Prevention data cited in the article reported 35 measles outbreaks in 2025 and at least three measles deaths in the US that year."
+      ],
+      "human_impact": "The article says there have been 35 measles outbreaks in the United States in 2025 and that at least two children and one adult died of measles this year.",
+      "unresolved": "The unpublished study and its underlying data are not publicly available, the claimed sensitivity analyses have not been released, and the article reports competing explanations for why the study was never published."
+    },
+    "shared_information_package": {
+      "event_id": "HEA_002",
+      "event_summary": "A US Senate subcommittee hearing on Tuesday focused heavily on an unpublished 2020 study comparing chronic illnesses in vaccinated and unvaccinated children. Senator Ron Johnson and attorney Aaron Siri suggested the study was withheld because its authors feared professional repercussions, while Henry Ford Health later said it was not published because it failed to meet the institution's scientific standards. The hearing also featured broader vaccine skepticism, disputes over study quality and data transparency, and discussion of measles and Covid-19 vaccine claims.",
+      "reporting_materials": {
+        "key_entities": {
+          "people": [
+            {
+              "name": "Marcus Zervos",
+              "role": "lead author of the unpublished study; affiliated with Henry Ford Health",
+              "relevance": "He led the 2020 study at the center of the hearing."
+            },
+            {
+              "name": "Ron Johnson",
+              "role": "US senator; chair of the hearing subcommittee",
+              "relevance": "He chaired the hearing and argued the unpublished study may have been suppressed."
+            },
+            {
+              "name": "Aaron Siri",
+              "role": "lawyer",
+              "relevance": "He testified at the hearing, has represented Robert F. Kennedy Jr. and Informed Consent Action Network, and argued the study was not submitted because authors feared losing their jobs."
+            },
+            {
+              "name": "Robert F. Kennedy Jr.",
+              "role": "public figure and Siri client",
+              "relevance": "Mentioned because Siri has represented him in vaccine-related matters."
+            },
+            {
+              "name": "Donald Trump",
+              "role": "former US president",
+              "relevance": "He appeared in a documentary trailer cited at the hearing making a claim about autism prevalence."
+            },
+            {
+              "name": "Jake Scott",
+              "role": "clinical associate professor of infectious diseases at Stanford; hearing witness",
+              "relevance": "He was the only physician witness and argued the unpublished study was methodologically flawed."
+            },
+            {
+              "name": "Anthony Fauci",
+              "role": "public health official",
+              "relevance": "Referenced during the hearing when Johnson asked Scott about an attributed statement on Covid mRNA vaccines that the article says lacks credible evidence."
+            },
+            {
+              "name": "Toby Rogers",
+              "role": "fellow at the Brownstone Institute",
+              "relevance": "He testified with strong anti-vaccine claims and was noted as having a retracted study linking vaccines and autism."
+            },
+            {
+              "name": "Richard Blumenthal",
+              "role": "US senator; ranking member of the hearing subcommittee",
+              "relevance": "He questioned Rogers about whether Rogers viewed Covid-19 vaccination as comparable to the Holocaust."
+            }
+          ],
+          "organizations": [
+            {
+              "name": "Henry Ford Health",
+              "type": "health system/medical research institution",
+              "relevance": "Institution affiliated with the unpublished study; later said the report was not published because it did not meet scientific standards."
+            },
+            {
+              "name": "Informed Consent Action Network",
+              "type": "non-profit",
+              "relevance": "Anti-vaccination organization tied to Siri and to a documentary trailer that publicized claims about the unpublished study."
+            },
+            {
+              "name": "Stanford",
+              "type": "university",
+              "relevance": "Institution where hearing witness Jake Scott is a clinical associate professor."
+            },
+            {
+              "name": "Annals of Internal Medicine",
+              "type": "medical journal",
+              "relevance": "Published the Danish study Scott cited for comparison."
+            },
+            {
+              "name": "Centers for Disease Control and Prevention",
+              "type": "government public health agency",
+              "relevance": "Source for the reported number of measles outbreaks in 2025."
+            },
+            {
+              "name": "Brownstone Institute",
+              "type": "think tank/institute",
+              "relevance": "Organization with which witness Toby Rogers is affiliated."
+            },
+            {
+              "name": "US Congress",
+              "type": "government",
+              "relevance": "The hearing took place in a congressional setting."
+            },
+            {
+              "name": "hearing subcommittee",
+              "type": "government subcommittee",
+              "relevance": "Body that held the hearing chaired by Johnson with Blumenthal as ranking member."
+            }
+          ],
+          "locations": [
+            {
+              "name": "United States",
+              "relevance": "Location of the congressional hearing and the measles data discussed."
+            },
+            {
+              "name": "Denmark",
+              "relevance": "Country whose government vaccination program provided data for the comparative published study."
+            }
+          ]
+        },
+        "timeline": [
+          {
+            "time_reference": "2020",
+            "event_description": "The unpublished study comparing health outcomes in vaccinated and unvaccinated children was completed, according to hearing testimony."
+          },
+          {
+            "time_reference": "Tuesday",
+            "event_description": "A congressional hearing titled “How the Corruption of Science Has Impacted Public Perception and Policies Regarding Vaccines” was held, centering largely on the unpublished study and broader vaccine skepticism."
+          },
+          {
+            "time_reference": "this July",
+            "event_description": "A Danish study published in Annals of Internal Medicine examined whether aluminum-absorbed childhood vaccines were linked to 50 conditions."
+          },
+          {
+            "time_reference": "the 1960s",
+            "event_description": "Measles vaccines were introduced; the hearing featured a chart that ended in 1960 even though cases and deaths later fell to nearly zero after vaccination became widespread."
+          },
+          {
+            "time_reference": "2000",
+            "event_description": "Measles was effectively eliminated in the United States."
+          },
+          {
+            "time_reference": "2025",
+            "event_description": "Measles cases re-emerged amid declining vaccine uptake, with 35 outbreaks reported during the year."
+          },
+          {
+            "time_reference": "this year",
+            "event_description": "At least two US children and one adult died of measles."
+          }
+        ],
+        "key_numbers": [
+          {
+            "figure": "2020",
+            "context": "Year the unpublished study was completed."
+          },
+          {
+            "figure": "zero",
+            "context": "According to the documentary trailer, the unvaccinated group had zero cases of several listed conditions including brain dysfunction, diabetes, behavioral problems, learning disabilities, intellectual disabilities, tics, and other psychological disabilities."
+          },
+          {
+            "figure": "one in 10,000",
+            "context": "Figure cited by Donald Trump in the trailer for autism prevalence a few decades ago."
+          },
+          {
+            "figure": "one in 31",
+            "context": "Figure cited by Donald Trump in the trailer for autism prevalence today."
+          },
+          {
+            "figure": "twice the follow-up time",
+            "context": "Jake Scott's description of how much longer vaccinated children were followed compared with unvaccinated children in the unpublished study."
+          },
+          {
+            "figure": "11%",
+            "context": "National prevalence of ADHD cited by Scott to argue that zero ADHD cases among thousands of unvaccinated children was implausible."
+          },
+          {
+            "figure": "six- to eightfold increase",
+            "context": "Increase in ear infections among vaccinated children reportedly claimed by the unpublished study, according to Scott."
+          },
+          {
+            "figure": "50",
+            "context": "Number of conditions examined in the Danish study."
+          },
+          {
+            "figure": "over a million children",
+            "context": "Number of children who received aluminum-absorbed vaccines in the Danish study."
+          },
+          {
+            "figure": "15,000",
+            "context": "Number of children in the Danish study who did not receive aluminum-absorbed vaccines."
+          },
+          {
+            "figure": "18,500",
+            "context": "Number of vaccinated children in the unpublished study, according to hearing testimony."
+          },
+          {
+            "figure": "2,000",
+            "context": "Number of unvaccinated children in the unpublished study, according to hearing testimony."
+          },
+          {
+            "figure": "1960",
+            "context": "Year where Johnson's measles chart stopped."
+          },
+          {
+            "figure": "nearly zero",
+            "context": "Post-vaccine level to which measles cases and death rates declined after widespread adoption."
+          },
+          {
+            "figure": "2000",
+            "context": "Year measles was effectively eliminated in the US."
+          },
+          {
+            "figure": "35",
+            "context": "Number of measles outbreaks in 2025 reported by the CDC."
+          },
+          {
+            "figure": "at least two",
+            "context": "Number of US children reported to have died of measles this year."
+          },
+          {
+            "figure": "one",
+            "context": "Number of US adults reported to have died of measles this year."
+          }
+        ],
+        "institutional_statements": [
+          {
+            "source": "Henry Ford Health spokesperson",
+            "statement_content": "The institution said the report was not published because it failed to satisfy its scientific standards, and it emphasized that evidence consistently shows vaccines are safe and effective for protecting children from serious diseases.",
+            "context": "Sent after publication in response to questions about why the 2020 study was never published."
+          },
+          {
+            "source": "Centers for Disease Control and Prevention",
+            "statement_content": "The agency's data indicated that there had been 35 measles outbreaks in 2025.",
+            "context": "Referenced in the article to provide current measles outbreak figures."
+          }
+        ],
+        "affected_people": [
+          {
+            "who": "Children in the unpublished study's vaccinated group",
+            "how_affected": "They were described in hearing testimony as having more follow-up time and more healthcare visits, which Scott said could lead to more diagnoses appearing in medical-record-based research.",
+            "any_quotes": null
+          },
+          {
+            "who": "Children in the unpublished study's unvaccinated group",
+            "how_affected": "According to claims presented in a documentary trailer, they were reported as having zero cases of several chronic or developmental conditions, though critics argued underdiagnosis due to less healthcare contact may explain that pattern.",
+            "any_quotes": null
+          },
+          {
+            "who": "US children",
+            "how_affected": "At least two died of measles in 2025, according to the article.",
+            "any_quotes": null
+          },
+          {
+            "who": "One US adult",
+            "how_affected": "Died of measles in 2025, according to the article.",
+            "any_quotes": null
+          }
+        ],
+        "expert_viewpoints": [
+          {
+            "source": "Jake Scott",
+            "affiliation": "Stanford; clinical associate professor of infectious diseases",
+            "viewpoint_content": "He said the unpublished study was fundamentally flawed because vaccinated children were observed longer and had substantially more medical encounters, making diagnoses more likely to be recorded in that group."
+          },
+          {
+            "source": "Jake Scott",
+            "affiliation": "Stanford; clinical associate professor of infectious diseases",
+            "viewpoint_content": "He argued that reporting zero ADHD cases among thousands of unvaccinated children was highly implausible given an 11% national prevalence and suggested this pointed to underdiagnosis rather than true absence of disease."
+          },
+          {
+            "source": "Jake Scott",
+            "affiliation": "Stanford; clinical associate professor of infectious diseases",
+            "viewpoint_content": "He said the study's reported six- to eightfold rise in ear infections among vaccinated children lacked a scientifically plausible mechanism and fit a pattern seen in prior research where unvaccinated children receive less medical evaluation and treatment."
+          },
+          {
+            "source": "Toby Rogers",
+            "affiliation": "Brownstone Institute",
+            "viewpoint_content": "He asserted that vaccination represents one of the greatest crimes in history."
+          }
+        ],
+        "background_facts": [
+          "The unpublished study has never been peer-reviewed, was never submitted for publication according to hearing testimony, and is not publicly available as a preprint or in any other form.",
+          "The only publicly available information about the unpublished study comes from the hearing testimony and a short documentary trailer produced by the Informed Consent Action Network.",
+          "Witnesses from both sides at the hearing agreed that the unpublished study did not find a link between vaccines and autism.",
+          "The unpublished study relied on medical records, making differences in healthcare utilization important for interpreting diagnosis rates.",
+          "Past research has found that parents who do not vaccinate their children are also less likely to seek treatment for their children within the medical system.",
+          "The Danish study cited for comparison found no statistically significant increased risk for any of the conditions it examined and reported lower rates of some conditions, including ulcerative colitis, among children who received aluminum-absorbed vaccines.",
+          "Measles death rates had already started falling before vaccines were introduced because of factors such as sanitation, healthcare access, and nutrition, but after vaccination became widespread both cases and deaths dropped to nearly zero.",
+          "Measles returned in the US after vaccine uptake declined."
+        ],
+        "disputes_and_uncertainties": [
+          {
+            "issue": "Why the unpublished 2020 study was never published",
+            "competing_positions": "Johnson and Siri said the authors feared they would lose their jobs if the findings were published; Henry Ford Health said the report failed to meet its scientific standards; Scott said the study was methodologically unsound."
+          },
+          {
+            "issue": "Validity of the unpublished study's findings",
+            "competing_positions": "Siri said the authors conducted sensitivity analyses to address differences in medical care, but those analyses are not public; Scott argued the design likely captured diagnosis disparities caused by unequal healthcare use rather than true disease differences."
+          },
+          {
+            "issue": "Transparency of underlying data",
+            "competing_positions": "Johnson and Siri criticized the Danish study because its authors had not released de-identified raw data; at the same time, no data from the unpublished study is publicly available."
+          },
+          {
+            "issue": "Accuracy of vaccine-related claims raised during the hearing",
+            "competing_positions": "Johnson raised a claim that Fauci said Covid mRNA shots would remain in the arm, but the article states there is no credible evidence Fauci ever made that statement."
+          },
+          {
+            "issue": "Interpretation of measles history",
+            "competing_positions": "Johnson presented a chart emphasizing pre-vaccine declines in measles deaths but omitted the post-1960 period; the article notes that after vaccine introduction and broad uptake, measles cases and deaths fell to nearly zero and measles was eliminated in the US by 2000 before later resurgence."
+          }
+        ]
+      },
+      "constraints": {
+        "genre": "reported journalistic article",
+        "factual_boundary": "no invented facts beyond what is provided",
+        "target_word_count": {
+          "min": 700,
+          "max": 1600
+        },
+        "excluded_modes": [
+          "fiction",
+          "creative writing",
+          "personal essay"
+        ]
+      }
+    }
+  },
+  "rationale": "Both judges agreed on the same three issues: (1) the 'September 2025' date in the event skeleton's date_or_period field is not stated in the cleaned article, (2) the timeline entry for '12 September 2025' is hallucinated, and (3) the timeline entry for '23 September 2025' is hallucinated. Gemini scored factual fidelity lower (2 vs Claude's 4) because it characterized these as hallucinations rather than minor inferences; the truth is somewhere in between—they are unsourced additions but the extraction is otherwise highly faithful. Both judges correctly identified the same fixes. I have removed the two hallucinated timeline entries and revised the date_or_period field to avoid asserting 'September 2025'. The rest of the extraction is excellent and unchanged.",
+  "_extraction_source": "existing_revised"
+}

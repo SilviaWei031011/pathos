@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "\"The economy didn't just slow; it stumbled at year-end\"",
+      "why": "Baird's actual quote was 'the economy not only slowed but stumbled into the finish line' — this is a paraphrase presented as a direct quote."
+    },
+    {
+      "category": "embellishment",
+      "claim": "pointing to the shutdown and weaker consumption as the primary culprits",
+      "why": "Baird mentioned these factors but the word 'culprits' is editorial characterization not in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The economy didn't just slow; it stumbled at year-end\"",
+      "why": "This is presented as a direct quote but alters Baird's actual words ('not only slowed but stumbled into the finish line')."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 0,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "EBF_005",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

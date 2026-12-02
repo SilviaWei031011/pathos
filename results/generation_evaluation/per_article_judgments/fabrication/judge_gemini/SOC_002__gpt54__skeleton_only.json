@@ -1,0 +1,28 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Somali migration to Ohio has long been tied to both resettlement and secondary migration from other U.S. cities, including Minneapolis.",
+      "why": "The source mentions Minneapolis in the context of rightwing influencer claims and political support, not as a source of secondary migration to Ohio."
+    },
+    {
+      "category": "embellishment",
+      "claim": "That history has helped build business networks, mosques, childcare centers and advocacy groups.",
+      "why": "The source mentions businesses, childcare centers, and an advocacy group, but does not mention mosques."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 0,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "SOC_002",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

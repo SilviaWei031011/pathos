@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "emerging from a bruising three-way primary against U.S. Reps. Raja Krishnamoorthi and Robin Kelly",
+      "why": "The source mentions these three candidates but adds 'among others', making 'three-way primary' a plausible simplification of the main contenders."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a proxy fight over the direction of the national Democratic Party",
+      "why": "The source says the races were testing grounds for big issues facing the party, but 'proxy fight' adds dramatic narrative flair not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Krishnamoorthi... often invoked his connection to central Illinois and to former President Barack Obama",
+      "why": "The source notes 'candidates' touted ties to Obama, but does not specifically state that Krishnamoorthi did so, nor that he 'often invoked' it."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "POL_005",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

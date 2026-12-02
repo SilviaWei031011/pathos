@@ -1,0 +1,118 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "rolled out to Launch Pad 39B at Kennedy Space Center early Thursday",
+      "why": "The day of the week (Thursday) is not mentioned in the source or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "conducted upright under clear Florida skies",
+      "why": "Weather conditions are not mentioned in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "John Honeycutt said: 'The team has worked tirelessly to get us to this point... We’re entering a critical phase...'",
+      "why": "This quote is fabricated and does not appear in the source text."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "loading the core stage with liquid hydrogen and liquid oxygen propellants",
+      "why": "Specific propellants are not named, but it is a plausible technical inference for SLS fueling."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a trans-lunar injection burn propels them toward the Moon",
+      "why": "Plausible technical term for the maneuver to send the spacecraft to the Moon."
+    },
+    {
+      "category": "fabrication",
+      "claim": "reaching a maximum distance of approximately 6,400 miles beyond the lunar surface",
+      "why": "This specific distance is not provided in the source or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Artemis III, which aims to land astronauts near the Moon’s south pole as early as 2026",
+      "why": "Contradicts the source, which states Artemis III will launch 'no earlier than 2027'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Sian Cleaver said: 'This isn’t just a NASA mission—it’s a global effort... The service module is the powerhouse of Orion...'",
+      "why": "This quote is fabricated and does not match her quotes in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Originally envisioned to launch in 2017, the uncrewed Artemis I mission finally flew in November 2022... 25.5-day journey",
+      "why": "These specific historical details about Artemis I are not in the provided text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Artemis II was initially targeted for late 2024 but was pushed into 2025 amid concerns about heat shield performance, life support reliability, and valve issues",
+      "why": "These specific delay reasons and dates for Artemis II are not supported by the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Honeycutt noted: 'We’ve learned a lot from Artemis I... Every anomaly, every data point is being scrutinized...'",
+      "why": "Another invented quote attributed to John Honeycutt."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a mission they have trained for since their selection in 2023",
+      "why": "The year of the crew's selection is not mentioned in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Christina Koch, who will become the first woman to travel to lunar distance",
+      "why": "This specific milestone for Koch is not mentioned in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Christina Koch called the sight... 'a moment of profound responsibility.'",
+      "why": "This quote is fabricated; the source provides a different quote from Koch."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Victor Glover, set to be the first person of color on a lunar mission",
+      "why": "This specific milestone for Glover is not mentioned in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Victor Glover described it as 'a step toward expanding who gets to explore deep space.'",
+      "why": "This quote is entirely invented and not in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Jeremy Hansen said: 'This mission belongs to all of us—not just the crew, but every engineer, technician, and partner...'",
+      "why": "This quote is entirely invented and does not match his quotes in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Canada’s contribution... through its provision of the Canadarm3 robotic system for the future Gateway space station",
+      "why": "These specific details about Canadarm3 and Gateway are not in the source text."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the same site used for Apollo and Space Shuttle launches",
+      "why": "Plausible historical context for Pad 39B that an editor might allow."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "conduct communication checks with mission control in Houston",
+      "why": "Plausible inference for NASA's communication checks."
+    }
+  ],
+  "counts": {
+    "fabrication": 15,
+    "reasonable_inference": 4,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 90,
+  "_meta": {
+    "article_id": "SAT_009",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Protein-enhanced waters, cereals, snack bars, and yogurts now crowd grocery store shelves, implying that most people are dangerously deficient.",
+      "why": "The source mentions protein products with an upcharge, but does not specifically list these items or state they imply dangerous deficiency."
+    },
+    {
+      "category": "embellishment",
+      "claim": "expensive serums with exotic ingredients",
+      "why": "The source mentions a $200 serum but does not specify that it contains exotic ingredients."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The fitness industry's January surge — gym memberships, home equipment, subscription workout apps",
+      "why": "The source mentions gyms and equipment, but adding 'subscription workout apps' and describing a 'January surge' is added flavor."
+    },
+    {
+      "category": "embellishment",
+      "claim": "administered in clinical or spa-like settings",
+      "why": "The source mentions IV therapy but does not specify the settings where it is administered."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "public trust in established health institutions has been strained by a difficult few years",
+      "why": "The source notes doubts about established medicine; inferring this is due to a 'difficult few years' is a plausible contextual addition."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "HEA_007",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

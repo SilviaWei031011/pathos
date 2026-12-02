@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The incident... sent shockwaves through the city’s law enforcement and political leadership.",
+      "why": "Adds dramatic narrative flavor regarding the emotional impact on city leadership that is not present in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The five counts against each defendant also include conspiracy, possessing an unregistered destructive device, and using a destructive device in furtherance of a crime of violence.",
+      "why": "The source lists different specific charges and does not mention conspiracy, unregistered destructive devices, or crime of violence charges."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The 2017 Manhattan subway bombing... also involved TATP.",
+      "why": "The source text mentions the 2017 attack but does not state that it involved TATP."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The case, prosecuted in one of the nation’s premier terrorism courts, will now move through a federal system that has handled numerous high-profile plots...",
+      "why": "Adds background characterization of the court system and its history that is not found in the provided text."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 0,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 45,
+  "_meta": {
+    "article_id": "CLJ_001",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

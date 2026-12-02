@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "dismantling Hamas rule",
+      "why": "The source materials mention disarming Hamas and ending the conflict as part of the 20-point plan, but do not explicitly mention dismantling their rule."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a gap Trump acknowledged would need to be closed by additional contributors",
+      "why": "The source notes the $70 billion estimate but does not state that Trump acknowledged this funding gap or said it needed to be closed by others."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "congressional approval has not been sought",
+      "why": "The source states the $10 billion pledge would require congressional authorization, making it a plausible inference that approval has not yet been sought."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "UCW_005",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

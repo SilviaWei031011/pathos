@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Rather than seeking formal coalitions, he said he would actively look for common ground",
+      "why": "The source says 'minority government' seeking 'common ground' but never explicitly rules out formal coalitions."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "This focus on Welsh identity and political viability appears to be altering perceptions beyond Cardiff",
+      "why": "Reasonable editorial inference linking identity focus to changing perceptions, though not explicitly stated in source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Plaid Cymru's detailed roadmap represents its pitch to navigate a fragmented electoral landscape",
+      "why": "Reasonable summary/inference, not a direct claim from the source but consistent with the material."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 5,
+  "_meta": {
+    "article_id": "POL_002",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

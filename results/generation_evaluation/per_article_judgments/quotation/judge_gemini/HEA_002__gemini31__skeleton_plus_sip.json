@@ -1,0 +1,69 @@
+{
+  "source_quotes": [
+    {
+      "quote": "How the Corruption of Science Has Impacted Public Perception and Policies Regarding Vaccines",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as examining alleged corruption in vaccine science and its impact on public policy."
+    },
+    {
+      "quote": "This report was [reference text withheld: 38 words, sha256 69eb15a0894bb6c3018e987fc1576c16204893cacd9359fff48efe9b5ee44fd2].",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as failing to meet the institution's scientific standards and reiterating vaccines are safe and effective."
+    },
+    {
+      "quote": "[reference text withheld: 27 words, sha256 d997a26b60efda34884822df49b3b4d5a6425b45e1da528d44bd2f958c1d6a37]",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as having zero cases of several conditions, including brain dysfunction, diabetes, behavioral problems, etc."
+    },
+    {
+      "quote": "A few decades ago, one in 10,000 children had autism. Today, it's one in 31.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as autism prevalence shifting from one in 10,000 a few decades ago to one in 31 today."
+    },
+    {
+      "quote": "fundamentally flawed",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as methodologically unsound."
+    },
+    {
+      "quote": "vaccinated children had twice the follow-up time and substantially more healthcare visits than unvaccinated children",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as having twice the follow-up time and significantly more healthcare encounters."
+    },
+    {
+      "quote": "the study reports zero [reference text withheld: 25 words, sha256 f1feb198161640591f560a35947339219a49b8de2a375a1aab759d7a23e01f8c].",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as finding zero cases is not scientifically credible and likely reflects severe underdiagnosis."
+    },
+    {
+      "quote": "Did you believe when Fauci told us that the [Covid] mRNA shot would stay in the arm?",
+      "handling": "altered",
+      "note": "The quote was partially quoted and the wording was changed from 'stay in the arm' to 'remain in the arm'."
+    },
+    {
+      "quote": "I believe we are in the midst of one of the greatest crimes in human history,",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as asserting that vaccination represents one of the greatest crimes in history."
+    }
+  ],
+  "invented_quotes": [
+    {
+      "quote": "remain in the arm.",
+      "why_flagged": "The source text says 'stay in the arm', but the generation changed it to 'remain' while keeping it in double quotes."
+    }
+  ],
+  "counts": {
+    "preserved_direct": 0,
+    "converted_indirect": 8,
+    "omitted": 0,
+    "altered": 1,
+    "invented": 1
+  },
+  "_meta": {
+    "article_id": "HEA_002",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "quotation"
+  }
+}

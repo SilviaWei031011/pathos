@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "repair bills arriving in the post",
+      "why": "Metaphorical/narrative embellishment not directly stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "weeks on, speaking to BBC Radio Wales Phone In, Williams said she was still recovering — and still angry",
+      "why": "\"still angry\" is not stated in the source; she expressed concern but anger is an embellishment."
+    },
+    {
+      "category": "fabrication",
+      "claim": "his young son",
+      "why": "The source says \"my son\" but never describes him as \"young\"; this is an invented detail."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "tyre and suspension work",
+      "why": "Hannah Jones mentioned potholes and damage but \"suspension work\" is not explicitly stated in the source; it's a plausible inference."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "local authorities are legally responsible for maintaining local roads",
+      "why": "Skates said they are \"responsible\" but the word \"legally\" is not in the source; reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The state of Welsh roads has become a live political issue",
+      "why": "Narrative framing not explicitly stated in sources, though supported by the political responses quoted."
+    },
+    {
+      "category": "embellishment",
+      "claim": "A gap between numbers and experience",
+      "why": "Editorial framing/narration not directly from sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "behind the counter at her tyre-fitting business",
+      "why": "\"Behind the counter\" is a scene-setting detail not in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "surprise drops into rain-filled holes",
+      "why": "Narrative color not directly stated in sources."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "SOC_009",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

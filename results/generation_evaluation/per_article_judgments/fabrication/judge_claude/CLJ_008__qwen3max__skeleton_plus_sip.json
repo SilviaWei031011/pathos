@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"I thought no other family would have to go through what we've had to do,\" said Karen Robinson, Jade Ward's mother, echoing Ahern's concerns during a public statement last December. \"But here we are, still waiting.\"",
+      "why": "\"But here we are, still waiting\" is not in the source. The actual quote ends at \"what we've had to do.\" The added phrase is fabricated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "\"If Jade's Law had existed back then,\" she said, \"maybe things could have been different for me.\"",
+      "why": "This quote attributed to Gemma Ahern does not appear in the source article or the scaffold materials. It appears to be invented."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Ahern told reporters",
+      "why": "The source doesn't specify she spoke to 'reporters' — she may have spoken to a single outlet. Minor but unsupported phrasing."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "More than two years after Parliament passed legislation",
+      "why": "The scaffold says 'almost two years later' — 'more than two years' slightly overstates the timeframe."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a promise yet to be fulfilled for families still navigating the aftermath of unthinkable violence",
+      "why": "Editorializing/narrative flourish not directly supported by source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "galvanized a national movement",
+      "why": "The source describes a family-led campaign; calling it a 'national movement' is an inference/embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the person responsible for destroying a family unit retains formal authority over its surviving members",
+      "why": "Editorial characterization not directly from source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the Ministry of Justice stated it is working to implement Jade's Law 'as quickly and safely as possible'",
+      "why": "The human source says 'as swiftly and safely as possible' — 'quickly' vs 'swiftly' is a minor paraphrase discrepancy, but the scaffold also uses 'quickly'."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 3,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "CLJ_008",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

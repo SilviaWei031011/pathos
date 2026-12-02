@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Tehran is already one of the most air-polluted major cities in the world, its geography — ringed by mountains that trap emissions — compounding the effects of heavy vehicle traffic and industrial activity.",
+      "why": "Neither the scaffold nor the source article mentions Tehran's geography, mountains, or its baseline pollution ranking."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The fires at the oil facilities have added an acute layer of contamination on top of that chronic baseline.",
+      "why": "The 'chronic baseline' framing is not in the source; source actually contrasts Tehran pollution with Beijing/Delhi smog as different."
+    },
+    {
+      "category": "embellishment",
+      "claim": "At ground level, that mixture can cause immediate irritation to the eyes, nose and throat, trigger asthma attacks and reduce lung function.",
+      "why": "Source mentions lung impacts but does not specifically mention eye/nose/throat irritation or asthma attacks."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "pregnant women",
+      "why": "Source mentions children, older people, and those with pre-existing conditions but does not specifically mention pregnant women."
+    },
+    {
+      "category": "embellishment",
+      "claim": "people already managing conditions such as asthma or chronic obstructive pulmonary disease",
+      "why": "Source says 'pre-existing medical conditions' generally; asthma and COPD are not specifically named."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "cardiovascular conditions",
+      "why": "Source mentions 'pre-existing medical conditions' but does not specifically mention cardiovascular conditions."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the air they are breathing has become measurably more dangerous",
+      "why": "Source notes precise assessment is challenging due to lack of ground-based measurements; 'measurably' overstates available data."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the additional burden placed on the healthcare system",
+      "why": "No mention of healthcare system burden in source or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Children whose lungs are still developing, elderly residents with diminished respiratory reserve",
+      "why": "Specific physiological framing ('lungs still developing', 'diminished respiratory reserve') not in source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a city of more than nine million people",
+      "why": "Source says 'nearly 10 million'; 'more than nine million' is consistent but a different framing."
+    },
+    {
+      "category": "embellishment",
+      "claim": "sulphur dioxide",
+      "why": "Source says 'sulphur and nitrogen oxides'; sulphur dioxide is a reasonable specification but not explicitly stated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Verified video of the moments after Saturday's strike showed huge fireballs illuminating the night sky at the refinery",
+      "why": "This detail from the source is not in the generated article — noting this is NOT an issue. Disregard. No fabrication here."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 8
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "ENV_008",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

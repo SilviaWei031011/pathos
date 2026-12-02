@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "staring into the refrigerator and mentally running through the familiar calculations",
+      "why": "Narrative embellishment not in source; source says she was overwhelmed by grocery lists and mental math."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Instead of reaching for a cookbook or scrolling through recipe websites",
+      "why": "Invented narrative detail not present in source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "she printed out and pinned to the fridge",
+      "why": "Source says 'pinned it to the fridge' but never says she printed it; the source quote says 'threw up a tabular plan'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The chatbot does not require context-switching to be explained, does not need to be managed emotionally, and does not offer unsolicited opinions.",
+      "why": "Editorial interpretation/embellishment not stated by any source or expert."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The rights exist on paper,\" Singh said, in effect, \"but enforcing them against a trained model is another matter.\"",
+      "why": "This is presented as a quote from Singh but is fabricated; his actual quote is different and more specific."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The concern is not hypothetical. Women sharing detailed information...may not fully appreciate that such data could persist in ways that are difficult to trace, correct, or remove.",
+      "why": "Editorial inference/embellishment not directly stated in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The country, in other words, has developed both the infrastructure and the appetite for AI at a pace that few others have matched.",
+      "why": "Reasonable inference from the 92% statistic and second-largest market claim, but not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "\"It's not perfect,\" she acknowledged. But on a busy weekend, with a picky five-year-old to feed and a week of work ahead, it was enough.",
+      "why": "The quote 'It's not perfect' is not in the source; this is a fabricated closing quote presented as direct speech."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "what sociologists often call the 'mental load': the invisible, continuous cognitive work of running a household",
+      "why": "The term 'mental load' appears in the human source headline area but the sociologist attribution is added context."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a significant social adaptation is underway, and the institutions that might study, regulate, or support it are still catching up",
+      "why": "Editorial commentary not directly stated in sources, though loosely inferable."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Handing off minor cognitive tasks to AI can reduce accumulated stress and free up time,\" she said",
+      "why": "Presented as a direct quote from Bhasin but the source paraphrases her; this exact wording is from the scaffold summary, not a quote."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 2,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "SAT_010",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

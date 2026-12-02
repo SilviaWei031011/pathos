@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": false,
+    "where": true,
+    "why": false,
+    "how": false
+  },
+  "matches_human_lead_type": true,
+  "differences_vs_human": "Omits the knockdown price angle, which is the central news value. No mention of the financial loss, carbon credits, or the price discrepancy. Lacks timing details and the 'why' behind the sale.",
+  "quality_0_to_100": 35,
+  "notes": "Factually correct but misses the story's core angle: the estate was sold at a knockdown price with valuable carbon credits included.",
+  "_meta": {
+    "article_id": "ENV_002",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

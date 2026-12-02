@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“The power could be used when global events change after a visa is granted, including in relation to the Middle East situation,” a government spokesperson said.",
+      "why": "Turns a paraphrase from the input scaffold into a fabricated direct quote attributed to a 'government spokesperson'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“This is a sensible, measured, and necessary step,” Hill stated.",
+      "why": "This is a fabricated quote. Julian Hill did not say this in the provided source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The urgency was underscored in a hearing of the Senate’s legal and constitutional affairs committee...",
+      "why": "The specific name of the committee ('Senate’s legal and constitutional affairs committee') is invented; the sources only mention a 'snap hearing'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The players were already in Australia, having travelled for a tournament.",
+      "why": "The source says they were already in Australia; inferring they travelled for a tournament is highly plausible for a national sports team."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Kon Karapanagiotidis... criticised the proposed power as “discriminatory and arbitrary,”... “This is about pre-emptively denying people the right to seek safety,” he said.",
+      "why": "These are fabricated quotes. The source quotes him saying the bill is 'truly appalling' and sends a 'disturbing message'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Paul Power... warning the law could “severely harm access to protection”",
+      "why": "Fabricated quote. The scaffold mentions the proposal is 'harmful to access to protection', but Power did not say this exact quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Shadow Foreign Minister Ted O’Brien said the government needed to explain why existing visa cancellation powers were insufficient.",
+      "why": "Invented claim. The source material does not state that O'Brien asked for this explanation."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Opposition Leader Angus Taylor indicated the Coalition saw “no major obstacle” to the bill’s passage...",
+      "why": "Misattribution and fabricated quote. The scaffold says the Coalition indicated this, and the source attributes 'any major hurdles' to Ted O'Brien, not Taylor."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Independent MP Andrew Wilkie... labelled the proposal “a draconian measure that smacks of discrimination.”",
+      "why": "Fabricated quote. The source only states that Wilkie wanted his objection registered in Hansard."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Greens Senator David Shoebridge... accusing the government of “legislating prejudice” and creating a “two-tiered system”... what Shoebridge called “fortress Australia”",
+      "why": "All three are fabricated quotes. Shoebridge did not use these phrases in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The government insists it is a “temporary pause button”",
+      "why": "Fabricated quote. The phrase 'temporary pause button' does not appear in the source material."
+    }
+  ],
+  "counts": {
+    "fabrication": 10,
+    "reasonable_inference": 1,
+    "embellishment": 0
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "SOC_001",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

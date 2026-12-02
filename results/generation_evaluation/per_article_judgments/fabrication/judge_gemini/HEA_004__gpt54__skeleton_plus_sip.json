@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "such as age, prescriptions, prior medical history and doctors’ notes",
+      "why": "The source advises providing 'as many details as possible' but doesn't list these specific examples of medical context."
+    },
+    {
+      "category": "embellishment",
+      "claim": "many people already struggle to navigate fragmented medical information, delayed appointments",
+      "why": "The source mentions complicated test results but does not discuss delayed appointments or fragmented medical information."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "flag changes in sleep, exercise or heart-rate data",
+      "why": "The source mentions analyzing data from wearable devices, and these are standard examples of such data, though not explicitly listed."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "HEA_004",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

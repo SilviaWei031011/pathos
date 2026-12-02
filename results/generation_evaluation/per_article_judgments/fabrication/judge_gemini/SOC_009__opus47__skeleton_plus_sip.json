@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "particularly when his young son was in the car",
+      "why": "The source mentions his son but does not specify his age or that he is 'young'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "customers needing tyre and suspension work",
+      "why": "The source mentions 'tyre and vehicle problems' but does not specifically mention 'suspension work'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "evidence, she says, that whatever is being done, it is not yet enough.",
+      "why": "The source does not contain a quote or paraphrase of Jones saying that current efforts are not enough; she only noted increased business."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 0,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "SOC_009",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

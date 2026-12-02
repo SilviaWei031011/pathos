@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": true,
+    "where": true,
+    "why": true,
+    "how": false
+  },
+  "matches_human_lead_type": false,
+  "differences_vs_human": "Human lead is softer/conditional ('should he be approved'), while generated lead is a longer, more detailed hard news lead with specific timing (Wednesday) and extensive context about crises. Generated lead is 3 sentences vs human's 1.",
+  "quality_0_to_100": 62,
+  "notes": "Overly long for a lead (3 dense sentences). Packs too much detail upfront. Good info but reads more like a summary than a punchy opening.",
+  "_meta": {
+    "article_id": "POL_007",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

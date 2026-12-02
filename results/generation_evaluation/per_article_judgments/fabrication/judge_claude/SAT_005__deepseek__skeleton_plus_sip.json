@@ -1,0 +1,88 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "It would be wrong to weaken our products by building a government-mandated backdoor",
+      "why": "Misquote. Apple's actual statement was: 'It would be wrong to intentionally weaken our products with a government-ordered backdoor.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a reporter covering national education issues",
+      "why": "Neither the scaffold nor the source article mentions Natanson's beat or that she covers education."
+    },
+    {
+      "category": "embellishment",
+      "claim": "reigniting a long-running debate over encryption, privacy, and law-enforcement access",
+      "why": "Characterization not stated in source materials, though plausible editorial framing."
+    },
+    {
+      "category": "fabrication",
+      "claim": "That standoff ended when the FBI paid an undisclosed third party to access the phone",
+      "why": "Neither the scaffold nor the source article mentions how the 2016 San Bernardino case was resolved."
+    },
+    {
+      "category": "fabrication",
+      "claim": "without triggering data-erasure safeguards",
+      "why": "No mention of data-erasure safeguards in the source or scaffold."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "courts have generally held that individuals can be compelled to provide biometrics...A passcode, however, is deemed testimonial...protected under the Fifth Amendment",
+      "why": "Legal analysis not in source materials; plausible background but not provided in scaffold or article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The Washington Post did not immediately comment on the specifics of the case but has previously defended its journalists' work",
+      "why": "No mention of the Post's comment or lack thereof in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "no allegations have been made public against Natanson herself",
+      "why": "Not stated in source materials but a reasonable inference from the context."
+    },
+    {
+      "category": "embellishment",
+      "claim": "sophisticated, expensive surveillance software allegedly used by some governments to target journalists, dissidents, and politicians",
+      "why": "Mercenary spyware characterization not in source materials; editorial embellishment."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Lockdown Mode, introduced in 2022 with iOS 16 and macOS Ventura",
+      "why": "The year 2022 is not stated in the scaffold or source article; iOS 16 is mentioned but not its release year."
+    },
+    {
+      "category": "embellishment",
+      "claim": "This outcome will likely fuel further discussion in Congress and the courts",
+      "why": "Speculative editorial commentary not supported by source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Apple provides a tool that, while inconvenient, could potentially block such attacks",
+      "why": "Reasonable inference from the described functionality but not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Law enforcement agencies, meanwhile, argue that strong encryption hampers investigations into crimes ranging from terrorism to child exploitation",
+      "why": "General characterization not in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a shield for activists, journalists, and diplomats",
+      "why": "Source says 'very few individuals' targeted due to who they are; diplomats not specifically mentioned."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 4,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "SAT_005",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

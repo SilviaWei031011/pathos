@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": false,
+    "where": false,
+    "why": true,
+    "how": true
+  },
+  "matches_human_lead_type": true,
+  "differences_vs_human": "Generated lead names specific entities (Apple Lockdown Mode, FBI, Washington Post) and source (court filing); human lead is more vague ('little known security feature', 'a reporter'). Generated is more detailed and specific.",
+  "quality_0_to_100": 82,
+  "notes": "Strong, informative lead with key details. Slightly long but well-constructed. Names the feature explicitly unlike the human lead's teaser approach.",
+  "_meta": {
+    "article_id": "SAT_005",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

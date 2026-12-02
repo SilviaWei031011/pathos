@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Kevin Kariuki, Vice President for Power, Energy, Climate and Green Growth at the African Development Bank",
+      "why": "The full title 'Vice President for Power, Energy, Climate and Green Growth' is not in the source materials; he is described only as 'vice president'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "invest $200 million in nature-based projects across Africa",
+      "why": "The source says '$200 million investment in projects that will produce ACMI credits' — 'nature-based' is not specified in any source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "projects that protect forests, expand renewable energy, and improve cookstoves",
+      "why": "These specific project types are not mentioned in the source materials; the sources only mention tree planting and switching to cleaner fuels as examples."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "No African country has succeeded in attracting climate finance",
+      "why": "Kenewendo's quote is rendered slightly differently; source says 'There hasn't been any success for an African country in attracting climate finance.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "The events in Nairobi thus set the stage for a pivotal conflict in global climate politics",
+      "why": "Editorializing/narrative framing not directly supported by source materials."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "ENV_010",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

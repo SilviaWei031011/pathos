@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "such as journalists, activists and government officials",
+      "why": "Apple describes it as for 'very few individuals' targeted due to who they are or what they do; specific examples like activists/officials are inferred."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Natanson herself has not been accused of wrongdoing",
+      "why": "Not explicitly stated in source materials, but reasonably inferred from the fact the investigation targets a Pentagon contractor."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Courts have generally treated memorized passcodes as more protected than fingerprints or facial scans, which can be compelled more readily",
+      "why": "Source says experts say passcodes are better protection from law enforcement; the legal/courts framing is an inference beyond what's stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The same design choices that shut out those attackers also make the device materially harder for forensic examiners to probe",
+      "why": "Reasonable editorial inference but not explicitly stated in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "whether investigators used third-party forensic tools to try to bypass its protections",
+      "why": "Not mentioned in source materials; speculative addition about possible investigative methods."
+    },
+    {
+      "category": "embellishment",
+      "claim": "An obscure Apple security feature",
+      "why": "Source says 'little known' which is similar but 'obscure' is editorial embellishment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a position the company has reiterated in the years since as it has rebuffed similar requests",
+      "why": "Source says Apple has 'rejected' government requests but doesn't specifically say it has 'reiterated' or 'rebuffed similar requests' over the years."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Lockdown Mode, introduced years after that standoff, represents a different approach to the same problem",
+      "why": "Editorial framing/narrative not directly stated in source materials."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 5,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "SAT_005",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "source_quotes": [
+    {
+      "quote": "excellent progress",
+      "handling": "omitted",
+      "note": "Starmer's quote about 'excellent progress' not included in generated article"
+    },
+    {
+      "quote": "the hardest yards are still ahead",
+      "handling": "omitted",
+      "note": "Starmer's cautionary quote omitted from generated article"
+    },
+    {
+      "quote": "Putin is not showing that he is ready for peace.",
+      "handling": "omitted",
+      "note": "Starmer's quote about Putin omitted"
+    },
+    {
+      "quote": "will establish military hubs across Ukraine and build protected facilities for weapons and military equipment to support Ukraine's defensive needs.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as Britain and France proposing military hubs and protected storage facilities"
+    },
+    {
+      "quote": "[reference text withheld: 27 words, sha256 8002a2d38cda224c506c4660c7c026a0d3c3dc5cad7a24755fae77da5cf7d520]",
+      "handling": "converted_indirect",
+      "note": "Zelenskyy's detailed quote paraphrased into indirect speech about identifying lead countries"
+    },
+    {
+      "quote": "We determined what forces are needed. We determined, how these forces will be operated and at what levels of command.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as covering force requirements and command levels"
+    },
+    {
+      "quote": "strongly stands behind",
+      "handling": "omitted",
+      "note": "Witkoff's quote about U.S. standing behind guarantees omitted"
+    },
+    {
+      "quote": "a very, very, big milestone.",
+      "handling": "omitted",
+      "note": "Kushner's 'very, very, big milestone' quote omitted"
+    },
+    {
+      "quote": "This does not mean we will make peace, but peace would not be possible without the progress that we have made today",
+      "handling": "omitted",
+      "note": "Kushner's longer quote omitted from generated article"
+    },
+    {
+      "quote": "significant step",
+      "handling": "omitted",
+      "note": "Macron's 'significant step' quote omitted"
+    },
+    {
+      "quote": "will remain the first line of defense and deterrence",
+      "handling": "omitted",
+      "note": "Joint statement quote omitted from generated article"
+    },
+    {
+      "quote": "binding commitments",
+      "handling": "omitted",
+      "note": "Used without quotes in generated article but concept is present; no direct attribution as quote"
+    },
+    {
+      "quote": "coalition of the willing",
+      "handling": "preserved_direct",
+      "note": "Used in quotes in generated article as a label for the meeting group"
+    }
+  ],
+  "invented_quotes": [
+    {
+      "quote": "substantial progress",
+      "why_flagged": "Source says 'excellent progress' (Starmer); 'substantial progress' in quotes not found in source"
+    }
+  ],
+  "counts": {
+    "preserved_direct": 1,
+    "converted_indirect": 3,
+    "omitted": 9,
+    "altered": 0,
+    "invented": 1
+  },
+  "_meta": {
+    "article_id": "UCW_007",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "quotation"
+  }
+}

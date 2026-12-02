@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "a potentially bruising intraparty battle",
+      "why": "Characterization of the runoff as 'bruising' is editorial embellishment not directly supported by sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The dispute, which touched on questions involving the Federal Communications Commission, gave his campaign a burst of publicity at a critical moment",
+      "why": "Calling it a 'critical moment' is embellishment; sources don't specify timing as critical."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Rather than fading as an inside-media story, the episode appears to have become a fundraising and visibility boost",
+      "why": "The framing as 'inside-media story' that didn't fade is narrative embellishment not in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "added unwelcome distraction in the final phase of the primary",
+      "why": "Characterizing it as occurring in the 'final phase' and as 'unwelcome distraction' is embellishment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "an extended runoff can consume money, sharpen divisions and force candidates to keep appealing to primary voters rather than pivoting to a broader general-election audience",
+      "why": "General political analysis not stated in sources but a reasonable inference about runoff dynamics."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Talarico enters the next phase with momentum from a clear primary victory",
+      "why": "Sources don't describe the margin as 'clear' but his outright win implies this reasonably."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The result was not the outcome either camp had hoped to secure on primary night",
+      "why": "Sources don't say Cornyn's camp hoped to avoid a runoff; this attributes specific hopes to both camps without support."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "POL_003",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Geneva, Switzerland — June 14, 2025",
+      "why": "The specific date 'June 14, 2025' is not stated in the scaffold or source article and is fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the third such session since early 2025, following the breakdown of the 2015 Joint Comprehensive Plan of Action (JCPOA) under prior administrations",
+      "why": "Neither the scaffold nor the source mentions this being the 'third session' or references the JCPOA breakdown in this context."
+    },
+    {
+      "category": "fabrication",
+      "claim": "an agreement remains achievable if all sides demonstrate flexibility",
+      "why": "This is not al-Busaidi's actual quote. His real words were different ('Peace is within our reach' and advice to give negotiators room)."
+    },
+    {
+      "category": "fabrication",
+      "claim": "hosted by the International Atomic Energy Agency (IAEA), which has been tasked with verifying any future commitments",
+      "why": "The source does not say Vienna technical talks are 'hosted by the IAEA' or that IAEA was 'tasked with verifying future commitments.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "citing 'increased threats and unpredictable security conditions'",
+      "why": "This quote is fabricated. Huckabee's actual message focused on taking authorized departure 'TODAY' and flight availability."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Vice President JD Vance, speaking at a national security forum on Thursday, reiterated the administration's position that 'all options remain on the table'",
+      "why": "The source says al-Busaidi met with Vance; there is no mention of Vance speaking at a forum or saying this quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Iran continues to demand the lifting of all U.S. sanctions—including those tied to its ballistic missile program and regional proxy activities—as a precondition for rejoining nuclear limits. The U.S., however, insists on a phased approach tied to verified compliance.",
+      "why": "These specific negotiating positions (ballistic missiles, proxy activities, phased approach) are not in the source or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The consequences of miscalculation in this moment would be catastrophic",
+      "why": "This quote is fabricated. Guterres' actual remarks focused on encouraging the diplomatic track and noting worrying military movements."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a senior European diplomat involved in previous nuclear negotiations, speaking on condition of anonymity",
+      "why": "This diplomat and their quote are entirely fabricated; no such source appears in the scaffold or human article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a concern heightened by past cases like that of detained hikers and academics",
+      "why": "The source mentions 'innocent Americans' but does not specifically reference hikers or academics."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Trump, speaking from Washington on Friday",
+      "why": "Source says he spoke at the White House and later in Texas; saying 'from Washington' is partially correct but omits Texas remarks."
+    },
+    {
+      "category": "embellishment",
+      "claim": "joining other airlines that have reduced or halted service due to security concerns",
+      "why": "The source only specifically names KLM; 'other airlines' reducing service is implied but not explicitly stated."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Netanyahu's repeated warnings that Israel will not allow Iran to acquire nuclear weapons capability—a stance that has fueled speculation about possible unilateral military action",
+      "why": "Source says Netanyahu urged tougher action and warned Israel would respond to attacks; 'unilateral military action' speculation is inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 9,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 62,
+  "_meta": {
+    "article_id": "UCW_006",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

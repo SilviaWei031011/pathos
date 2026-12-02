@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"We stand ready to help in any way we can,\" Mr Cameron stated over the weekend",
+      "why": "This direct quote attributed to David Cameron is not found in the source article or scaffold. The scaffold only says Cameron would update MPs."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a nation facing perhaps its greatest crisis since the Second World War",
+      "why": "This characterization is not stated in the source material; it is editorial embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "where multiple reactors have suffered damage and released radiation following the tsunami's impact on cooling systems",
+      "why": "Source mentions two explosions and cooling issues but does not explicitly say radiation was 'released' in those terms."
+    },
+    {
+      "category": "embellishment",
+      "claim": "to provide shelter, clean water, food, and medical supplies to displaced survivors, including countless children",
+      "why": "The source only says humanitarian appeals were launched; specific aid types and mention of children are not in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Foreign Secretary William Hague has been regularly briefed on the situation",
+      "why": "Source shows Hague making statements but does not explicitly say he was 'regularly briefed.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "while Prime Minister David Cameron has pledged the UK's full support",
+      "why": "Source says Cameron would update MPs; no pledge of 'full support' is mentioned in the source or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the widespread fear within the UK's Japanese diaspora and their relatives back home",
+      "why": "The phrase 'Japanese diaspora' is not used in the source; the source refers to Britons in Japan and their UK relatives."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the window for finding survivors narrows",
+      "why": "Not explicitly stated but a reasonable inference about search-and-rescue timelines."
+    },
+    {
+      "category": "embellishment",
+      "claim": "where hundreds of thousands have been displaced",
+      "why": "The source does not provide a figure for total displaced persons across Japan."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "communications severed, roads destroyed, and entire neighbourhoods swept away",
+      "why": "Source mentions phone lines cut off and devastated communities; roads destroyed is a plausible inference but not explicitly stated."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 3,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "DAA_007",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

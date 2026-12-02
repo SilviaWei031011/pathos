@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Garages across the region are seeing a steady stream of bent wheel rims, blown tyres, and damaged suspensions",
+      "why": "The source mentions a blown tyre and increased business for garages, but does not specifically list bent wheel rims or damaged suspensions."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The motoring organization RAC has been monitoring the nationwide issue, which frequently leaves motorists to foot the bill for infrastructure failures.",
+      "why": "The source notes the RAC commented on rain causing potholes, but does not state they are monitoring the issue of motorists footing the bill."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "forcing local councils and the Welsh government to defend their maintenance records and outline millions of pounds in emergency repair funding.",
+      "why": "The source mentions 'extra' and 'additional' funding, which the generation plausibly infers as 'emergency repair funding' given the context."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "SOC_009",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

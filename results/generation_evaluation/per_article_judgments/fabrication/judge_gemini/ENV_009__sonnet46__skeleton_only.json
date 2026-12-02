@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "La Niña dries out equatorial South America.",
+      "why": "The source explicitly states that La Niña brings wetter conditions to equatorial South America, making this a direct contradiction."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The difference between those readings — known as the Southern Oscillation Index — helps determine which phase of the cycle is dominant.",
+      "why": "The source mentions the pressure difference between Darwin and Tahiti but does not name it the 'Southern Oscillation Index'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "La Niña tends to bring wetter conditions to parts of Southeast Asia and central Africa.",
+      "why": "The source states El Niño brings drier conditions to these regions; inferring La Niña brings the opposite (wetter) is a plausible deduction."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Crop failures, livestock losses... stretching humanitarian systems and driving displacement.",
+      "why": "The source mentions food security impacts for 60 million people, but specific details about livestock, displacement, and humanitarian systems are added."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Floods damage roads and bridges; droughts reduce hydroelectric output; heatwaves strain power grids.",
+      "why": "The source mentions impacts on infrastructure and energy systems, but the specific examples provided are added flavor."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Early warning systems and seasonal forecasting tools have improved significantly... giving policymakers more lead time to pre-position food aid.",
+      "why": "This is external information about forecasting improvements and policy responses not present in the source or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The anticipated shift toward El Niño in 2026 could heighten fire risk in Indonesia's forests and peatlands.",
+      "why": "The source mentions wildfires in South Asia, but the specific mention of Indonesia's forests and peatlands is external knowledge."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 50,
+  "_meta": {
+    "article_id": "ENV_009",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

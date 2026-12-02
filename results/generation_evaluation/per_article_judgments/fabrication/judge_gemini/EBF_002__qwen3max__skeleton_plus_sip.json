@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“Markets have stopped giving the Trump administration the benefit of the doubt,” Seigle said. “The White House’s proposed responses won’t come close to replacing the loss.”",
+      "why": "The article fabricates direct quotes for Clayton Seigle by putting indirect paraphrases from the scaffold into quotation marks."
+    },
+    {
+      "category": "fabrication",
+      "claim": "framed the price surge as a “short-term cost for long-term peace,” asserting that oil prices would fall rapidly once Iran’s nuclear threat was “neutralized.”",
+      "why": "The article fabricates direct quotes for Donald Trump by putting indirect paraphrases from the scaffold into quotation marks."
+    },
+    {
+      "category": "fabrication",
+      "claim": "stating on CNN that even under the worst-case scenario, the disruption would last “weeks rather than months.”",
+      "why": "The article fabricates a direct quote for Chris Wright by putting an indirect paraphrase from the scaffold into quotation marks."
+    },
+    {
+      "category": "fabrication",
+      "claim": "President Lee Jae Myung described the crisis as “a major burden”",
+      "why": "The article fabricates a direct quote. The source article quotes him saying it is a \"significant burden\", not a \"major burden\"."
+    },
+    {
+      "category": "fabrication",
+      "claim": "declaring that continued U.S.-Israeli strikes could push oil prices “above $200 per barrel.”",
+      "why": "The article fabricates a direct quote for the IRGC by putting an indirect paraphrase from the scaffold into quotation marks."
+    },
+    {
+      "category": "embellishment",
+      "claim": "G7 finance ministers were reported to be convening virtually",
+      "why": "The source material states they were set to discuss a release, but does not specify that they were \"convening virtually.\""
+    },
+    {
+      "category": "embellishment",
+      "claim": "targeting at least five energy sites in and around Tehran, according to regional security sources.",
+      "why": "The attribution to \"regional security sources\" is added flavor not found in the provided text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "according to local accounts cited by regional media.",
+      "why": "The attribution to \"local accounts cited by regional media\" for the apocalyptic scenes is an added detail not present in the source text."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "unlike that episode, which stemmed from sanctions and logistical bottlenecks",
+      "why": "A plausible historical context added by the writer regarding the causes of the 2022 oil price spike following Russia's invasion of Ukraine."
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 45,
+  "_meta": {
+    "article_id": "EBF_002",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "as the continent faces growing geopolitical and climate-related strain",
+      "why": "General framing language not directly stated in the source, though broadly consistent with context."
+    },
+    {
+      "category": "embellishment",
+      "claim": "at a moment when Europe is confronting war on its eastern flank, rising concern over border pressure, and intensifying climate stresses",
+      "why": "Contextual narration not explicitly in the source article, though not contradicted."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "In Roswall's framing, such measures are not a substitute for conventional security policy, but part of a broader understanding of what keeps states safe",
+      "why": "Roswall didn't explicitly say this; it's a reasonable editorial inference from her remarks."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Drought can undermine agriculture and energy systems. Flooding can damage transport links and military-relevant infrastructure.",
+      "why": "These specific examples (energy systems, transport links, military infrastructure) are not in the source article."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "PFAS...have become a major regulatory and public health issue across Europe, with contamination concerns linked to water systems and polluted sites",
+      "why": "Source mentions risks to health and contaminated hotspots; 'major regulatory issue' is a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The commissioner's comments come as the EU tries to balance industrial competitiveness, public health concerns and environmental regulation",
+      "why": "General contextual framing not directly stated in the source, though consistent with Roswall's remarks."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "suggesting some continuity in cross-Channel cooperation on pollution and environmental protection even outside the EU framework",
+      "why": "Source mentions aligned views but doesn't explicitly frame it as 'cross-Channel cooperation continuity.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "Poland and Finland, both countries bordering Russia, have become central to European debates about frontier security since Russia's full-scale invasion of Ukraine transformed the continent's threat perceptions",
+      "why": "Background context not in the source article, though not contradicted."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "or whether such steps would be coordinated at EU level or left largely to national governments",
+      "why": "This question is not raised in the source; it's an editorial inference about unresolved issues."
+    },
+    {
+      "category": "embellishment",
+      "claim": "store water in dry periods and support agricultural production, all of which matter during crises",
+      "why": "Source discusses water and food security broadly but doesn't specifically mention storing water in dry periods via ecosystems."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 4,
+    "embellishment": 6
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "ENV_001",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

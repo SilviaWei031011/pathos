@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "signaled the most severe energy market disruption in years",
+      "why": "Not explicitly stated in sources but reasonably inferred from the described scale of disruption and price movements."
+    },
+    {
+      "category": "embellishment",
+      "claim": "underscored the global economy's acute vulnerability to turmoil in the Middle East",
+      "why": "Editorial framing not directly stated in sources but not contradicted."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Markets have stopped giving the Trump administration the benefit of the doubt,\" said Clayton Seigle",
+      "why": "The source says 'The grace period given by the market to the Trump administration expired at the end of last week' — different wording presented as a direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "He estimated the global oil market now faces a deficit of about 20 million barrels per day with \"no relief in sight,\" adding that proposed White House countermeasures \"would not come close to replacing the loss.\"",
+      "why": "\"would not come close to replacing the loss\" is not his actual quote; he said it would not offset the loss 'or anywhere in that ballpark'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Trump...framed higher oil prices as \"an acceptable short-term cost for security and peace\"",
+      "why": "Trump actually said it was 'a very small price to pay' for 'Safety and Peace' — different wording presented as a direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "prices would fall quickly once Iran's nuclear threat was \"neutralized\"",
+      "why": "Trump's actual word was 'over' not 'neutralized' — misquoted."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The event marks a dangerous new phase in a conflict that has been building for months",
+      "why": "Editorial characterization not directly supported by sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "analysts suggest the current supply shock could be more acute due to the direct targeting of the world's most critical oil transit corridor",
+      "why": "No specific analysts are cited making this comparison; it's a reasonable inference from the data but attributed to unnamed analysts."
+    },
+    {
+      "category": "embellishment",
+      "claim": "whether the region is facing a prolonged economic war with global consequences",
+      "why": "Editorial framing not directly stated in sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a conflict that has been building for months",
+      "why": "Sources mention prices rising since January/February but don't explicitly say the conflict has been building for months."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a direct impact on daily life underscoring the crisis's human cost",
+      "why": "Editorial characterization not in sources."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 3,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 28,
+  "_meta": {
+    "article_id": "EBF_002",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

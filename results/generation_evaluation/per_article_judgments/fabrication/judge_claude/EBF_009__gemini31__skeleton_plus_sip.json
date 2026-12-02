@@ -1,0 +1,28 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Michael Selig, who served as chairman of the CFTC under Donald Trump",
+      "why": "The source says Selig is Trump's chairman (present tense), not that he formerly served. The scaffold also lists him as current chairman."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a phenomenon sometimes interpreted as an indicator of heightened military activity",
+      "why": "The source says Stew saw reports of elevated pizza deliveries near the Pentagon; the interpretation as military activity is implied but not explicitly stated."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 0
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "EBF_009",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

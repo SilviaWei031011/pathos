@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "local businesses inundated with damaged vehicles",
+      "why": "The source says the garage was 'busier and busier' but 'inundated' is an embellishment not directly supported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "prompting renewed scrutiny of local infrastructure funding",
+      "why": "'Renewed scrutiny' is editorial framing not explicitly stated in the source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "which bear statutory responsibility for maintaining local roads",
+      "why": "The source says councils are 'responsible' but does not use the word 'statutory'; this is a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the condition of Welsh roads has become a prominent political flashpoint",
+      "why": "Characterizing it as a 'prominent political flashpoint' is editorial narration not directly stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "offering differing diagnoses of the infrastructure crisis",
+      "why": "Calling it an 'infrastructure crisis' and 'diagnoses' is editorial embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "who watch the tarmac crumble beneath their wheels",
+      "why": "Poetic/narrative embellishment not directly from the source, though Morgan did say roads were 'crumbling'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "She linked the increased demand directly to pothole-related vehicle problems, as well as damage caused by nails and broader weather-related road degradation",
+      "why": "The source supports nails and potholes separately; combining them as linked to 'increased demand' is a reasonable inference."
+    },
+    {
+      "category": "fabrication",
+      "claim": "serious potholes are dealt with within 24 hours of being identified",
+      "why": "The source says 'within 24 hours' but does not specify 'of being identified' — the qualifier is added."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a frustrating and damaging mix",
+      "why": "The source says 'bonkers 20mph speed limits' and 'creaking road network'; 'frustrating and damaging' is added color."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "funding they say was instrumental in unlocking the £120 million in capital funding",
+      "why": "The source says Dodds 'secured an extra £4 million... to allow councils to unlock £120 million'; 'instrumental' is an inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 3,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "SOC_009",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

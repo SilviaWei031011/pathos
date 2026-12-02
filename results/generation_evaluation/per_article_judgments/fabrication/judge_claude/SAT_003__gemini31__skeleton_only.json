@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "a glaring gap in the civic landscape",
+      "why": "Editorializing language not present in sources; sources say 'gaps in philanthropy's engagement' more neutrally."
+    },
+    {
+      "category": "embellishment",
+      "claim": "This legislative victory serves as a practical blueprint for the kind of targeted, worker-protective regulations the organization hopes to foster across the United States.",
+      "why": "Not stated in sources; inference/editorializing about it being a 'blueprint' for nationwide efforts."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a move designed to curb local oversight of the technology",
+      "why": "The scaffold says 'curtailing state AI guardrails'; characterizing it as 'curbing local oversight' is a reasonable restatement."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Large technology companies are pouring tens of billions of dollars into AI development, deployment, and lobbying.",
+      "why": "Source says companies are 'valuated at hundreds of billions' but doesn't specify 'tens of billions' in spending on lobbying."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Figures such as Shannon Farley...and Fallon Wilson...operate in the ecosystem Omidyar Network is seeking to bolster.",
+      "why": "Grouping Farley and Wilson together as reacting to the leadership change is a reasonable inference but not explicitly stated for Wilson."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the proliferation of data centers has become a pressing environmental and infrastructural concern",
+      "why": "Source mentions 'public outcry grows against energy-hungry data centers' but 'infrastructural concern' is added flavor."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Omidyar Network's focus indicates a holistic approach to AI that considers its physical footprint alongside its digital outputs.",
+      "why": "Editorial interpretation not directly stated in sources."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Observers in the nonprofit tech space have noted that the leadership change at Omidyar Network could encourage other funders to increase their own AI-related support",
+      "why": "Source attributes this hope specifically to Shannon Farley; pluralizing to 'observers' is a mild fabrication of attribution."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 3,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "SAT_003",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

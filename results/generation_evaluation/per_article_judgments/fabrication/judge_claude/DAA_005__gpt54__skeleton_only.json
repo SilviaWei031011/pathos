@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Isagani Gelig, a relative of the two victims",
+      "why": "The source article identifies Gelig as the father/husband of the victims, not merely 'a relative'. The scaffold says 'relative' but the source is more specific."
+    },
+    {
+      "category": "embellishment",
+      "claim": "adding to concerns about access and the movement of supplies",
+      "why": "The source does not mention concerns about access or supply movement due to seaport collapse."
+    },
+    {
+      "category": "embellishment",
+      "claim": "adding a personal blow to an already overstretched emergency response",
+      "why": "No source mentions the emergency response being 'overstretched'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "facilities that might otherwise have served as places of refuge",
+      "why": "The source does not discuss the gymnasium as a potential refuge facility."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the transition from rescue to temporary housing, food, sanitation and medical care",
+      "why": "Food, sanitation details are not mentioned in the source; this is editorial narration."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Damage to the seaport in Bogo...could hamper the delivery of supplies and the restoration of normal economic activity",
+      "why": "The source does not discuss economic activity impacts or supply delivery concerns."
+    },
+    {
+      "category": "embellishment",
+      "claim": "dense communities, structures that can fail under strong shaking, and the challenge of moving aid quickly across damaged transport links",
+      "why": "Editorial characterization not found in the source article."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the immediate hope of finding more survivors in the rubble had faded",
+      "why": "Reasonable inference from officials ending search and rescue after no additional missing reports."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "places the Cebu earthquake among the Philippines' deadlier recent seismic events",
+      "why": "Plausible inference but not stated in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Some survivors accepted aid but stayed outdoors. Others surveyed cracked walls, broken roads and damaged public spaces",
+      "why": "Specific scene descriptions not in the source; narrative embellishment."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 7
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "DAA_005",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

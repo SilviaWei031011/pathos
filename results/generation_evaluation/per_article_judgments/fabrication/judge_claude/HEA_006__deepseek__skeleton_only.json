@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "it struck during a routine workout. 'My heart was going 200 beats a minute,' he recounted.",
+      "why": "Moore's first episode was after chugging ice-cold milk on a hot stressful day, not during a workout. The quote is fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"A clot can form in five minutes,\" explained Dr. T. Jared Bunch",
+      "why": "This quote is fabricated. The source says clots can form 'in days or even hours,' not five minutes, and no such quote is attributed to Bunch."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We're seeing more patients because of smartwatch detection,\" confirmed Dr. Jose Joglar",
+      "why": "This quote is not in the source article. Joglar is quoted only about COVID-19 shots and AHA guidelines."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Many patients have never heard of atrial fibrillation until they're told they have it,\" said Dr. Laurence Epstein",
+      "why": "This quote is fabricated. Epstein is only quoted about treatment technology evolution in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Ablation techniques and technologies have improved so much that it's become a first-line therapy for certain patients,\" Dr. Joglar noted.",
+      "why": "This quote is fabricated and not attributed to Joglar in the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Lifestyle measures are treatment,\" stressed Dr. Bunch.",
+      "why": "This quote is fabricated. Bunch is quoted about treating disease better and about age demographics, not this."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a quiet epidemic of the heart is being unmasked, not just in cardiology clinics but on the wrists of millions",
+      "why": "Dramatic framing not present in the source, though not factually contradicted."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "obesity listed as a risk factor",
+      "why": "Obesity is not explicitly listed in the source article's risk factors, though it is a well-known AFib risk factor."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the challenge for the healthcare system will be to harness detection tools like wearables wisely, avoiding unnecessary anxiety",
+      "why": "This concern about unnecessary anxiety is not discussed in the source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the parallel challenge is to ensure equitable access to the advanced, but often costly, treatments",
+      "why": "Cost and equitable access are not discussed in the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "sent her straight to the emergency room",
+      "why": "Source says Stahley 'immediately went to a hospital,' not specifically an emergency room (minor but invented detail)."
+    }
+  ],
+  "counts": {
+    "fabrication": 7,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 72,
+  "_meta": {
+    "article_id": "HEA_006",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

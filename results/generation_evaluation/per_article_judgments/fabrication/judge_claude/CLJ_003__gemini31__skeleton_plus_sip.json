@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "dismantled the siblings' high-society facade and exposed a sweeping pattern of predatory behavior",
+      "why": "Editorializing language not present in source materials; characterization beyond what was reported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a chilling counter-narrative to the brothers' public success",
+      "why": "Editorializing language not found in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Another harrowing account centered on a 2017 trip to Aspen",
+      "why": "Editorializing adjective 'harrowing' not in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the brothers leveraged immense wealth and professional prestige to build their networks",
+      "why": "Reasonable inference from the source's description of their wealth and lifestyle, though not stated in those exact terms."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a party hosted at the Manhattan apartment of actor Zac Efron",
+      "why": "Source says 'a party at actor Zac Efron's Manhattan apartment' — it does not say Efron hosted the party."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "out of the numerous women who came forward, only two of the accusers testifying had pending lawsuits",
+      "why": "Source says 'only two have lawsuits pending' among accusers generally, not specifically among those testifying."
+    },
+    {
+      "category": "embellishment",
+      "claim": "she vehemently objected to the brothers labeling their accusers as opportunists",
+      "why": "'Vehemently' is an embellishment not supported by the source text."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Acree likened the effort to strip the brothers of their wealth to taking a weapon away from someone who is using it to harm others",
+      "why": "Paraphrase of Acree's 'stick' analogy; 'weapon' is a slight recharacterization but captures the meaning."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 3,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "CLJ_003",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

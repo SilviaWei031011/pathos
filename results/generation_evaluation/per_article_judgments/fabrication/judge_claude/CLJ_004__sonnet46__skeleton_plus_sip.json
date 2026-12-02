@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "savings that would otherwise have had to come from the party's own resources",
+      "why": "Not explicitly stated in sources, but a reasonable inference from the prosecution's argument about financial advantage."
+    },
+    {
+      "category": "embellishment",
+      "claim": "framing the legal proceedings as an attack on her political movement and its supporters",
+      "why": "Le Pen called it a 'democratic scandal' but the specific framing as an attack on her movement and supporters is not in the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "one of the most consequential judicial decisions in recent French political history",
+      "why": "Editorial characterization not found in source materials, though not contradicted."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The appeals court's decision could take several forms: it could overturn the conviction entirely, uphold it with the same or different penalties, or modify the terms of any ban",
+      "why": "Not explicitly stated but a reasonable legal inference about possible outcomes."
+    },
+    {
+      "category": "embellishment",
+      "claim": "one that will reverberate through the National Rally, the French presidential field, and the broader question of where the French far right goes next",
+      "why": "Editorial flourish not directly supported by source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "roughly two months",
+      "why": "The article doesn't specify the exact date of the trial's end relative to July 7, but this is a reasonable approximation."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Among the more striking details prosecutors put before the court",
+      "why": "Editorializing characterization not in source materials."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "CLJ_004",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

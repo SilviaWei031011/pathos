@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Charles Courtenay, the 19th Earl of Devon",
+      "why": "The ordinal '19th' is not stated in either the scaffold or the human source article. This is an invented detail."
+    },
+    {
+      "category": "embellishment",
+      "claim": "In exchange for the Lords not obstructing the legislation, Labour has offered the Conservative Party the chance to convert a portion of its hereditary members into life peers.",
+      "why": "The framing that the deal was 'in exchange for not obstructing the legislation' is not stated in the source; the source says it was in return for retiring some life peers."
+    },
+    {
+      "category": "embellishment",
+      "claim": "\"Many have contributed significantly to the work of this House—to its debates, its scrutiny, and its institutional memory,\" the statement read",
+      "why": "Presented as a direct quote from the Lord Speaker's statement but is a paraphrase; the actual wording in the source differs slightly."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "That 'temporary' fixture has now endured for 25 years.",
+      "why": "The source doesn't call the 1999 compromise 'temporary,' though it is a widely known characterization and a reasonable inference from context."
+    },
+    {
+      "category": "embellishment",
+      "claim": "not with a revolutionary bang, but with a negotiated whisper",
+      "why": "Narrative flourish not supported by any source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Earl Howe, the Conservative deputy leader in the Lords",
+      "why": "The source does not describe Earl Howe as 'Conservative deputy leader in the Lords.' This title/role is not mentioned anywhere in the scaffold or source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "\"I don't think hereditary peers should bargain for life peerages\"",
+      "why": "Paraphrased as a direct quote; the actual quote uses slightly different wording ('using the hereditary privilege we have... to haggle or negotiate')."
+    },
+    {
+      "category": "embellishment",
+      "claim": "\"makes a mockery of the reform in the eyes of the public\"",
+      "why": "The source says 'look farcical to the public'; 'makes a mockery' is a reworded paraphrase presented as a direct quote."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Lord Salisbury...said many hereditary peers were 'very unhappy'",
+      "why": "Source says 'a lot of people are upset'; 'very unhappy' is a close paraphrase but presented in quotes."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 3,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 28,
+  "_meta": {
+    "article_id": "POL_008",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

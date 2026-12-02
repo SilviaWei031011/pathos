@@ -1,0 +1,59 @@
+{
+  "source_quotes": [
+    {
+      "quote": "unprecedented",
+      "handling": "omitted",
+      "note": "The specific descriptor 'unprecedented' was not included in the generated article."
+    },
+    {
+      "quote": "We have to ask if the measures being taken now to contain the spread and hand out preventative antibiotics should have started sooner.",
+      "handling": "omitted",
+      "note": "The specific quote questioning if preventative antibiotics should have started sooner was left out."
+    },
+    {
+      "quote": "[reference text withheld: 51 words, sha256 6abbb95c85d082d60cd8e1bd5ab37b304fd210f37dd385132d770cd8de875225].",
+      "handling": "converted_indirect",
+      "note": "Paraphrased into indirect speech attributed to Professor Paul Hunter."
+    },
+    {
+      "quote": "shambles",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'disorganized' in the generated text."
+    },
+    {
+      "quote": "[reference text withheld: 31 words, sha256 a3f56cee51787af011183fac2534698e441c66b5776fb93e41e40030df86a827].",
+      "handling": "converted_indirect",
+      "note": "Paraphrased into indirect speech about lacking clear guidance and operating without necessary information."
+    },
+    {
+      "quote": "[reference text withheld: 31 words, sha256 f146b2e8729a14e3ec4c85f01f2b2e684856ec49592fe38ccd06c7152d14bc00].",
+      "handling": "converted_indirect",
+      "note": "Paraphrased into indirect speech explaining the difficulty of contact tracing due to patients' conditions."
+    },
+    {
+      "quote": "Once we are through this, we will obviously look at the handling of the UKHSA's response since there is always more to learn.",
+      "handling": "altered",
+      "note": "The wording was meaningfully changed to 'There are always lessons to draw,' while kept in direct quotes."
+    }
+  ],
+  "invented_quotes": [
+    {
+      "quote": "quick and competent",
+      "why_flagged": "This phrase appeared as indirect speech in the source text but was placed in direct quotation marks in the generation."
+    }
+  ],
+  "counts": {
+    "preserved_direct": 0,
+    "converted_indirect": 4,
+    "omitted": 2,
+    "altered": 1,
+    "invented": 1
+  },
+  "_meta": {
+    "article_id": "HEA_010",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "quotation"
+  }
+}

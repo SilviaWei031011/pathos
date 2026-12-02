@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“This is a way to get a lot of money to organizations that are doing great work, quickly.”",
+      "why": "The article invents a direct quote for Connie Ballmer that does not appear in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The guidance we got from Audacious and Bridgespan was incredible... It made our strategy for scaling homelessness prevention so much better and made us a more capable team.”",
+      "why": "The article turns a paraphrased statement from the scaffold into a fabricated direct quote for Jennifer Loving."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The model uses data to identify families at highest risk of losing their housing",
+      "why": "The source says the model identifies at-risk families, so inferring it 'uses data' is a plausible inference."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“In America, there is a lot of stigma and shame and blame around poverty and homelessness work... For donors to say, ‘We see the problem the way you see it’ — that’s huge.”",
+      "why": "The article invents a direct quote for Jennifer Loving based on a paraphrase in the scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We were looking for funding to help us scale,” said Serah Joy Malaba",
+      "why": "The article invents a direct quote for Serah Joy Malaba based on a paraphrase in the scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“This grant is not just a philanthropic boost for a period of time... It’s really about supporting the change in how governments finance their public health systems.”",
+      "why": "The article invents a direct quote for Lisha McCormick based on a paraphrase in the scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We came to the conclusion that to end a partnership right when things are starting to accelerate would be antithetical to being a good partner,”",
+      "why": "The article invents a direct quote for Anna Verghese based on a paraphrase in the scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Donors vary widely... Some do a huge amount of due diligence, reading every piece of paper. Others are more presentation-based and go on their gut.”",
+      "why": "The article invents a direct quote for Tegan Acton based on a paraphrase in the scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Thorn, which works to combat child sexual exploitation",
+      "why": "The specific mission of Thorn is not mentioned in the provided materials, representing the use of external knowledge."
+    },
+    {
+      "category": "embellishment",
+      "claim": "highlights a growing trend of high-net-worth philanthropy seeking systemic impact through collaborative, large-scale bets",
+      "why": "Adds narrative flavor and broader context not explicitly stated in the source materials."
+    }
+  ],
+  "counts": {
+    "fabrication": 8,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "SOC_004",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"Major unresolved steps remain,\" DiCarlo said, pointing to three in particular: deploying an international security force...",
+      "why": "The source attributes the phrase \"major unresolved steps remain\" to unnamed officials, not as a direct quote from Rosemary DiCarlo."
+    },
+    {
+      "category": "embellishment",
+      "claim": "...a characterization that drew no public rebuttal from Israel's representative at the session.",
+      "why": "The source does not state whether Israel's representative rebutted this specific characterization, making this an unsupported narrative addition."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Hiba Qasas... noted the significance of the diplomatic activity converging around this period, even as fundamental questions...",
+      "why": "The source states Qasas advocated for a two-state solution; it does not mention her commenting on converging diplomatic activity."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The current moment, he [Nadav Tamir] suggested, carries genuine possibility alongside genuine risk...",
+      "why": "The source states Tamir spoke about Israel's democratic future and interdependent futures, not about the current moment carrying possibility and risk."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 0,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "UCW_004",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

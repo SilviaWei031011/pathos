@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "well above the major flood level of 6.5 metres",
+      "why": "The 6.5-metre major flood level is an invented number not present in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Residents must leave now,” said Helen Blackburn... “This is not a drill. Flooding will cut off access, endanger lives, and damage property.”",
+      "why": "This is a fabricated quote attributed to Mayor Helen Blackburn."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“This is a dynamic and dangerous situation,” said Daniel Hayes... “While the heaviest rain may have passed in some areas, river systems respond slowly...\"",
+      "why": "This is a fabricated quote attributed to Daniel Hayes."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We understand this is a significant disruption, especially during extreme weather,” a PowerWater spokesperson said. “Our teams are working around the clock...\"",
+      "why": "This is a fabricated quote attributed to a PowerWater spokesperson."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Your safety is the absolute priority,” Albanese said. “Follow the advice of local authorities, evacuate if told to do so, and look out for your neighbours.”",
+      "why": "This is a fabricated quote attributed to Prime Minister Anthony Albanese."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Tom Smith describing the situation as “one of the most serious flood events we’ve seen in recent years.” and saying “People are scared, and rightly so...”",
+      "why": "These are fabricated quotes attributed to Queensland MP Tom Smith."
+    },
+    {
+      "category": "fabrication",
+      "claim": "when the Burnett River peaked at 9.5 metres.",
+      "why": "The 9.5-metre peak for the 2010-11 floods is an invented number not found in the source text."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Tuesday’s forecasted 7.5-metre peak would make this one of the worst events in over a decade",
+      "why": "A plausible inference since the source notes the last major floods in Bundaberg were in 2010 and 2013, and the current year is 2025."
+    },
+    {
+      "category": "embellishment",
+      "claim": "emergency crews conducted door-to-door checks in evacuation zones, while volunteers prepared cots and supplies at the recreational precinct.",
+      "why": "Narrative flavor added about door-to-door checks and volunteers preparing cots, which is unsupported by the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "In Darwin, residents stocked up on bottled water and filled containers in anticipation of prolonged restrictions.",
+      "why": "Narrative flavor describing residents' specific actions to stock up on water, which is not mentioned in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“This is not over,” Mayor Blackburn warned. “Stay informed, stay safe, and don’t take unnecessary risks.”",
+      "why": "Another fabricated quote attributed to Mayor Helen Blackburn."
+    }
+  ],
+  "counts": {
+    "fabrication": 8,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "DAA_001",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

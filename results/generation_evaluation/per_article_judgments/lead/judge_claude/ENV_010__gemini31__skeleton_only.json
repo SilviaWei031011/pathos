@@ -1,0 +1,22 @@
+{
+  "lead_type": "soft",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": true,
+    "where": true,
+    "why": true,
+    "how": true
+  },
+  "matches_human_lead_type": false,
+  "differences_vs_human": "Generated lead is much longer (two sentences, ~70 words vs ~30), uses softer framing, lacks specific figure ('hundreds of millions of dollars', '19-fold'), and spreads info across 'three-day gathering' rather than focusing on Monday's opening.",
+  "quality_0_to_100": 48,
+  "notes": "Too long and editorializing for a news lead. Misses key specifics (dollar amounts, 19-fold target). Reads more like a feature intro.",
+  "_meta": {
+    "article_id": "ENV_010",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

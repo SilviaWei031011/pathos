@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "fundamentally upending a political system long dominated by veteran parties",
+      "why": "Editorializing language ('fundamentally upending') not directly stated in sources, though the sentiment is supported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "granting the young party unprecedented legislative power",
+      "why": "The word 'unprecedented' in this specific phrasing is editorial; sources say 'biggest majority since Nepal became a democracy'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "electoral officials formally declared Shah the winner",
+      "why": "Sources say his victory 'was finally declared on Saturday night' but do not specify 'electoral officials' as the declarers."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Security forces launched a crackdown that killed 19 protesters",
+      "why": "Source says 'the government hit back with force and 19 protesters were killed'; 'security forces launched a crackdown' is a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the national trauma of the past year",
+      "why": "Characterizing events as 'national trauma' is editorial narration not directly stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a fractured nation",
+      "why": "Editorial characterization not directly used in the source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Media reports tracking the historic outcome were recently amended on March 8 to correct the total number of directly elected House seats to 165",
+      "why": "The scaffold notes the article was amended on 8 March; attributing this to 'media reports' is a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "requiring delicate diplomatic maneuvering from any leader in Kathmandu",
+      "why": "Editorial embellishment; source says competing interests 'have often run roughshod over domestic needs' but doesn't use this phrasing."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Aditya Karna, a 23-year-old RSP supporter and voter in Jhapa-5",
+      "why": "Source describes Karna as a 'supporter' in Jhapa-5 but does not explicitly identify him as an RSP supporter specifically."
+    },
+    {
+      "category": "embellishment",
+      "claim": "disillusioned with traditional politics",
+      "why": "Reasonable characterization but not directly stated in those terms in the sources."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "POL_001",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

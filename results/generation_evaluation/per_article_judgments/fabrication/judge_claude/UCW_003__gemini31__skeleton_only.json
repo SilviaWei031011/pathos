@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The failure of the diplomatic negotiations on Thursday night",
+      "why": "The source says talks stalled on the night of Nov. 7 but does not specify it was a Thursday."
+    },
+    {
+      "category": "embellishment",
+      "claim": "triggered alarm in capitals around the world",
+      "why": "Source says it 'alarmed the international community' but 'capitals around the world' is embellished phrasing."
+    },
+    {
+      "category": "fabrication",
+      "claim": "from the Afghan stronghold of Kandahar to international observers in Malaysia",
+      "why": "Kandahar is never mentioned in the source or scaffold. Malaysia is mentioned only re Trump at ASEAN summit, not 'international observers.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "The temporary reprieve brokered in Doha has effectively shattered",
+      "why": "Source says 'both sides say the ceasefire is holding' despite some attacks; 'effectively shattered' overstates the situation."
+    },
+    {
+      "category": "embellishment",
+      "claim": "emergency talks in Doha",
+      "why": "The source does not characterize the Doha talks as 'emergency' talks."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the delegations departed without reaching any agreement",
+      "why": "Source says talks 'ended without a result'; departing is a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Pakistan has not officially confirmed any responsibility for the October 9 explosions",
+      "why": "Source says Pakistan 'neither confirmed nor denied involvement'; omitting 'denied' subtly changes the meaning."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the eastern Afghan province of Paktika",
+      "why": "The source describes Paktika as 'southeastern,' not 'eastern.'"
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 1,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 25,
+  "_meta": {
+    "article_id": "UCW_003",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "a case that legal experts say could reshape how the country understands the limits of presidential power",
+      "why": "The source materials do not mention legal experts stating the case could reshape the understanding of presidential power limits; this adds narrative flavor."
+    },
+    {
+      "category": "embellishment",
+      "claim": "in the early hours of December 2024",
+      "why": "The source specifies the events happened 'on the night' of the declaration, but does not specify 'early hours'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The martial law lasted only hours.",
+      "why": "The source describes it as a 'short-lived imposition' that was voted down the same night, making 'only hours' a highly plausible inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "in the middle of the night",
+      "why": "The source states the events occurred 'on the night' of the declaration, but 'middle of the night' adds unsupported dramatic specificity."
+    },
+    {
+      "category": "embellishment",
+      "claim": "widely interpreted as a sign that those democratic foundations, however stressed, had held",
+      "why": "This is a narrative conclusion about the resilience of South Korea's democratic foundations that is not present in the provided text."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "CLJ_006",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

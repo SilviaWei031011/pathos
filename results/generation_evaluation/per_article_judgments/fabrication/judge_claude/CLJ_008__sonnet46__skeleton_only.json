@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "She grew up in Shotton, Flintshire, in north Wales",
+      "why": "Shotton, Flintshire is where Jade Ward was killed, not where Gemma grew up. The source does not say Gemma grew up there."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"This law needs to happen now,\" Gemma said",
+      "why": "This direct quote does not appear in the human source article or the scaffold. It is a fabricated quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"No child should go through what I went through,\" she has said",
+      "why": "This direct quote is not found in the human source article or the scaffold. It is a fabricated quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"No one ever talked about it,\" Gemma said",
+      "why": "This exact quote is not in the source. The source says the death 'was never talked about at home' but not this direct quote from Gemma."
+    },
+    {
+      "category": "embellishment",
+      "claim": "adding that no child should be placed in the situation she found herself in — returned, without explanation or apparent protection",
+      "why": "The 'without explanation' framing is embellishment not directly supported by the source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The ministry's position — that implementation will happen by the end of 2026 — leaves a further period during which the automatic protections the law provides will remain unavailable.",
+      "why": "This is a logical inference from the stated timeline and the law not yet being in force."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The Ministry of Justice has not provided detailed public explanation of what steps remain before the law can take effect",
+      "why": "The source doesn't discuss whether MoJ provided detailed explanations; this is editorial narration not supported by the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the Ministry of Justice has said it is implementing the law \"as quickly and safely as possible\"",
+      "why": "The actual quote from the source is 'as swiftly and safely as possible', not 'as quickly and safely as possible'."
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 42,
+  "_meta": {
+    "article_id": "CLJ_008",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

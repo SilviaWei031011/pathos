@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "make the clearest case yet that his party is preparing not simply to campaign for power... but to exercise it",
+      "why": "Adds narrative flair about this being the 'clearest case yet', which is not explicitly stated in the source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the express coach proposal is intended to address a longstanding sense of weak internal connectivity",
+      "why": "Infers the motivation behind the coach service (weak internal connectivity), which is plausible but not explicitly detailed in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Even the practicalities of the day hinted at a less polished operation than those of larger parties",
+      "why": "Connects the shared venue and traffic delays to a broader conclusion about the party's operation compared to larger rivals."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "POL_002",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

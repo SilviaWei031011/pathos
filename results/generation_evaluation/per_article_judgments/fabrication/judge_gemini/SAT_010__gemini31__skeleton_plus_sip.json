@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "While much of the global conversation around AI has centered on enterprise productivity",
+      "why": "Adds narrative context about the global AI conversation that is not explicitly stated in the source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "allows women to focus on higher-priority tasks at work and at home",
+      "why": "Infers that the time preserved by offloading tasks to AI is used for higher-priority tasks, which is plausible but not explicitly stated."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "leaving users vulnerable to how their data might be stored or utilized by the models in the future",
+      "why": "Plausibly infers the consequence of the difficulty in extracting data from trained models mentioned by the privacy lawyer."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "SAT_010",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

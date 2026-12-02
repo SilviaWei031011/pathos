@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "AUSTIN—",
+      "why": "Adding the state capital as a dateline is a standard journalistic practice for a story about Texas state politics."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“This isn’t just about winning an election—it’s about reimagining what’s possible.”",
+      "why": "This quote is entirely invented. The source only quotes Talarico saying, 'We are trying to fundamentally change our politics, and it’s working.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "particularly young voters and communities of color",
+      "why": "The sources mention Crockett's efforts to mobilize the Democratic base but do not specifically name young voters or communities of color."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“This is about more than any one of us,” she said. “It’s about whether 30 million Texans get a voice in the direction of this country.”",
+      "why": "The quote is fabricated/altered. The source quote is: 'This is about the future of all 30 million Texans and getting America back on track.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "framing the episode as evidence of corporate timidity in the face of political intimidation",
+      "why": "The sources note Talarico gained donations and attention from the CBS incident but do not specify this exact campaign framing."
+    },
+    {
+      "category": "fabrication",
+      "claim": "notably breaking with Trump after the January 6 Capitol riot",
+      "why": "The source says Cornyn broke with Trump over trying to overthrow the 2020 election, but does not specifically mention the January 6 Capitol riot."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Representative Wesley Hunt",
+      "why": "The sources identify Wesley Hunt as a Republican Senate candidate but do not state that he holds the title of Representative."
+    },
+    {
+      "category": "fabrication",
+      "claim": "outpacing predictions in urban and suburban counties",
+      "why": "The sources mention Cornyn's unexpectedly strong showing but provide no details about his performance in urban and suburban counties."
+    },
+    {
+      "category": "fabrication",
+      "claim": "buoyed by his base of rural and far-right voters",
+      "why": "The sources do not specify that Paxton's base consists of rural voters."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The real divide in this country isn’t between red and blue,” he often says. “It’s between those at the top of the economic and social hierarchy and everyone else.”",
+      "why": "This quote is fabricated. The source only states he called the divide 'top versus bottom' rather than partisan."
+    },
+    {
+      "category": "fabrication",
+      "claim": "yard signs bearing the phrase “Love your neighbor”",
+      "why": "The source explicitly states the campaign provided 'Love thy Neighbor' signs, not 'Love your neighbor'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The Republican runoff between Cornyn and Paxton—scheduled for May",
+      "why": "The sources do not state that the Republican runoff is scheduled for May."
+    }
+  ],
+  "counts": {
+    "fabrication": 9,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 75,
+  "_meta": {
+    "article_id": "POL_003",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

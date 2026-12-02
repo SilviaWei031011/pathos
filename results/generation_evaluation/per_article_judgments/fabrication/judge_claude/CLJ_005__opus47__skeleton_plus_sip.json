@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "a bench that appeared skeptical of aspects of both sides' positions",
+      "why": "The scaffold/source describe justices questioning both sides but do not characterize the bench as 'skeptical' of both positions."
+    },
+    {
+      "category": "embellishment",
+      "claim": "marked the first direct high-court test of a prosecution",
+      "why": "Neither the scaffold nor the source article describes this as the 'first direct high-court test' of the prosecution."
+    },
+    {
+      "category": "embellishment",
+      "claim": "near the kennels where the bodies were found",
+      "why": "The source says 'outside their home' but does not specify 'kennels where the bodies were found' in relation to the video."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Several justices also pressed the prosecution on the sheer volume of financial-crime evidence",
+      "why": "Source mentions Chief Justice Kittredge questioning the volume; 'several justices' is a plausible but unsupported expansion."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The killings shattered one of the most prominent legal families in the Lowcountry",
+      "why": "The source mentions Hampton County influence but does not use 'Lowcountry' or 'shattered' language."
+    },
+    {
+      "category": "fabrication",
+      "claim": "now rests with the five justices who heard his case",
+      "why": "Neither the scaffold nor the source specifies that five justices heard the case; the number five is not supported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "hoping to improve sales of a book she was writing about the case",
+      "why": "The source article mentions this motive but the scaffold does not; however since it's in the human source, it is supported."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "CLJ_005",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

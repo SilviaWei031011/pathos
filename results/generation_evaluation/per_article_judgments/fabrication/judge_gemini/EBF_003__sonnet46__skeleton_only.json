@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "negotiations can continue until 2026, after which the agreement would expire",
+      "why": "The source and scaffold explicitly state the deadline to reach an agreement before the pact expires is 2036, not 2026."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Chinese manufacturers have increasingly invested in Mexican production facilities to gain access to the North American market.",
+      "why": "Provides plausible context for why the U.S. wants tighter rules against Chinese goods, though not explicitly stated in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "exports of corn, soybeans, pork",
+      "why": "The provided text mentions agricultural products generally but does not specifically list corn, soybeans, or pork."
+    },
+    {
+      "category": "fabrication",
+      "claim": "analysts like Wallach have noted, will test whether the USMCA's dispute-settlement framework is strong enough to constrain unilateral action",
+      "why": "The source quotes Wallach discussing high-wage manufacturing and balanced trade, not the dispute-settlement framework constraining unilateral action."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Trump pursued a similar strategy during the original renegotiation of NAFTA that produced the USMCA in 2018 and 2019.",
+      "why": "Historically accurate context regarding the timeline of the original USMCA negotiations, though the specific years are not in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "defending its supply-management system for dairy as a domestic policy prerogative rather than a trade concession.",
+      "why": "Adds specific flavor about Canada's historical defense of its dairy supply-management system not found in the source text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "In the original NAFTA renegotiation, Canada and Mexico at times pursued parallel strategies, though they also negotiated separately",
+      "why": "Adds historical narration about the original NAFTA renegotiation dynamics that is not supported by the source text."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "revert to World Trade Organization baseline tariffs.",
+      "why": "A plausible economic consequence of withdrawing from a free trade agreement, though not mentioned in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 3,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 45,
+  "_meta": {
+    "article_id": "EBF_003",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

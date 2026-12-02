@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": true,
+    "where": true,
+    "why": true,
+    "how": false
+  },
+  "matches_human_lead_type": false,
+  "differences_vs_human": "Human lead uses a soft, narrative approach building suspense; generated lead is a hard news summary. Generated lead adds specific details (US-Israeli attack, 3 days) and focuses on European divisions rather than the buildup/anticipation framing.",
+  "quality_0_to_100": 62,
+  "notes": "Well-structured hard lead but diverges significantly from human's soft narrative tone. Captures key themes but may overstate specifics not in source.",
+  "_meta": {
+    "article_id": "UCW_009",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

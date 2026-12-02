@@ -1,0 +1,35 @@
+{
+  "call": {
+    "article_id": "HEA_007",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  },
+  "route": "vertex",
+  "request_sha256": "205864f32cd9d0fb9dae58b687047a5744570b63e9b3e25e9f178936aa8e28cd",
+  "input_sha256": {
+    "data/human_articles/texts/HEA_007.txt": "81ca6ee2c5689d2b27ace00d0a45ec5c2ab3a334a0a7ccf9effd1d806d8e660a",
+    "data/generations/skeleton_only/gemini31/HEA_007.txt": "9ca176593781a56f770363436ed58249fe9e2736e868aa745ea7eda7e966b68d",
+    "data/extractions/event_skeletons/HEA_007.json": "2d1c76da0d6beaecc2d2c2e1e47c3751485a125692be26156e5f5a41cf88548d"
+  },
+  "physical_attempt": 1,
+  "started_utc": "2026-09-22T09:14:56.965851+00:00",
+  "response_model": null,
+  "usage": {},
+  "finish_reason": null,
+  "response_text": null,
+  "response": null,
+  "parsed": null,
+  "status": "transient_error",
+  "error_type": "TooManyRequests",
+  "http_status": 429,
+  "server_error": {
+    "code": null,
+    "type": null,
+    "message": "POST https://aiplatform.googleapis.com/v1/projects/[REDACTED]/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent[REDACTED] Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details."
+  },
+  "ended_utc": "2026-09-22T09:15:02.720342+00:00",
+  "elapsed_seconds": 5.754584833000081,
+  "raw_contains_redaction_marker": false
+}

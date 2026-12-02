@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "La Niña is generally associated with drier conditions in parts of... equatorial South America",
+      "why": "The source explicitly states that La Niña typically brings wetter conditions to equatorial South America, contradicting the generated claim."
+    },
+    {
+      "category": "fabrication",
+      "claim": "El Niño tending to favor colder starts to winter in northern Europe and La Niña linked to milder, stormier conditions.",
+      "why": "The source states El Niño favors a mild start to UK winter, while La Niña makes a colder start more likely, which is the exact opposite of the claim."
+    },
+    {
+      "category": "fabrication",
+      "claim": "has been influencing global weather patterns for over a year.",
+      "why": "The source states the current La Niña began in mid-to-late 2024. Claiming it has lasted 'over a year' invents a specific timeline not supported by the text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "triggering droughts in places like... parts of southern Africa",
+      "why": "The source mentions drier conditions in central Africa during El Niño, but does not mention southern Africa."
+    },
+    {
+      "category": "fabrication",
+      "claim": "an El Niño that peaked in late 2023.",
+      "why": "The source notes that 2024 was boosted by El Niño conditions, but does not state that the event peaked in late 2023."
+    },
+    {
+      "category": "embellishment",
+      "claim": "reducing wind shear over the Gulf of Mexico and tropical Atlantic.",
+      "why": "The source mentions La Niña brings more tropical storms to the Atlantic, but does not explain the meteorological mechanism of reducing wind shear."
+    },
+    {
+      "category": "embellishment",
+      "claim": "confirmed this week",
+      "why": "The source does not specify that NOAA confirmed the conditions 'this week'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "calculate key ENSO indices",
+      "why": "The source mentions pressure differences at Darwin and Tahiti but does not mention calculating specific ENSO indices."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "gradual transition through a neutral phase",
+      "why": "It is a reasonable inference that the transition between La Niña and El Niño would pass through the neutral phase defined in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "ENSO predictions become more reliable on shorter timescales.",
+      "why": "This is a plausible, general scientific inference about weather and climate forecasting that an editor might allow."
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 75,
+  "_meta": {
+    "article_id": "ENV_009",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

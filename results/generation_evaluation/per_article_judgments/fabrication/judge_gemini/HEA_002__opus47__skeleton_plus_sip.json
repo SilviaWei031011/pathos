@@ -1,0 +1,23 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Those numbers hung over the hearing as something more concrete than the disputed findings of an unseen manuscript... moved, once again, from the abstract to the bedside.",
+      "why": "This is a narrative flourish summarizing the stakes of the hearing; it adds journalistic flavor without contradicting the provided facts."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 0,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 5,
+  "_meta": {
+    "article_id": "HEA_002",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

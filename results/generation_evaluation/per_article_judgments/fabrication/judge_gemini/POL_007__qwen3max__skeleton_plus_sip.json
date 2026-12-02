@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "yielded record arrest numbers",
+      "why": "The source states operations resulted in 'high arrest numbers', not 'record' numbers, which invents an unsupported factual magnitude."
+    },
+    {
+      "category": "embellishment",
+      "claim": "met with Mullin last week",
+      "why": "The source notes a 'recent meeting' but does not specify that it took place 'last week'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "ending roving patrols far from the border",
+      "why": "The source mentions an end to roving patrols but does not add the detail 'far from the border'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "tactics perceived as overly aggressive and lacking transparency",
+      "why": "The source notes criticism that officers were 'too aggressive' but does not mention concerns about 'lacking transparency'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "recovering from hurricanes, wildfires, and floods",
+      "why": "The source mentions Hurricane Helene but does not specifically list wildfires or floods."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "appear before the Senate Homeland Security Committee",
+      "why": "The source mentions a Senate confirmation hearing; naming the specific committee that handles DHS nominations is a plausible inference."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "encompassing TSA, ICE, Customs and Border Protection, FEMA, and cybersecurity agencies",
+      "why": "CBP and cybersecurity agencies are not in the source, but including them is a plausible inference based on general knowledge of DHS."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 20,
+  "_meta": {
+    "article_id": "POL_007",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

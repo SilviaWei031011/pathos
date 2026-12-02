@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Lamin Kongira recounted trying to use an extinguisher from a nearby hotel.",
+      "why": "The source states he took a fire extinguisher from a nearby Subway sandwich shop, not a hotel."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Lamin Kongira said: \"We tried to put it out but it was getting worse, there were explosions\"",
+      "why": "This is a fabricated quote. The source provides different quotes for Kongira regarding his actions."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The Forsyth building was designed by architect James Sellars and completed in 1890.",
+      "why": "The source states the building dates to 1851 and does not mention the architect James Sellars."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Paul Sweeney described the building as a \"total write-off\" and suggested vape shops are \"just stuffed full of flammable material.\"",
+      "why": "These are fabricated quotes. The source provides different quotes from Sweeney about the incident."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Susan Aitken noted the building was \"one of the great buildings of the city centre.\"",
+      "why": "This is a fabricated quote. The source only mentions Aitken appealing for financial help on social media."
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 0,
+    "embellishment": 0
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "DAA_003",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

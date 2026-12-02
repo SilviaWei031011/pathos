@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"explained a Tehran-based environmental health expert, who asked not to be named... 'We are concerned about immediate effects like asthma attacks...'\"",
+      "why": "Invents an anonymous local expert and a direct quote. The source attributes similar medical warnings to named UK and WHO experts."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The city's topography, nestled against the Alborz mountains, often traps pollution, a phenomenon known as temperature inversion.",
+      "why": "Adds geographical and meteorological details about Tehran (Alborz mountains, temperature inversion) not found in the provided source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "...pollutants, including fine particulate matter (PM2.5), volatile organic compounds, sulfur dioxide, and carcinogens like benzene.",
+      "why": "The source mentions soot, sulphur oxides, and hydrocarbons; naming specific common examples like PM2.5 and benzene is a plausible scientific inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 50,
+  "_meta": {
+    "article_id": "ENV_008",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

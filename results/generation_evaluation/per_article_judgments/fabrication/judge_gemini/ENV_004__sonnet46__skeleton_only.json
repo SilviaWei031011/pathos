@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "It is a transaction that would have been entirely unremarkable a century ago. Today, it feels almost radical.",
+      "why": "Adds narrative flavor about the historical context of the transaction that is not explicitly stated in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "what energy source powers the dishwasher or tap",
+      "why": "Plausible inference based on the source mentioning how much water and electricity consumers use at home to clean reusable products."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Reusable packaging can outperform single-use options,\" Miller and other experts have noted, \"but only after enough repeated uses offset the higher inputs...\"",
+      "why": "The article invents a direct quote attributed to Miller and other experts that does not appear in the source text."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "accessible by foot, bicycle or public transit",
+      "why": "Plausible examples of how refilling can avoid additional driving emissions, fitting the source's point about transportation."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Lush Cosmetics, the British beauty brand with a significant U.S. presence",
+      "why": "The source text does not state that Lush is a British brand or that it has a significant U.S. presence."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Products like mascara wands, lipstick tubes, and multi-material compacts",
+      "why": "The source lists pumps, droppers, and sample-sized containers as examples, not mascara wands, lipstick tubes, or compacts."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Ulta and Sephora together operate thousands of locations across the United States",
+      "why": "The source text does not provide the number of locations operated by Ulta and Sephora."
+    },
+    {
+      "category": "embellishment",
+      "claim": "returning a Loop container with their grocery order",
+      "why": "Adds narrative flavor about how Loop containers are returned, which is not specified in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "ENV_004",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

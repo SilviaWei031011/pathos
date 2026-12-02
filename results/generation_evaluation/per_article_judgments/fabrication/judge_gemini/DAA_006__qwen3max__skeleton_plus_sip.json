@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“Some people remain stranded on rooftops or in trees, and others are refusing to leave high-risk zones despite repeated warnings.”",
+      "why": "Fake quote attributed to Mayor Sidat; the source has him saying something similar but not these exact words, and the rooftop detail was from a farmer."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Marracuene is downstream from both natural rainfall and managed infrastructure in South Africa... If there’s more rain or if they open the dam gates, we could see even worse flooding.”",
+      "why": "Fake quote. The mayor's actual statements were paraphrased into a fabricated direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We left with only the clothes on our backs... I don’t know if I’ll ever go back—even if the water recedes, the land may not be safe.”",
+      "why": "Fake quote attributed to Tomaz Antonio Mlau."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“This is the worst flood I’ve seen in my life... But I will start again from nothing... Your things can be replaced. Your life cannot.”",
+      "why": "Fake quote attributed to Francisco Fernando Chivindzi."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“My children—two and five years old—went to sleep after eating only biscuits... It broke my heart.”",
+      "why": "Fake quote attributed to Aninha Vicente Mivinga."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Transport Minister João Matlombe announced Friday that vehicle traffic has been banned",
+      "why": "The source does not specify the announcement was on Friday, though Friday is mentioned as the first day of the shelter crisis."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We must ensure that those who have lost everything have a place to stay,” Tovela said.",
+      "why": "Fake quote attributed to Education Minister Samaria Tovela."
+    },
+    {
+      "category": "embellishment",
+      "claim": "overcrowding strains sanitation and sleeping arrangements",
+      "why": "The source mentions people sleeping on the floor, but strained sanitation is an added narrative detail not explicitly supported."
+    },
+    {
+      "category": "fabrication",
+      "claim": "With climate scientists warning of more intense rainfall events in southern Africa",
+      "why": "Invented external fact not present in the provided scaffold or human source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "aid organizations scramble to deliver food, clean water, and medical supplies",
+      "why": "The source mentions food shortages but does not mention aid organizations delivering clean water and medical supplies."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Every hour counts. We cannot afford to wait.”",
+      "why": "Fake quote attributed to Mayor Sidat."
+    }
+  ],
+  "counts": {
+    "fabrication": 8,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 75,
+  "_meta": {
+    "article_id": "DAA_006",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

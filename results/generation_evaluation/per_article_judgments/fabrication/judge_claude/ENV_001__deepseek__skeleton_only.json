@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"We should treat ecosystems as security assets,\" Roswall said",
+      "why": "This exact quote is not found in the source article. It is presented as a direct quote but appears to be fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We are facing serious water stress in many regions,\" she said",
+      "why": "Presented as a direct quote but this exact phrasing is not in the source article. The source uses different wording."
+    },
+    {
+      "category": "embellishment",
+      "claim": "In a significant shift of policy emphasis",
+      "why": "The source does not characterize this as a 'significant shift'; it's editorial framing not supported by the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The integration of such concepts into the Common Security and Defence Policy (CSDP) or national military planning would require unprecedented cross-directorate collaboration",
+      "why": "CSDP is not mentioned in the source; this is speculative analysis, though plausible editorial commentary."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The suggestion of industry contributions will likely face stiff resistance",
+      "why": "Speculative editorial commentary not supported by the source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Commissioner Roswall is betting that a language of resilience and strategic interest may succeed where appeals to sustainability alone have fallen short",
+      "why": "Editorial interpretation/narration not found in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "as significant users of such chemicals",
+      "why": "Source says they are 'potential polluters' not 'significant users'; slight overstatement but reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "directly linking environmental policy to the continent's geopolitical stability",
+      "why": "Editorial framing; source discusses security but doesn't use the term 'geopolitical stability'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the ongoing conflict in Ukraine underscoring vulnerabilities",
+      "why": "Source mentions Ukraine's water infrastructure under attack; linking it to broader vulnerabilities is a reasonable inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 3,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 25,
+  "_meta": {
+    "article_id": "ENV_001",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

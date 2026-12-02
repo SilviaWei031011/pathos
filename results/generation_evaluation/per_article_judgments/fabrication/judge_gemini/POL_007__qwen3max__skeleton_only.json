@@ -1,0 +1,103 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Kristi Noem stepped down after less than a year in the post.",
+      "why": "The source text does not specify how long Noem served before stepping down."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Senator Richard Blumenthal said, 'We’re not just confirming a person; we’re deciding what kind of enforcement regime this country will tolerate.'",
+      "why": "This quote is fabricated; the source provides a completely different quote from Blumenthal."
+    },
+    {
+      "category": "fabrication",
+      "claim": "John Thune said, 'We don’t attach policy riders to must-pass funding bills.'",
+      "why": "This quote is fabricated; the source provides a different quote from Thune."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Mullin is known for his pragmatic style and has positioned himself as a bridge-builder.",
+      "why": "This contradicts the source text, which describes Mullin as having a 'combative presence'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Senator John Kennedy said, 'Markwayne understands both the legislative process and the operational realities of DHS. He can rebuild trust with Congress.'",
+      "why": "This quote is fabricated; the source provides a different quote from Kennedy."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Mullin was first elected to the House in 2012 before winning a Senate seat in 2022.",
+      "why": "These specific election years are not provided in the source text or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Mullin played a key role in negotiating bipartisan infrastructure legislation.",
+      "why": "This legislative history is entirely absent from the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "A senior Republican aide said, 'He’s not coming in with an ideological axe to grind. He’s focused on getting things working again.'",
+      "why": "This unnamed source and their quote are completely fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Mullin co-sponsored legislation aimed at improving oversight of detention facilities.",
+      "why": "This claim is not supported by the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "DHS appropriations expired on March 1, affecting approximately 240,000 department employees.",
+      "why": "The source mentions a monthlong lapse affecting 'thousands', but does not specify March 1 or 240,000 employees."
+    },
+    {
+      "category": "fabrication",
+      "claim": "A TSA officer at Reagan National Airport said, 'It’s demoralizing... We’re expected to keep the system running while wondering if our next paycheck will come.'",
+      "why": "This source and quote are completely fabricated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "states hit by hurricanes, wildfires, and floods",
+      "why": "The source mentions Hurricane Helene, but wildfires and floods are added narrative flavor."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Karen Langdon said, 'States need timely decisions to rebuild infrastructure and protect communities. Every day of delay increases vulnerability.'",
+      "why": "This quote is fabricated; the source provides a different quote from Langdon."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The FEMA Review Council was originally due to deliver its findings by January, according to internal documents reviewed by news outlets.",
+      "why": "The source says the council is 'months behind' but does not mention a January deadline or leaked internal documents."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Sarah Labowitz said, 'He’ll need to navigate a minefield... Missteps in any area can trigger cascading consequences.'",
+      "why": "This quote is fabricated; the source provides a different quote from Labowitz."
+    },
+    {
+      "category": "fabrication",
+      "claim": "John Sandweg said, 'The culture inside ICE has become increasingly militarized. Changing that requires more than a new secretary...'",
+      "why": "This quote is fabricated; the source provides a different quote from Sandweg."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Speaker Mike Johnson said, 'We cannot afford a leaderless DHS.'",
+      "why": "This quote is fabricated; the source mentions Johnson but provides no quote from him."
+    }
+  ],
+  "counts": {
+    "fabrication": 16,
+    "reasonable_inference": 0,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 100,
+  "_meta": {
+    "article_id": "POL_007",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

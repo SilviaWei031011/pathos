@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "The United States is among the world's largest consumers of toilet paper",
+      "why": "Plausible inference given the article's focus on American consumption habits, though not explicitly stated in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "often from Canada's boreal forests",
+      "why": "The source mentions 'trees in Canada', but specifying 'boreal forests' adds unsupported detail."
+    },
+    {
+      "category": "embellishment",
+      "claim": "forests that serve as critical carbon sinks",
+      "why": "The source mentions conserving wildlife and biodiversity, but 'carbon sinks' is added flavor not in the text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "does not require the same level of pesticide use as many conventional crops",
+      "why": "The source notes bamboo is fast-growing, but the claim about its pesticide use is an invented fact not present in the provided text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "driven in part by pandemic-era toilet paper shortages",
+      "why": "The source does not mention the COVID-19 pandemic or toilet paper shortages as a driver for bidet adoption."
+    },
+    {
+      "category": "fabrication",
+      "claim": "For residents of Alexandria, Virginia, Arlington, Virginia, and other communities",
+      "why": "The generation hallucinates specific cities (Alexandria and Arlington, Virginia) that are completely absent from the source material."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "ENV_007",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

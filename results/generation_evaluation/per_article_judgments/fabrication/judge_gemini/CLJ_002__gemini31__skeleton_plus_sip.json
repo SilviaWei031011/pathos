@@ -1,0 +1,28 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The influx... has transformed local logistics hubs into battlegrounds.",
+      "why": "Describing logistics hubs as 'battlegrounds' adds dramatic flavor not strictly present in the source text."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "showing no concern for what happens to the minors if they are caught or injured",
+      "why": "The source says gangs 'are not interested in what happens with those people'; specifying 'caught or injured' is a plausible inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 5,
+  "_meta": {
+    "article_id": "CLJ_002",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

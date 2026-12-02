@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“can be a useful tool depending on the goals of the system.”",
+      "why": "The generated article puts quotation marks around a paraphrase from the scaffold, creating a fake quote that does not match the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“the danger is that communities may start treating modular housing as the answer instead of a temporary measure.”",
+      "why": "The article turns a paraphrase from the scaffold into a direct quote, which does not match the expert's actual words in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We’re reviewing possible sites but are not disclosing them yet so no location assumes it has been selected before we can explain the plan directly,”",
+      "why": "This is a fabricated quote created by adapting a third-person paraphrase from the input scaffold into first-person direct speech."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We can proceed with site preparation—like leveling the ground—even before residents move in,”",
+      "why": "Another instance of turning a scaffold paraphrase into a direct quote, altering the speaker's actual words from the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The pods are not the end goal,” Coleman said. “They’re a bridge. But bridges only work if there’s something solid on the other side.”",
+      "why": "This quote is completely invented and does not appear in either the input scaffold or the human source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "often as emergency housing following disasters or displacement.",
+      "why": "The source mentions international use of pods but does not specify they were used for disasters or displacement."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "But U.S. applications have increasingly focused on chronic homelessness, raising questions about scalability and integration...",
+      "why": "A plausible contextual inference based on the article's discussion of U.S. cities using pods for homelessness, though not explicitly stated."
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "SOC_005",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

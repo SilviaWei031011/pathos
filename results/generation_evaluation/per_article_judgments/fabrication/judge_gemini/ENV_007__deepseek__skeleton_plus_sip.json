@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"The market has changed noticeably since 2019,\" said Ashley Jordan",
+      "why": "The quote is fabricated. The source paraphrases Jordan saying she noticed dozens of sustainable brands emerging over the last six years, but does not quote her."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Paper is one of the most recyclable products we have,\" said Gary Bull. \"Using paper that's already been used is a great step in terms of improving sustainability.\"",
+      "why": "These quotes are fabricated. The source only quotes Bull saying paper is \"one of the easiest materials on the planet to recycle.\""
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"They're taking steps that are evidence-based,\" he [Bull] said",
+      "why": "The quote is fabricated. The source paraphrases Bull saying labels indicate scientifically-proven efforts, but does not provide this direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Sustainability is a central priority for the paper industry,\" said Mark Pitts",
+      "why": "The quote is fabricated. The source paraphrases Pitts stating that sustainability is a core industry focus."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"It does tend to cost more,\" said Kory Russel.",
+      "why": "The quote is fabricated. The source notes that sustainable brands cost more but does not attribute this as a direct quote to Russel."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Buying sustainable products signals demand to companies and can encourage them to offer more environmentally friendly options,\" Russel added.",
+      "why": "The quote is fabricated. The source paraphrases Russel saying purchasing sustainable products sends a message to corporations."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Pollution from manufacturing can offset bamboo’s advantages,\" Gonzalez explained",
+      "why": "The quote is fabricated. The source paraphrases Gonzalez saying pollution from manufacturing processes can reduce the benefits of using bamboo."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Popular in Europe and parts of Asia, bidets...",
+      "why": "The source materials only mention that bidets are popular in Europe; the addition of \"parts of Asia\" is an unsupported embellishment."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Bidets are a sustainable alternative because they avoid logging and use only a small amount of household water,\" Russel said.",
+      "why": "The quote is fabricated/altered. The source quotes Russel saying: \"you're not using any sort of logging, it's water that's already coming to your household...\""
+    }
+  ],
+  "counts": {
+    "fabrication": 8,
+    "reasonable_inference": 0,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "ENV_007",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

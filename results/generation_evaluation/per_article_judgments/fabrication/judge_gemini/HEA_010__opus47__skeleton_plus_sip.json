@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Meningococcal disease can progress with frightening speed, and the window in which preventive antibiotics can be offered to those exposed is narrow.",
+      "why": "The source notes it is an urgent disease requiring rapid response, but the specific phrasing about 'frightening speed' and a 'narrow window' adds dramatic flair."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "even as the university has begun distributing preventive antibiotics.",
+      "why": "The source states preparations were made to distribute antibiotics; inferring that distribution has actually begun is a plausible assumption."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Families of close contacts, she said, were turning to GPs for guidance",
+      "why": "The source mentions one specific family seeking advice; generalizing this to multiple families is a reasonable inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "HEA_010",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

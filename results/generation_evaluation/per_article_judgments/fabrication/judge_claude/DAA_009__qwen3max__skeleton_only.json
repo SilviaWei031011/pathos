@@ -1,0 +1,158 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "the still-smoldering wreckage of the plant",
+      "why": "No source mentions the wreckage was still smoldering on Monday."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the blast occurred in the pre-dawn hours",
+      "why": "Source says 'early morning blast' — 'pre-dawn' is a specific unsupported claim."
+    },
+    {
+      "category": "fabrication",
+      "claim": "sent shockwaves across multiple counties, rattling homes as far as Humphreys, Waverly, McEwen, and even parts of Nashville—more than 60 miles away. Windows shattered, walls cracked, and residents reported being jolted awake",
+      "why": "No source mentions shockwaves, shattered windows, cracked walls, or residents being jolted awake."
+    },
+    {
+      "category": "fabrication",
+      "claim": "many initially mistook for an earthquake or a nearby train derailment",
+      "why": "Entirely fabricated detail not in any source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"This is not an indication that all remains have been individually identified,\" Sheriff Davis clarified. \"This is about honoring those we know were there, giving families some measure of acknowledgment during this unimaginable time.\"",
+      "why": "This is a fabricated direct quote not found in any source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "possibly contractors who worked at the site",
+      "why": "Sources don't mention contractors; plausible but unsupported."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a private company with contracts tied to defense and aerospace sectors",
+      "why": "Source says the plant handles explosives but does not mention defense/aerospace contracts."
+    },
+    {
+      "category": "fabrication",
+      "claim": "has not issued a public statement since the incident",
+      "why": "No source mentions whether AES issued a statement or not."
+    },
+    {
+      "category": "fabrication",
+      "claim": "arrived on-site within hours of the explosion",
+      "why": "No source states ATF arrived within hours."
+    },
+    {
+      "category": "fabrication",
+      "claim": "accidental ignition during routine operations is one possibility, investigators have not ruled out equipment malfunction, chemical instability, or other factors. No evidence of foul play has been cited.",
+      "why": "Sources only say cause is unknown; these specific possibilities are fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The scene is extremely hazardous,\" said an ATF spokesperson on condition of anonymity",
+      "why": "Fabricated quote from a fabricated anonymous ATF spokesperson."
+    },
+    {
+      "category": "fabrication",
+      "claim": "located along a remote stretch of Highway 48",
+      "why": "No source mentions Highway 48."
+    },
+    {
+      "category": "embellishment",
+      "claim": "bordered by rolling farmland and dense woods",
+      "why": "Descriptive detail not in any source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "local economies often rely on small manufacturers and agriculture",
+      "why": "Not stated in sources, though plausible for rural Tennessee."
+    },
+    {
+      "category": "embellishment",
+      "claim": "candles lit and church bells tolled in memory of the deceased",
+      "why": "Sources mention vigils but not candles or church bells specifically."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"They weren't just coworkers—they were neighbors, friends...\" said Martha Ellison, a longtime resident of Bucksnort",
+      "why": "Martha Ellison is a fabricated person with a fabricated quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Tennessee Governor Bill Lee expressed condolences in a statement Friday, calling the incident \"a heartbreaking tragedy for the families and our entire state.\"",
+      "why": "No source mentions Governor Bill Lee or any gubernatorial statement."
+    },
+    {
+      "category": "fabrication",
+      "claim": "He also directed emergency management resources to assist Hickman County",
+      "why": "Fabricated claim about governor directing resources."
+    },
+    {
+      "category": "fabrication",
+      "claim": "which lacks the infrastructure to handle a disaster of this magnitude independently",
+      "why": "Not stated in any source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "It echoes past tragedies involving munitions facilities, such as the 2001 PEPCON disaster in Nevada or the 1947 Texas City explosion",
+      "why": "PEPCON disaster was in 1988, not 2001. Also these comparisons are not in sources."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The Occupational Safety and Health Administration (OSHA) and the Department of Defense may also become involved",
+      "why": "No source mentions OSHA or DoD involvement."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Sheriff Craft fought back tears as he addressed the crowd",
+      "why": "Sources do not describe Craft fighting back tears."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We're doing everything we can—not just to find answers, but to stand with these families,\" he said. \"They've lost loved ones in the worst possible way. All we can offer right now is our presence, our support, and our promise to get to the truth.\"",
+      "why": "Fabricated direct quote attributed to Sheriff Craft."
+    },
+    {
+      "category": "fabrication",
+      "claim": "more than 60 miles away",
+      "why": "Source says roughly 56 miles (90km) south-west of Nashville; '60 miles' is inaccurate."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "organizing meal trains, counseling services, and donation drives",
+      "why": "Sources mention community support but not these specific activities."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the charred skeleton of the plant stands as a stark reminder",
+      "why": "Descriptive embellishment not in sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The investigation is expected to take weeks, if not months",
+      "why": "Plausible inference but not stated in sources."
+    },
+    {
+      "category": "fabrication",
+      "claim": "on Thursday, October 10",
+      "why": "October 10, 2025 is a Friday, not Thursday."
+    }
+  ],
+  "counts": {
+    "fabrication": 20,
+    "reasonable_inference": 3,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "DAA_009",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

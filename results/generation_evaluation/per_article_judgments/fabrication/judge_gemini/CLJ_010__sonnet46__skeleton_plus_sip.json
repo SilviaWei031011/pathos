@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"If the People's Party wins, this law is finished,\" said Sara Laguna",
+      "why": "The article invents a direct quote for Sara Laguna by converting indirect speech from the source material into a direct quotation."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Moving the bill from committee to a full parliamentary debate will slow it down,\" she [Silvia Claveria] said",
+      "why": "The article invents a direct quote for Silvia Claveria by converting indirect speech from the source material into a direct quotation."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Men accused of gender violence might use self-identification as women to avoid justice,\" said Laura Redondo",
+      "why": "The article invents a direct quote for Laura Redondo by converting indirect speech from the source material into a direct quotation."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The bill's supporters argue that the existing patchwork of regional rules, some more permissive than others, underscores the need for a uniform national standard.",
+      "why": "The source materials do not mention a patchwork of regional rules, that some are more permissive, or that supporters argue for a uniform national standard."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The Socialists have not publicly accepted that characterisation",
+      "why": "It is a plausible inference that the Socialist party has not publicly agreed with the accusation that they are sabotaging the bill."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "But his mother says that knowing a legal pathway exists without requiring medical intervention would itself be significant...",
+      "why": "This is a plausible paraphrase and inference drawn from the mother's broader arguments about the importance of the law for her son's future."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The bill's drafters appear to have anticipated the gender-violence objection.",
+      "why": "Narrative flavor connecting the bill's legal framework clause to the specific objections raised by critics."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "CLJ_010",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

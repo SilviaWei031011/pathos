@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "a Washington folk indicator of late-night crisis meetings",
+      "why": "Adds flavor about the pizza deliveries being a known 'Washington folk indicator', which is not stated in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "cited alongside traditional polls",
+      "why": "The source notes the prediction odds showed momentum toward Trump, but does not mention them being cited alongside traditional polls."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "last year's change in administration",
+      "why": "Infers the timeline based on the 2024 election of Donald Trump mentioned in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the CFTC — now chaired under President Trump by Michael Selig",
+      "why": "Infers Selig is the current chair based on the source calling him 'Trump's chairman' and Trump being the recently elected president."
+    },
+    {
+      "category": "embellishment",
+      "claim": "drifted into a much broader universe of wagers — on politics, on geopolitics, on the fate of foreign leaders",
+      "why": "The source only mentions Stew making one non-sports bet (on Khamenei), not a broader universe of multiple political and geopolitical wagers."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "EBF_009",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

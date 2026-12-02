@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "These, ap Iorwerth said, are the concerns driving Welsh voters and the terrain on which the next government will be judged.",
+      "why": "The source material does not state that ap Iorwerth said these were the concerns driving voters or the terrain on which the government would be judged."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a policy that has gained traction in several countries and that the party frames as an educational measure.",
+      "why": "The source does not mention the smartphone policy gaining traction in other countries or how the party frames it."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a longstanding gap in the country's internal transport connections",
+      "why": "The source mentions the proposed coach link but does not describe it as filling a 'longstanding gap' in internal transport."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a striking reversal from the Labour dominance that has defined Welsh politics for generations.",
+      "why": "This adds external historical context about Labour's traditional dominance in Wales that is not present in the provided text."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "seek cooperation from other parties on a case-by-case basis.",
+      "why": "It is a plausible inference that a minority government seeking common ground would do so on a case-by-case basis."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "POL_002",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

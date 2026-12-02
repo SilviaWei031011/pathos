@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "in recent months",
+      "why": "The scaffold says 'recently' but does not specify 'recent months' as a timeframe."
+    },
+    {
+      "category": "embellishment",
+      "claim": "some of the world's largest digital platforms",
+      "why": "Pinterest and TikTok are large, but the scaffold doesn't use the phrase 'world's largest'; minor embellishment."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"to make their feeds feel more human,\"",
+      "why": "This is presented as a direct quote from Pinterest but the actual source says 'dial down the AI and add more of a human touch' — different wording."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Users who enjoy AI-generated history videos could choose to see more of them,\" TikTok said... \"while others could reduce their exposure.\"",
+      "why": "Presented as a direct TikTok quote but the actual quote uses different wording ('history content' not 'history videos', 'dial things down' not 'reduce their exposure')."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "He noted that Deezer appears to be the only major streaming platform currently labeling such content for listeners.",
+      "why": "The source says 'only Deezer...gives listeners a way to tell them apart by labeling songs as AI' — attributed to Ajder is an inference; the source states it editorially."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The analogy captures something important about the current moment: the tools to generate synthetic content have proliferated far faster than the tools to detect, label, or filter it.",
+      "why": "Editorial analysis/narration not directly stated in the source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Platforms are now scrambling to catch up",
+      "why": "Characterization not supported by source; 'scrambling' is editorializing."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "accounts posing as real musicians siphon streaming revenue through fraudulent uploads",
+      "why": "Source says 'accounts masquerading as real artists' and 'fraudulent streams' — combining these is a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the content it is meant to filter is arriving faster than the filters can be put in place",
+      "why": "Editorial conclusion not explicitly stated in source materials, though implied."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 25,
+  "_meta": {
+    "article_id": "SAT_006",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

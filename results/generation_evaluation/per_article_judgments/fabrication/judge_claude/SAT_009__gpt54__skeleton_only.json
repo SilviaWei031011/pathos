@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "marking the start of the final round of testing and preparations before the agency can authorize the Artemis II mission, the first crewed flight in its Artemis lunar program",
+      "why": "\"first crewed flight in its Artemis lunar program\" is accurate but adds framing not explicitly in the scaffold or source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a highly choreographed but slow-moving operation",
+      "why": "\"highly choreographed\" is not stated in the source; the source mentions slow speed but not choreography."
+    },
+    {
+      "category": "embellishment",
+      "claim": "carries a large symbolic and operational weight for the US space agency",
+      "why": "Editorial characterization not directly supported by source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Kennedy Space Center's launch infrastructure has long served as the departure point for major US human spaceflight efforts, and Artemis II is intended to extend that legacy into a new phase focused on lunar exploration",
+      "why": "General historical context and editorial framing not in the source or scaffold."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Their mission is set to become a major test of the systems NASA plans to use for future lunar expeditions with astronauts on board",
+      "why": "Reasonable inference from the source's mention of laying groundwork for Artemis III and future landing."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the heavy-lift rocket developed to launch Orion",
+      "why": "SLS is described as a mega rocket in the source; calling it 'heavy-lift' is a reasonable characterization."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Inside the Vehicle Assembly Building, the rocket had been stacked and prepared in a controlled environment",
+      "why": "\"stacked and prepared in a controlled environment\" is plausible but not stated in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Moving it to Pad 39B shifts the focus to integrated testing under launch-site conditions",
+      "why": "Editorial interpretation not explicitly stated in source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Such rehearsals are not just procedural. They are a key point at which NASA can verify how the rocket, spacecraft, ground systems and teams perform together",
+      "why": "Explanatory editorial content not directly from the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Sending astronauts around the Moon for the first time in the Artemis era",
+      "why": "\"Artemis era\" is editorial framing not in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Hansen's place on the crew makes Canada part of the flight",
+      "why": "Reasonable inference from Hansen being identified as a Canadian astronaut."
+    },
+    {
+      "category": "embellishment",
+      "claim": "reviving a type of mission that has not been flown by astronauts in decades",
+      "why": "Source says \"more than 50 years\"; \"decades\" is vaguer but not contradicted — still an embellishment of framing."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 9
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "SAT_009",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

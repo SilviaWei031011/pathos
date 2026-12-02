@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "ministers would be granted unprecedented new powers to dismiss chief constables",
+      "why": "The source mentions the proposed powers to dismiss chief constables but does not characterize them as 'unprecedented'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "merged eight regional police forces into a single national force, Police Scotland",
+      "why": "The specific name 'Police Scotland' is not mentioned in the source text, although it is factually correct external knowledge."
+    },
+    {
+      "category": "embellishment",
+      "claim": "set to trigger one of the most contentious debates over law and order in recent political history",
+      "why": "This is a dramatic, sweeping characterization of the upcoming debate that goes beyond the provided text."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 0,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "CLJ_009",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

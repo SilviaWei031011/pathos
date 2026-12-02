@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "the most common serious heart-rhythm disorder in the United States",
+      "why": "Neither the scaffold nor the source article describe A-fib as 'the most common serious heart-rhythm disorder.' This is a plausible but unsupported characterization."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For someone whose career depends on precision and focus, the physical toll is difficult to ignore.",
+      "why": "Narrative embellishment not found in source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a distinction he said matters as misinformation about the vaccines continues to circulate",
+      "why": "Joglar is not quoted or paraphrased as saying this in the source or scaffold; editorial embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Researchers and clinicians caution that the study was small and that the relationship between caffeine and A-fib remains an area of active inquiry",
+      "why": "The source says the study was small but does not attribute a broader caution about 'active inquiry' to researchers/clinicians."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"During an episode I cannot run,\" Moore...explained",
+      "why": "The actual quote is 'I definitely have no exercise tolerance when I'm in it. I can't run.' The article presents a paraphrase as a direct quote."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a small plug-like device designed to seal off a portion of the heart where clots commonly form",
+      "why": "Source says it 'close off a clot-prone area of the upper heart'; 'plug-like' is an added descriptor not in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"If you feel unusual symptoms, get checked promptly,\" she urged",
+      "why": "Stahley's actual quote is 'If you're feeling a little off, get it checked out.' This is a fabricated direct quote."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "risk factors such as obesity, diabetes, and hypertension remain widespread",
+      "why": "Obesity is not mentioned as a risk factor in the source article or scaffold; diabetes and hypertension are mentioned."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Moore has managed his episodes for three decades",
+      "why": "Reasonable math (age 30 to 60) but the source doesn't explicitly say he has had continuous episodes for 30 years."
+    },
+    {
+      "category": "embellishment",
+      "claim": "catching episodes that patients might otherwise have dismissed or not noticed at all",
+      "why": "Minor embellishment; source says diagnoses are increasing due to devices but doesn't specifically say patients would have 'dismissed' episodes."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 1,
+    "embellishment": 7
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 25,
+  "_meta": {
+    "article_id": "HEA_006",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

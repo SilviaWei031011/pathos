@@ -1,0 +1,83 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Nikolas Cruz, who killed 17 people at Marjory Stoneman Douglas High School",
+      "why": "The number 17 killed is not stated in the scaffold or human source article. While factually accurate, it was not provided in the materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The legal reckoning for a parent whose teenage son is accused of a deadly school shooting entered a new phase Monday",
+      "why": "Characterizing it as a 'legal reckoning' and 'new phase' is editorial narration not in the source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "ignored a cascade of warning signs",
+      "why": "The word 'cascade' is editorializing not found in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "testing the boundaries of parental responsibility and the duty to prevent foreseeable harm",
+      "why": "A plausible editorial inference from the context of multiple parent prosecutions discussed in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For the families of the victims and the wounded...the trial represents a search for accountability beyond the alleged shooter himself",
+      "why": "Editorializing about what the trial 'represents' is not supported by any quotes or statements in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the nation's fraught legal and moral grappling with school violence and the role of the adults in the shooters' lives",
+      "why": "Editorial characterization not present in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the task was to find individuals capable of weighing the complex, emotionally charged evidence",
+      "why": "Reasonable inference about the purpose of jury selection, though not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Acknowledging the deep scars left on the Winder community",
+      "why": "Editorializing language; source says 'impact' not 'deep scars.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Perhaps more critically, investigators and prosecutors allege Gray was aware of disturbing signals in the months and weeks before the attack",
+      "why": "Editorial framing ('perhaps more critically') but the underlying claim is supported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "an objection the judge overruled",
+      "why": "The source says the judge selected Hall County anyway; 'overruled' is a reasonable but slightly embellished characterization."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "shortly after the Apalachee shooting",
+      "why": "December 2024 is about 3 months after Sept 2024; 'shortly after' is a reasonable characterization."
+    },
+    {
+      "category": "embellishment",
+      "claim": "As potential jurors were questioned Monday",
+      "why": "The source says jury selection began Monday but doesn't specifically describe jurors being questioned."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "recklessly endorsing his son's gun permit application",
+      "why": "The word 'recklessly' is not in the source; the source says he 'endorsed' the permit 'despite knowing' of suicidal thoughts."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 4,
+    "embellishment": 8
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "CLJ_007",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

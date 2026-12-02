@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "sometimes after a wearable device flags an irregular rhythm, sometimes after symptoms become too intense to ignore",
+      "why": "The article doesn't specifically describe patients discovering AFib via wearable devices; this is a narrative embellishment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "It is tied both to underlying cardiovascular health and to broader patterns in chronic disease and aging",
+      "why": "The source mentions ~70% of cases are 65+, so linking to aging/chronic disease patterns is a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For clinicians, that presents both an opportunity and a challenge: more cases may be caught earlier, but many patients arrive with little understanding",
+      "why": "Framing smartwatch detection as both opportunity and challenge is editorial narration not explicitly in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "early recognition matters because atrial fibrillation is not simply an inconvenience or a benign flutter",
+      "why": "Bunch and Epstein are not quoted saying this specific framing; it's narrative embellishment attributing emphasis to them."
+    },
+    {
+      "category": "embellishment",
+      "claim": "A racing heart can be disorienting; the need for immediate care can come without warning",
+      "why": "General narrative color not directly stated in the source article."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "HEA_006",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

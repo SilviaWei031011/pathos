@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "shifting that balance requires changes in household income, social safety nets",
+      "why": "The source mentions the need to boost consumer spending; citing household income and social safety nets is a standard, plausible economic inference."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "materials used in electric vehicles, wind turbines",
+      "why": "The source notes rare earths are used in advanced tech and military products; specifying EVs and wind turbines is a plausible real-world inference."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "That framing has gained traction in Washington and among U.S. allies",
+      "why": "The source mentions the U.S. justification for tech restrictions; adding that it gained traction among U.S. allies is a plausible geopolitical inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "relations with trading partners from Europe to Southeast Asia",
+      "why": "The source mentions alarm in 'other countries'; specifying Europe and Southeast Asia adds geographic flavor not provided in the source material."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "EBF_007",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

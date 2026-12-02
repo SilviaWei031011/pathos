@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "which accelerate the freeze-thaw cycle that breaks up road surfaces",
+      "why": "The freeze-thaw cycle explanation is not mentioned in the source or scaffold; it's added technical context."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Punctures, buckled wheels and damaged suspension components have kept her team busy",
+      "why": "Source only says garage was 'busier and busier'; specific damage types like buckled wheels and suspension are not mentioned."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the gap between the scale of deterioration and the pace of repairs appears to be widening",
+      "why": "Not explicitly stated in source but inferred from road users saying conditions are worsening despite repairs."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Pothole-related breakdowns typically spike during and after winter, as the combination of rain, frost and heavy traffic accelerates surface deterioration",
+      "why": "Source mentions RAC noting 'near constant rain' and 'sudden spike' but not this general seasonal pattern detail."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "years of underfunding have left the network in a state where catch-up spending alone may not be sufficient",
+      "why": "Not directly stated but reasonably inferred from opposition party quotes and road user complaints in source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The £120 million unlocked for local roads over two years must be spread across all 22 Welsh councils",
+      "why": "The 22 councils figure is not stated in source but is a factual detail about Wales' local government structure."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Road surfaces typically deteriorate further through the remainder of winter before repair work can accelerate in spring and summer",
+      "why": "General seasonal observation not stated in source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"You're trying to avoid one and you hit another,\" he said",
+      "why": "This quote is not in the source article. Dafydd's actual quotes are different; this appears to be a fabricated quote."
+    },
+    {
+      "category": "embellishment",
+      "claim": "swerve and risk hitting another vehicle or a kerb, or drive straight through and risk damage or loss of control",
+      "why": "This specific dilemma framing is not in the source; Morgan only said potholes were 'unavoidable'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The RAC, which monitors road conditions and breakdown callouts across the UK, has consistently highlighted potholes as one of the most significant threats to vehicle safety and driver confidence",
+      "why": "Source only quotes RAC on 'near constant rain' causing a spike; the broader characterization is unsupported."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 3,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 22,
+  "_meta": {
+    "article_id": "SOC_009",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

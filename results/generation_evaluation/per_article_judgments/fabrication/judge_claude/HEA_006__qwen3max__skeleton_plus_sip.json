@@ -1,0 +1,118 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"Many patients don't recognize the symptoms or assume they're due to stress or aging,\" said Dr. Jose Joglar",
+      "why": "This quote is not found in the source article or scaffold. Joglar's quotes are about COVID-19 vaccines and guidelines, not this."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a trigger he later learned could provoke vagal-mediated A-fib in susceptible individuals",
+      "why": "The source article does not mention 'vagal-mediated A-fib' or Moore learning about this mechanism."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"I woke up in the middle of the night with my heart racing\"",
+      "why": "Source says she 'went to bed one night and her heart began racing.' She did not say she woke up in the middle of the night."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Stahley, who now manages her condition with medication and lifestyle changes",
+      "why": "The source article does not specify how Stahley manages her condition."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Don't wait. Get checked immediately.\"",
+      "why": "Stahley's actual quote is 'If you're feeling a little off, get it checked out.' This is a fabricated quote."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "increasingly recognized in younger populations, often tied to underlying risk factors",
+      "why": "Not explicitly stated in source, but Moore's age-30 onset and the risk factor discussion make this a plausible inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "wearable devices equipped with electrocardiogram (ECG) sensors",
+      "why": "The source mentions smartwatches detecting erratic heartbeats but does not specifically mention ECG sensors."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"There's no credible evidence linking the COVID-19 vaccines to atrial fibrillation,\" said Dr. Joglar. \"However, the virus itself can cause inflammation and stress on the heart, which may trigger arrhythmias in some patients.\"",
+      "why": "This is a fabricated quote. Joglar's actual statement was about studies finding no link to COVID-19 shots, not this wording."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Ablation has evolved from a last-resort option to a first-line therapy for many patients, including those with heart failure,\" said Dr. Laurence Epstein... \"The technology has improved dramatically, with better mapping systems and energy sources that increase success rates and reduce complications.\"",
+      "why": "Fabricated quote. Epstein's actual quote was 'We're miles beyond where we used to be' and 'The technology has really evolved.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "the left atrial appendage—the area where most A-fib-related clots form",
+      "why": "Source says Watchman closes off 'a clot-prone area of the upper heart' but doesn't name the left atrial appendage specifically."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The old dogma was 'no caffeine,' but newer data suggest moderation might be acceptable, even beneficial, for some,\" said Dr. Bunch",
+      "why": "This is a fabricated quote not found in the source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a finding that challenges conventional advice but requires further validation",
+      "why": "Editorial commentary not in the source, though not contradicted."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We expect the prevalence to keep increasing,\" said Dr. Bunch. \"But the good news is that our ability to treat it effectively is also improving.\"",
+      "why": "Fabricated quote. Bunch's actual quote was 'Even though we see more of the disease, we're better at treating it.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "Moore continues to work full-time while managing his condition",
+      "why": "The source does not state Moore works full-time; it only says he is a radiology professor."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Stahley uses her platform as a nursing leader to educate others about heart health",
+      "why": "Source does not say Stahley uses her platform to educate others about heart health specifically."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Knowledge is power,\" Stahley said. \"If you feel something off with your heart, don't ignore it. That one decision could save your life.\"",
+      "why": "Fabricated quote. Stahley's actual quote was 'If you're feeling a little off, get it checked out.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "obesity",
+      "why": "Obesity is listed as a risk factor in the article but not mentioned in the source article or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a minimally invasive procedure",
+      "why": "Source does not describe ablation as 'minimally invasive' though this is medically accurate."
+    },
+    {
+      "category": "embellishment",
+      "claim": "without long-term blood thinners",
+      "why": "Source does not mention the Watchman reducing need for blood thinners, though this is a known purpose."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Dr. Joglar, a Dallas-based cardiologist",
+      "why": "Source calls Joglar a 'Dallas-based expert' but does not specify he is a cardiologist."
+    }
+  ],
+  "counts": {
+    "fabrication": 12,
+    "reasonable_inference": 2,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 52,
+  "_meta": {
+    "article_id": "HEA_006",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

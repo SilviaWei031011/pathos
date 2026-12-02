@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The episode also highlights the volatile mix of protest activity and security concerns around Gracie Mansion, a site that carries both symbolic and practical importance as the mayor's residence.",
+      "why": "Editorial commentary not supported by source material; adds narrative framing about Gracie Mansion's symbolic importance."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Saturday's demonstration was already tense before the explosive-device allegations emerged, with anti-Islam protesters and counter-protesters confronting one another amid a heavy police presence.",
+      "why": "\"Heavy police presence\" is not explicitly stated in the source; the source mentions heightened alert but not heavy presence specifically."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Authorities have not said that the mayor was the direct target of the devices.",
+      "why": "This framing/observation is not stated in the sources; it is editorial inference added by the article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The alleged introduction of improvised explosive devices into that environment transformed what might otherwise have remained a volatile but conventional protest into a federal terrorism case.",
+      "why": "Editorial narrative embellishment not found in source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "TATP, an explosive material often scrutinized in terrorism investigations",
+      "why": "Source calls TATP 'mother of Satan' and 'highly volatile chemical explosive'; 'often scrutinized in terrorism investigations' is a vague inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The bomb squad's intervention appears to have been central to preventing the incident from becoming more dangerous.",
+      "why": "Editorial interpretation not directly stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "That means the federal complaint, while serious, represents an early account of what investigators believe happened rather than the final evidentiary picture.",
+      "why": "Editorial commentary/analysis not present in source material."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 6
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "CLJ_001",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

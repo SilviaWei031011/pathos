@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“When you remove this care, you are increasing stress, you are increasing mental illness, and in some cases, that is fatal,” said Jey McCreight",
+      "why": "The author invented a direct quote by converting a paraphrase/different quote from the source material into new dialogue."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“A fertilized egg is a single cell. It doesn’t have reproductive cells,” explained Jess McLaughlin.",
+      "why": "This is a fabricated direct quote; the source material states this as a fact but does not quote McLaughlin saying these exact words."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Chromosomes are more like a script,” McLaughlin said. “Development depends on a whole host of regulatory processes that go well beyond the initial genetic instructions.”",
+      "why": "The author heavily altered and fabricated parts of McLaughlin's actual quote about handing actors a script."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "making such programs financially untenable for many providers",
+      "why": "A plausible inference that losing Medicaid and CHIP funding would make the programs financially unviable."
+    },
+    {
+      "category": "embellishment",
+      "claim": "phalloplasty—the construction of a penis",
+      "why": "Provides a factual medical definition of the procedure not explicitly detailed in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“In the research I reviewed, I could not find a single example of a patient under the age of 18 receiving a phalloplasty,” they said",
+      "why": "The author invented a direct quote out of a paraphrased detail from the source text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "exacerbate the profound vulnerabilities transgender people already face in custody",
+      "why": "Adds narrative flavor about the vulnerabilities of incarcerated transgender people that is not explicitly in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“When providers misunderstand sex and gender, trans patients can receive care that is less effective or even harmful,” McLaughlin said.",
+      "why": "The author altered the original quote ('You can get care that either is not as effective...') by inserting their own words into the quotation marks."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Even non-trans people should be concerned about what science-based misunderstanding by politicians could mean for their healthcare,” they argued.",
+      "why": "The author fabricated a direct quote by rewriting McCreight's actual quote ('Even cis people should be afraid...')."
+    },
+    {
+      "category": "embellishment",
+      "claim": "based on a definition of sex that leading scientists say does not exist in biology textbooks",
+      "why": "Adds a rhetorical flourish about biology textbooks that is not supported by the source text."
+    }
+  ],
+  "counts": {
+    "fabrication": 6,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "HEA_001",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

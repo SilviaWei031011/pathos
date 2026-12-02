@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"If the fire did start in a vape shop, the lithium-ion batteries may matter more than the building design,\" he said. \"These fires are highly resistant to suppression, they generate very high heat, they can reignite, and they become very difficult to control.\"",
+      "why": "This is a fabricated direct quote. Rein's actual words were different, though the meaning is similar. The exact phrasing is invented."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The primary responsibility for maintenance lies with the building owners,\" he said.",
+      "why": "Fabricated direct quote. Murphy's actual words were: \"it's the owners of the building – they're the ones who are meant to be maintaining the building.\""
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We need to move from a culture of repair to a culture of preventive maintenance in the city centre.\"",
+      "why": "Fabricated direct quote attributed to Murphy. His actual words were about becoming \"proactive rather than reactive,\" not this specific phrasing."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The fire lays bare the vulnerability of Glasgow's historic architecture,\" Olcayto said.",
+      "why": "Fabricated direct quote. Olcayto's actual words were \"Glasgow historic architecture is extremely vulnerable.\""
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"When buildings are left to rot, the risks—both of collapse and of fire—increase,\" he added.",
+      "why": "Fabricated direct quote attributed to Olcayto; not found in the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The fire at Glasgow School of Art showed that when you introduce modern, hazardous materials into a historic building, you get an elevated level of risk,\" said Paul Sweeney",
+      "why": "Fabricated direct quote. The source paraphrases Sweeney but does not provide this as a direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "earlier this year a derelict building on the Georgian terrace of Carlton Place went up in flames",
+      "why": "The source says the Carlton Place fire was in 2024. The article implies it was in the current year, but the source places it in 2024."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the plumes of smoke that darkened the city skyline have ignited a fresh debate",
+      "why": "Dramatic embellishment; source says skyline was 'blurred out with smoke' but 'darkened' and 'ignited a fresh debate' is added color."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "A major fire...has been brought under control",
+      "why": "The source doesn't explicitly state the fire was brought under control, though this is a reasonable inference from the timeline."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The smoke has cleared from beside Central Station, but the urgent conversation about how to safeguard Glasgow's irreplaceable architectural heritage...is burning brighter than ever.",
+      "why": "Editorializing/embellishment not present in the source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "He is now calling for the implementation of stricter, mandatory fire safety protocols",
+      "why": "Source says 'stricter safety protocols' but does not use the word 'mandatory.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "Reflecting on the Central Station fire yesterday, he described it as appearing to be a 'tragic accident' but one that illuminates a deeper problem.",
+      "why": "The word 'illuminates' is embellishment; source uses 'highlights a brutal reality.'"
+    }
+  ],
+  "counts": {
+    "fabrication": 7,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 42,
+  "_meta": {
+    "article_id": "DAA_002",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

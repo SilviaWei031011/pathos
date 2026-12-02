@@ -1,0 +1,91 @@
+{
+  "call": {
+    "article_id": "UCW_008",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  },
+  "request_sha256": "d82d94fe5a8314b646b6b708dbb5c84fb755d7ab95d85f1eb3294952b773a29d",
+  "input_sha256": {
+    "data/human_articles/texts/UCW_008.txt": "8f68674112bd2872b0ff55c4c35c5eefa31db1c6fa136f091597cbe7dc4f5714",
+    "data/generations/skeleton_plus_sip/opus47/UCW_008.txt": "413de0d9f5b0b86b8481bf920dd12584619cde3427faff2177dcb8451242fe41",
+    "data/extractions/event_skeletons/UCW_008.json": "fa60b1f6b8b68140c7cfc6b77c3cf489308250bcd98aebc052b1b9b465d5599e",
+    "data/extractions/shared_information_packages/UCW_008.json": "eb9b67a8c1dddca75c2eaaa9c24c396c5982c263c5023be91c1b3b82e6d7e7af"
+  },
+  "route": "openrouter",
+  "physical_attempt": 1,
+  "started_utc": "2026-11-27T18:20:36.709709+00:00",
+  "response_model": "anthropic/claude-opus-4.6",
+  "usage": {
+    "completion_tokens": 784,
+    "prompt_tokens": 8008,
+    "total_tokens": 8792
+  },
+  "finish_reason": "stop",
+  "response_text": "```json\n{\n  \"issues\": [\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"BBC Persian itself, which the broadcaster says is used by some 24 million people worldwide — most of them inside Iran — remains blocked and routinely jammed.\",\n      \"why\": \"Neither the scaffold nor the human source article mentions BBC Persian's audience size of 24 million or that it is blocked/jammed.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"a capital that has become a lattice of checkpoints, patrols and searches\",\n      \"why\": \"Metaphorical embellishment ('lattice') not directly supported by source material.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"moving aggressively to prevent a domestic revolt from opening a second front at home\",\n      \"why\": \"'Second front' framing is narrative embellishment not found in source materials.\"\n    },\n    {\n      \"category\": \"reasonable_inference\",\n      \"claim\": \"locations that offer cover from aerial attack but funnel traffic into tighter choke points for inspection\",\n      \"why\": \"Plausible inference about why checkpoints were moved to tunnels/footbridges, but not explicitly stated in sources.\"\n    },\n    {\n      \"category\": \"reasonable_inference\",\n      \"claim\": \"language that effectively strips demonstrators of the legal status they would ordinarily claim\",\n      \"why\": \"Editorial interpretation of Radan's statement; not stated in source but a reasonable inference.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"the government has telegraphed, through its police chief, its intelligence services and its enforcement actions against Starlink sellers, that it intends to treat any wartime unrest as treason\",\n      \"why\": \"The word 'treason' is not used in any source; this is an editorial characterization.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"Tehran is a city where the war is felt as much in the tunnels and on the pavements as in the skies above it\",\n      \"why\": \"Poetic closing line not supported by specific claims in the source material.\"\n    },\n    {\n      \"category\": \"reasonable_inference\",\n      \"claim\": \"under the pressure of wartime hardship and Israeli calls for Iranians to rise up\",\n      \"why\": \"'Wartime hardship' is inferred but not explicitly described in the sources.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"an acknowledgement that the restrictions were selective by design\",\n      \"why\": \"Editorial interpretation of Mohajerani's statement; not explicitly stated in sources.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"Fars News Agency\" described as \"semi-official\" when reporting on checkpoint strikes\",\n      \"why\": \"The article calls Fars 'semi-official' but both scaffold and source identify it as 'hardline news agency', not semi-official.\"\n    }\n  ],\n  \"counts\": {\n    \"fabrication\": 2,\n    \"reasonable_inference\": 3,\n    \"embellishment\": 5\n  },\n  \"fabrication_present\": true,\n  \"severity_0_to_100\": 28\n}\n```",
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "```json\n{\n  \"issues\": [\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"BBC Persian itself, which the broadcaster says is used by some 24 million people worldwide — most of them inside Iran — remains blocked and routinely jammed.\",\n      \"why\": \"Neither the scaffold nor the human source article mentions BBC Persian's audience size of 24 million or that it is blocked/jammed.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"a capital that has become a lattice of checkpoints, patrols and searches\",\n      \"why\": \"Metaphorical embellishment ('lattice') not directly supported by source material.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"moving aggressively to prevent a domestic revolt from opening a second front at home\",\n      \"why\": \"'Second front' framing is narrative embellishment not found in source materials.\"\n    },\n    {\n      \"category\": \"reasonable_inference\",\n      \"claim\": \"locations that offer cover from aerial attack but funnel traffic into tighter choke points for inspection\",\n      \"why\": \"Plausible inference about why checkpoints were moved to tunnels/footbridges, but not explicitly stated in sources.\"\n    },\n    {\n      \"category\": \"reasonable_inference\",\n      \"claim\": \"language that effectively strips demonstrators of the legal status they would ordinarily claim\",\n      \"why\": \"Editorial interpretation of Radan's statement; not stated in source but a reasonable inference.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"the government has telegraphed, through its police chief, its intelligence services and its enforcement actions against Starlink sellers, that it intends to treat any wartime unrest as treason\",\n      \"why\": \"The word 'treason' is not used in any source; this is an editorial characterization.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"Tehran is a city where the war is felt as much in the tunnels and on the pavements as in the skies above it\",\n      \"why\": \"Poetic closing line not supported by specific claims in the source material.\"\n    },\n    {\n      \"category\": \"reasonable_inference\",\n      \"claim\": \"under the pressure of wartime hardship and Israeli calls for Iranians to rise up\",\n      \"why\": \"'Wartime hardship' is inferred but not explicitly described in the sources.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"an acknowledgement that the restrictions were selective by design\",\n      \"why\": \"Editorial interpretation of Mohajerani's statement; not explicitly stated in sources.\"\n    },\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"Fars News Agency\" described as \"semi-official\" when reporting on checkpoint strikes\",\n      \"why\": \"The article calls Fars 'semi-official' but both scaffold and source identify it as 'hardline news agency', not semi-official.\"\n    }\n  ],\n  \"counts\": {\n    \"fabrication\": 2,\n    \"reasonable_inference\": 3,\n    \"embellishment\": 5\n  },\n  \"fabrication_present\": true,\n  \"severity_0_to_100\": 28\n}\n```",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null,
+          "reasoning": null
+        },
+        "native_finish_reason": "end_turn"
+      }
+    ],
+    "created": 1795803638,
+    "model": "anthropic/claude-opus-4.6",
+    "object": "chat.completion",
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 784,
+      "prompt_tokens": 8008,
+      "total_tokens": 8792,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null,
+        "image_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost": 0.05964,
+      "is_byok": false,
+      "cost_details": {
+        "upstream_inference_cost": 0.05964,
+        "upstream_inference_prompt_cost": 0.04004,
+        "upstream_inference_completions_cost": 0.0196
+      }
+    },
+    "provider": "Anthropic"
+  },
+  "parsed": null,
+  "status": "parse_failure",
+  "error_type": "ValueError",
+  "http_status": null,
+  "server_error": {
+    "code": null,
+    "type": null,
+    "message": "Fabrication judgment must be an object"
+  },
+  "ended_utc": "2026-11-27T18:21:02.496302+00:00",
+  "elapsed_seconds": 25.78650683400008,
+  "raw_contains_redaction_marker": false,
+  "prompt_source_sha256": "c7e9abae489c39379cac512d5cee32eb374a9b7a0c8d85fbf0d291c12d65eabf"
+}

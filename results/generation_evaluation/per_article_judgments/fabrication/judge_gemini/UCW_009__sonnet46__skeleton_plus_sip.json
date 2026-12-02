@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The same morning, Emmanuel Macron announced that France would revise its nuclear doctrine",
+      "why": "The source specifies the announcement happened on Monday, but does not state it occurred in the morning."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Food prices are also expected to rise as the disruption spreads through supply chains.",
+      "why": "The source mentions rising food prices due to the crisis; attributing this to supply chain disruption is a logical inference."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a direct provocation that gave Paris its own operational justification for a stronger posture",
+      "why": "Infers that the Iranian strike on the French base served as the operational justification for France bolstering its military presence."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "UCW_009",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

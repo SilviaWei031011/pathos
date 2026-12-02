@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Gen. Dan Caine offered the most detailed public accounting yet of its scope",
+      "why": "The scaffold and source do not characterize Caine's statement as 'the most detailed public accounting yet.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "a signal that the government feared domestic unrest as the bombardment continued",
+      "why": "The source reports Radan's warning but does not explicitly state the government 'feared domestic unrest.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a statement that residents of Tehran appeared to confirm",
+      "why": "Reasonable editorial inference linking Hegseth's promise of intense strikes with resident accounts, but not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "As Tuesday drew to a close, the trajectory of the war remained as contested as its facts on the ground",
+      "why": "Narrative flourish not directly supported by source material."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "UCW_002",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

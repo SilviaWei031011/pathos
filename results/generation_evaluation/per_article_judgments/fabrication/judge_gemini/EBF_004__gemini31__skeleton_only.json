@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "raising deep concerns across global capitals and financial centers",
+      "why": "The scaffold mentions 'raising concern,' but specifying 'global capitals and financial centers' is added dramatic flavor."
+    },
+    {
+      "category": "embellishment",
+      "claim": "capping wells because the physical commodity simply has nowhere to go",
+      "why": "The source materials state producers are reducing output, but 'capping wells' is a specific operational detail added for narrative flavor."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Traders and automated systems alike struggled to price in the cascading risks",
+      "why": "The inclusion of 'automated systems' adds specific flavor about market participants that is not mentioned in the source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The Fed is tasked with a dual mandate of controlling inflation and maintaining maximum employment.",
+      "why": "While not in the source text, this is accurate external knowledge about the Federal Reserve that provides context for its policy challenges."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "raising interest rates can cool domestic demand but cannot clear a geopolitical blockade or produce more oil.",
+      "why": "This logically explains the source's claim that the Fed has 'no good tools to fix' stagflation caused by an oil supply shock."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "EBF_004",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

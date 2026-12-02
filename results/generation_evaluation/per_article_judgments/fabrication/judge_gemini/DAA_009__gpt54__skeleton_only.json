@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The announcement marked a grim milestone in one of the deadliest industrial disasters to hit the area in recent memory.",
+      "why": "The sources do not explicitly rank the disaster's deadliness in recent memory, though 16 deaths make this a plausible narrative addition."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Authorities did not indicate when that work would be finished.",
+      "why": "The sources state the identification process is ongoing but do not mention a timeline, making it a reasonable inference that none was provided."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Expressions of grief have come not only from relatives and friends but also from people with no direct connection to the plant...",
+      "why": "While the sources mention community-wide grief, they do not explicitly state that people with 'no direct connection' expressed grief."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "For now, however, authorities have offered no timeline for when they expect to explain what happened.",
+      "why": "The sources note the cause is still unclear and under investigation, implying no timeline for answers has been given."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "DAA_009",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

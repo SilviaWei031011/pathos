@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "offers a rare public example of the company’s most restrictive security setting frustrating U.S. law enforcement.",
+      "why": "The source does not explicitly state this is a 'rare public example,' though it adds narrative flavor."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "including the kinds of attacks that often target journalists, dissidents and public-interest researchers.",
+      "why": "The source mentions the feature is for individuals targeted because of who they are, making this a plausible inference of those groups."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The available information does not indicate that Natanson was the target of that underlying accusation.",
+      "why": "The source says the investigation was into a Pentagon contractor, making it a reasonable inference that Natanson was not the main target."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The seizure of a journalist’s devices in a federal investigation can raise concerns about press freedoms and source protection",
+      "why": "Adds journalistic context and flavor not explicitly stated in the source material."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "SAT_005",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "cutting rates to cushion growth could worsen inflation, while raising rates to contain prices could deepen any slowdown",
+      "why": "Source only says Fed has 'no good tools to fix' stagflation; the specific rate-cutting/raising dilemma is inferred but not stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "whose 401(k) balances rise and fall with the market's daily mood",
+      "why": "Colorful phrasing not in source material, though the concept is supported."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "some have never experienced a prolonged bear market",
+      "why": "Source says newer investors 'may not be used to such wild swings' but doesn't explicitly say they haven't experienced a bear market."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "which can account for a disproportionate share of long-run returns",
+      "why": "Source says best days cluster in downturns but doesn't explicitly quantify their share of long-run returns."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a deep drawdown close to retirement can permanently reduce what they are able to spend",
+      "why": "Source says older investors have less time to recover but doesn't use 'permanently reduce' language."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "whether producers resume output, and whether the broader conflict escalates or subsides",
+      "why": "Source discusses uncertainty about duration but doesn't explicitly mention conflict escalation/subsiding as variables."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a possible 10% early-withdrawal penalty for those under the qualifying age",
+      "why": "Source says 'possible 10% early-withdrawal penalty' but doesn't use the phrase 'qualifying age' — though this is a minor addition."
+    },
+    {
+      "category": "embellishment",
+      "claim": "such plans have become uncommon in the private sector",
+      "why": "Source says 'few U.S. workers still have' defined-benefit pensions; specifying 'private sector' is an added detail."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "starves the portfolio of the capital it needs to rebound",
+      "why": "Paraphrases source concept about removing compounding ability, but 'starves' is interpretive language."
+    },
+    {
+      "category": "embellishment",
+      "claim": "How long tankers remain stranded",
+      "why": "Source says traffic is halted but doesn't describe tankers as 'stranded'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "whether producers resume output",
+      "why": "Source discusses producers cutting output but doesn't explicitly frame resumption as an open question."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The temptation to sell on bad days is a newer test for that cohort",
+      "why": "Reasonable narrative framing but not explicitly stated in source."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 5,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "EBF_004",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

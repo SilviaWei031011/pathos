@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“By Sunday morning, we had activated a full outbreak response,” said Dr Gayatri Amirthalingam",
+      "why": "This is a fabricated quote. The source states UKHSA activated the response, but Dr Amirthalingam's actual quote was about the difficulty of tracing timelines."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Wes Streeting committing that “the handling of the response would be reviewed after the outbreak was contained.”",
+      "why": "This is a paraphrase of Streeting's actual words presented as a direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Professor Paul Hunter explained, “The difficulty with meningococcal disease is that the early symptoms are non-specific... By the time you get the classic rash...\"",
+      "why": "The quote is entirely fabricated. The source provides a completely different quote from Prof Hunter about the urgency of reporting suspected cases."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Dr Pandora Frost described the atmosphere. “There is always a sense of dread with meningitis. When cases cluster like this, it triggers our most urgent protocols...\"",
+      "why": "The quote is fabricated and contradicts her actual quote in the source, where she calls the situation a 'shambles' and says they are 'totally in the dark.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "The bacteria, Neisseria meningitidis, can cause meningitis... Symptoms like fever, headache, and a stiff neck can be mistaken for severe flu...",
+      "why": "The specific bacteria name and list of symptoms are external medical knowledge not provided in the source or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "East Kent Hospitals NHS Trust... has faced well-documented challenges in recent years.",
+      "why": "This historical context about the hospital trust's past challenges is not mentioned in the provided text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The MenACWY vaccine... is offered to teenagers in school years 9 and 10 and to first-time university students up to the age of 25.",
+      "why": "Details about the specific vaccine and its rollout demographics are external knowledge not included in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 0,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "HEA_010",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

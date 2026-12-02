@@ -1,0 +1,83 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "On a Wednesday morning in mid-February, Julie Hughes stood at a wall of gleaming stainless-steel dispensers, carefully refilling a glass bottle with lavender-scented hand soap.",
+      "why": "Specific day, month, dispensers, glass bottle, and lavender scent are all invented details not in source materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "A few feet away, Aaralyn Holt topped up her containers with laundry detergent and essential oils.",
+      "why": "Aaralyn Holt is a completely fabricated person not mentioned in any source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "\"It feels rewarding,\" she said. \"It gives me a sense that I have some control, that I'm making a positive choice.\"",
+      "why": "This is a paraphrased/reworded version of Hughes's actual quotes but presented as a direct quote she never said in this form."
+    },
+    {
+      "category": "embellishment",
+      "claim": "stem the relentless flow of single-use packaging into landfills and waterways",
+      "why": "\"Waterways\" is not mentioned in source materials; embellishment of environmental framing."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We should think of waste strategies as a hierarchy: reduce first, then reuse, then recycle\"",
+      "why": "Presented as a direct quote from Miller but this exact wording is not in the source; her actual framing was about priority order."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The range depends heavily on how the mug is washed—a dishwasher using heated water changes the equation versus a quick hand rinse.",
+      "why": "The dishwasher vs hand rinse detail is invented; sources only say water/electricity for cleaning factors in, not this specific comparison."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The break-even point is very sensitive to consumer behavior,\" Miller explained.",
+      "why": "This is a fabricated direct quote not found in any source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"It works best when it's incorporated into your normal errands,\" she said.",
+      "why": "Fabricated direct quote; Miller's actual quote was about dedicated trips being worse, not this phrasing."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the beauty industry, for example, generates millions of small, mixed-material packages",
+      "why": "\"Millions\" is not stated in source materials; this is an unsupported quantification."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Items can be multi-layered or have pumps and springs, and pieces smaller than two inches often just fall through the sorting machinery,\" said Carly Snider",
+      "why": "\"Multi-layered\" and \"springs\" are not in Snider's actual quotes; this is a fabricated direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"That's six years of bottles, pumps, and caps that didn't get made, used once, and thrown away.\"",
+      "why": "Fabricated direct quote attributed to Hawaii; her actual quote was about imagining how much waste they stopped consuming."
+    },
+    {
+      "category": "embellishment",
+      "claim": "\"the article notes\" regarding refillables being a small part of the market",
+      "why": "Odd self-referential phrasing, but the underlying fact is supported."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"If millions of people are doing these small actions, it adds up to meaningful change,\" she said.",
+      "why": "Fabricated rewording presented as direct quote; Miller's actual quote was different in phrasing."
+    }
+  ],
+  "counts": {
+    "fabrication": 9,
+    "reasonable_inference": 0,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 52,
+  "_meta": {
+    "article_id": "ENV_004",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "a third candidate, Congressman Wesley Hunt, split the vote",
+      "why": "The provided texts identify Wesley Hunt only as a Republican Senate candidate, not as a Congressman (an inclusion of external knowledge)."
+    },
+    {
+      "category": "fabrication",
+      "claim": "ones that the reporting materials note remain unresolved",
+      "why": "The article breaks the fourth wall by referencing the prompt's internal JSON key ('reporting materials') as if it were a real-world source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a fact that Paxton's campaign has sought to use against him",
+      "why": "The texts do not state Paxton's campaign explicitly used Cornyn's break with Trump against him, though it is a plausible political dynamic."
+    },
+    {
+      "category": "embellishment",
+      "claim": "In its final weeks, a reporter from The Atlantic was reportedly removed",
+      "why": "The provided texts do not specify that the incident with the reporter happened in the final weeks of the campaign."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "he told reporters that people had privately confided they were not Democrats",
+      "why": "The source notes he said this while campaigning, but does not specify he was speaking to reporters."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 45,
+  "_meta": {
+    "article_id": "POL_003",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

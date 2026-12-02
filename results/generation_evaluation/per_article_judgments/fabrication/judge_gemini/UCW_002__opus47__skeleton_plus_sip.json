@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "a woman who gave her name as Niloufar said she had heard several explosions within an hour",
+      "why": "The source attributes hearing several explosions in the past hour to a different resident in central Tehran, not Niloufar."
+    },
+    {
+      "category": "embellishment",
+      "claim": "shattering windows across entire blocks",
+      "why": "The source mentions windows shattering on other streets, but 'across entire blocks' adds unsupported dramatic scale."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the smell of burning fuel drifting through the streets",
+      "why": "The source specifically describes a 'burning smell of gunpowder,' not fuel."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Nearly four months into the war",
+      "why": "The source states the war began on 28 February but provides no current date to support that it has been nearly four months."
+    },
+    {
+      "category": "embellishment",
+      "claim": "families in Manama, the UAE and southern Lebanon burying their dead",
+      "why": "While deaths occurred in these locations, the specific detail of families burying their dead is added narrative flavor."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 0,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "UCW_002",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

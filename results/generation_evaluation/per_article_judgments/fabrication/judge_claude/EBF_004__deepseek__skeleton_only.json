@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"The market is trying to price in a geopolitical risk premium that is very fluid and very uncertain... Every headline about the strait, about Iran, about potential diplomatic or military responses, is moving the needle.\"",
+      "why": "This quote attributed to Saglimbene is fabricated. The source article contains different quotes from him about volatility and entry points."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"For investors with long time horizons... history shows you are generally better served by staying invested... The emotional urge to 'do something' is strong, but often leads to locking in losses and missing the eventual recovery.\"",
+      "why": "This quote attributed to Saglimbene is fabricated. His actual quotes in the source are about volatility being brief and providing entry points."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a level not seen since the summer of 2022 following Russia's invasion of Ukraine",
+      "why": "The source says highest since summer 2022 but does not attribute it to Russia's invasion of Ukraine."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The channel, only 21 miles wide at its narrowest point",
+      "why": "The 21-mile width is not mentioned in the scaffold or source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the transit route for nearly all the oil exports from Saudi Arabia, Iran, the United Arab Emirates, Kuwait, and Iraq",
+      "why": "The source only says 'a fifth of the world's oil'; specific countries are not listed."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The Fed has been navigating a path toward lower interest rates after a historic tightening cycle to combat inflation",
+      "why": "Neither the scaffold nor source mentions the Fed's current rate path or tightening cycle; this is added context."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "potentially forcing the Fed to delay rate cuts or even reconsider its policy stance",
+      "why": "The source says the Fed has 'no good tools to fix' stagflation but doesn't mention rate cuts or policy delays."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Higher oil prices act as a tax on consumers and businesses worldwide, increasing costs for transportation, manufacturing, and heating",
+      "why": "Not stated in the source or scaffold; added editorial context about downstream effects."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Emerging economies that are net importers of energy are particularly vulnerable, facing heightened risks of balance-of-payments crises and social unrest",
+      "why": "Not mentioned in the source or scaffold; entirely added content about emerging economies."
+    },
+    {
+      "category": "embellishment",
+      "claim": "directly removing millions of barrels per day from seaborne trade",
+      "why": "The source says 'a fifth of the world's oil' but doesn't quantify in barrels per day."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The sharp market swings can erode account balances for 401(k)s and IRAs in a matter of hours",
+      "why": "IRAs are not mentioned in the source article; only 401(k)s are discussed."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 2,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 52,
+  "_meta": {
+    "article_id": "EBF_004",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

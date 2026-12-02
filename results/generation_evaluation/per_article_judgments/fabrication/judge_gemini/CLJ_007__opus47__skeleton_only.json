@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "He is not expected to testify in his father's trial",
+      "why": "The source texts do not mention whether Colt Gray is expected to testify at his father's trial; this is an invented factual claim."
+    },
+    {
+      "category": "embellishment",
+      "claim": "roughly an hour's drive northeast of Atlanta",
+      "why": "The source mentions the school is northeast of Atlanta, but the specific driving time is added narrative detail."
+    },
+    {
+      "category": "embellishment",
+      "claim": "struggled through the familiar but wrenching cycle of vigils, funerals and reopening",
+      "why": "The source notes the shooting's impact on the community, but specific details about vigils, funerals, and reopening are added flavor."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The attack ranked among the deadliest school shootings of 2024",
+      "why": "While plausible given the casualty count, this specific ranking or characterization is not stated in the provided texts."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The defense is expected to contest both the extent of what the father knew and whether his conduct... meets the legal thresholds",
+      "why": "It is a standard and logical inference that the defense will contest the prosecution's core arguments regarding knowledge and legal thresholds."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "CLJ_007",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

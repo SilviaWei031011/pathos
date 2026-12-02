@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Capital Economics, the economics research firm, was cited in connection with that uncertainty.",
+      "why": "The source cites Capital Economics regarding industrial policy and tech priorities, not explicitly the uncertainty about the supply-demand imbalance."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "For years, China’s growth model drew heavily on manufacturing, exports and investment.",
+      "why": "The sources mention transitioning from low-cost manufacturing and relying on exports, but adding 'investment' is inferred from general knowledge."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The National People’s Congress is often used to translate broad leadership priorities into formal state planning documents.",
+      "why": "This is a general fact about the NPC used for narrative framing, not explicitly stated in the provided sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For businesses and trading partners, the plans offer both reassurance and warning.",
+      "why": "This is a rhetorical framing device summarizing the implications of the plans, not a direct fact from the sources."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "EBF_007",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

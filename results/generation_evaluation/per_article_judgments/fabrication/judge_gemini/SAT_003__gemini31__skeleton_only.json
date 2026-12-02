@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "With backing from Omidyar Network, the Model Alliance recently championed a new law in New York State...",
+      "why": "Infers that Omidyar Network specifically backed the Model Alliance during their push for the NY law, whereas the source only mentions a partnership."
+    },
+    {
+      "category": "embellishment",
+      "claim": "This legislative victory serves as a practical blueprint for the kind of targeted, worker-protective regulations the organization hopes to foster across the United States.",
+      "why": "Adds narrative flavor about the New York law serving as a national blueprint, which is not explicitly stated in the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The friction surrounding AI governance is escalating rapidly across the federal government and the private sector.",
+      "why": "Provides dramatic framing to introduce the conflict between the Trump administration and Anthropic."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Large technology companies are pouring tens of billions of dollars into AI development, deployment, and lobbying.",
+      "why": "Infers specific spending amounts and activities from the source's mention of AI companies valued at hundreds of billions securing favorable policies."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "SAT_003",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

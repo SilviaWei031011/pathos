@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "AUSTIN, Texas —",
+      "why": "The dateline Austin is not provided in the source or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Crockett, a Dallas congresswoman",
+      "why": "The source and scaffold identify Crockett as a Texas congresswoman, but do not specify Dallas."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Talarico pitched himself to \"disaffected Republicans\"",
+      "why": "The source mentions moderates and independents; inferring disaffected Republicans is plausible but not explicitly stated."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Crockett's core constituencies included \"younger voters\"",
+      "why": "The source mentions progressives and Black voters; adding younger voters is a plausible inference for her base."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Talarico's supporters cast the CBS dispute as \"evidence of an establishment uncomfortable with his message.\"",
+      "why": "The source mentions the dispute and donations, but not this specific framing by his supporters."
+    },
+    {
+      "category": "embellishment",
+      "claim": "South Texas drifted toward Republicans \"driven by economic concerns, border politics and cultural shifts.\"",
+      "why": "The source does not discuss the historical drift of South Texas or the specific reasons behind it."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Hunt \"sought to position himself as a fresh conservative voice.\"",
+      "why": "The source says the candidates fought over loyalty to Trump, but does not describe Hunt's specific positioning."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "POL_003",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

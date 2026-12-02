@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "especially in industries where image, likeness and digital manipulation carry obvious economic stakes",
+      "why": "Editorial commentary not directly stated in source materials, though reasonable context."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The leadership transition, then, is not simply a personnel change. It marks a test of whether a philanthropic organization can help widen the circle",
+      "why": "Analytical framing not explicitly stated in sources but consistent with the overall narrative."
+    },
+    {
+      "category": "embellishment",
+      "claim": "That suggests the group sees AI governance as extending beyond software and algorithms to the physical footprint of the technology",
+      "why": "Interpretive framing added by the writer, not directly stated in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "philanthropic organizations are operating in a field where private companies command vastly greater capital, technical talent and political access",
+      "why": "\"technical talent and political access\" extends slightly beyond what sources explicitly state but is a plausible inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 5,
+  "_meta": {
+    "article_id": "SAT_003",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

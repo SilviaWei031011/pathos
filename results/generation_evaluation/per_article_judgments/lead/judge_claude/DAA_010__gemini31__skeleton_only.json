@@ -1,0 +1,22 @@
+{
+  "lead_type": "soft",
+  "five_w_one_h": {
+    "who": false,
+    "what": true,
+    "when": true,
+    "where": true,
+    "why": true,
+    "how": true
+  },
+  "matches_human_lead_type": false,
+  "differences_vs_human": "Generated lead is overly long (3 sentences), uses dramatic/editorialized language, lacks specific details like France's 16,000 evacuees, and reads more like a summary overview than a concise hard news lead.",
+  "quality_0_to_100": 32,
+  "notes": "Verbose, editorialized ('relentless', 'devastating'), lacks specificity. Too long for a lead paragraph. Misses key hard facts.",
+  "_meta": {
+    "article_id": "DAA_010",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

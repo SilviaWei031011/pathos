@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "The defining moment of Watson's scientific career occurred in London in 1953",
+      "why": "The discovery was made at Cambridge, not London. The source article says it happened on a Saturday morning with cardboard cutouts, not in London."
+    },
+    {
+      "category": "embellishment",
+      "claim": "he spent his final years isolated from the scientific community he helped build",
+      "why": "The source does not describe Watson as 'isolated' in his final years; this is unsupported narrative color."
+    },
+    {
+      "category": "fabrication",
+      "claim": "During a promotional tour that year, remarks attributed to Watson surfaced",
+      "why": "The source says the remarks were quoted in the Sunday Times Magazine of London, not during a 'promotional tour.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "how it is flawlessly copied during cell division",
+      "why": "The source does not say DNA copying is 'flawless'; DNA replication can involve errors/mutations."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Before this discovery, the physical mechanism of heredity was a mystery",
+      "why": "The source doesn't make this specific claim; it's an embellished characterization."
+    },
+    {
+      "category": "embellishment",
+      "claim": "providing millions of people around the world with the tools to trace their family histories",
+      "why": "The 'millions of people' figure is not stated in the source; it's plausible but unsupported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For several years, Watson remained largely out of the public eye",
+      "why": "The source does not describe Watson's public profile between 2007 and 2019 in this way."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Under the leadership of Bruce Stillman, president of Cold Spring Harbor Laboratory, the institution took the extraordinary step of revoking several honorary titles",
+      "why": "Stillman is quoted about the discovery's importance, but the source doesn't explicitly link him to the revocation decision."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the deepest condemnation a public figure can face",
+      "why": "Hyperbolic editorial language not supported by the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the prejudice that defined his final decades",
+      "why": "Characterizing prejudice as 'defining' his final decades is editorial embellishment beyond the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 1,
+    "embellishment": 7
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "SAT_002",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

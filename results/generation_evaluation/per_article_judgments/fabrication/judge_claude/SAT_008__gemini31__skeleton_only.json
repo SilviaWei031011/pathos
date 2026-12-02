@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "As 2024 draws to a close",
+      "why": "The article implies a specific time frame (end of 2024) not stated in the source or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Proudly Human has implemented a strict auditing process that...requires direct verification from the authors themselves",
+      "why": "Source says auditors check at every stage of publication including manuscript-to-ebook changes, but doesn't say 'direct verification from authors themselves.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "drawing the attention of both technologists and market analysts",
+      "why": "No mention of 'market analysts' in the source or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "audiences navigate a marketplace suddenly flooded with synthetic media",
+      "why": "Characterization as 'suddenly flooded with synthetic media' is not directly supported, though loosely implied."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the newly released novel Helm by author Sarah Hall",
+      "why": "Source doesn't explicitly say Helm is 'newly released,' though the context of recent labeling makes this a plausible inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "turning the absence of artificial intelligence into a core marketing asset",
+      "why": "The source quotes Yates about 'economic premium' but doesn't call it a 'core marketing asset' explicitly."
+    },
+    {
+      "category": "fabrication",
+      "claim": "published a comprehensive classification system",
+      "why": "Source says 'published its own classification online'; 'comprehensive' is an unsupported addition."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the value of art and content is no longer being judged solely on its aesthetic or entertainment merits, but increasingly on the biological origins of its creator",
+      "why": "Editorial commentary not found in source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "in the age of artificial intelligence, humanity has become a selling point",
+      "why": "Editorial flourish not directly stated in source, though loosely implied by Yates's quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Itelliflicks, a Bollywood film studio, is now producing films entirely made by artificial intelligence",
+      "why": "Source says Itelliflicks 'specialises in making films with AI'; 'entirely made by AI' is not stated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Proudly Human...have announced plans for a wider rollout",
+      "why": "Source says 'is set to announce partnerships' (future tense), not that they have already announced."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 1,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 25,
+  "_meta": {
+    "article_id": "SAT_008",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

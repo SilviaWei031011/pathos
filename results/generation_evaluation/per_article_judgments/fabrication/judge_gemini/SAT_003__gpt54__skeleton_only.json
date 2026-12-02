@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "The event information surrounding Omidyar Network’s announcement notes that the Trump administration retaliated against Anthropic...",
+      "why": "The model breaks the fourth wall by referring to the prompt's \"event information\" as if it were a real-world document accompanying the announcement."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The issue has become one of the clearest examples of how generative AI is colliding with labor rights and personal control over digital identity.",
+      "why": "Adds narrative flavor about the significance of the fashion workers' issue that is not explicitly stated in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Even large philanthropic commitments can look modest next to the sums being spent by the private sector on model development, computing power and deployment.",
+      "why": "Plausible narrative expansion on the source's mention of the financial asymmetry between philanthropy and big tech companies."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 0,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "SAT_003",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

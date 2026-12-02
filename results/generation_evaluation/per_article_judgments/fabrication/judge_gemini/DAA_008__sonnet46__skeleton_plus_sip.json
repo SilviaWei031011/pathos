@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"They might still not know how serious it is,\" Lowe said",
+      "why": "The source paraphrases Lowe saying the group might not be aware of the extent of the disaster; the generated text invents a direct quote."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "though their planned ascent was now in serious doubt.",
+      "why": "Infers that the British soldiers' planned summit attempt is in doubt due to the earthquake, which is a logical deduction."
+    },
+    {
+      "category": "embellishment",
+      "claim": "offering some reassurance about conditions in that popular trekking area.",
+      "why": "Adds narrative flavor about the government's confirmation offering reassurance, which is not explicitly stated in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For many of those stranded at altitude, the immediate question was not whether they would reach the summit, but how and when they would safely get down.",
+      "why": "Adds a concluding narrative summary about the climbers' priorities that is plausible but not directly stated in the source materials."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "DAA_008",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

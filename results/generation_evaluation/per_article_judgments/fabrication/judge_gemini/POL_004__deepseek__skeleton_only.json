@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "quitting the party last autumn",
+      "why": "The source states Lowe parted ways with Reform 'last year,' but does not specify that it happened 'last autumn.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "windswept Britannia Pier",
+      "why": "The source describes a 'cold night' on the pier, but does not mention it being 'windswept.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "bankrolled and guided by a national party structure",
+      "why": "The source notes Restore Britain will act as an umbrella for local campaigns, but does not state it will bankroll them."
+    },
+    {
+      "category": "embellishment",
+      "claim": "echoes tactics used by other insurgent groups across Europe",
+      "why": "The source makes no comparison between Lowe's strategy and the tactics of other European insurgent groups."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 0,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "POL_004",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

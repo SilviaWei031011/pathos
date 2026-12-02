@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "she said the incident had left her shaken",
+      "why": "The source notes she fell face first, hit her head, and was worried about others, making it a plausible inference that she was shaken."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Her account has become one of the starkest personal examples of the hazards residents say have worsened over the winter period",
+      "why": "Adds narrative flavor to emphasize the severity of her story without introducing new facts."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Yet the persistence of complaints points to a wider question over whether those measures are keeping pace with the deterioration",
+      "why": "A narrative transition summarizing the tension between official figures and resident complaints."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For residents affected directly, however, the debate remains grounded in immediate risks rather than policy language.",
+      "why": "A thematic summary contrasting the political responses with the personal accounts of residents."
+    },
+    {
+      "category": "embellishment",
+      "claim": "winter weather has exposed a road network still struggling under strain.",
+      "why": "A concluding narrative summary that synthesizes the residents' experiences without adding new facts."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "SOC_009",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "A significant portion of the newly announced funding is aimed at addressing the domestic housing crisis.",
+      "why": "The sources do not specify the exact funding amount granted to Destination: Home, so characterizing it as a 'significant portion' is an embellishment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "advance its work in computational biology and disease modeling",
+      "why": "The source mentions building a 'virtual model of a cell' to identify treatments for diseases, making computational biology a highly plausible inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "providing researchers with new avenues to understand cellular behavior and disease progression",
+      "why": "The source notes the virtual cell model will help identify treatments for complex diseases, but does not explicitly detail understanding cellular behavior."
+    },
+    {
+      "category": "embellishment",
+      "claim": "dedicated to extending medical care to remote and underserved communities",
+      "why": "The sources mention training community health workers in African countries but do not explicitly describe the communities as 'remote and underserved'."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "SOC_004",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

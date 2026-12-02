@@ -1,0 +1,98 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "decades of dominance by Nepal’s two major parties—the Nepali Congress and the Communist Party of Nepal (Unified Marxist-Leninist)",
+      "why": "The source text does not name the Nepali Congress or the CPN-UML, only mentioning Oli's 'veteran Communist party'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“People are tired of the same old faces making the same old promises,” said Aditya Karna... “He actually listens.”",
+      "why": "This is a completely fabricated quote attributed to Aditya Karna."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Just four years after its founding",
+      "why": "Contradicts the source, which states the RSP was formed 'only three years ago'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "margin that political analyst Lok Raj Baral described as “unprecedented in modern Nepali electoral history.”",
+      "why": "Fabricated quote attributed to Lok Raj Baral."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“This isn’t just a win—it’s a repudiation,” Baral said. “The electorate... want a break from the patronage networks...\"",
+      "why": "Another fabricated quote attributed to Lok Raj Baral."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The RSP’s platform centered on transparency, digital governance...",
+      "why": "Digital governance is not mentioned in the source text, though it fits the party's modern image."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We didn’t just march for change—we organized for it,” Raut said. “Now the real work begins...\"",
+      "why": "Fabricated quote attributed to Bhawana Raut."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The people have given us a mandate not just to govern, but to transform,” [Paudyal] told reporters... “We will prioritize truth commissions...\"",
+      "why": "Fabricated quote attributed to Ramesh Paudyal."
+    },
+    {
+      "category": "fabrication",
+      "claim": "allocation of 110 proportional representation (PR) seats",
+      "why": "The specific number of 110 PR seats is not provided in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "opposition to a proposed amendment restricting online speech",
+      "why": "Contradicts the source, which states the protests were sparked by a 'ban on social media', not a proposed amendment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Security forces responded with live ammunition in several cities, drawing condemnation from human rights groups.",
+      "why": "The source mentions the government 'hit back with force', but live ammunition and human rights groups are added details."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "paving the way for early elections.",
+      "why": "The source notes the government resigned and elections were held in March, making it reasonable to infer they were early elections."
+    },
+    {
+      "category": "fabrication",
+      "claim": "international observers deemed largely free and fair.",
+      "why": "The presence and conclusion of international observers are not mentioned in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "addressing deep economic vulnerabilities, including high youth unemployment and inflation.",
+      "why": "Inflation is not mentioned in the source, though unemployment is."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The RSP ran on hope and anger—but governing requires expertise, compromise, and patience,” Baral cautioned.",
+      "why": "A third fabricated quote attributed to Lok Raj Baral."
+    },
+    {
+      "category": "embellishment",
+      "claim": "“We’ve waited our whole lives to see someone like us in power,” said one university student in Lalitpur...",
+      "why": "Invented quote from an unnamed student used for narrative flavor."
+    }
+  ],
+  "counts": {
+    "fabrication": 11,
+    "reasonable_inference": 1,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "POL_001",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

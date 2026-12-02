@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Speaking before boarding his plane",
+      "why": "Source says 'before he got on the plane'; 'boarding' is a minor embellishment but essentially the same."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For weeks, Chinese officials had signaled to their British counterparts",
+      "why": "The source does not specify 'weeks' as the timeframe for the Chinese signaling about the embassy issue."
+    },
+    {
+      "category": "embellishment",
+      "claim": "willing to tie seemingly unrelated matters together until it gets what it wants",
+      "why": "Editorial interpretation not directly stated in source materials, though implied by the embassy linkage."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Beijing emerged from last year's tit-for-tat trade war with Washington into an October truce...and it is now keen to capitalise on what it sees as an opening with America's partners",
+      "why": "The 'opening with America's partners' framing is a reasonable inference from the pattern of visits described in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a message he would amplify days later in Davos",
+      "why": "Source says 'even before his speech in Davos' but doesn't say he 'amplified' the message or that it was 'days later'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the Plough Pub outside London",
+      "why": "The source does not say the Plough Pub is 'outside London'; this is an added geographic detail not in the materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Xi, who in earlier years met with Theresa May as a confident but still cautious leader",
+      "why": "Source says Xi is 'far more confident' now than when he met May/Cameron, but doesn't describe him as 'cautious' then."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "How Starmer and his team reconcile these concerns with the pursuit of investment and exports will shape the domestic politics of the trip",
+      "why": "Reasonable editorial inference from the tensions described in the source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "on the western edge of Glasgow",
+      "why": "Source says 'Yoker in Glasgow' but does not specify it is on the 'western edge'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Such ties — formed during warmer years — have outlasted the political chill",
+      "why": "Narrative embellishment; implied by the source but not explicitly stated."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "as Carney's experience suggests it might",
+      "why": "Reasonable inference from Trump's tariff threat against Canada described in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 3,
+    "embellishment": 7
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "POL_010",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

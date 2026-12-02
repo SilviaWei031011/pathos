@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "stops short of adopting a single national police service like those in many European countries",
+      "why": "Adds narrative flavor comparing the UK to European countries, which is not mentioned in the source but doesn't contradict it."
+    },
+    {
+      "category": "fabrication",
+      "claim": "overseen by a new regulatory body",
+      "why": "The creation of a new regulatory body to oversee police licensing is entirely invented and not mentioned in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "enshrined in the 1996 Police Act",
+      "why": "The specific reference to the 1996 Police Act is fabricated; the source only mentions the general principle of operational independence."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The workforce is already stretched beyond breaking point,\" said a Federation spokesperson. \"Adding layers of bureaucracy and top-down control won’t solve the crisis—it may deepen it.\"",
+      "why": "This is a completely fabricated quote. The source provides real quotes from the Police Federation, but not these words."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"There’s no clear proof that fewer forces lead to lower crime rates,\" said one shadow minister, citing academic studies that show mixed results",
+      "why": "Invented quote attributed to a 'shadow minister' and fabricated details about citing academic studies."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Former Home Secretary Charles Clarke... said in a weekend interview. \"Any reform must preserve local accountability...\"",
+      "why": "Fabricated quote and invented 'weekend interview'. The source mentions Clarke's past actions but provides no recent interview or quote from him."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Recent polling indicates widespread concern... particularly in urban centers like the West Midlands, where retail theft has surged.",
+      "why": "Invented polling data and fabricated claim about retail theft surging specifically in the West Midlands."
+    },
+    {
+      "category": "fabrication",
+      "claim": "with legislation expected later this parliamentary session",
+      "why": "Invented timeline that contradicts the source, which states the changes are 'many years away'."
+    }
+  ],
+  "counts": {
+    "fabrication": 7,
+    "reasonable_inference": 0,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "CLJ_009",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

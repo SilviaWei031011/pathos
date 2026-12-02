@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Sarah Labowitz... has noted that the department faces structural questions... including how it manages the legal and logistical complexity of mass deportation operations.",
+      "why": "The source attributes comments to Labowitz regarding FEMA, disaster aid, and predictability, not mass deportations or ICE oversight."
+    },
+    {
+      "category": "embellishment",
+      "claim": "money that affected communities in states including Hawaii and others have been counting on to rebuild",
+      "why": "The source mentions a senator from Hawaii but does not state that Hawaii specifically is awaiting delayed FEMA recovery funds."
+    },
+    {
+      "category": "embellishment",
+      "claim": "heading into what forecasters expect to be another active natural disaster season.",
+      "why": "The source and scaffold do not mention forecasters' expectations for the upcoming natural disaster season."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Mullin, a former mixed martial arts fighter and businessman who has represented Oklahoma in the Senate since 2023",
+      "why": "The source mentions he is a former MMA fighter and has been in Congress 13 years, but 'businessman' and 'since 2023' are external knowledge."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 0,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "POL_007",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

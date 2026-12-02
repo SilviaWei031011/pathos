@@ -1,0 +1,28 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "a tool previously deployed during the Covid pandemic and after Russia's invasion of Ukraine",
+      "why": "The sources mention Covid and Ukraine in relation to past price spikes and weekly gains, not as previous instances of G7 strategic reserve releases."
+    },
+    {
+      "category": "embellishment",
+      "claim": "whose Kospi index suffered its steepest single-day loss of the crisis",
+      "why": "The source notes the Kospi slumped 6.6%, but does not state this was its steepest single-day loss of the crisis."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 0,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "EBF_002",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

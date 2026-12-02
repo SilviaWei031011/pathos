@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "Natanson's case arose from a search connected to the classified-information inquiry, not from any public allegation that she herself mishandled classified material.",
+      "why": "The scaffold/source don't explicitly state this clarification, though it is a reasonable inference from the facts provided."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Apple's most restrictive consumer security setting has become a new flashpoint in the long-running tension between device security and law-enforcement access",
+      "why": "Characterizing it as a 'flashpoint' and 'long-running tension' is editorial framing not directly stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The case does not establish that Lockdown Mode alone is a universal barrier to law-enforcement access.",
+      "why": "Analytical framing/caveat not stated in sources, though not contradicted."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the Natanson case may broaden awareness of the feature beyond its intended audience, especially among journalists, activists and others",
+      "why": "Speculative inference about future impact not in the source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "they can shape the outcome of a real search, in a real investigation, one device at a time",
+      "why": "Rhetorical flourish not grounded in any specific source statement."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "creating exceptional access for the government would necessarily weaken protections for everyone",
+      "why": "Paraphrased inference from Apple's stated position; Apple said 'intentionally weaken our products' but didn't explicitly say 'for everyone.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "The reporting materials describe examples of altered app behavior, font changes in a news app, missing website images and the inability to use a web-based QR check-in camera function at a gym",
+      "why": "Meta-reference to 'reporting materials' is an unusual narrative choice but factually accurate per the scaffold."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "SAT_005",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

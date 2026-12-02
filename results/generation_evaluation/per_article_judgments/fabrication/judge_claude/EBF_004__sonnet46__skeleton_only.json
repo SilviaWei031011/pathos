@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "a scenario which last gripped the U.S. economy during the oil shocks of the 1970s",
+      "why": "Neither the scaffold nor the source article mentions the 1970s oil shocks; this is added historical context not in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "If oil prices sustain their rise and feed into broader inflation, the central bank could find itself constrained in its ability to support economic activity",
+      "why": "Source says Fed has 'no good tools to fix' stagflation; this elaboration is a reasonable inference but adds specificity not stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the transaction costs and tax consequences of frequent trading can further erode returns",
+      "why": "Source mentions taxes/penalties for 401(k) withdrawals but not general 'transaction costs of frequent trading.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "what financial planners call sequence-of-returns risk",
+      "why": "The source describes the concept but never uses the term 'sequence-of-returns risk'; this is an added technical label."
+    },
+    {
+      "category": "embellishment",
+      "claim": "whether producers elsewhere can increase output to offset lost supply, and how quickly major consuming nations draw down strategic reserves",
+      "why": "Neither source nor scaffold mentions alternative producers increasing output or strategic reserve drawdowns."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The waterway, which separates the Arabian Peninsula from Iran",
+      "why": "Geographic detail not in the source or scaffold, though factually accurate; added flavor."
+    },
+    {
+      "category": "embellishment",
+      "claim": "crude in regional storage...accumulating onshore and in anchored vessels",
+      "why": "Source says storage tanks filling up; 'anchored vessels' is an added detail not in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "for those under 59½, a 10 percent early-withdrawal penalty",
+      "why": "Source says 'possible 10% early-withdrawal penalty' but does not specify the age threshold of 59½."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "EBF_004",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "In the southern village of Sint Willebrord",
+      "why": "The source texts describe Sint Willebrord as a rural village but do not specify its geographic location as being in the south of the Netherlands."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Many mainstream political parties have explicitly ruled out working with him, citing his extreme positions and role in collapsing the previous government.",
+      "why": "The sources state mainstream parties ruled out working with him, but do not explicitly say they cited his extreme positions or role in the government's collapse."
+    },
+    {
+      "category": "embellishment",
+      "claim": "his rhetoric continues to galvanize those who vehemently oppose the centers",
+      "why": "The text notes violent protests and Wilders' opposition to violence, but does not explicitly state that his rhetoric galvanizes the protesters."
+    },
+    {
+      "category": "embellishment",
+      "claim": "right-wing parties continue to gain support by capitalizing on economic and cultural anxieties",
+      "why": "The sources mention right-wing parties gaining support amid migration debates, but do not explicitly say they are capitalizing on economic and cultural anxieties."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 20,
+  "_meta": {
+    "article_id": "SOC_006",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

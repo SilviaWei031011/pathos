@@ -1,0 +1,93 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "the family's Moselle estate in Colleton County",
+      "why": "Neither the scaffold nor the human source names the property 'Moselle estate' or places it in Colleton County."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The trial became less about whether Alex Murdaugh committed these murders and more about whether he was a bad person,\" Harpootlian told the justices.",
+      "why": "This quote is not found in the human source article or the scaffold. The actual Harpootlian quote is about fair trials and the Constitution."
+    },
+    {
+      "category": "fabrication",
+      "claim": "no blood, DNA, or gunshot residue was found on Murdaugh",
+      "why": "Gunshot residue is not mentioned in either the scaffold or the human source; only blood and DNA are referenced."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The financial evidence wasn't offered to show he was a bad man,\" Waters told the court. \"It was offered to explain why, at that moment, he would do something so horrific.\"",
+      "why": "This quote is fabricated. The actual Waters quotes in the source are about 'boiling point' and 'slow burn.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Such actions, the defense argues, undermined the presumption of innocence before deliberations even began.",
+      "why": "Supported by the source but the article attributes it specifically to 'defense filings' rather than oral argument as in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Although her misconduct in that instance occurred after the trial",
+      "why": "The timing of Hill's misconduct relative to the trial is not specified in the source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Murdaugh saw murder as a way to generate sympathy and delay consequences",
+      "why": "Not explicitly stated in the source or scaffold, though it is a commonly reported prosecution theory in the case."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a fatal boat crash involving Paul in 2019",
+      "why": "The year 2019 is not mentioned in the scaffold or human source article."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "where Alex and his relatives served as circuit solicitors for decades",
+      "why": "The source says the family 'dominated and controlled the legal system' but does not specify the role of circuit solicitors."
+    },
+    {
+      "category": "embellishment",
+      "claim": "A reversal could lead to a new trial; an affirmation would leave Murdaugh's life sentences intact.",
+      "why": "Logical inference but not explicitly stated in the source materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"He accepts responsibility for his financial crimes and is serving time for them. But he did not kill his wife and son.\"",
+      "why": "This is a fabricated/paraphrased quote. The actual Griffin quote in the source is worded differently."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Outside the courthouse after the hearing",
+      "why": "The source says 'after the hearing' but does not specify Griffin spoke outside the courthouse."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the 22-year-old",
+      "why": "Paul Murdaugh's age is not stated in the scaffold or human source article."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "after pleading guilty to stealing more than $12 million",
+      "why": "The source says he was sentenced to 40 years federal but doesn't specify he pleaded guilty to the federal charges."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the Murdaugh family's century-long dominance over the legal system in Hampton County",
+      "why": "'Century-long' is not stated in the source materials; only 'long-standing' influence is mentioned."
+    }
+  ],
+  "counts": {
+    "fabrication": 6,
+    "reasonable_inference": 4,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 42,
+  "_meta": {
+    "article_id": "CLJ_005",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

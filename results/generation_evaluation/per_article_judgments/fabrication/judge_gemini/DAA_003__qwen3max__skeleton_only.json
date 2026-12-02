@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“It sounded like fireworks going off inside—bang after bang,” Kongira said. “We knew then it wasn’t safe to stay.”",
+      "why": "The quote is entirely invented; the source provides different quotes for Kongira."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“This is a deeply distressing incident,” Swinney said in a statement Monday. “We will work closely with the council and emergency services...\"",
+      "why": "The quote attributed to John Swinney is fabricated and does not match his actual quotes in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Similar incidents involving vape battery malfunctions have occurred elsewhere in the UK, though none on this scale.",
+      "why": "This context about other UK incidents is not present in the provided source text or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“If this fire originated in a vape shop and was exacerbated by unsafe practices, then we need to look very seriously at what safeguards are currently in place...\"",
+      "why": "The quote attributed to Susan Aitken is completely fabricated; the source only mentions she appealed for financial help on social media."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Paul Sweeney noted \"that devolved administrations have limited authority over consumer product regulations\" and said \"This isn’t just a Glasgow issue...\"",
+      "why": "The quote and the specific argument about devolved administrations' limited authority are invented."
+    },
+    {
+      "category": "fabrication",
+      "claim": "dating back to the late 19th century",
+      "why": "The source explicitly states the building dates to 1851, which is the mid-19th century, not the late 19th century."
+    },
+    {
+      "category": "embellishment",
+      "claim": "iconic glass dome",
+      "why": "The source mentions the building's dome collapsed, but does not describe it as an \"iconic glass\" dome."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "any decision will likely involve consultation with Historic Environment Scotland.",
+      "why": "Plausible inference for a listed historic building in Scotland, though not explicitly stated in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 6,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "DAA_003",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "In a series of public statements and actions throughout early 2025",
+      "why": "The source describes an interview, not 'a series of public statements throughout early 2025'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "whose port handles nearly half of all container traffic entering the European Union",
+      "why": "Neither the scaffold nor the source article states Antwerp handles 'nearly half' of EU container traffic."
+    },
+    {
+      "category": "fabrication",
+      "claim": "said Bart Willocx, president of the Antwerp court of appeal, during a press briefing in March 2025",
+      "why": "The source says it was a Guardian interview at his court, not a 'press briefing in March 2025'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "We are confronting transnational mafia structures that operate with military precision, launder billions, and view intimidation as a standard business tactic.",
+      "why": "This is a fabricated quote not found in the source article or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "We've seen attempted kidnappings, shootings in broad daylight in Brussels, and systematic efforts to infiltrate legitimate sectors of the economy.",
+      "why": "Fabricated direct quote attributed to Vermeiren; not in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "arms smuggling, contract killings",
+      "why": "The source mentions 'order murders' in Sky ECC context but 'arms smuggling' and 'contract killings' are not stated as findings."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Belgian intelligence services uncovered a plot by drug gangs to kidnap then-Interior Minister Annelies Verlinden",
+      "why": "The name 'Annelies Verlinden' does not appear in the source; the minister is not named."
+    },
+    {
+      "category": "fabrication",
+      "claim": "an operation thwarted only by last-minute surveillance",
+      "why": "The source does not describe how the kidnap plot was thwarted or mention 'last-minute surveillance'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "including dockworkers and customs brokers—were routinely bribed or coerced into facilitating drug shipments hidden in legitimate cargo",
+      "why": "'Customs brokers' not mentioned in source; details about 'hidden in legitimate cargo' are embellished beyond source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "more than 1,500 kilograms of confiscated cocaine",
+      "why": "The source and scaffold say '1,500 tonnes', not '1,500 kilograms'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "They weren't just stealing drugs—they were challenging state authority,' said a senior prosecutor involved in the case, speaking on condition of anonymity.",
+      "why": "Fabricated quote from an unnamed prosecutor not found in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "witnesses recanted testimony out of fear, jurors received threatening messages, and defense lawyers allegedly acted as conduits for cartel instructions",
+      "why": "These specific claims are not in the source article or scaffold; fabricated details attributed to the anonymous judge's letter."
+    },
+    {
+      "category": "fabrication",
+      "claim": "donning black robes in central Antwerp",
+      "why": "The source mentions street protests by judges but does not describe them 'donning black robes in central Antwerp'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "stricter oversight of port operations, expanded judicial security budgets, and faster processing of complex organized crime cases",
+      "why": "Source mentions safer courts, prison overcrowding, salaries/pensions as reform examples, not these specific items."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Money alone won't fix this... We need systemic change—and political will to confront powerful interests that benefit from the status quo.",
+      "why": "Fabricated quote attributed to Willocx; not in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "some report having bullets left in their mailboxes",
+      "why": "Not in the source; the source mentions letters, photos of children, and homemade explosives, not bullets in mailboxes."
+    },
+    {
+      "category": "fabrication",
+      "claim": "shielded by their age from serious prosecution",
+      "why": "Not stated in the source; fabricated detail about why children are recruited."
+    },
+    {
+      "category": "fabrication",
+      "claim": "West Africa",
+      "why": "West Africa is not mentioned in the source or scaffold as a connection."
+    },
+    {
+      "category": "embellishment",
+      "claim": "jurisdictional complexities and data-sharing limitations hinder deeper coordination",
+      "why": "Not mentioned in the source; speculative addition."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Every conviction, every seized shipment, every disrupted plot matters... But we cannot fight this battle with one hand tied behind our backs.",
+      "why": "Fabricated quote attributed to Vermeiren; not in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "We are not asking for applause... We are asking for the tools to do our job—so that justice doesn't become another commodity for sale in the port.",
+      "why": "Fabricated quote attributed to Willocx; not in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Europe's second-largest port",
+      "why": "The source does not rank Antwerp as Europe's second-largest port."
+    },
+    {
+      "category": "embellishment",
+      "claim": "As of April 2025",
+      "why": "Source says 'last month' without specifying April 2025."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "often tied to territorial disputes among rival trafficking cells",
+      "why": "Source mentions shootings in Brussels linked to drug crime but not 'territorial disputes among rival trafficking cells'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a scenario some fear could steer Belgium toward becoming a 'narco-state'",
+      "why": "Reasonable paraphrase but 'some fear' is vague embellishment beyond the specific anonymous judge's warning."
+    }
+  ],
+  "counts": {
+    "fabrication": 15,
+    "reasonable_inference": 1,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 72,
+  "_meta": {
+    "article_id": "CLJ_002",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

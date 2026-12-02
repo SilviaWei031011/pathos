@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "When a Nashville Department of Transportation truck rolled out on January 22 to spray salt brine across city roads ahead of an approaching winter storm",
+      "why": "No mention of Nashville, January 22, or any specific DOT truck event in the scaffold or human source article. This is an invented scene."
+    },
+    {
+      "category": "embellishment",
+      "claim": "At that point, you're not getting the performance you need from rock salt alone.",
+      "why": "This quote is not found in the human source article; Tirado's actual quote differs. This appears to be a fabricated paraphrase presented as a direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Brown leaf tips can indicate excessive salt in soil,\" Bennett said",
+      "why": "Presented as a direct quote from Bennett, but the source article states this as narration, not a direct quote from her."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"People may need to accept that winter surfaces will not always be completely bare,\" Orr said",
+      "why": "Fabricated direct quote. Orr's actual quote was about not using too much and getting into the habit that it may not be perfectly bare."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The chemical interaction between chloride and concrete over time leads to cracking and surface degradation — a cost that falls on property owners years after the fact",
+      "why": "The source says salt can 'crumble concrete' but the 'years after the fact' timeline detail is not supported."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "wiping down paws after a walk is not merely cosmetic",
+      "why": "Not stated in sources but is a reasonable inference from the described risks of salt ingestion via paw licking."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Beet-treated deicers...have attracted interest from some municipalities",
+      "why": "The source mentions beet juice coatings exist but does not specifically say municipalities have shown interest."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Abrasives are also temporary by nature: once the ice melts and the sand washes away or gets swept up, the traction benefit disappears",
+      "why": "Not explicitly stated but is a reasonable inference from the nature of abrasives."
+    },
+    {
+      "category": "embellishment",
+      "claim": "when municipalities are treating hundreds of miles of roads",
+      "why": "The source does not mention municipal road mileage; this is added color."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Calcium magnesium acetate",
+      "why": "The source article calls it 'calcium manganese acetate,' not 'calcium magnesium acetate.' This is a factual error."
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 45,
+  "_meta": {
+    "article_id": "ENV_006",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“The summit is promoting false solutions,” said one demonstrator",
+      "why": "The article invents a direct quote from a demonstrator that does not appear in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "As President Ruto put it, “The era of begging is over.”",
+      "why": "The article invents a direct quote attributed to President Ruto that is not present in the provided text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "projects that reduce or remove greenhouse gas emissions, such as... clean cookstoves",
+      "why": "The source mentions 'switching to cleaner fuels,' but 'clean cookstoves' is a specific example added by the generator."
+    },
+    {
+      "category": "embellishment",
+      "claim": "civil society concerns that carbon markets... displace local communities.",
+      "why": "The source notes protesters argued credits allow continued pollution, but does not mention concerns about displacing local communities."
+    },
+    {
+      "category": "embellishment",
+      "claim": "vast renewable energy potential in solar, wind, hydro, and geothermal resources.",
+      "why": "The source lists thermal, solar, wind, and hydro, but does not specifically mention geothermal."
+    },
+    {
+      "category": "embellishment",
+      "claim": "overcome barriers of risk perception, regulatory fragmentation, and limited institutional capacity.",
+      "why": "The source mentions risk perception, but regulatory fragmentation and limited institutional capacity are added by the generator."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 0,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "ENV_010",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

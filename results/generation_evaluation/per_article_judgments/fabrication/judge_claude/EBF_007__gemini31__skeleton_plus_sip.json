@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "mounting trade tensions abroad",
+      "why": "\"Mounting\" is editorializing; the sources describe trade tensions but don't characterize them as escalating at this moment."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Xi Jinping underscored this imperative during the opening session of the National People's Congress on March 5",
+      "why": "The source says Xi attended the opening session on March 5 but spoke to a provincial delegation separately; the article conflates the two events."
+    },
+    {
+      "category": "embellishment",
+      "claim": "systematically restricted Chinese companies' access",
+      "why": "The word \"systematically\" is not in the source materials; it adds editorial characterization."
+    },
+    {
+      "category": "embellishment",
+      "claim": "exposing a critical bottleneck in China's aerospace ambitions",
+      "why": "\"Critical bottleneck\" and \"aerospace ambitions\" are editorial framing not present in the sources."
+    },
+    {
+      "category": "fabrication",
+      "claim": "technological self-sufficiency and industrial policy remain at the absolute center of Beijing's priorities",
+      "why": "Capital Economics said \"central priorities\"; the word \"absolute\" is fabricated intensification of the quote."
+    },
+    {
+      "category": "embellishment",
+      "claim": "places immense pressure on legacy automakers in Europe and North America",
+      "why": "The sources mention China as an emerging force in global auto industry but don't specifically mention pressure on European/North American automakers."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the resulting oversupply will inevitably flow into international markets",
+      "why": "The word \"inevitably\" is editorial; the source says it \"could\" lead to this outcome."
+    },
+    {
+      "category": "embellishment",
+      "claim": "massive manufacturing overcapacity and a flood of cheap exports",
+      "why": "\"Massive\" and \"flood\" are embellishments; the source says \"manufacturing oversupply\" and exports \"at rock-bottom prices.\""
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 0,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 22,
+  "_meta": {
+    "article_id": "EBF_007",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

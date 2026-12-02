@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "leveraging the UAE’s abundant cheap electricity and vast sovereign wealth to lure tech giants",
+      "why": "The source mentions using these resources to invest and subsidize projects, but 'lure tech giants' is added narrative flavor."
+    },
+    {
+      "category": "embellishment",
+      "claim": "presenting itself as a secure haven for international business",
+      "why": "The source notes the UAE's track record of managing regional instability, but 'secure haven for international business' is an added characterization."
+    },
+    {
+      "category": "embellishment",
+      "claim": "sever the region's connection to the global digital economy",
+      "why": "The source discusses disrupting infrastructure and putting strategic positions at risk, but 'sever the connection' is a dramatic phrasing choice."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 0,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 5,
+  "_meta": {
+    "article_id": "SAT_001",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

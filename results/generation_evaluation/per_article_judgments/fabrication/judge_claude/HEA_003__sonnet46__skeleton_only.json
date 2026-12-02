@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"When people in leadership positions minimize what is happening, it sends a signal throughout the system\"",
+      "why": "This is a fabricated quote attributed to Plough. The source article does not contain this quote."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a disease that was declared eliminated from the country a quarter century ago",
+      "why": "The source article does not mention measles elimination status, though it is a well-known public health fact."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Measles was declared eliminated from the United States in 2000",
+      "why": "Not stated in the source article or scaffold; this is general public health knowledge added as context."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The MMR vaccine is approximately 97 percent effective when two doses are administered",
+      "why": "Not in the source article or scaffold. General medical knowledge but not supported by provided materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "measles is among the most contagious pathogens known, capable of infecting roughly nine out of ten unvaccinated people exposed to it",
+      "why": "Not stated in the source article or scaffold; added background information."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "offering federal support on request rather than mounting a proactive national response — is itself part of what critics find inadequate",
+      "why": "A reasonable inference from the experts' criticisms in the source, though not explicitly stated this way."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "rebuilding institutional infrastructure takes time, and an outbreak does not pause while agencies reconstitute their capabilities",
+      "why": "Reasonable editorial inference from the experts' concerns about whether restored funding will help, but not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "shaped by misinformation and, critics argue, by a broader political environment in which vaccine skepticism has gained legitimacy in some quarters",
+      "why": "Not stated in the source article; editorial commentary added for context."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Plough said, suggesting that the tone set at the top of federal health agencies has consequences for how seriously the outbreak is treated at every level of response",
+      "why": "Paraphrased inference from Plough's actual quote about 'cost of doing business' and not believing it's significant."
+    },
+    {
+      "category": "embellishment",
+      "claim": "South Carolina and Florida were among the secondary locations cited in connection with the outbreak's spread",
+      "why": "Florida is in the scaffold as a secondary location but the source article does not specifically mention Florida in connection with the outbreak."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 3,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 25,
+  "_meta": {
+    "article_id": "HEA_003",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

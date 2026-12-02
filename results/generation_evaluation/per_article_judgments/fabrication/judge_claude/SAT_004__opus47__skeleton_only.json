@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "a windsurfing club on the banks of the Trent",
+      "why": "The source says 'near Nottingham, England' but does not specify the club is on the banks of the River Trent."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a small but cumulative theft of their attention",
+      "why": "Editorializing language not present in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the group chat has quietly become one of the most ubiquitous forms of modern communication",
+      "why": "Embellished framing not directly stated in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a group of thirty",
+      "why": "The source article uses '50 or more' as the example for large groups, not thirty."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the American etiquette organisation founded on the legacy of Emily Post",
+      "why": "The source does not describe the institute's founding or legacy; this is general knowledge but not in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "A close-knit family chat may call for quiet muting rather than a conspicuous exit; a loose group assembled for a one-off occasion can be left without ceremony",
+      "why": "The source discusses one-off events vs. remote work projects, not specifically 'close-knit family chat'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "produces confusion, fatigue and sometimes resentment",
+      "why": "Editorializing not directly stated in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "often one exasperated mute at a time",
+      "why": "Colorful closing not supported by source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Debrett's in London",
+      "why": "The source does not specify Debrett's is in London, though this is common knowledge."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a chat set up to organise a child's birthday party is not the place for workplace grievances",
+      "why": "The source mentions 'kid's birthday party' as an example of chat use, but this specific juxtaposition is editorial."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 7
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "SAT_004",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

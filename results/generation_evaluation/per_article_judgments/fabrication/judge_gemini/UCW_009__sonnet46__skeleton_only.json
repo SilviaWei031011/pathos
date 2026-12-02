@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Governments that had not anticipated this scenario were now racing to assess the potential scale of the economic fallout.",
+      "why": "Contradicts the source article, which explicitly states 'Europe knew this may be coming' and that leaders watched the military build-up for weeks."
+    },
+    {
+      "category": "embellishment",
+      "claim": "...a stance consistent with the close defence relationship Britain has maintained with Washington since Brexit.",
+      "why": "Adds historical context about Brexit and the UK-US relationship that is not mentioned in the source texts."
+    },
+    {
+      "category": "embellishment",
+      "claim": "...the EU has no unified military command, no single foreign policy with binding force, and no mechanism to compel member states...",
+      "why": "Adds structural details about the EU's capabilities and mechanisms that are not provided in the source texts."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "...a consequence of the conflict's proximity to some of the world's most critical energy infrastructure.",
+      "why": "Plausibly infers the reason for the gas price spike mentioned in the text based on general knowledge of the Middle East's energy infrastructure."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The EU's foreign policy machinery — never designed to act as a military alliance — has so far produced statements rather than strategy.",
+      "why": "Adds background information about the original design and purpose of the EU's foreign policy machinery not found in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "UCW_009",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "wants the issue addressed before it spills into a wider trade conflict",
+      "why": "The framing of preventing a 'wider trade conflict' is editorial embellishment not directly stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "especially as the United States is trying to build up its own clean-energy manufacturing base",
+      "why": "Not mentioned in the scaffold or human source article; plausible context but unsupported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The issue has become especially sensitive because it sits at the intersection of economic policy, industrial strategy and climate goals",
+      "why": "Editorial framing not directly stated in the source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "she was also gathering information and testing whether Beijing was willing to acknowledge U.S. concerns in a way that might delay or avert punitive measures",
+      "why": "Plausible inference from the context but not explicitly stated in sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "U.S. officials are under pressure to show they will defend American industry while managing a strategically important but deeply strained relationship",
+      "why": "Reasonable inference from election-year context mentioned in human source but not stated this way."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The dispute therefore reaches beyond bilateral trade balances and into the industrial future of both countries",
+      "why": "Editorial commentary not directly supported by source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The next phase will likely depend on Yellen's assessment of whether the talks opened in Guangzhou can produce meaningful movement",
+      "why": "Reasonable inference from the sources but presented as analysis not found verbatim."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "EBF_010",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

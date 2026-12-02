@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"This is a classic supply shock,\" said one senior economist at a major international bank, speaking on condition of anonymity.",
+      "why": "This quote does not appear in the source article or scaffold. It is a fabricated anonymous quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Georgieva said \"It complicates the path to a soft landing.\"",
+      "why": "This quote is not in the source article. Georgieva's actual quoted statement was about the 10% oil price increase impact on inflation/output."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The disruption has also halted shipments of key fertilizers, such as potash and urea",
+      "why": "The source mentions urea, ammonia, phosphates, and sulfur — not potash. Potash is fabricated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "After more than a year of aggressive interest rate hikes to combat inflation, policymakers were anticipating a period of cautious easing",
+      "why": "The source says the Fed is divided on rates but doesn't describe 'more than a year of aggressive hikes' or anticipated 'cautious easing'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "deepens strategic stockpile draws",
+      "why": "No mention of strategic stockpile draws in the source article or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Farmers in Asia and Africa are calculating the cost of scarcer, more expensive fertilizer for the next planting season",
+      "why": "Africa is not mentioned in the source article or scaffold; this is added narrative color."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a currency under pressure, soaring import costs",
+      "why": "Pakistan's currency pressure is not explicitly stated but is a reasonable inference from the described economic vulnerability."
+    },
+    {
+      "category": "embellishment",
+      "claim": "finance ministers in developing nations are weighing impossible choices between fuel subsidies, food imports, and debt servicing",
+      "why": "Not stated in the source; this is narrative embellishment about developing nations' dilemmas."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Mojtaba Khamenei...now announced as Iran's new head of state",
+      "why": "Source says 'new leader' not 'head of state' — the scaffold says 'newly announced Iranian leader', not head of state specifically."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a significant portion of its liquefied natural gas (LNG) passes",
+      "why": "Source mentions Qatar LNG cut off and Middle Eastern gas dependency, making this a reasonable inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 42,
+  "_meta": {
+    "article_id": "EBF_006",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

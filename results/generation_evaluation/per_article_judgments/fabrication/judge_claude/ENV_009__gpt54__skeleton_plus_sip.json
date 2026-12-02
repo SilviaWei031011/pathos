@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "broader shifts in rainfall and heat can alter how ecosystems absorb or emit carbon",
+      "why": "Source mentions plants growing less due to drought absorbing less CO2; this generalizes that into broader ecosystem carbon dynamics."
+    },
+    {
+      "category": "embellishment",
+      "claim": "That outlook gives governments, forecasters and sectors sensitive to climate variability a signal to watch",
+      "why": "Not stated in source materials; editorial framing about who is watching the forecast."
+    },
+    {
+      "category": "embellishment",
+      "claim": "each new ENSO update carries both practical and scientific weight",
+      "why": "Narrative framing not directly supported by source but not contradicted either."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Scientists have also found that El Niño episodes can reduce global economic growth",
+      "why": "This claim appears in the human source article but not in the scaffold; it is supported by the ground truth."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The current La Niña began after a year in which El Niño amplified already exceptional global heat",
+      "why": "Supported facts reframed with dramatic language ('exceptional global heat') not in source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "ENSO can also affect the atmosphere's carbon cycle",
+      "why": "Source discusses CO2 levels increasing during El Niño; calling it 'carbon cycle' is a reasonable generalization."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "ENV_009",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

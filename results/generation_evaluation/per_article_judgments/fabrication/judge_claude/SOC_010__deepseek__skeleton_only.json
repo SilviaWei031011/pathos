@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"The idea of a destined, exclusive partnership is a powerful narrative,\" Swami notes, \"but it's a historical construct, not a biological imperative.\"",
+      "why": "This quote is not found in the human source article. Swami's actual quotes are different."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The science clearly points toward the growth mindset as being associated with healthier, more stable relationships,\" Carroll argues.",
+      "why": "This is a fabricated quote not found in the human source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"People often mistake intense chemistry and inconsistency for destiny,\" Pavitt explains. \"That rollercoaster of high passion and high anxiety can be addictive and is frequently confused with a soulmate bond, when it may actually reflect insecure attachment or emotional unavailability.\"",
+      "why": "This is a fabricated quote. Pavitt's actual words in the source are different, and she doesn't use terms like 'insecure attachment or emotional unavailability.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The model suggests we don't have one unique 'soulmate' waiting for us,\" Leo says. \"Instead, we have a set of possible good matches, and the success of the relationship depends on the mutual investment and choices made within it.\"",
+      "why": "This is a fabricated quote. The human source article contains no direct quotes from Greg Leo."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a phenomenon they termed \"traumatic bonding\"",
+      "why": "The source article uses 'trauma bond' (via Pavitt) but doesn't attribute the specific term 'traumatic bonding' to Dutton and Painter."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the scientific consensus emerging from campuses and clinics in Cambridge, Provo, Houston, and beyond",
+      "why": "The article doesn't describe a formal 'scientific consensus' — this is editorial embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a chorus of researchers and relationship experts is delivering a decidedly unromantic message",
+      "why": "Narrative flourish not directly supported by the source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Some studies suggest that changes in contraceptive use after marriage may be linked to shifts in sexual satisfaction",
+      "why": "Source says 'changes in pill use' generally, not specifically 'after marriage.'"
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 52,
+  "_meta": {
+    "article_id": "SOC_010",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

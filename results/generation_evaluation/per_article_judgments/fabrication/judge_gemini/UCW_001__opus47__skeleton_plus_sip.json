@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "grinding three-year war of attrition",
+      "why": "The source explicitly states the invasion is 'Four years into its invasion', making 'three-year' a factual contradiction."
+    },
+    {
+      "category": "fabrication",
+      "claim": "seize Hostomel, a key airport near Kyiv",
+      "why": "The specific name of the airport (Hostomel) is not provided in the source material or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "in what was intended as a swift decapitation strike",
+      "why": "The source describes it as a risky operation to seize an airport, but does not explicitly call it a 'swift decapitation strike'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "When that project collapsed against Ukrainian resistance",
+      "why": "The source notes the war dragged on and goals shifted, making Ukrainian resistance a plausible inference for the shift."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "only days into its own campaign",
+      "why": "The source mentions events from 'last week', making 'only days' a plausible characterization of the timeline."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "UCW_001",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

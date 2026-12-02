@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"We will provide what is necessary,\" Marcos said",
+      "why": "This direct quote from President Marcos is not found in the source article or scaffold materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Walking through streets lined with cracked buildings and debris",
+      "why": "The source says he inspected damaged houses/buildings but doesn't describe him walking through streets lined with debris."
+    },
+    {
+      "category": "embellishment",
+      "claim": "As the hot sun beat down on Thursday",
+      "why": "No mention of weather conditions in the source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "complicating relief efforts",
+      "why": "The source mentions damaged seaport, roads, and bridges but doesn't explicitly say this complicated relief efforts."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a small but vital step in reconnecting shattered lives",
+      "why": "Editorializing not present in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the path to recovery will be long, tested once again by the volatile nature of the ground beneath and the skies above",
+      "why": "Narrative embellishment not in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "shifting the focus to recovery and aid",
+      "why": "Implied but not explicitly stated in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "people gathered at makeshift charging stations to power phones",
+      "why": "Scaffold says people 'charged phones' but 'makeshift charging stations' is an embellishment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "survivors held up handmade signs by the roadside pleading for help",
+      "why": "Scaffold says 'displayed a roadside help sign' but 'handmade' and 'pleading' are inferred."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 3,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 22,
+  "_meta": {
+    "article_id": "DAA_005",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

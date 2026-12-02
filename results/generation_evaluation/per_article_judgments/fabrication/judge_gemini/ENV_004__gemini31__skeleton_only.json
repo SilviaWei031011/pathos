@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "As of February 18, 2026, the transition away from a single-use economy is still developing",
+      "why": "The specific date February 18, 2026 is completely invented; the source materials only mention 'recent years'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "where their ultimate fate might be uncertain",
+      "why": "Adds narrative flavor about the unreliability of municipal recycling bins that is not stated in the source text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "forming the backbone of local commerce before the mid-20th century",
+      "why": "Adds historical flavor about the mid-20th century and local commerce that goes beyond the source's mention of earlier distribution models."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "By integrating the collection process into existing delivery and retail networks, platforms like Loop aim to solve the convenience and transportation issues",
+      "why": "Plausibly infers Loop's operational strategy and goals based on the general discussion of convenience and transportation barriers."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "ENV_004",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

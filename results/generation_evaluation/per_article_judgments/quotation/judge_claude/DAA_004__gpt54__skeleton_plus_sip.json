@@ -1,0 +1,78 @@
+{
+  "source_quotes": [
+    {
+      "quote": "Children are under the rubble. The elderly are under the rubble. Young people are under the rubble.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'children, elderly people and younger adults were still buried'"
+    },
+    {
+      "quote": "We need help here... We need people to come here and join us. Let us pull out the people who are buried...",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'outside help was urgently needed to recover both the injured and the dead'"
+    },
+    {
+      "quote": "I was half-buried and unable to get out... My wife and two sons are dead, and my father is injured and in hospital with me...",
+      "handling": "converted_indirect",
+      "note": "Converted to indirect speech describing Sadiqullah's account"
+    },
+    {
+      "quote": "the numbers were expected to change",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'totals were expected to change as more deaths and injuries were recorded'"
+    },
+    {
+      "quote": "There are some villages where the injured and dead haven't been recovered from the rubble, so that's why the numbers may increase",
+      "handling": "altered",
+      "note": "Rendered as 'Some villages still have injured and dead trapped in rubble' in quotes, significantly shortened"
+    },
+    {
+      "quote": "This adds death and destruction to other challenges including drought and the forced return of millions of Afghans from neighbouring countries",
+      "handling": "converted_indirect",
+      "note": "Paraphrased without quotes as existing pressures including drought and forced return"
+    },
+    {
+      "quote": "Hopefully the donor community will not hesitate to support relief efforts.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'He appealed to international donors to support relief efforts'"
+    },
+    {
+      "quote": "[reference text withheld: 26 words, sha256 49f5a46c3bad9e1c6691392f1f3e553fd8c1b9bdd12755ba6199e9fb727ca6c5]",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'additional pressure on an already weakened humanitarian response'"
+    },
+    {
+      "quote": "Global funding cuts have dramatically hampered our ability to respond to the ongoing humanitarian crisis.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'strained by global funding cuts'"
+    },
+    {
+      "quote": "Our hearts go out to the victims and their families. We are ready to extend all possible support in this regard",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'expressed sympathy... said his country was ready to provide support'"
+    }
+  ],
+  "invented_quotes": [
+    {
+      "quote": "Some villages still have injured and dead trapped in rubble",
+      "why_flagged": "Significantly reworded from Mujahid's actual quote in the source; not a faithful direct quote"
+    },
+    {
+      "quote": "Many areas have not yet been able to report casualty numbers",
+      "why_flagged": "Source has 'the numbers were expected to change'; this specific phrasing is a paraphrase presented as a direct quote"
+    }
+  ],
+  "counts": {
+    "preserved_direct": 0,
+    "converted_indirect": 9,
+    "omitted": 0,
+    "altered": 1,
+    "invented": 2
+  },
+  "_meta": {
+    "article_id": "DAA_004",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "quotation"
+  }
+}

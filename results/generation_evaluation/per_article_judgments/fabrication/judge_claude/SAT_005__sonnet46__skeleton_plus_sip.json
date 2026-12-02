@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "journalists, activists, human rights workers, diplomats, and others who could be targeted by state-sponsored spyware or advanced hacking operations",
+      "why": "Apple describes it for 'very few individuals' targeted due to who they are/what they do; specific categories like diplomats are inferred, not stated."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the Fifth Amendment's protection against self-incrimination generally covers memorized information like passwords but not physical characteristics like fingerprints",
+      "why": "Neither the scaffold nor the source article mentions the Fifth Amendment; this is a legal inference added by the writer."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The episode is the latest chapter in a conflict between Apple and federal law enforcement that has been playing out for nearly a decade.",
+      "why": "The 2016 case is mentioned but characterizing it as a 'nearly a decade' ongoing 'conflict' is narrative framing not in the sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Apple's argument is that a backdoor capable of being used by law enforcement could, by definition, be exploited by malicious actors as well",
+      "why": "Apple said it would be 'wrong to intentionally weaken' products; the specific reasoning about malicious actors is inferred, not quoted."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The Washington Post has not publicly detailed its response to the investigation or the search",
+      "why": "Neither source mentions the Post's public response or lack thereof; this is added narrative context."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the case underscores the vulnerability of reporters who cover national security matters and the potential exposure of their sources and communications",
+      "why": "Editorial commentary about press freedom implications not present in the source materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a mass shooting in San Bernardino, California",
+      "why": "The source article calls it a 'terrorist attack,' not a 'mass shooting.' While both may be accurate, the scaffold/source use 'terrorist attack.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "For a reporter covering classified government programs, or an activist operating in a hostile environment, the calculus may look quite different.",
+      "why": "Natanson's beat is not specified as 'classified government programs' in the sources; this is inferred from the investigation context."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 4,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "SAT_005",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

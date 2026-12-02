@@ -1,0 +1,28 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "For states hit by disasters, the issue is not abstract. Delayed approvals can slow recovery projects and complicate planning for future hazards.",
+      "why": "Adds narrative flavor about the practical effects of delayed approvals, which is a logical extension but not explicitly stated in the source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Wednesday’s hearing is expected to test whether Mullin can persuade senators that he is more than a loyal ally of Trump and a reliable messenger...",
+      "why": "Infers the themes of the upcoming hearing based on his reputation as a Trump ally and the controversies surrounding the department."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "POL_007",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

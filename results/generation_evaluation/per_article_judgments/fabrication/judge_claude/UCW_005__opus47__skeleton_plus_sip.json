@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "a gap Trump acknowledged would need to be closed by additional contributors",
+      "why": "Neither the scaffold nor the human source says Trump acknowledged the gap between $7B and $70B needed. This is invented."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The tone underlined an emerging pattern in which leaders of aligned countries use such gatherings to credit the American president with progress, even where that progress remains contingent.",
+      "why": "Editorializing about an 'emerging pattern' not stated in sources, though not factually wrong."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "What it has not yet produced is a clear path from a fragile truce to the stabilization it promises.",
+      "why": "Analytical conclusion not explicitly stated but reasonably inferred from the unresolved issues described in sources."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the presidents of Indonesia, Argentina and the prime minister of Hungary",
+      "why": "Human source calls Viktor Orbán 'Hungarian President,' but he is actually PM. The scaffold says 'Prime Minister of Hungary.' Generated text says PM, which matches scaffold but contradicts human source's label. Not a fabrication per scaffold."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "UCW_005",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

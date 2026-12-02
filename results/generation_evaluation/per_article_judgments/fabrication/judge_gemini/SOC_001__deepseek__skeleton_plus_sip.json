@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“The situation in the Middle East shows how quickly circumstances can change for visa applicants... would probably fail.”",
+      "why": "The generation fabricated direct quotes by putting quotation marks around paraphrased text from the input scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Many people outside Australia hold temporary visas for short-term purposes such as holidays or conferences... depart Australia as expected,”",
+      "why": "The generation fabricated a direct quote by putting quotation marks around a paraphrase provided in the input scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The major parties are happy to support the war… but then want to wash their hands of the refugees,”",
+      "why": "Fabricated quote. The generation turned a paraphrase of Shoebridge's stance into a direct quote, which does not match his actual words."
+    },
+    {
+      "category": "fabrication",
+      "claim": "said the bill was “deeply troubling” and sent a message that “some people are worthy of protection and others are not.”",
+      "why": "The generation enclosed paraphrased statements from the scaffold in quotation marks, creating fake quotes."
+    },
+    {
+      "category": "fabrication",
+      "claim": "argued the legislation “further cuts off access to asylum”",
+      "why": "Fabricated quote created by putting quotation marks around a paraphrase from the scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "foresaw “no major obstacle to its passage.”",
+      "why": "Fabricated quote. The generation quoted a paraphrase from the scaffold. The human source says he did not see \"any major hurdles\"."
+    },
+    {
+      "category": "fabrication",
+      "claim": "calling it “discriminatory”",
+      "why": "Fabricated quote. The scaffold paraphrased Steggall's criticism as \"discriminatory\", but she did not use this exact word in the human source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The day’s events laid bare the enduring tension in Australian migration policy between control and compassion...",
+      "why": "Adds narrative flavor and thematic summary not explicitly stated in the source material, though consistent with the facts."
+    }
+  ],
+  "counts": {
+    "fabrication": 7,
+    "reasonable_inference": 0,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 60,
+  "_meta": {
+    "article_id": "SOC_001",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

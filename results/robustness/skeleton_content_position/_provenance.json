@@ -1,0 +1,118 @@
+{
+  "inputs": [
+    {
+      "path": "results/emotion_dynamics/llm_judge/segments/segments_K8.jsonl",
+      "sha256": "178eead981a58692e30669819157dd19e6baa32b2fa0181f624403f54bfb55f8"
+    },
+    {
+      "path": "results/emotion_dynamics/llm_judge/consensus_vad_K8.csv",
+      "sha256": "49151cd20d2cf179fa07296027cde3bb752a5fdbdbc21fc7b5126aab75e971c8"
+    },
+    {
+      "path": "results/emotion_dynamics/cross_method/article_metrics/K8_full_corpus/emotion_dynamics_article_level_K8.csv",
+      "sha256": "559123ee8a472b8092fca054635c6c363d0281bd433e8277f9ef59c164ba4b98"
+    },
+    {
+      "path": "results/emotion_dynamics/cross_method/article_metrics/K8_human_corpus/emotion_dynamics_article_level_K8.csv",
+      "sha256": "33ad2905df83d39bcc189b0dea21f9c06c0739d192fa590810acd0bc0a84ea0c"
+    }
+  ],
+  "input_directories": [
+    {
+      "path": "data/extractions/event_skeletons",
+      "files": 90,
+      "sha256": "aa612d395ae3dceb9f89122949ea5dd579732a8821b2bfffe887bd3c09f4355b"
+    },
+    {
+      "path": "data/extractions/shared_information_packages",
+      "files": 90,
+      "sha256": "33441d55d3fee2391b38379aa418771b4f8703297e525a8e8c06a3eadeca9536"
+    }
+  ],
+  "script": {
+    "path": "scripts/robustness/skeleton_content_position.py",
+    "sha256": "27cf4c066798401e1468a76c5cc82c4aab16c2fa3ce89dd62c15d4d62df15636"
+  },
+  "started_at_utc": "2026-11-27T20:28:20.776615+00:00",
+  "completed_at_utc": "2026-11-27T20:28:22.975890+00:00",
+  "verification": {
+    "max_abs_difference_arousal_peak_position_vs_saved": 0.0
+  },
+  "content_tokens": "lower-cased words of at least three letters outside the script's stop-word list, and numbers; possessive 's removed",
+  "skeleton_fields": [
+    "headline_event",
+    "date_or_period",
+    "primary_location",
+    "secondary_locations",
+    "core_actors",
+    "trigger",
+    "key_developments",
+    "institutional_responses",
+    "human_impact",
+    "unresolved"
+  ],
+  "skeleton_item_fields": [
+    "headline_event",
+    "trigger",
+    "key_developments",
+    "institutional_responses",
+    "human_impact",
+    "unresolved"
+  ],
+  "sip_item_sections": {
+    "timeline": [
+      "event_description"
+    ],
+    "institutional_statements": [
+      "statement_content"
+    ],
+    "affected_people": [
+      "how_affected",
+      "any_quotes"
+    ],
+    "expert_viewpoints": [
+      "viewpoint_content",
+      "viewpoint"
+    ],
+    "background_facts": [],
+    "disputes_and_uncertainties": [
+      "issue",
+      "competing_positions"
+    ]
+  },
+  "item_rule": "items with at least 4 distinct content tokens; a SIP item is SIP-specific when less than 0.5 of its tokens are in the Skeleton vocabulary; an item is located in the segment holding the largest share of its tokens (earliest on ties) when that share reaches the threshold",
+  "thresholds": [
+    0.5,
+    0.6,
+    0.7
+  ],
+  "primary_threshold": 0.6,
+  "item_counts": {
+    "skeleton": 1363,
+    "sip_specific": 1401
+  },
+  "tests": "scipy.stats.ttest_rel on per-reference differences; scipy.stats.false_discovery_control(method='bh') over the six LLMs of a measure and condition; scipy.stats.linregress of the peak difference on the placement difference, with the intercept tested against zero on n - 2 degrees of freedom; scipy.stats.spearmanr within a source",
+  "bootstrap": "percentile 95% interval of the mean difference; reference articles resampled with replacement; one shared index matrix; references without a value are left out of a mean",
+  "seed": 20261128,
+  "n_resamples": 10000,
+  "random_generator": "numpy.random.RandomState (MT19937)",
+  "models": [
+    "gpt54",
+    "opus47",
+    "sonnet46",
+    "gemini31",
+    "deepseek",
+    "qwen3max"
+  ],
+  "conditions": [
+    "skeleton_only",
+    "skeleton_plus_sip"
+  ],
+  "reference_count": 90,
+  "environment": {
+    "python": "3.9.6",
+    "numpy": "2.0.2",
+    "scipy": "1.13.1",
+    "platform": "macOS-26.5.1-arm64-arm-64bit"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "For the first time in years, building a “robust domestic market” was listed as the top task",
+      "why": "The source materials do not state that this is the first time in years that building a domestic market was the top task."
+    },
+    {
+      "category": "fabrication",
+      "claim": "China’s domestically produced narrow-body passenger jet",
+      "why": "The source materials do not describe the C919 as a 'narrow-body' jet."
+    },
+    {
+      "category": "fabrication",
+      "claim": "as the United States, Europe, Japan and others work to build alternative supply chains",
+      "why": "The source materials mention 'other countries' but do not specifically name Europe or Japan."
+    },
+    {
+      "category": "embellishment",
+      "claim": "vital to electric motors, defense systems and advanced electronics",
+      "why": "The source mentions 'advanced tech and military products' but does not specifically list electric motors or advanced electronics."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 0,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "EBF_007",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

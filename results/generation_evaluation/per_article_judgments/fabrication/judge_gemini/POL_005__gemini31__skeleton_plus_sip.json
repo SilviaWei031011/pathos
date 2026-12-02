@@ -1,0 +1,28 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Pritzker introduced Stratton at a victory rally in downtown Chicago.",
+      "why": "The source notes Stratton's rally was in Chicago and Pritzker's speech was at a downtown hotel, but does not explicitly place Stratton's rally downtown."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Pritzker promised to use his resources to help Democrats win statewide in November.",
+      "why": "The source states he vowed to help Democrats win; given his wealth and position, using his resources is a highly plausible inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "POL_005",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "The massive 9.0-magnitude earthquake",
+      "why": "Neither the scaffold nor the human source article specifies the magnitude as 9.0."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Our priority is the safety and welfare of British nationals in Japan\"",
+      "why": "This specific quote is not found in the human source article or scaffold. Hague's actual quotes differ."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"doing everything possible\" to identify and assist affected citizens",
+      "why": "This quoted phrase is not attributed to Hague in the source article or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The devastation is immense... Many records have been lost, communication lines are down, and entire neighborhoods have been swept away.\"",
+      "why": "This is a fabricated quote attributed to Ambassador Warren. His actual quotes in the source are different."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We stand ready to provide whatever help Japan needs—whether in search and rescue, medical aid, or nuclear expertise\"",
+      "why": "Fabricated quote attributed to David Cameron. The source says Cameron was to update MPs, no such quote exists."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We understand the anxiety families are feeling back home... We are working around the clock, but the scale of this disaster means progress will be incremental.\"",
+      "why": "Fabricated quote attributed to a senior FCO spokesperson. Not in the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Fukushima Daiichi power plant, located approximately 240 kilometers north of Tokyo",
+      "why": "The specific distance of 240 km is not stated in the scaffold or source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "obliterated coastal towns from Sendai to Ofunato, leaving entire communities submerged",
+      "why": "Dramatic language not directly supported; source describes devastation but not in these specific terms."
+    },
+    {
+      "category": "embellishment",
+      "claim": "With winter conditions persisting in northern Japan and many displaced persons living in temporary shelters without adequate heating or sanitation",
+      "why": "Winter conditions, heating, and sanitation details are not mentioned in the source or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Airlines reported widespread cancellations and delays, further complicating efforts for foreign nationals to leave the country",
+      "why": "Airline cancellations and delays are not mentioned in the source or scaffold."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a coastal city in Iwate Prefecture",
+      "why": "Ofunato is indeed in Iwate Prefecture, though this is not stated in the source or scaffold."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a UK-based volunteer organization",
+      "why": "International Rescue Corps described as volunteer org; source says based in Grangemouth but doesn't say 'volunteer'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "speaking from London",
+      "why": "The source doesn't specify Cameron spoke from London, only that Downing Street announced his update to MPs."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the situation at Fukushima was being closely monitored by UK scientific and emergency planning officials",
+      "why": "Not stated in the source or scaffold; plausible but unsupported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "deliver food, clean water, shelter, and medical supplies to survivors",
+      "why": "Specific types of aid not mentioned in the source; source only says appeals were launched."
+    },
+    {
+      "category": "embellishment",
+      "claim": "As Japan entered its fourth day of crisis response",
+      "why": "Counting days is a reasonable calculation but adds narrative framing not in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 7,
+    "reasonable_inference": 2,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 55,
+  "_meta": {
+    "article_id": "DAA_007",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

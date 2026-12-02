@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "much of it sourced from Canadian boreal forests",
+      "why": "The source materials mention trees from Canada, but do not specifically identify the boreal forest."
+    },
+    {
+      "category": "fabrication",
+      "claim": "particularly once transportation across the Pacific is factored in.",
+      "why": "The source explicitly attributes the higher environmental impact of Chinese bamboo toilet paper to coal-based electricity, not transportation."
+    },
+    {
+      "category": "embellishment",
+      "claim": "fixtures common in Europe and parts of Asia",
+      "why": "The source mentions that bidets are popular in Europe, but does not mention Asia."
+    },
+    {
+      "category": "embellishment",
+      "claim": "groups like the NRDC continue to argue that the pace of change is too slow",
+      "why": "The source notes the NRDC's advocacy and grading system, but does not state they are arguing the pace of change is too slow."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 0,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "ENV_007",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

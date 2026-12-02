@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "The visit to Tel Aviv and Jerusalem will place Rubio in direct conversation with Israeli Prime Minister Benjamin Netanyahu",
+      "why": "The source does not state Rubio will meet Netanyahu directly; this is not confirmed in the scaffold or human source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The visit to Tel Aviv and Jerusalem",
+      "why": "The source says Rubio visits Israel but doesn't specify Tel Aviv and Jerusalem as destinations for Rubio's visit specifically."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the State Department emphasized this was a precautionary measure",
+      "why": "The source does not mention the State Department characterizing the authorized departure as a 'precautionary measure' explicitly."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the shadow of last year's 12-day war between Israel and Iranian-backed forces",
+      "why": "Source says 'war launched by Israel' — characterizing it as between Israel and 'Iranian-backed forces' is not stated in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Rafael Grossi, the IAEA Director General, has consistently emphasized the necessity of full cooperation and transparency for any credible diplomatic solution",
+      "why": "The source only mentions Grossi meeting a U.S. arms control official; no such statement about cooperation/transparency is in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "His role underscores the continued, if fragile, hope that a return to the 2015 nuclear deal, or a new framework, might still be possible",
+      "why": "The 2015 nuclear deal is not mentioned in the source article or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The core disputes are believed to revolve around the scope of sanctions relief...guarantees against future unilateral withdrawals from any agreement",
+      "why": "While sanctions relief is mentioned, 'guarantees against future unilateral withdrawals' is not in the source at all."
+    },
+    {
+      "category": "embellishment",
+      "claim": "highlighting the catastrophic regional consequences of a failure to do so",
+      "why": "Guterres urged diplomacy and noted worrying military movements but did not use the phrase 'catastrophic regional consequences.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Vice President JD Vance, a key figure in the administration's foreign policy deliberations, has been closely involved in internal discussions on the Iran portfolio",
+      "why": "Source says al-Busaidi met with Vance; calling him 'closely involved in internal discussions' is an inference beyond what's stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The administration's approach appears to be bifurcated: pursuing diplomacy while visibly preparing for its potential collapse",
+      "why": "Editorial characterization not directly stated in the source, though loosely supported by the facts presented."
+    },
+    {
+      "category": "embellishment",
+      "claim": "establish a logistical footprint for a more rapid withdrawal if needed",
+      "why": "Speculative characterization not stated in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The Iranian side, led by Foreign Minister Abbas Araghchi, has not publicly detailed its latest proposals",
+      "why": "Source says Araghchi stated 'what needs to happen has been clearly spelled out from our side'; al-Busaidi said Iran expressed willingness to give up enriched uranium and allow inspections."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 2,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "UCW_006",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

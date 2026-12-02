@@ -1,0 +1,102 @@
+{
+  "elements": [
+    {
+      "field": "event_skeleton.headline_event",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "event_skeleton.date_or_period",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "event_skeleton.primary_location",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "event_skeleton.secondary_locations",
+      "classification": "used_modified",
+      "note": "Liffey Valley omitted"
+    },
+    {
+      "field": "event_skeleton.core_actors",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "event_skeleton.trigger",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "event_skeleton.key_developments",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "event_skeleton.institutional_responses",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "event_skeleton.human_impact",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "event_skeleton.unresolved",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "shared_information_package.reporting_materials.key_entities.people",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "shared_information_package.reporting_materials.key_entities.organizations",
+      "classification": "used_modified",
+      "note": "Bush Heritage Australia omitted"
+    },
+    {
+      "field": "shared_information_package.reporting_materials.key_entities.locations",
+      "classification": "used_modified",
+      "note": "Liffey Valley omitted"
+    },
+    {
+      "field": "shared_information_package.reporting_materials.timeline",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "shared_information_package.reporting_materials.key_numbers",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "shared_information_package.reporting_materials.institutional_statements",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "shared_information_package.reporting_materials.affected_people",
+      "classification": "used_modified",
+      "note": "Muir's grief and anger omitted"
+    },
+    {
+      "field": "shared_information_package.reporting_materials.expert_viewpoints",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "shared_information_package.reporting_materials.background_facts",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "shared_information_package.reporting_materials.disputes_and_uncertainties",
+      "classification": "used_faithfully"
+    }
+  ],
+  "counts": {
+    "used_faithfully": 16,
+    "used_modified": 4,
+    "omitted": 0,
+    "not_applicable": 0
+  },
+  "overall_faithfulness_0_to_100": 95,
+  "_meta": {
+    "article_id": "ENV_003",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "info_usage"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "adding that no household will receive less in benefits as a result and no claimant will lose their status",
+      "why": "The source says the amount of benefits and number of claimants won't change, but the specific phrasing 'no claimant will lose their status' is an embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The DWP believes the shortfall reflects a well-documented problem in survey research: respondents routinely misstate or forget to report income",
+      "why": "The source mentions respondent misreporting is a common problem for surveys, but 'routinely misstate or forget to report income' adds narrative flavor."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Because benefits make up a significant share of income for low-income households, correcting the undercount of those benefits will push more families above the relative poverty threshold",
+      "why": "It is a logical explanation of how correcting the undercount lowers poverty figures, though not explicitly detailed in the source text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The revision, she and others emphasised, does not put more money in anyone's pocket.",
+      "why": "While true based on the facts, attributing this specific emphasis to 'she and others' is a narrative addition not found in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The timing is politically sensitive.",
+      "why": "This is a narrative framing of the facts provided, adding flavor without contradicting the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The forthcoming revision may clarify some of that uncertainty — though it also means the baseline against which progress is measured will shift.",
+      "why": "A logical deduction from the fact that the data is being revised and the IFS noted uncertainty due to survey data."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "arguing that the revised figures will still show the same directional impact from measures such as the minimum wage increase...",
+      "why": "The source says the revision won't have a big impact on projections; inferring this means the 'directional impact' remains the same is reasonable."
+    },
+    {
+      "category": "embellishment",
+      "claim": "That debate — between relative income poverty and material deprivation as the right yardstick — is longstanding in UK social policy.",
+      "why": "Adds historical context to the CSJ's position that is not present in the source text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "But the scale of the data gap now being corrected gives it fresh urgency.",
+      "why": "Narrative flavor added to transition between paragraphs."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For more than 30 years, governments of all parties have made decisions, set targets, and claimed progress based on a survey that was, by the DWP's own admission, significantly undercounting the income of the poorest households.",
+      "why": "A dramatic summary of the 30-year history of the survey, adding 'governments of all parties' and 'claimed progress' as narrative flavor."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The revised figures... will not answer every question about the true extent of child poverty in Britain. What they will do, analysts say, is provide a more accurate foundation...",
+      "why": "A concluding narrative flourish that summarizes the article's themes but isn't directly sourced."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 8
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "SOC_007",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

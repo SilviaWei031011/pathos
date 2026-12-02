@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "The largest potential reduction identified in the analysis involves how Americans get around.",
+      "why": "Correctly inferred by comparing the 175 billion pounds reduction for EVs against the other categories (13B, 11B, and 1.5B)."
+    },
+    {
+      "category": "embellishment",
+      "claim": "showing vehicles crowding a highway in Cincinnati, Ohio",
+      "why": "The source material states vehicles were 'traveling on a highway,' not necessarily 'crowding' it."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "amounting to 6 million homes",
+      "why": "Calculated correctly from the provided 60 million households and the 1-in-10 ratio."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "ENV_005",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

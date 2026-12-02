@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "the campaign has exposed deep societal fractures over who is to blame for the lack of affordable homes",
+      "why": "Editorializing language ('deep societal fractures') not directly stated in sources, though implied."
+    },
+    {
+      "category": "embellishment",
+      "claim": "whether the nation's historically open doors should be slammed shut",
+      "why": "Colorful metaphor not present in source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Wilders deliberately brought down the four-party coalition government",
+      "why": "The word 'deliberately' is an editorial addition; sources say he withdrew lawmakers in a dispute but don't characterize intent as deliberate."
+    },
+    {
+      "category": "embellishment",
+      "claim": "countless others find themselves priced out of private, unsubsidized apartments",
+      "why": "Sources mention being 'priced out of overheated housing markets' but 'private, unsubsidized apartments' is added specificity."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "effectively pushing native Dutch citizens to the back of the line",
+      "why": "Paraphrasing of Wilders' argument about preferential treatment; slightly stronger language but reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the political rhetoric surrounding migration is both a professional concern and a deeply personal one",
+      "why": "Narrative framing not explicitly stated in sources, though implied by her background."
+    },
+    {
+      "category": "fabrication",
+      "claim": "In the southern village of Sint Willebrord",
+      "why": "Sources do not describe Sint Willebrord as 'southern'; it is in North Brabant (south), but this geographic detail is not in the sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "particularly given the recent collapse of his coalition",
+      "why": "De Jonge's quote about voters punishing Wilders doesn't specifically tie it to the coalition collapse; this is a reasonable inference."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "citing his extreme positions and role in collapsing the previous government",
+      "why": "Sources say mainstream parties ruled out working with him but don't specify these exact reasons."
+    },
+    {
+      "category": "embellishment",
+      "claim": "his rhetoric continues to galvanize those who vehemently oppose the centers",
+      "why": "Causal claim about galvanizing not directly stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "capitalizing on economic and cultural anxieties",
+      "why": "Sources mention migration debates intensifying and right-wing gains but don't specify 'economic and cultural anxieties'."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 3,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "SOC_006",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

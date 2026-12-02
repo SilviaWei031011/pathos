@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "tools like ChatGPT, Midjourney, and their successors",
+      "why": "The source mentions generative AI tools but does not specifically name ChatGPT or Midjourney."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“There is a fear of the unknown,” says Dr. Amna Khan... “Consumers are becoming more aware that AI is being used, and they want transparency...\"",
+      "why": "This quote is completely fabricated and does not match the source quote from Dr. Amna Khan."
+    },
+    {
+      "category": "fabrication",
+      "claim": "suggesting standardized icons to denote varying levels of AI involvement, from “AI-Free” to “AI-Generated.”",
+      "why": "The source states they published a classification system, but the specific details about standardized icons and levels are invented."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“It’s about giving filmmakers a language to communicate their process and giving audiences a choice,” says Paul Yates",
+      "why": "This quote is fabricated and does not match the actual source quote from Paul Yates."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“It’s about preserving the integrity of human storytelling,” says co-founder Esme Dennys. “The badge is a signal to readers...\"",
+      "why": "This quote is fabricated and does not match the source quote from Esme Dennys."
+    },
+    {
+      "category": "fabrication",
+      "claim": "former Chief Scientist Alan Finkel",
+      "why": "The source only identifies Alan Finkel as the company boss; his status as former Chief Scientist is external information not provided in the text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We’re not just checking the final manuscript; we’re looking at the evolution of the work,” Finkel explains.",
+      "why": "This quote is fabricated and does not match the source quote from Alan Finkel."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“These initiatives are well-intentioned, but they risk oversimplifying a very complex issue,” says Sasha Luccioni... humane-washing...",
+      "why": "This quote is fabricated and significantly alters the actual source quote from Sasha Luccioni."
+    }
+  ],
+  "counts": {
+    "fabrication": 7,
+    "reasonable_inference": 0,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "SAT_008",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

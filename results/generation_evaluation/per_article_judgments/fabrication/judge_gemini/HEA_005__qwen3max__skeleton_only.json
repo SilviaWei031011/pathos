@@ -1,0 +1,88 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“The idea is to mimic nature’s own protective mutations,” said Dr. Kiran Musunuru... “If you can safely edit the genome in the liver to turn off one of these genes, you might provide a permanent solution...”",
+      "why": "The quote is entirely fabricated; the source texts do not contain these statements from Dr. Musunuru."
+    },
+    {
+      "category": "embellishment",
+      "claim": "...due in part to evolving regulatory pathways for gene-editing medicines.",
+      "why": "The specific reason for conducting initial trials outside the U.S. is not mentioned in the provided texts."
+    },
+    {
+      "category": "embellishment",
+      "claim": "...particularly those with inherited conditions like familial hypercholesterolemia...",
+      "why": "The specific medical condition 'familial hypercholesterolemia' is not mentioned in the source texts."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“This could be a game-changer for high-risk patients who haven’t responded adequately to existing treatments,” said Dr. Luke Laffin... “We’re talking about very early data from a handful of people...”",
+      "why": "The quote attributed to Dr. Laffin is fabricated. His actual quote in the source is 'People want a fix, not a bandage.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "...carries theoretical risks of “off-target” edits... which could potentially lead to cancer or other complications.",
+      "why": "The source mentions off-target edits as an unknown; linking this to cancer or other complications is a plausible technical inference."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "...because the therapies are delivered via lipid nanoparticles...",
+      "why": "The source mentions 'tiny particles'; identifying them as lipid nanoparticles is a plausible technical inference for this type of therapy."
+    },
+    {
+      "category": "fabrication",
+      "claim": "In the CRISPR Therapeutics trial, some participants experienced transient elevations in liver enzymes, a common indicator of liver stress, though these resolved without intervention.",
+      "why": "The source mentions possible liver irritation as an unknown, but does not state that participants actually experienced transient elevations in liver enzymes."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The biology is compelling, and the early numbers are impressive,” he [Dr. Steven Nissen] said. “But we’ve seen promising therapies stumble in larger trials...”",
+      "why": "The quote attributed to Dr. Nissen is fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“While emerging technologies like gene editing hold exciting potential, they do not replace foundational lifestyle and medical interventions that have decades of evidence behind them,” the AHA said.",
+      "why": "The direct quote attributed to the American Heart Association is fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "...including Eli Lilly, which acquired Verve in a $4.8 billion deal finalized in late 2023...",
+      "why": "The specific financial details and date of Eli Lilly's acquisition of Verve are not provided in the source texts."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The liver is an ideal organ for gene editing because it’s accessible via intravenous delivery, regenerates well, and plays a central role in lipid metabolism,” he [Dr. Joseph Wu] explained.",
+      "why": "The quote attributed to Dr. Wu is fabricated. The source only mentions his cautions about safety and liver inflammation."
+    },
+    {
+      "category": "embellishment",
+      "claim": "If approved, such one-time gene therapies would likely carry high price tags—potentially hundreds of thousands of dollars—raising concerns about equitable access.",
+      "why": "The potential cost and ethical questions regarding equitable access are not discussed in the source texts."
+    },
+    {
+      "category": "fabrication",
+      "claim": "...regulators at the Food and Drug Administration are closely monitoring developments... officials have indicated they are preparing frameworks for evaluating gene-editing therapies...",
+      "why": "The FDA's actions and statements regarding preparing frameworks for gene-editing therapies are not mentioned in the source texts."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“What we’re seeing is the beginning of a new chapter in cardiovascular medicine,” said Dr. Musunuru. “But like any good story, we need to read more than just the first page before we know how it ends.”",
+      "why": "This concluding quote attributed to Dr. Musunuru is fabricated."
+    }
+  ],
+  "counts": {
+    "fabrication": 9,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 90,
+  "_meta": {
+    "article_id": "HEA_005",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

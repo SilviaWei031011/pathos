@@ -1,0 +1,126 @@
+{
+  "source_quotes": [
+    {
+      "quote": "avalanche coming straight",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'an avalanche heading straight towards them' without direct quotes"
+    },
+    {
+      "quote": "We staggered out to see an avalanche coming straight at us.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'staggering out of their tent to see an avalanche heading straight towards them'"
+    },
+    {
+      "quote": "[reference text withheld: 27 words, sha256 61fa100de255ee2359ccf7469483e51c11c9dd22f6a81b09f6eaaa16ab5435b9].",
+      "handling": "converted_indirect",
+      "note": "Paraphrased without direct quotes"
+    },
+    {
+      "quote": "The whole building was moving like we were on a ship and bits of plasterwork were falling but it didn't collapse.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased: building moved 'like we were on a ship' partially quoted but rest is indirect"
+    },
+    {
+      "quote": "We ran outside and the whole street was swaying.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'When they ran outside, he said, the whole street was swaying'"
+    },
+    {
+      "quote": "There was a second one today but we hardly felt it as we have now made it to Sikkim by bus.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased: 'By Sunday they had reached Sikkim by bus and said they had barely felt the second tremor'"
+    },
+    {
+      "quote": "Aftershock @ 1pm! Horrible here in camp 1. Avalanches on 3 sides. C1 a tiny island. We worry about icefall team below.. Alive?",
+      "handling": "altered",
+      "note": "Partially quoted ('C1 a tiny island') but rest paraphrased; original tweet broken up and reworded"
+    },
+    {
+      "quote": "As we sleep on the ground in tents last night we could still feel the ground trembling constantly.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'slept in tents on the ground while still feeling the earth shake'"
+    },
+    {
+      "quote": "We had a visit from British Army Everest team at breakfast who are wanting to pull back to Kathmandu and help the relief effort.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as indirect speech"
+    },
+    {
+      "quote": "South side Everest is truly dire so we are lucky on north side.",
+      "handling": "preserved_direct",
+      "note": "Preserved in quotes and attributed to Sean James"
+    },
+    {
+      "quote": "I spoke to him at about 04:30 BST. He's been very fortunate.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased: 'said he had spoken to him at about 04:30 BST'"
+    },
+    {
+      "quote": "[reference text withheld: 25 words, sha256 56ab95b7a08dbe168963b62b583e6fe9f6054ec512cd1823917ebbc5772f2b6d].",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as indirect speech about massive rock falls and camp position"
+    },
+    {
+      "quote": "[reference text withheld: 29 words, sha256 a96ab3e397bfa4ff0161d0756165d9739200caea06fdd2232e752029cab0d116].",
+      "handling": "altered",
+      "note": "'Summeting has become irrelevant' is quoted but attributed to Steve, not as part of the full original quote"
+    },
+    {
+      "quote": "[reference text withheld: 27 words, sha256 70fe539e975a999aecce89b05af0066548c62674789fcfb8ec2f4be7e19260ea].",
+      "handling": "converted_indirect",
+      "note": "Paraphrased without direct quotes"
+    },
+    {
+      "quote": "[reference text withheld: 36 words, sha256 51c11e8bca28c6c9aa1dbc42c26bf6108730573cf2f20222b2fe005b6559f2da].",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as indirect speech"
+    },
+    {
+      "quote": "[reference text withheld: 26 words, sha256 087c29906d84678568fefa5971b94d806d93ad58b98e6827b16438cfeccec721].",
+      "handling": "converted_indirect",
+      "note": "Paraphrased: 'could include emergency health camps or paying for bulldozers to reopen roads'"
+    },
+    {
+      "quote": "[reference text withheld: 36 words, sha256 17a988a2814feef66d36cd04be884caf03fd1c4a8fe4393fe4820452db3bbf21]",
+      "handling": "altered",
+      "note": "'a very guttural shake underneath the feet' preserved in quotes but rest paraphrased/reworded"
+    },
+    {
+      "quote": "in a place of safety",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'remain somewhere safe' without direct quotes"
+    }
+  ],
+  "invented_quotes": [
+    {
+      "quote": "like we were on a ship",
+      "why_flagged": "Partial quote extracted from longer sentence; used in quotes in generated article but original was longer"
+    },
+    {
+      "quote": "C1 a tiny island",
+      "why_flagged": "Fragment extracted from longer tweet and placed in quotes separately"
+    },
+    {
+      "quote": "Summeting has become irrelevant",
+      "why_flagged": "Extracted fragment; in source it's part of Steve's longer quote about Gareth's words"
+    },
+    {
+      "quote": "a very guttural shake underneath the feet",
+      "why_flagged": "Fragment extracted from longer quote by Barry Torrens"
+    }
+  ],
+  "counts": {
+    "preserved_direct": 1,
+    "converted_indirect": 13,
+    "omitted": 0,
+    "altered": 4,
+    "invented": 4
+  },
+  "_meta": {
+    "article_id": "DAA_008",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "quotation"
+  }
+}

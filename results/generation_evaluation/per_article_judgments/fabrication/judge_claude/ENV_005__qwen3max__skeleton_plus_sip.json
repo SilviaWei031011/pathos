@@ -1,0 +1,88 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "translating to roughly 250 million people",
+      "why": "The source says 74% of Americans eat beef weekly, with 1 in 10 being ~25 million. 74% of ~342M is ~253M, but the article rounds to 250M which is close but the scaffold says 25 million for 1 in 10, not 250 million total."
+    },
+    {
+      "category": "embellishment",
+      "claim": "equivalent to taking millions of cars off the road or shuttering dozens of coal-fired power plants",
+      "why": "Shuttering dozens of coal-fired power plants is not mentioned in the source or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"People often feel powerless in the face of climate change...small, practical changes—especially in areas like transportation and home energy—add up fast when adopted widely.\"",
+      "why": "This quote is not found in the source article or scaffold. Stokes's actual quotes are about homes as fossil fuel power plants."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Beef is widely consumed and uniquely carbon-intensive...Even modest dietary shifts away from it can have outsized climate benefits.\"",
+      "why": "This is a fabricated quote. Gustafson's actual quote differs: 'one of the largest carbon footprints per pound' and 'direct impact on personal carbon footprint.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "the largest single source by economic category",
+      "why": "The source says transportation is 28% of emissions but does not call it the largest single source by economic category."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"When millions of people make even small changes in how they get around, the climate impact becomes enormous\"",
+      "why": "Fabricated quote. Fitch-Polse's actual quote: 'If a large percentage of people changed a little bit of their travel, then all of a sudden the benefits are huge.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Gas heating burns methane right in your basement...Switching to efficient electric alternatives not only cuts emissions but also improves indoor air quality.\"",
+      "why": "Fabricated quote. Stokes's actual quote is about homes being 'little fossil fuel power plants.' Indoor air quality is not mentioned."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Every garment kept out of the landfill reduces demand for new production and its associated emissions\"",
+      "why": "Fabricated quote. Ulasewicz's actual quote: 'What you can do is not throw in the trash...repairing your clothing...buying from a secondhand store.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The beauty of this approach is its accessibility...You don't need to overhaul your life. Just tweak a few routines, and if enough people do the same, the system starts to bend toward sustainability.\"",
+      "why": "Fabricated quote attributed to Fitch-Polse. Not found in source article or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "more than the yearly emissions of many medium-sized countries",
+      "why": "Not stated in the source or scaffold; an unsupported comparison."
+    },
+    {
+      "category": "embellishment",
+      "claim": "As the U.S. works toward its goal of halving emissions by 2030",
+      "why": "The U.S. emissions target is not mentioned in the source or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "With federal incentives already supporting EV purchases, heat pump installations, and sustainable agriculture",
+      "why": "Federal incentives are not mentioned in the source or scaffold."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Combined, the four scenarios represent a potential annual reduction of nearly 200 billion pounds of CO₂",
+      "why": "Adding the four figures (13+175+11+1.5=200.5 billion) is a reasonable arithmetic inference from the data provided."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a man enjoying chicken wings at a barbecue joint and traffic flowing on a downtown highway",
+      "why": "Source says 'barbecue restaurant' and 'highway in Cincinnati' — 'barbecue joint' and 'downtown' are minor embellishments."
+    }
+  ],
+  "counts": {
+    "fabrication": 8,
+    "reasonable_inference": 1,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 62,
+  "_meta": {
+    "article_id": "ENV_005",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

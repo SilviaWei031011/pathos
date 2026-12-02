@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "Cardiff and Vale University Health Board disputed the implication that she would simply have faced a prolonged delay without qualification.",
+      "why": "The word 'disputed' and 'implication' are editorial framing; the health board simply stated its position without explicitly 'disputing' anything."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Her case has drawn attention to a widening issue in UK cancer care: the uneven availability of new treatments across the nations of the NHS.",
+      "why": "The source doesn't characterize this as a 'widening issue' — this is editorial framing not directly supported by the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "That leaves patients such as Macpherson in limbo.",
+      "why": "Characterizing the situation as 'limbo' is narrative embellishment not found in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "That sequence — unexplained symptoms, an accidental discovery, an initial fear of a highly aggressive cancer, then surgery followed by a long and difficult recovery — has now turned Macpherson into a public advocate for treatment access.",
+      "why": "Describing her as a 'public advocate' is a reasonable characterization but goes slightly beyond the source's description of her campaigning."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 5,
+  "_meta": {
+    "article_id": "HEA_008",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

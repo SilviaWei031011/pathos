@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "shoppers browsing the aisles of retailers like Target or Trader Joe's—where stacked toilet paper products in places like Alexandria and Arlington, Virginia, illustrate the sheer volume of choices available",
+      "why": "No mention of Target, Alexandria, or Arlington, Virginia in the source materials. These specific retail/location details are invented."
+    },
+    {
+      "category": "fabrication",
+      "claim": "retailers like Target",
+      "why": "Target is not mentioned in the scaffold or human source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "places like Alexandria and Arlington, Virginia",
+      "why": "These specific locations are not mentioned anywhere in the source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "ensuring that waste is diverted from landfills",
+      "why": "The source says postconsumer materials come from already-used paper products but doesn't explicitly mention landfill diversion."
+    },
+    {
+      "category": "embellishment",
+      "claim": "bamboo toilet paper has flooded the U.S. market",
+      "why": "Source materials mention bamboo as an alternative but don't describe it as having 'flooded' the market."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "increasingly adopted in the United States",
+      "why": "Source materials don't explicitly state bidets are increasingly adopted in the U.S., only that they are popular in Europe."
+    },
+    {
+      "category": "embellishment",
+      "claim": "its environmental footprint stretches across continents and lingers long after disposal",
+      "why": "Dramatic framing not directly stated in source materials, though multi-continent sourcing is mentioned."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 22,
+  "_meta": {
+    "article_id": "ENV_007",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

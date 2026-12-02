@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "making the two countries the largest export markets for U.S. farm products",
+      "why": "Not explicitly stated in scaffold or source; inferred from the large dollar figures but not directly supported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the outcome will be felt in farm fields, factory floors and grocery stores across the continent",
+      "why": "Rhetorical flourish not directly stated in sources, though consistent with the general theme."
+    },
+    {
+      "category": "embellishment",
+      "claim": "one of the most consequential trade reviews in recent North American history",
+      "why": "Editorializing characterization not found in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "though analysts note it would not by itself eliminate tariff risks",
+      "why": "Source says this but attributes it to the article's own analysis, not to named 'analysts' as a group."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a relatively rare outcome in an era of deep partisan division over trade policy",
+      "why": "Source says 'rare support from Republicans and Democrats alike' but doesn't frame it as 'era of deep partisan division over trade policy.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Mexico is also seeking more flexible rules governing where manufacturers can source parts when regional supplies are unavailable or insufficient",
+      "why": "Adding 'or insufficient' goes slightly beyond the source which says 'when they are not available in the region.'"
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "EBF_003",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

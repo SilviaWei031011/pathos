@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "battling the flames into the evening",
+      "why": "Adds narrative detail about the duration of the firefighting efforts that is not supported by the source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "These batteries can enter a state called thermal runaway...",
+      "why": "Introduces the technical term 'thermal runaway', which is a highly plausible scientific inference based on the source's description of the batteries' behavior."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“When buildings are left empty, they deteriorate,” Murphy noted, a process that can exacerbate fire risks from faulty wiring, accumulated debris, or unauthorized entry.",
+      "why": "Invents a direct quote for Niall Murphy and introduces specific fire hazards (faulty wiring, debris, unauthorized entry) not mentioned in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "often constructed with hidden voids, timber linings",
+      "why": "Adds specific architectural details about pre-1900 buildings that are not present in the source, which only mentions a lack of compartmentalisation."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“This isn’t about placing undue burden on owners,” Sweeney implied, “but about recognising the unique risks inherent in these structures and proactively managing them to prevent loss.”",
+      "why": "Invents a direct quote for Paul Sweeney that is entirely absent from the provided source material."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "DAA_002",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "after days of heavy rain",
+      "why": "Source says 'heavy and continuous rainfall' but doesn't specify 'days' specifically."
+    },
+    {
+      "category": "fabrication",
+      "claim": "he watched the water climb walls and swallow furniture before rescuers reached him",
+      "why": "Source says Mlau 'woke up to find their house inundated' and boarded a rescue boat. No mention of watching water climb walls/swallow furniture."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the crops he had been preparing to harvest",
+      "why": "Chivindzi said 'I grow quality rice' and farms were underwater, but never said he was 'preparing to harvest'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "described a community in which first responders and victims are increasingly indistinguishable",
+      "why": "Mivinga described her personal experience; she never made this broader characterization."
+    },
+    {
+      "category": "embellishment",
+      "claim": "sleeping on classroom floors and pews",
+      "why": "Source mentions 'traditional wrap cloth as bedding' in classrooms; pews are not mentioned as sleeping surfaces."
+    },
+    {
+      "category": "fabrication",
+      "claim": "evacuated from his home this week",
+      "why": "Source doesn't specify 'this week'; timing is not precisely stated beyond the weekend visit context."
+    },
+    {
+      "category": "embellishment",
+      "claim": "relief workers scramble to distribute food and clean water",
+      "why": "Source mentions food shortages at shelters but no mention of 'clean water' distribution or relief workers scrambling."
+    },
+    {
+      "category": "embellishment",
+      "claim": "traders have begun passing higher transport costs on to consumers",
+      "why": "Source mentions shortages and price hikes but doesn't specifically attribute them to traders passing on transport costs."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Mozambique has weathered repeated cyclones and floods over the past decade, and its disaster management institutions have grown more practised",
+      "why": "Not stated in source or scaffold; editorial commentary added without support."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "even controlled discharges could translate into dangerous new surges downstream",
+      "why": "Mayor expressed worry about dam discharges; 'controlled discharges' is a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "areas that remain accessible only by boat or air",
+      "why": "Source mentions boat rescues but doesn't mention air access."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "No decision has yet been taken",
+      "why": "Source says cabinet 'is to consider' postponing, implying no final decision yet; reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "children playing on concrete floors while their parents wait for news of their homes",
+      "why": "Not described in source; narrative embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Aerial observations over the weekend showed vast sheets of brown water",
+      "why": "Source says 'aerial views show water as far as the eye can see' but doesn't say 'brown water' or specify 'over the weekend'."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 2,
+    "embellishment": 9
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 22,
+  "_meta": {
+    "article_id": "DAA_006",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

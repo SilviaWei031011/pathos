@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“We are living in fear,” Mohammed said",
+      "why": "This is a fabricated quote. The source provides different quotes from Mohammed about being scared to go outside, but not this exact phrasing."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a campaign speech Trump delivered in Michigan on December 18",
+      "why": "The specific location (Michigan) and date (December 18) of Trump's remarks are invented and not present in the provided text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Trump told supporters Somalis were “trying to take over our country.”",
+      "why": "This is a fabricated quote. The source states Trump claimed 'the Somalis are ripping off the country.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "appearing near Somali-owned businesses, restaurants",
+      "why": "The source mentions 'Somali-owned businesses' but does not specifically list 'restaurants'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“People are scared to go out, to shop, to take their kids to school,” said Hassan Omar",
+      "why": "This is a fabricated quote attributed to Hassan Omar that does not appear in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We are aware of the concerns and are working to ensure all residents feel safe and supported,” she [Kawther Musa] said",
+      "why": "This is a fabricated quote. Kawther Musa's actual quotes in the source are completely different."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The incident remains under investigation, but no arrests have been announced",
+      "why": "The source does not mention the status of any police investigation or whether arrests have been made regarding the break-in."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We are part of this community. We contribute,” Hassan Omar said. “But when this kind of thing happens, it makes you feel like you are not welcome, like you are being hunted.”",
+      "why": "This entire quote attributed to Hassan Omar is completely fabricated."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "161 Child Care facility in this city’s North Side",
+      "why": "The source mentions Somali businesses are concentrated 'north of downtown Columbus', making 'North Side' a plausible inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 6,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "SOC_002",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

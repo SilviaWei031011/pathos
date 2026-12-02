@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The election should be about housing and social policy",
+      "why": "Hamzad's views are paraphrased as a direct quote; the source doesn't contain this exact quote, though the sentiment is supported."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Wilders has not withdrawn the proposal",
+      "why": "Not explicitly stated in source materials, but reasonably inferred from his continued campaigning on it."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Young adults worry they will never be able to afford a home in the cities where they grew up",
+      "why": "Source mentions people priced out of overheated markets but doesn't specifically mention young adults or cities they grew up in."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "His party entered government after that election but could not implement its migration agenda before the coalition collapsed",
+      "why": "Source says he was in a coalition that collapsed over migration disputes; entering government is implied but not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "citing his positions on Islam, civil liberties, and international law",
+      "why": "Source says mainstream parties ruled out working with him but doesn't specify the reasons as Islam, civil liberties, and international law."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a structural failure of policy and investment that predates recent migration levels",
+      "why": "The refugee council said not enough houses are being built; 'predates recent migration levels' is inference not in source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the historic city just west of Amsterdam",
+      "why": "Source says 'close to Amsterdam' but doesn't specify 'just west of'; Haarlem is indeed west, but the directional detail is added."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Whether supporters see that as a betrayal or simply as evidence that the system blocked him remains to be seen",
+      "why": "De Jonge noted voters could punish him, but the specific framing of 'betrayal vs system blocked him' is editorial inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a prolonged period of political uncertainty",
+      "why": "Source notes coalition difficulty but doesn't characterize it as 'prolonged political uncertainty'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Hamzad makes the same argument from personal experience",
+      "why": "Source has Hamzad blaming right-leaning coalitions and free market influence, not explicitly framing it as 'construction and planning' from personal experience."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 4,
+    "embellishment": 6
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "SOC_006",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

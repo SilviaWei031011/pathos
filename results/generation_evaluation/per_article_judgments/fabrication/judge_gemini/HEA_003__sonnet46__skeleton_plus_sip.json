@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"The messaging has created major confusion,\" he said",
+      "why": "The author fabricated a direct quote by placing a paraphrase from the scaffold into quotation marks."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The officially tracked case count likely understates the outbreak's scale,\" she said.",
+      "why": "The author fabricated a direct quote by placing a paraphrase from the scaffold into quotation marks."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Herd immunity is what ends measles transmission,\" she said",
+      "why": "The author fabricated a direct quote by placing a paraphrase from the scaffold into quotation marks."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The systems are likely to bounce back,\" he said.",
+      "why": "This is a fabricated quote. The source material states Rivkees believes systems will recover, but does not provide this exact quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Measles is vaccine-preventable,\" Nuzzo said.",
+      "why": "This is a fabricated quote. Nuzzo is not quoted saying this exact phrase in the provided source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Measles deaths are rare in a country with access to modern medical care",
+      "why": "This context is not provided in the source texts, though it adds plausible flavor to the explanation of why deaths imply a larger outbreak."
+    },
+    {
+      "category": "embellishment",
+      "claim": "particularly useful in communities where people may not seek medical care",
+      "why": "The source texts do not specifically mention communities avoiding medical care as a reason for wastewater surveillance."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a move that itself speaks to questions about federal capacity and availability.",
+      "why": "Inferring that seeking non-CDC reinforcements highlights questions about federal capacity is a plausible journalistic deduction."
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "HEA_003",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

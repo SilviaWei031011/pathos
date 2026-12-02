@@ -1,0 +1,83 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "millions of people will resolve to overhaul their health — and millions of advertisers, influencers, and wellness entrepreneurs will be ready to help them spend money doing it",
+      "why": "The source mentions resolutions and conflicting advice but does not quantify 'millions' of people or advertisers."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Protein-enhanced waters, cereals, snack bars, and yogurts now crowd grocery store shelves",
+      "why": "The source says people don't need products that promise a big boost but doesn't list specific product types like waters, cereals, snack bars, yogurts."
+    },
+    {
+      "category": "embellishment",
+      "claim": "expensive serums with exotic ingredients",
+      "why": "Source mentions '$200 serum' but does not describe ingredients as 'exotic'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the fitness industry's January surge — gym memberships, home equipment, subscription workout apps",
+      "why": "Source doesn't mention a January surge or subscription workout apps specifically."
+    },
+    {
+      "category": "embellishment",
+      "claim": "administered in clinical or spa-like settings",
+      "why": "Source does not describe the settings where IV therapy is administered."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a condition that often goes unaddressed because it produces no obvious symptoms",
+      "why": "Source says high blood pressure 'often goes undiagnosed' but doesn't explain why (no obvious symptoms)."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the erosion of trust in conventional medicine is a real phenomenon shaping how people make health decisions",
+      "why": "Source notes doubts have been raised but doesn't explicitly characterize it as 'erosion of trust' shaping decisions."
+    },
+    {
+      "category": "embellishment",
+      "claim": "unnecessary anxiety or, conversely, false reassurance",
+      "why": "Source warns against self-diagnosis but doesn't mention anxiety or false reassurance specifically."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the fragmentation of health information across social media platforms, podcasts, and advertising",
+      "why": "Source mentions social media and advertising but not podcasts specifically."
+    },
+    {
+      "category": "embellishment",
+      "claim": "public trust in established health institutions has been strained by a difficult few years",
+      "why": "Source doesn't reference 'a difficult few years' or strained trust in health institutions generally."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The advice will not generate much revenue for anyone. It will not go viral.",
+      "why": "Editorial commentary not present in the source article."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the wellness industry is larger and louder than it has ever been",
+      "why": "Plausible inference from the source's discussion of fads and marketing, but not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "something almost countercultural in its simplicity",
+      "why": "Source doesn't describe the advice as 'countercultural'."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 11
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "HEA_007",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

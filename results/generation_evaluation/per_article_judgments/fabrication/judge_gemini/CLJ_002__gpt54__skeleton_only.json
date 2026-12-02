@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "an extraordinary step for a profession more accustomed to speaking through rulings and formal statements than public demonstrations",
+      "why": "The source notes judges held street protests, but does not explicitly contrast this with their usual reliance on rulings and formal statements."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The port is a strategic chokepoint, and access to containers, customs information and transport chains creates opportunities for corruption.",
+      "why": "Inferred from source details about port workers being bribed to move containers and the vast amounts of money used to corrupt people."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The numbers point to a criminal ecosystem far larger than individual smuggling crews, and to a judicial burden that is still unfolding years after...",
+      "why": "A plausible deduction based on the source stating there are 1,206 convictions and nearly 5,000 suspects identified nearly five years after the initial arrests."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "CLJ_002",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

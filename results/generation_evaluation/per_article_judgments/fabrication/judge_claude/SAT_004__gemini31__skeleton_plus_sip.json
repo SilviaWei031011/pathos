@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Group chats have rapidly conquered modern communication",
+      "why": "Dramatic framing not directly stated in source materials, though not contradicted."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "different symbols can carry vastly different meanings depending on the recipient's age or background",
+      "why": "Source says there's a 'world of difference' between emojis but doesn't mention age or background as factors."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the historic British etiquette authority Debrett's",
+      "why": "Debrett's is called a 'British etiquette guide' in sources; 'historic' is added flavor not explicitly stated."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "they are actively utilized for highly sensitive and classified communications in the United States and beyond",
+      "why": "Source mentions Hegseth sharing airstrike details but doesn't explicitly call them 'classified' or say 'and beyond'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "consume limited phone storage and mobile data",
+      "why": "Source says 'phone storage and data' but doesn't characterize them as 'limited'; minor inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "leaving them blind to previously established norms or ongoing jokes",
+      "why": "'Ongoing jokes' is added color not in the source; sources mention not seeing prior messages but not jokes specifically."
+    },
+    {
+      "category": "embellishment",
+      "claim": "triggers an avalanche of notifications for everyone else",
+      "why": "Dramatic phrasing not in source; source compares it to 'email reply-all storm' but 'avalanche' is embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The pressure to acknowledge messages is another common source of digital anxiety",
+      "why": "'Digital anxiety' is editorial framing not present in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "users have a responsibility to manage their own digital boundaries",
+      "why": "Source advises muting/leaving but doesn't frame it as a 'responsibility' or use 'digital boundaries'."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 4,
+    "embellishment": 5
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "SAT_004",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

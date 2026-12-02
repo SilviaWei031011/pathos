@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "a persistent risk of incorrect or fabricated advice, a lack of the nuanced questioning of a human clinician",
+      "why": "While hallucination and follow-up question limitations are mentioned in sources, 'fabricated advice' and 'nuanced questioning' are editorial framing."
+    },
+    {
+      "category": "fabrication",
+      "claim": "prescription lists, doctors' notes, and fitness trackers",
+      "why": "Source mentions 'medical records, wellness apps and wearable device data' but never specifically mentions 'prescription lists' or 'doctors' notes'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "helping users understand a cholesterol report or identify patterns in sleep data",
+      "why": "Source mentions 'complicated test results' and 'health trends' but never specifically mentions cholesterol reports or sleep data."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The central weakness… was not the models' ability to identify conditions from complete written cases, but the failure of real user-chatbot interactions to produce better decisions",
+      "why": "Presented as a direct quote from Mahdi but is actually a paraphrase/synthesis of his views. The ellipsis suggests a quote but this exact wording isn't sourced."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"I will often ask the same question to ChatGPT and Gemini,\" he said",
+      "why": "Actual quote is 'I will sometimes put information into ChatGPT and information into Gemini.' 'Often' vs 'sometimes' and 'ask the same question' vs 'put information into' differ."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"if they come back with the same answer, it gives me more confidence.\"",
+      "why": "Actual quote: 'when they both agree, I feel a little bit more secure that that's the right answer.' This is a fabricated rewording presented as a direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Giving records to a large language model is not equivalent to giving them to a new doctor because different privacy standards apply.\"",
+      "why": "Presented as a direct Minor quote but actual quote is different: 'uploading their medical chart...is very different than handing it to a new doctor.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Patients and doctors should maintain healthy skepticism,\" said Dr. Lloyd Minor",
+      "why": "Actual quote attributes 'a degree of healthy skepticism' to Minor but doesn't include 'Patients and doctors' — that framing is invented as a direct quote."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "can later be revoked",
+      "why": "Source says users 'can disconnect at any time' — 'revoked' is a reasonable paraphrase though slightly different legal connotation."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Their entry into the healthcare arena is a significant experiment, one where the stakes for patient well-being and privacy are exceptionally high.",
+      "why": "Editorial commentary not directly supported by source material, though consistent with the tone."
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 42,
+  "_meta": {
+    "article_id": "HEA_004",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

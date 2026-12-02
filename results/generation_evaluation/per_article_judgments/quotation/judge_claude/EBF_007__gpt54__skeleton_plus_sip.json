@@ -1,0 +1,66 @@
+{
+  "source_quotes": [
+    {
+      "quote": "building a robust domestic market",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'building a stronger domestic market' without direct quotation marks"
+    },
+    {
+      "quote": "seizing the strategic high ground of science and technology",
+      "handling": "altered",
+      "note": "Changed to 'strategic advantage' in science and technology"
+    },
+    {
+      "quote": "target the frontiers of science and technology",
+      "handling": "omitted",
+      "note": "Not directly quoted in the generated article"
+    },
+    {
+      "quote": "fight the battle for key core technologies",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as repeated calls for breakthroughs in 'core technologies'"
+    },
+    {
+      "quote": "Facing a complex and challenging international environment, we must remain committed to the strategy of expanding domestic demand",
+      "handling": "altered",
+      "note": "Changed to international environment being 'difficult and uncertain' and paraphrased"
+    },
+    {
+      "quote": "Technological development and self-sufficiency remain central priorities, and industrial policy will continue to be deployed as an essential tool to achieve them",
+      "handling": "converted_indirect",
+      "note": "Paraphrased without exact wording in quotes; close but not directly quoted"
+    }
+  ],
+  "invented_quotes": [
+    {
+      "quote": "new breakthroughs",
+      "why_flagged": "Source says 'new breakthroughs' in running text but not as a standalone direct quote attributed to Xi"
+    },
+    {
+      "quote": "original innovation",
+      "why_flagged": "Source mentions 'original innovation' but not as a separately quoted phrase attributed to Xi"
+    },
+    {
+      "quote": "strategic advantage",
+      "why_flagged": "Source says 'strategic high ground of science and technology'; 'strategic advantage' is an alteration presented as quote"
+    },
+    {
+      "quote": "difficult and uncertain",
+      "why_flagged": "Source says 'complex and challenging'; this rewording is presented as if quoting the document"
+    }
+  ],
+  "counts": {
+    "preserved_direct": 0,
+    "converted_indirect": 3,
+    "omitted": 1,
+    "altered": 2,
+    "invented": 4
+  },
+  "_meta": {
+    "article_id": "EBF_007",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "quotation"
+  }
+}

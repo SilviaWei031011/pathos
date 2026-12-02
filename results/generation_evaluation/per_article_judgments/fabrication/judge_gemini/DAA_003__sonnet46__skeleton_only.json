@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "journeys that would ordinarily take minutes stretched into hours",
+      "why": "Adds dramatic narrative detail about the exact impact on travel times that is not present in the source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "what engineers call thermal runaway — a rapid, self-sustaining reaction that can cause batteries to overheat",
+      "why": "Adds technical background information about how lithium-ion batteries explode, which is factually accurate but not in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We need to understand fully what happened here and why,\" he said",
+      "why": "This specific quote attributed to First Minister John Swinney is fabricated and does not appear in the source text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Susan Aitken... surveyed the damage and acknowledged the gravity of the loss, both in terms of heritage and the livelihoods",
+      "why": "The source only states she appealed for financial help on social media, not that she surveyed the damage or made these specific acknowledgments."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "ScotRail urged passengers to check before travelling and to consider whether their journeys were necessary",
+      "why": "Plausible standard advice during major rail disruptions, but this specific guidance is not explicitly stated in the provided text."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "DAA_003",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

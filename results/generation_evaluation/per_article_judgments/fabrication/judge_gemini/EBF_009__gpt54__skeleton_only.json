@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "States including Montana have challenged the platforms",
+      "why": "Montana is only mentioned in the source as the home state of a bettor (Stew), not as one of the states challenging the platforms."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The appeal of prediction markets rests in part on the idea that prices can aggregate dispersed information about future events.",
+      "why": "This adds general economic theory about how prediction markets function, which is not explicitly stated in the provided text."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Public Citizen’s complaint reflects a broader concern that event contracts framed as forecasting tools can drift into wagers on human catastrophe.",
+      "why": "A plausible synthesis of the group's complaint about 'gruesome' bets on the death of a head of state and war profiteering."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "EBF_009",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

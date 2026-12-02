@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": false,
+    "where": true,
+    "why": false,
+    "how": true
+  },
+  "matches_human_lead_type": true,
+  "differences_vs_human": "Human lead focuses on the 'epidemic of everyday crime' framing by the home secretary; generated lead focuses on the structural policing reforms and names Shabana Mahmood instead of Yvette Cooper.",
+  "quality_0_to_100": 42,
+  "notes": "Attributes the announcement to the wrong person (Shabana Mahmood is Justice Secretary, not Home Secretary). Misses the key crime framing.",
+  "_meta": {
+    "article_id": "CLJ_009",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The proposed express coach service between north and south Wales speaks to a longstanding political and transport challenge in Wales",
+      "why": "The source mentions the coach service but does not explicitly describe the historical context of transport challenges in Wales."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Restrictions on smartphone use in schools for under-16s place Plaid in a wider debate about children, technology and school discipline.",
+      "why": "The source mentions the policy but does not explicitly connect it to a wider societal debate on technology and discipline."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The creation of a national body to coordinate crime prevention and diversion points to a preventative approach, focusing not only on enforcement...",
+      "why": "The source mentions the body but does not elaborate on its specific focus on reducing offending versus enforcement."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The first 100 days is a familiar political device, used to suggest urgency and readiness.",
+      "why": "The source does not discuss the general political use or history of the 'first 100 days' concept."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Spring conferences often serve as moments of internal mobilisation, but they are also opportunities to speak beyond party members.",
+      "why": "The source does not provide this general commentary on the typical purpose of spring conferences."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "POL_002",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

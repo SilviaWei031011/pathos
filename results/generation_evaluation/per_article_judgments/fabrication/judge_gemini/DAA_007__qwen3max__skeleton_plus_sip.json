@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "dozens of citizens remained unaccounted for",
+      "why": "The source text only mentions 'some cases' of unaccounted-for British nationals, not 'dozens'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Sendai—the largest city in the devastated Tohoku region",
+      "why": "The source text does not mention the 'Tohoku region' or identify Sendai as its largest city."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Friday’s 9.0-magnitude quake",
+      "why": "The specific magnitude of 9.0 is not mentioned in the source text, which only describes it as a 'massive earthquake'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "his Japanese wife, Sanae",
+      "why": "The source text gives her name as Sanae but does not explicitly state her nationality, though it is a highly plausible inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "address anticipated needs for shelter, clean water, and medical care",
+      "why": "The source mentions humanitarian appeals but does not specify the exact supplies or care being provided."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Byline: Tokyo/London",
+      "why": "The dateline locations are added for journalistic flavor and are not explicitly provided in the source text."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "DAA_007",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

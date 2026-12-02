@@ -1,0 +1,88 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Kabul, November 8, 2024",
+      "why": "The year 2024 is not stated in any source material. The sources do not specify the year."
+    },
+    {
+      "category": "embellishment",
+      "claim": "exchanges of artillery fire, drone strikes, and ground skirmishes erupted",
+      "why": "Sources mention 'shelling and shooting incidents' but do not specifically mention drone strikes or ground skirmishes."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Pakistani forces responded to 'unprovoked aggression'",
+      "why": "The phrase 'unprovoked aggression' is not attributed to Sharif in any source; Pakistan said it struck after 'coming under attack.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "'We will not hand over TTP leaders,' one senior Afghan official told reporters during the Istanbul talks. 'Islamabad should negotiate directly with the group if it seeks peace.'",
+      "why": "This is presented as a direct quote from a specific occasion but is fabricated; sources only paraphrase Afghan officials' position."
+    },
+    {
+      "category": "embellishment",
+      "claim": "reflecting Ankara's growing diplomatic engagement in South Asian security issues",
+      "why": "Sources do not characterize Turkey's role as reflecting 'growing diplomatic engagement in South Asian security issues.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "a remark that drew attention given Washington's historically complex relationship with both countries and its past military involvement in Afghanistan",
+      "why": "This editorial commentary is not supported by any source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "this week",
+      "why": "Sources say Trump spoke 'later' at ASEAN summit; no source places it in the same week as the Nov 6-7 talks."
+    },
+    {
+      "category": "fabrication",
+      "claim": "no concrete U.S. mediation initiative has emerged publicly",
+      "why": "This claim is not stated in any source material; it is an invented assertion."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Kandahar in Afghanistan",
+      "why": "Kandahar is never mentioned in any source material as an affected area."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Aid agencies operating in the region report disrupted supply lines, damaged infrastructure, and growing displacement",
+      "why": "No source mentions aid agencies, supply lines, infrastructure damage, or displacement."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the world's most dangerous border",
+      "why": "No source characterizes the border this way; this is unsupported editorializing."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Analysts note that the current flare-up reflects longstanding structural tensions",
+      "why": "No analysts are cited in any source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "without mutual concessions on the TTP issue, prospects for lasting peace appear dim",
+      "why": "Reasonable inference from the repeated collapse of talks over TTP disagreements."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "trust between the two neighbors remains critically low",
+      "why": "Reasonable inference from the pattern of failed talks and mutual accusations."
+    }
+  ],
+  "counts": {
+    "fabrication": 7,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 52,
+  "_meta": {
+    "article_id": "UCW_003",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

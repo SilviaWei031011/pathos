@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "By Monday, Sept. 1, 2025, the catastrophic scale of the disaster was coming into focus.",
+      "why": "The specific date 'Sept. 1, 2025' is not provided in the source material and is entirely invented."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The Taliban government has mobilized civil defense workers and army soldiers to assist local residents...",
+      "why": "The sources mention the deployment of medical teams and helicopters, but do not mention civil defense workers or army soldiers."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "aid workers have been forced to abandon their vehicles and walk for hours on foot",
+      "why": "The source states aid workers had to walk 4-5 hours due to blocked roads, making the abandonment of vehicles a logical deduction."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "many of whom sustained severe crush injuries and fractures from collapsing roofs and walls.",
+      "why": "While not explicitly detailed in the text, crush injuries and fractures are highly plausible medical consequences of collapsed buildings."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The initial shock was followed by several aftershocks, which further terrified the local population and destabilized already compromised structures.",
+      "why": "The sources mention aftershocks, but the specific psychological terror and structural destabilization are added narrative flavor."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "DAA_004",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

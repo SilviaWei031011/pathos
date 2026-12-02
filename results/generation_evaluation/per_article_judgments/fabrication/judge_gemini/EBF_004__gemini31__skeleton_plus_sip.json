@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "measures used to fight inflation often further suppress economic growth",
+      "why": "Explains why the Fed has limited tools for stagflation; this is standard economic knowledge but not explicitly detailed in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the blue-chip index has frequently staged partial or full recoveries",
+      "why": "Refers to the Dow Jones Industrial Average as the 'blue-chip index', a common financial synonym not explicitly used in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Analysts cited in recent market reports warned",
+      "why": "Adds 'recent market reports' as the medium for the analysts' warnings, whereas the source material simply says 'Analysts cited in the article'."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "EBF_004",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

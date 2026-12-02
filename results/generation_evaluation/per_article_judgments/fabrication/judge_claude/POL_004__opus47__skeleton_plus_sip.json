@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Reform sources said on Sunday that the party expected to retain the seat",
+      "why": "The source article says 'Reform sources said' but does not specify Sunday as the day they made the statement."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The choice of venue was pointed",
+      "why": "Editorial interpretation not explicitly stated in the source material, though it is a reasonable narrative framing."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the constituency has now become the symbolic front line of a contest between two versions of anti-immigration populism",
+      "why": "Plausible inference from the facts but not a direct claim in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a pier-theatre announcement, a Musk endorsement, an open door from Advance UK and a stream of supporters travelling the length of the country",
+      "why": "Rhetorical summary/flourish; 'stream of supporters' and 'length of the country' are embellishments of the reported facts."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Reform itself benefited in 2024 from exactly that kind of fine-edged contest, and now risks being on the receiving end of similar arithmetic",
+      "why": "Analytical inference not directly stated in source but consistent with the strategist's quoted reasoning."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Lowe's material on X and urged his followers to join Restore Britain",
+      "why": "Source says Musk urged people to 'Join Rupert Lowe in Restore Britain'; the article says he 'reposted Lowe's material' but source says he 'retweeted' Lowe — minor. However 'his followers' is not in the source quote."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Addressing a crowd of several hundred in the pier's theatre",
+      "why": "Source says 'hundreds of people gathered' — 'several hundred' is a slight rewording but essentially equivalent."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "POL_004",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

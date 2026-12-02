@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "a 'wild west' of labeling persists",
+      "why": "Metaphor not found in source materials; editorial embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "from basic spell-checkers to complex digital editing tools",
+      "why": "Specific examples of embedded AI not mentioned in source materials; illustrative embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "As 2024 draws to a close",
+      "why": "Temporal framing not stated in sources; narrative embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "web design",
+      "why": "Sources mention 'websites' but not specifically 'web design' as a sector."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "taking a firm stance against the practices of tech companies",
+      "why": "Source says she criticized use of books to train AI models; attributing this to 'tech companies' is a reasonable inference."
+    },
+    {
+      "category": "fabrication",
+      "claim": "She has publicly criticized the unauthorized use of books to train AI models, describing it as the large-scale theft of creative work",
+      "why": "Source says 'creative larceny at scale' not 'large-scale theft of creative work' — paraphrase is close but 'unauthorized' is added without support."
+    },
+    {
+      "category": "embellishment",
+      "claim": "fueling consumer skepticism about the origins of the media they consume",
+      "why": "Sources mention the Velvet Sundown reveal but don't explicitly discuss consumer skepticism resulting from it."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The literary world is experiencing a similar reckoning",
+      "why": "Narrative framing not in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Finkel noted that existing industry attempts to label AI-made content have largely failed to take hold",
+      "why": "Source says 'have failed'; 'failed to take hold' is a slight interpretive addition but reasonable."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "SAT_008",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

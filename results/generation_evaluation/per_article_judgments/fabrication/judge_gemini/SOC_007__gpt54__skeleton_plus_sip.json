@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "it is likely to reshape one of the most politically sensitive measures in British social policy",
+      "why": "Adds narrative flavor about the political sensitivity of the measure, which is not explicitly stated in the source texts but is a reasonable characterization."
+    },
+    {
+      "category": "embellishment",
+      "claim": "it may affect not only the current political debate but also how historians and policymakers interpret the record of past governments.",
+      "why": "Narrative expansion on the fact that Tony Blair's 2004-05 poverty target might now be seen as met."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The debate matters because official poverty figures carry real political weight. They are used to judge whether governments are succeeding or failing...",
+      "why": "Adds journalistic context about the general political weight and usage of poverty figures, which is not explicitly detailed in the source material."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 0,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "SOC_007",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Emergency services remained on site into Monday as they continued to tackle hotspots and assess the area.",
+      "why": "The source mentions smoke still rising and fire engines present Monday, but 'tackle hotspots' is not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Office workers, commuters and travellers were left unable to reach destinations or forced to make lengthy alternative journeys.",
+      "why": "Source says commuters/workers were 'unable to reach their destinations' but 'lengthy alternative journeys' is added color."
+    },
+    {
+      "category": "embellishment",
+      "claim": "adding an economic shock to the transport disruption",
+      "why": "Characterization as 'economic shock' is editorial embellishment not found in source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The rapid fundraising response suggested both the scale of the damage and the prominence of those businesses in the local community.",
+      "why": "Editorial interpretation not stated in source or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the fire has left a scar on a historic area and raised fresh questions about urban safety, regulation and resilience",
+      "why": "Editorializing language ('scar', 'resilience') not found in source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the challenge is not simply clearing debris but ensuring the surrounding infrastructure is secure",
+      "why": "Reasonable framing but not explicitly stated in source; editorial narration."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 0,
+    "embellishment": 6
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "DAA_003",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

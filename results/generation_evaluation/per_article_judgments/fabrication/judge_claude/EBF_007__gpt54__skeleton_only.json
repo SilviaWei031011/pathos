@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "offering one of the clearest official statements yet of how policymakers intend to respond to prolonged economic weakness at home and rising pressure from abroad",
+      "why": "The characterization as 'one of the clearest official statements yet' is not supported by the source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "That range signaled caution as well as ambition",
+      "why": "Interpretive framing not explicitly stated in source but reasonable editorial inference from the growth target range."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The article says the country's choices affect jobs around the world, underscoring why the plans unveiled in Beijing are being watched closely by governments, companies and investors internationally",
+      "why": "The source says choices affect countries and jobs; 'watched closely by governments, companies and investors' is added color."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The inclusion of semiconductors is especially telling, given their central role in modern industry and the broader drive for technological independence",
+      "why": "Reasonable editorial inference from the source's discussion of U.S. semiconductor restrictions and China's response."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Aviation goals carry similar symbolism",
+      "why": "Characterizing aviation goals as 'symbolic' is editorial framing not in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The question for analysts is not only whether policy support can lift spending and investment inside China, but whether the current approach changes the structure of growth or merely cushions the downturn",
+      "why": "This paraphrases the source's analyst views loosely but adds 'changes the structure of growth' framing not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "This year's session did that in a particularly direct way, linking short-term economic management with a longer-term national strategy centered on innovation and industrial strength",
+      "why": "'Particularly direct way' is unsupported editorial characterization."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Xi's call for 'new breakthroughs' and stronger 'original innovation'",
+      "why": "Source says Xi called for 'seizing the strategic high ground of science and technology'; 'original innovation' is from source but 'stronger' is not attributed to Xi's words."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For businesses and trading partners, the plans offer both reassurance and warning",
+      "why": "Editorial framing of 'reassurance and warning' not present in source material."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 3,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "EBF_007",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

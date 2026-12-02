@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "nails dislodged by deteriorating tarmac",
+      "why": "The source mentions 'nails on the road' but does not attribute them to deteriorating tarmac; this causal link is not supported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "these are among the human consequences of what residents, motorists and businesses across Wales describe as a worsening crisis on the country's roads",
+      "why": "The word 'crisis' is not used in the source material; this is editorial framing/embellishment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "serious potholes were addressed within 24 hours of being reported",
+      "why": "The source says 'within 24 hours' but does not specify 'of being reported'; this is a reasonable inference of the council's meaning."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the figures offer cold comfort",
+      "why": "Editorial/narrative embellishment not present in source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "defects that multiply faster than they are filled",
+      "why": "This characterization is not directly stated in the source; it is narrative embellishment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "part of the broader £120 million figure cited by the Welsh government",
+      "why": "The source quotes both the Lib Dems and Skates citing £120m but doesn't explicitly link them as the same figure; reasonable inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "SOC_009",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

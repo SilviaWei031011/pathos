@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "completing a process begun more than a quarter of a century ago",
+      "why": "Characterizing it as 'completing a process' is editorial framing not explicitly stated in sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "That temporary arrangement has now lasted 26 years.",
+      "why": "Simple arithmetic from 1999 to 2025, not explicitly stated but easily derived."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "keeping the overall size of the party's Lords contingent roughly stable",
+      "why": "Not explicitly stated; inferred from the exchange of retiring life peers for new life peerages."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "some of those same individuals may end up back in the chamber within months",
+      "why": "The timeline 'within months' is inferred but not explicitly stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "only for hereditary peers to return when the political tide turned",
+      "why": "The source says they 'bounced back' but doesn't use the phrase 'political tide turned.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "The broader issue of Lords reform — including questions about the chamber's size, its appointed nature, and its democratic legitimacy — remains unresolved.",
+      "why": "Editorial commentary not directly supported by the source materials, though not contradicted."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The reform is real, but so is the workaround.",
+      "why": "Editorial characterization not present in source materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "was always described as temporary",
+      "why": "Neither the scaffold nor the human source article states the 1999 compromise was 'always described as temporary.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "The clock is running.",
+      "why": "Dramatic flourish not in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The current legislation represents the most significant change to the Lords' composition since that 1999 reform.",
+      "why": "Plausible inference but not explicitly stated in sources."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 4,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "POL_008",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

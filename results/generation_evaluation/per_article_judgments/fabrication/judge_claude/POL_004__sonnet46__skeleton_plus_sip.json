@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Within hours of the event, parties and activists on Reform's right moved to align themselves",
+      "why": "Source says 'over the weekend' they moved quickly; 'within hours' is not stated and adds unsupported temporal precision."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a position that placed him to the right of Reform's current public messaging",
+      "why": "Not explicitly stated in source materials but reasonably inferred from the context of the split and Reform's positioning."
+    },
+    {
+      "category": "fabrication",
+      "claim": "He drew attention earlier this year by convening a self-styled inquiry into the grooming gangs scandal",
+      "why": "The source does not specify the inquiry was 'earlier this year'; no time reference is given for when the inquiry was set up."
+    },
+    {
+      "category": "embellishment",
+      "claim": "lending the launch a degree of online amplification that few new British political parties receive at birth",
+      "why": "Editorial commentary not supported by any source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Many of those narrow victories belong to Labour MPs who benefited from a divided vote on the right",
+      "why": "Implied by the source materials but not explicitly stated that those 46 seats were Labour wins from a divided right."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the more extreme currents flowing through its new support base",
+      "why": "Characterization not directly stated in source, though implied by descriptions of attendees."
+    },
+    {
+      "category": "embellishment",
+      "claim": "councillors and activists who traveled hundreds of miles to attend",
+      "why": "Source says 'as far away as Scotland' but does not specify 'hundreds of miles'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "combined with an attempt to present himself as a serious parliamentary actor rather than a purely protest figure",
+      "why": "Analytical inference not directly stated in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The presence at his launch of figures associated with ethnonationalism and racist commentary is likely to attract scrutiny as the party seeks to broaden its appeal",
+      "why": "Speculative editorial commentary not in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a space defined by harder positions on immigration and cultural questions than Reform is currently willing to articulate",
+      "why": "Reasonable inference from the context but not explicitly stated in source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a former charity worker",
+      "why": "Source says Buckley 'received an MBE for his charity work' but does not call him a 'former charity worker' as a job title."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 4,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "POL_004",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

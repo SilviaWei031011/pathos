@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "Multiple heads of state and government have visited the Chinese capital to meet with President Xi Jinping",
+      "why": "The source mentions visits by foreign leaders to Beijing, and it is highly plausible they met with President Xi Jinping, though not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The reaction from the United States was immediate, aggressive, and economically threatening.",
+      "why": "The source notes Trump's tariff threat following Carney's visit, but describing the reaction as 'immediate' and 'aggressive' adds narrative flair."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Starmer has articulated a foreign policy doctrine designed to navigate an increasingly polarized and volatile global stage.",
+      "why": "The source mentions Starmer's stance of not choosing between the US and China, but calling it a 'foreign policy doctrine' is a stylistic elevation."
+    },
+    {
+      "category": "embellishment",
+      "claim": "an era that saw grand declarations of mutual investment and deep economic integration.",
+      "why": "The source mentions the UK advocating for 'closer economic ties' during the golden era, which the generation flavors as 'grand declarations'."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "POL_010",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

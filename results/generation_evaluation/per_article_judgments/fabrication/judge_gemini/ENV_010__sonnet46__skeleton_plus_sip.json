@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "switching to cleaner cooking fuels",
+      "why": "The source mentions 'switching to cleaner fuels' but does not specifically add 'cooking'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "by restructuring existing debt obligations",
+      "why": "Infers that a 'debt swap' involves restructuring existing debt obligations, which is factually accurate and logical."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a form of international reserve asset",
+      "why": "Provides a factual definition of IMF special drawing rights that was not included in the source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a burden that leaves governments with little fiscal room to fund adaptation or clean energy transitions on their own",
+      "why": "Logically infers the consequence of debt servicing costs equaling climate finance needs."
+    },
+    {
+      "category": "embellishment",
+      "claim": "recognition of the historical emissions that have driven the climate crisis",
+      "why": "Expands on the source's mention of 'climate debt' by defining it in terms of historical emissions."
+    },
+    {
+      "category": "embellishment",
+      "claim": "carbon-sequestering ecosystems",
+      "why": "Adds descriptive flavor to the organizers' goal of showcasing Africa as an investment destination."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the crisis the continent did least to cause",
+      "why": "Adds a common contextual point about Africa's contribution to climate change that is not stated in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 5
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "ENV_010",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

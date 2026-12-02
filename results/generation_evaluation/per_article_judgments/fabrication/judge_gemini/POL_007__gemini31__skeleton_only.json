@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Senate Democrats, including Richard Blumenthal of Connecticut and Brian Schatz of Hawaii, are likely to press the nominee on... whether he will hold federal officers accountable for the deaths in Minneapolis.",
+      "why": "The source notes Blumenthal and Schatz's opposition and calls for reform, but does not state they plan to press Mullin specifically on the Minneapolis deaths."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Republicans like Sen. John Kennedy of Louisiana will be weighing Mullin's commitment to executing the administration's border priorities and maintaining the pace of the large-scale deportation effort.",
+      "why": "The source indicates Kennedy is focused on DHS's 'serious management problems' and the need for a 'full audit,' rather than deportation pacing."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Republicans, however, have flatly rejected those conditions, arguing that such restrictions would critically undermine the administration's border security and deportation mandates.",
+      "why": "The source says Republicans 'held the line' against Democratic demands, but does not explicitly detail their argument about undermining border security."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For these local governments, the ongoing delays at DHS translate into stalled construction, vulnerable infrastructure, and prolonged recovery timelines for disaster victims.",
+      "why": "While the source mentions delayed disaster recovery dollars and preparedness grants, the specific details about stalled construction are added narrative flavor."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "POL_007",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

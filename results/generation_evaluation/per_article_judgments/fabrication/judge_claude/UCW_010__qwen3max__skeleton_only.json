@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Wuestner described morale as 'fragile,' citing overstretch from deployments in Lithuania and elsewhere on NATO's eastern flank, where German troops lead a multinational battle group.",
+      "why": "No quote about morale being 'fragile' appears in the source. Wuestner discussed readiness percentages and snooze button, not morale."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We're still operating with peacetime bureaucracy in a wartime reality,\" said one parliamentary aide.",
+      "why": "This quote does not appear in the source article or scaffold. It is a fabricated quote attributed to an unnamed aide."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Wadephul: \"If a ceasefire agreement requires boots on the ground in Ukraine, Germany will be asked to contribute. But right now, we simply don't have the capacity...\"",
+      "why": "This quote is not in the source article. Wadephul's actual quotes concern air defence, drones, procurement, and spending."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"On paper, yes—they've assigned units,\" said a defense analyst familiar with the structure. \"But in terms of actual deployable, sustainable combat power? That's another story.\"",
+      "why": "This quote from a 'defense analyst' does not appear in the source article. It is fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We've made the decision to be a serious military power again. Now we have to actually become one.\"",
+      "why": "This quote attributed to a 'senior officer' does not appear in the source article. It is fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Germany heads toward national elections expected in late 2025",
+      "why": "The source article states the election is February 23 (2025), not 'late 2025'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "NATO's Very High Readiness Joint Task Force (VJTF)",
+      "why": "Neither the source article nor the scaffold mentions the VJTF. The ministry said 'combat-ready division in high availability' for NATO missions."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Lawmakers across party lines, including SPD defense specialist Joe Weingarten, have criticized Germany's cumbersome acquisition rules",
+      "why": "Weingarten is quoted about ceasefire troop needs, not procurement rules. Procurement criticism is attributed to Wadephul/CDU in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the governing SPD, Greens, and FDP, along with the opposition CDU/CSU—have pledged to maintain defense spending at or above NATO's benchmark of 2%",
+      "why": "Source says 'all mainstream parties' pledged 2%; listing specific coalition parties is a reasonable inference from German political context."
+    },
+    {
+      "category": "embellishment",
+      "claim": "\"Even if we placed all necessary orders today,\" he warned, \"it could not be completed by 2027.\"",
+      "why": "Actual quote is 'Even if we were to order everything now, we would not get it equipped in time' — paraphrase adds '2027' specificity."
+    }
+  ],
+  "counts": {
+    "fabrication": 7,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 62,
+  "_meta": {
+    "article_id": "UCW_010",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

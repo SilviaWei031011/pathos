@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Whether ministers can close it may determine not only the fate of this year's grants, but the extent to which British researchers remain at the forefront of some of the most ambitious attempts to understand the universe.",
+      "why": "Editorial/narrative flourish not directly supported by source material, though not contradicted."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The controversy intensified after the Science and Technology Facilities Council...announced in February",
+      "why": "The word 'intensified' is narrative framing not explicitly stated in sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Money classed as supporting curiosity-driven research may not be traceable in a way that shows clearly how much reaches specific fields such as astronomy or particle physics after institutional decisions are made.",
+      "why": "Reasonable inference from the facts about 60% going to universities with flexible spending and Onwurah's dissatisfaction with tracking."
+    },
+    {
+      "category": "embellishment",
+      "claim": "That image has resonated partly because Britain's scientific identity has long been tied to discoveries that began as pure inquiry",
+      "why": "Narrative framing; the source mentions UK blue-sky achievements but doesn't say the image 'resonated' for this reason."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "For fields that rely on decades-long planning and multinational collaboration, temporary funding gaps can have lasting consequences.",
+      "why": "Plausible inference from the warnings about withdrawal from international projects, though not explicitly stated."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 5,
+  "_meta": {
+    "article_id": "SAT_007",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

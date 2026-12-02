@@ -1,0 +1,88 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "September 25, 2025",
+      "why": "No specific date is provided in the scaffold or source article; this date is invented."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Senator Ron Johnson (R-WI)",
+      "why": "The party affiliation and state (R-WI) are not stated in the scaffold or source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Senator Richard Blumenthal (D-CT)",
+      "why": "The party affiliation and state (D-CT) are not stated in the scaffold or source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Rogers refused to disavow comparisons between vaccine mandates and the Holocaust, though he later clarified he did not equate the two directly",
+      "why": "Source says Blumenthal asked if Rogers believes Covid vaccine is comparable to Holocaust; audience applauded. No refusal to disavow or clarification is mentioned."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a think tank known for opposing pandemic-era public health measures",
+      "why": "Brownstone Institute is described only as a think tank in the scaffold; this characterization is a reasonable inference but not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Public health officials warn that misinformation fueled by such hearings could further undermine vaccination efforts",
+      "why": "No public health officials are quoted or cited making this warning in the source or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Measles is highly contagious and can lead to severe complications, including pneumonia, encephalitis, and death—particularly in young children and immunocompromised individuals",
+      "why": "General medical knowledge but not stated in the source or scaffold materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The scientific process exists to prevent exactly this kind of confusion,\" Scott said. \"When studies aren't peer-reviewed, aren't transparent, and aren't reproducible, they don't advance knowledge—they create noise.\"",
+      "why": "This quote is not found in the source article or scaffold; it appears to be fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Finding zero cases of ADHD among thousands of unvaccinated children is not scientifically credible,\" Scott testified",
+      "why": "This is presented as a direct quote but the source article paraphrases Scott differently; the exact wording is fabricated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a claim long debunked but persistently circulated in anti-vaccine circles",
+      "why": "Editorial characterization not present in the source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Scott acknowledged as valid in principle but noted was moot given that the unpublished U.S. study offered no data at all for scrutiny",
+      "why": "The scaffold notes the irony of criticizing Danish data transparency while the unpublished study has no data available, but Scott is not described as making this specific acknowledgment."
+    },
+    {
+      "category": "fabrication",
+      "claim": "including ADHD, autism, diabetes, and various neurological and behavioral disorders",
+      "why": "The trailer lists brain dysfunction, diabetes, behavioral problems, learning disabilities, intellectual disabilities, tics, and other psychological disabilities—not ADHD or autism specifically."
+    },
+    {
+      "category": "embellishment",
+      "claim": "public health advocates stress the urgency of relying on rigorous, published science rather than unverified claims aired in political forums",
+      "why": "No public health advocates are cited making this statement in the source materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "In now-deleted tweets, Rogers has called for hearings similar to the Nuremberg trials",
+      "why": "This detail from the source article is omitted from the scaffold but is present in the human source, so it is supported. Actually, this claim is NOT in the generated article. Disregard."
+    }
+  ],
+  "counts": {
+    "fabrication": 6,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 42,
+  "_meta": {
+    "article_id": "HEA_002",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

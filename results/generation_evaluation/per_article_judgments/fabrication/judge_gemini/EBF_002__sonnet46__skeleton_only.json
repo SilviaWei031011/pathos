@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Force majeure declarations by oil producers are rare",
+      "why": "The source text defines force majeure but does not state that such declarations by oil producers are rare."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a tool last deployed in coordination during previous oil supply emergencies",
+      "why": "The source does not mention the historical context or previous deployments of G7 coordinated petroleum reserve releases."
+    },
+    {
+      "category": "embellishment",
+      "claim": "despite decades of effort by consuming nations to diversify their energy sources",
+      "why": "The source does not discuss historical efforts by consuming nations to diversify away from Middle Eastern oil."
+    },
+    {
+      "category": "embellishment",
+      "claim": "tight foreign exchange positions",
+      "why": "The source does not mention Bangladesh's foreign exchange position as a reason for its emergency measures."
+    },
+    {
+      "category": "embellishment",
+      "claim": "waters that have seen their own security challenges in recent years",
+      "why": "The source does not mention prior security challenges in the Red Sea."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The Gulf Cooperation Council states collectively account for a substantial share of global oil exports",
+      "why": "The source mentions Gulf energy exporters but does not explicitly reference the Gulf Cooperation Council."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 0,
+    "embellishment": 6
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "EBF_002",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

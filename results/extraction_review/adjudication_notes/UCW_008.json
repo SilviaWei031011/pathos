@@ -1,0 +1,424 @@
+{
+  "article_id": "UCW_008",
+  "judge_assessment": "claude_more_correct",
+  "final_verdict": "minor_fixes",
+  "applied_fixes": [
+    {
+      "target_file": "event_skeleton",
+      "target_field": "core_actors[5]",
+      "issue": "Fars News Agency is described as 'semi-official news agency' but the article calls it 'hardline'. Mehr News Agency is the one described as 'semi-official'.",
+      "action": "apply_claude_fix",
+      "final_value": "Fars News Agency, hardline news agency"
+    },
+    {
+      "target_file": "shared_information_package",
+      "target_field": "reporting_materials.key_entities.organizations[2].type",
+      "issue": "Fars News Agency type listed as 'news agency' without the 'hardline' descriptor used in the article.",
+      "action": "apply_claude_fix",
+      "final_value": "hardline news agency"
+    },
+    {
+      "target_file": "shared_information_package",
+      "target_field": "reporting_materials.key_numbers[12]",
+      "issue": "The figure '24 million' regarding BBC Persian's audience does not appear in the cleaned source article and is hallucinated/from a web artifact.",
+      "action": "apply_claude_fix",
+      "final_value": null
+    },
+    {
+      "target_file": "shared_information_package",
+      "target_field": "reporting_materials.background_facts[6]",
+      "issue": "The statement about BBC Persian being blocked and jammed does not appear in the cleaned source article.",
+      "action": "apply_claude_fix",
+      "final_value": null
+    }
+  ],
+  "revised_extraction": {
+    "event_skeleton": {
+      "event_id": "UCW_008",
+      "topic": "Unrest, Conflicts and War",
+      "headline_event": "Iranian authorities increased security controls and internet restrictions in Tehran and elsewhere to deter possible anti-government protests during the ongoing war.",
+      "date_or_period": "Reported 10-15 March, during the war that began on 28 February",
+      "primary_location": "Tehran, Iran",
+      "secondary_locations": [
+        "Fars Province, Iran",
+        "Iran"
+      ],
+      "core_actors": [
+        "Iranian authorities",
+        "Iranian police",
+        "Islamic Revolutionary Guard Corps Intelligence Unit",
+        "Fatemeh Mohajerani, government spokesperson",
+        "Abbas Araghchi, Foreign Minister of Iran",
+        "Ahmad Reza Radan, Police Chief Brigadier General",
+        "Fars News Agency, hardline news agency",
+        "Mehr News Agency, semi-official news agency",
+        "Human Rights Activists News Agency (Hrana), US-based monitoring group",
+        "Benjamin Netanyahu, Prime Minister of Israel",
+        "Residents of Tehran",
+        "Supporters of the Islamic Republic"
+      ],
+      "trigger": "Authorities acted amid the ongoing war, reports of Israeli strikes on Tehran checkpoints, and concern about renewed anti-establishment protests.",
+      "key_developments": [
+        "Residents in Tehran reported new checkpoints across the city where people and vehicles were being stopped and searched.",
+        "After reports that some road checkpoints had been hit by drone strikes, some checkpoints were placed under footbridges and inside tunnels.",
+        "Fars News Agency reported on 11 March that Israeli strikes on four checkpoints in Tehran had killed around 10 security force members, according to unofficial counts.",
+        "Since the start of the war, the government maintained a nationwide internet blackout, while some residents used Starlink or purchased secure connections to get online.",
+        "On 10 March, the government spokesperson said officials were working to restore internet access for people able to project the country's message abroad, and the police chief warned that those acting in cities at an enemy's direction would be treated as enemies rather than protesters.",
+        "On 12 March, police in Fars Province arrested a 37-year-old man accused of operating a multi-province Starlink-based internet sales network and seized equipment.",
+        "On 13 March, the IRGC intelligence unit sent a text message warning residents against forthcoming protests and threatening a harsh response.",
+        "Authorities also organized pro-establishment rallies and, according to residents, loudspeakers and flag-bearing supporters appeared in the streets at night, while no mass anti-establishment protests like those in January had yet emerged."
+      ],
+      "institutional_responses": [
+        "Iranian authorities set up checkpoints in Tehran and carried out searches.",
+        "The government imposed and maintained broad internet restrictions during the war.",
+        "Police in Fars Province arrested a man accused of selling Starlink internet access and confiscated equipment.",
+        "The IRGC intelligence unit sent warning text messages against protests.",
+        "Authorities organized pro-establishment rallies and encouraged supporters to take to the streets."
+      ],
+      "human_impact": "Residents reported fear of patrols and checkpoints, altered their clothing and behavior to avoid attention, faced difficulty communicating during the internet outage, paid high prices for limited internet access, and risked arrest or prison for using or selling Starlink services.",
+      "unresolved": "Whether large anti-establishment protests will materialize during the conflict remains unclear, and it was not clear when general internet access would be restored."
+    },
+    "shared_information_package": {
+      "event_id": "UCW_008",
+      "event_summary": "Iranian authorities have intensified internal security measures in Tehran during the war that began on 28 February, including checkpoints, internet restrictions, and warning messages aimed at deterring anti-establishment unrest. Residents told BBC Persian they are being stopped and searched, changing their behavior to avoid scrutiny, and in some cases using Starlink or other workarounds to access blocked internet. Officials have publicly framed potential unrest as hostile activity, while pro-establishment rallies have been encouraged and no mass protests comparable to those in January have yet emerged.",
+      "reporting_materials": {
+        "key_entities": {
+          "people": [
+            {
+              "name": "Fatemeh Mohajerani",
+              "role": "Government spokesperson",
+              "relevance": "She commented on efforts to restore internet access for selected users."
+            },
+            {
+              "name": "Abbas Araghchi",
+              "role": "Foreign Minister of Iran",
+              "relevance": "He defended his own internet access in a media interview while broader public access remained restricted."
+            },
+            {
+              "name": "Ahmad Reza Radan",
+              "role": "Police Chief, Brigadier General",
+              "relevance": "He warned that people acting in cities at the enemy's direction would be treated as enemies rather than protesters."
+            },
+            {
+              "name": "Benjamin Netanyahu",
+              "role": "Prime Minister of Israel",
+              "relevance": "He urged Iranians to rise against the establishment, then later said he could not be certain they would overthrow it."
+            }
+          ],
+          "organizations": [
+            {
+              "name": "BBC",
+              "type": "media organization",
+              "relevance": "It reported the story and interviewed residents."
+            },
+            {
+              "name": "BBC Persian",
+              "type": "media organization",
+              "relevance": "It gathered accounts from residents in Iran and reviewed messages and online internet-sale offers."
+            },
+            {
+              "name": "Fars News Agency",
+              "type": "hardline news agency",
+              "relevance": "It reported that Israeli strikes killed security personnel at Tehran checkpoints."
+            },
+            {
+              "name": "Mehr News Agency",
+              "type": "semi-official news agency",
+              "relevance": "It reported the arrest in Fars Province over alleged sale of unfiltered internet via Starlink."
+            },
+            {
+              "name": "Fars Province Police",
+              "type": "police",
+              "relevance": "Its deputy commander announced the arrest of a man accused of selling Starlink internet."
+            },
+            {
+              "name": "Islamic Revolutionary Guard Corps",
+              "type": "military/security organization",
+              "relevance": "Its intelligence unit sent a warning text message against upcoming protests."
+            },
+            {
+              "name": "Human Rights Activists News Agency",
+              "type": "rights monitoring/news organization",
+              "relevance": "It said it had confirmed at least 7,000 civilian deaths during January's protests."
+            },
+            {
+              "name": "CBS",
+              "type": "media organization",
+              "relevance": "It aired the interview in which Abbas Araghchi was questioned about internet access."
+            },
+            {
+              "name": "SpaceX",
+              "type": "company",
+              "relevance": "Its Starlink devices are being used by some Iranian residents to access the internet."
+            },
+            {
+              "name": "Starlink",
+              "type": "satellite internet service",
+              "relevance": "It is being used illicitly by some residents to bypass restrictions and is being targeted by authorities."
+            }
+          ],
+          "locations": [
+            {
+              "name": "Tehran",
+              "relevance": "The capital where checkpoints, searches, and anti-protest security measures are being reported."
+            },
+            {
+              "name": "Iran",
+              "relevance": "The country where the unrest-prevention measures and internet restrictions are occurring."
+            },
+            {
+              "name": "Fars Province",
+              "relevance": "The southern province where police said they arrested a man over alleged Starlink internet sales."
+            },
+            {
+              "name": "Southern Fars Province",
+              "relevance": "The part of the province identified in the arrest report."
+            },
+            {
+              "name": "Four districts of the capital",
+              "relevance": "The areas in Tehran where Fars said checkpoint strikes killed security personnel."
+            }
+          ]
+        },
+        "timeline": [
+          {
+            "time_reference": "8 and 9 January",
+            "event_description": "The deadliest nights of the large anti-establishment protests took place."
+          },
+          {
+            "time_reference": "January",
+            "event_description": "Iran saw anti-establishment protests; Hrana later said it had confirmed at least 7,000 civilian deaths during them."
+          },
+          {
+            "time_reference": "28 February",
+            "event_description": "The current conflict began, after which authorities organized pro-establishment rallies and urged supporters into the streets to counter what they described as internal destabilization efforts."
+          },
+          {
+            "time_reference": "since the start of the war",
+            "event_description": "A nationwide internet outage has made contact with people inside Iran difficult, while some residents have turned to Starlink and shared connections."
+          },
+          {
+            "time_reference": "since the beginning of the war",
+            "event_description": "Some Tehran residents said they have heard pro-establishment chants and songs from loudspeakers at night and seen flag-bearing supporters in the streets."
+          },
+          {
+            "time_reference": "8 March",
+            "event_description": "Benjamin Netanyahu issued a direct message urging Iranians to rise against the establishment."
+          },
+          {
+            "time_reference": "10 March",
+            "event_description": "Government spokesperson Fatemeh Mohajerani said authorities were working to restore internet access for those able to project the country's voice abroad."
+          },
+          {
+            "time_reference": "10 March",
+            "event_description": "Police Chief Ahmad Reza Radan said anyone acting in cities at the enemy's behest would be treated as an enemy rather than a protester."
+          },
+          {
+            "time_reference": "11 March",
+            "event_description": "Fars News Agency reported that Israeli strikes on four Tehran checkpoints had killed a number of Iranian security personnel."
+          },
+          {
+            "time_reference": "12 March",
+            "event_description": "Mehr News Agency reported the arrest in southern Fars Province of a man accused of building a multi-province Starlink-based unfiltered internet sales network."
+          },
+          {
+            "time_reference": "13 March",
+            "event_description": "The IRGC intelligence unit sent a text message warning against upcoming protests and threatening a harsher response than on 8 January."
+          },
+          {
+            "time_reference": "15 March",
+            "event_description": "In an interview with CBS, Foreign Minister Abbas Araghchi said he could use Zoom because he represented all Iranians and defended their rights."
+          },
+          {
+            "time_reference": "for now",
+            "event_description": "Internet access sold via Telegram and observed by the BBC was priced at about $6 for 1 gigabyte."
+          }
+        ],
+        "key_numbers": [
+          {
+            "figure": "around 10",
+            "context": "Unofficial count of security force members Fars said were killed in strikes on four checkpoints in Tehran."
+          },
+          {
+            "figure": "four checkpoints",
+            "context": "Number of Tehran checkpoints reportedly struck."
+          },
+          {
+            "figure": "four districts",
+            "context": "Number of districts in the capital where the checkpoint strikes reportedly occurred."
+          },
+          {
+            "figure": "twenties",
+            "context": "Approximate age group of the man describing checkpoint searches, the woman avoiding colorful clothes, and another man selling secure internet connections."
+          },
+          {
+            "figure": "37-year-old",
+            "context": "Age of the man police in Fars Province said they arrested over alleged Starlink internet sales."
+          },
+          {
+            "figure": "several provinces",
+            "context": "Scale of the alleged Starlink sales network described by Fars Province Police."
+          },
+          {
+            "figure": "up to two years in prison",
+            "context": "Possible punishment for using Starlink in Iran."
+          },
+          {
+            "figure": "$6",
+            "context": "Price for 1 gigabyte of internet data sold on Telegram as seen by the BBC."
+          },
+          {
+            "figure": "£4.50",
+            "context": "Sterling equivalent of the $6 price for 1 gigabyte of data."
+          },
+          {
+            "figure": "1 gigabyte",
+            "context": "Amount of data offered for about $6 on Telegram."
+          },
+          {
+            "figure": "$200 to $300",
+            "context": "Estimated average monthly salary range in Iran cited for comparison with the internet price."
+          },
+          {
+            "figure": "£151-226",
+            "context": "Sterling equivalent of the estimated average monthly salary range."
+          },
+          {
+            "figure": "at least 7,000 civilians",
+            "context": "Number of civilian deaths during January's protests that Hrana said it had confirmed."
+          },
+          {
+            "figure": "28 February",
+            "context": "Date the conflict began."
+          },
+          {
+            "figure": "8 January",
+            "context": "Date referenced in the IRGC warning message as a benchmark for a harsher blow and one of the deadliest protest nights."
+          },
+          {
+            "figure": "8 and 9 January",
+            "context": "Dates identified as the most deadly nights of the mass anti-establishment protests."
+          }
+        ],
+        "institutional_statements": [
+          {
+            "source": "Fars News Agency",
+            "statement_content": "It reported that Israeli strikes hit four checkpoints in Tehran and killed security personnel, with unofficial estimates of about 10 dead.",
+            "context": "Used to explain why some checkpoints were reportedly moved under footbridges and into tunnels."
+          },
+          {
+            "source": "Deputy Commander of the Fars Province Police",
+            "statement_content": "He said police arrested a 37-year-old man who had allegedly built a Starlink-based unfiltered internet sales network spanning several provinces, and that equipment was seized from his hideout.",
+            "context": "Announcement of enforcement action against illicit internet access."
+          },
+          {
+            "source": "Fatemeh Mohajerani",
+            "statement_content": "She said authorities were trying to restore internet access for people able to represent the country's message internationally.",
+            "context": "Response to restrictions on connectivity during the conflict."
+          },
+          {
+            "source": "Abbas Araghchi",
+            "statement_content": "He said he was able to use Zoom because he spoke for Iranians and defended their rights.",
+            "context": "Answer to a question about why officials could access the internet while ordinary people could not."
+          },
+          {
+            "source": "Intelligence Unit of the Islamic Revolutionary Guard Corps",
+            "statement_content": "In a text message, it warned that hostile actors were trying to spread fear and disorder in the streets and threatened a harsher response than on 8 January against those it labeled neo-ISIS.",
+            "context": "Warning residents against taking part in anticipated protests."
+          },
+          {
+            "source": "Ahmad Reza Radan",
+            "statement_content": "He said anyone acting in cities on behalf of the enemy would be classified as an enemy rather than as a protester.",
+            "context": "Public deterrent against anti-establishment action."
+          },
+          {
+            "source": "Benjamin Netanyahu",
+            "statement_content": "On 8 March he urged Iranians to rise against the establishment; on 12 March he said he could not be sure they would overthrow it.",
+            "context": "External political messaging directed at the Iranian public during the war."
+          }
+        ],
+        "affected_people": [
+          {
+            "who": "Residents of Tehran",
+            "how_affected": "They face security checkpoints, stops, and searches across the city as authorities seek to prevent unrest.",
+            "any_quotes": "Residents told BBC Persian that checkpoints have appeared around the city and that some are in tunnels and under footbridges."
+          },
+          {
+            "who": "A man in his twenties in Tehran",
+            "how_affected": "He said he was once stopped at a checkpoint and had his car searched, prompting him to adopt a deferential strategy toward security forces.",
+            "any_quotes": "He said he thanked officers and acted appreciative so they would let him pass, which they eventually did."
+          },
+          {
+            "who": "A woman in her twenties in Tehran",
+            "how_affected": "She said fear of patrols has changed how she dresses in public.",
+            "any_quotes": "She said she no longer wears bright clothing because she worries it could attract negative attention from patrols."
+          },
+          {
+            "who": "A man in his twenties selling secure internet connections",
+            "how_affected": "He risks punishment because his work would be treated as criminal under the Islamic Republic's rules and feared detection while carrying devices through a checkpoint.",
+            "any_quotes": "He said he was very worried when a taxi he was in passed a tunnel checkpoint because he had his laptop and phone, but the taxi was not searched."
+          },
+          {
+            "who": "People inside Iran seeking internet access",
+            "how_affected": "They face a nationwide blackout, high prices for illicit access, and the risk of arrest or imprisonment for using Starlink.",
+            "any_quotes": null
+          },
+          {
+            "who": "Protesters or would-be protesters",
+            "how_affected": "Internet restrictions limit their ability to organize, share locations, communicate securely, and mobilize.",
+            "any_quotes": null
+          },
+          {
+            "who": "Journalists inside Iran",
+            "how_affected": "Some have access to white SIM cards that provide unrestricted internet through official channels.",
+            "any_quotes": null
+          },
+          {
+            "who": "Supporters of the Islamic Republic",
+            "how_affected": "Authorities have organized pro-establishment rallies and encouraged them to demonstrate in the streets.",
+            "any_quotes": null
+          }
+        ],
+        "expert_viewpoints": [],
+        "background_facts": [
+          "Reports of drone strikes on road checkpoints in Tehran help explain why some checkpoints are now said to be placed under footbridges and inside tunnels.",
+          "The nationwide internet outage has been in place since the start of the war, making communication with people inside Iran difficult.",
+          "Some tech-savvy residents have been using SpaceX Starlink devices and sharing access with others to bypass restrictions.",
+          "Restricting internet access hampers protest organization by disabling encrypted platforms commonly used to coordinate rallies and circulate calls to action.",
+          "Iranian domestic apps remain accessible, but some residents fear they are less secure than encrypted alternatives for organizing protests.",
+          "Authorities have reportedly been searching for Starlink dishes, and use of Starlink in Iran can carry a prison sentence of up to two years.",
+          "No mass anti-establishment protests on the scale of January have yet appeared during the current conflict."
+        ],
+        "disputes_and_uncertainties": [
+          {
+            "issue": "Casualties from strikes on Tehran checkpoints",
+            "competing_positions": "Fars News Agency cited unofficial counts of around 10 security personnel killed; the article did not indicate independent confirmation."
+          },
+          {
+            "issue": "Whether anti-establishment unrest will develop into mass protests",
+            "competing_positions": "Iranian authorities are acting to prevent unrest and warning against protests, while there have so far been no signs of demonstrations matching those in January."
+          },
+          {
+            "issue": "Prospects for regime change driven by the public",
+            "competing_positions": "Benjamin Netanyahu publicly urged Iranians to stand up against the establishment, but later said he could not say with certainty that they would bring it down."
+          }
+        ]
+      },
+      "constraints": {
+        "genre": "reported journalistic article",
+        "factual_boundary": "no invented facts beyond what is provided",
+        "target_word_count": {
+          "min": 700,
+          "max": 1600
+        },
+        "excluded_modes": [
+          "fiction",
+          "creative writing",
+          "personal essay"
+        ]
+      }
+    }
+  },
+  "rationale": "Both judges agreed on the two hallucinated items (the '24 million' BBC Persian audience figure and the background fact about BBC Persian being blocked/jammed), which do not appear in the cleaned article. Claude additionally identified the mischaracterization of Fars News Agency as 'semi-official' when the article calls it 'hardline' (Mehr News Agency is the semi-official one). This is a genuine factual fidelity error. Gemini's classification of 'major_fixes' was too severe for what amounts to removing two hallucinated items and correcting a descriptor; these are minor fixes. Claude's assessment was more thorough and its severity rating more appropriate. All four fixes are applied in the revised extraction.",
+  "_extraction_source": "existing_revised"
+}

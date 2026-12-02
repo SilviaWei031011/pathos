@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "the most detailed governing prospectus the nationalist party has produced in years",
+      "why": "The sources describe the 60-page roadmap but do not compare its level of detail to the party's past prospectuses."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "take the keys to Cardiff Bay",
+      "why": "The sources mention leading the devolved government in Cardiff; Cardiff Bay is the widely known seat of the Welsh government."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a reshuffling of the Welsh political order that was unthinkable only a few years ago",
+      "why": "The sources note the current polling order but do not claim this situation was unthinkable a few years ago."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "an opening offer to potential partners in a fragmented Senedd",
+      "why": "The sources state Plaid expects no majority and will seek cooperation, making this a plausible characterization of the roadmap."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a longstanding gap in the country's transport network",
+      "why": "The sources mention the proposed north-south coach service but do not describe the current situation as a longstanding gap."
+    },
+    {
+      "category": "fabrication",
+      "claim": "winner of the recent Caerphilly byelection",
+      "why": "The source calls Whittle a star of 'recent Plaid history' who won the byelection, but does not state the byelection itself was recent."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 20,
+  "_meta": {
+    "article_id": "POL_002",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

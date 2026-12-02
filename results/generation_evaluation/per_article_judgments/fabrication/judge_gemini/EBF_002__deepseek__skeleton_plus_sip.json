@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "tapping the US Strategic Petroleum Reserve",
+      "why": "The source mentions 'emergency US crude reserves,' which is officially known as the Strategic Petroleum Reserve."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a conflict that has been building for months",
+      "why": "The source notes oil prices were rising for months before the recent attack, but does not explicitly state the conflict itself had been building for months."
+    },
+    {
+      "category": "embellishment",
+      "claim": "analysts suggest the current supply shock could be more acute due to the direct targeting of the world’s most critical oil transit corridor",
+      "why": "The source mentions the 2022 Ukraine spike and the targeting of the Strait, but does not state analysts compared the acuteness of the two shocks."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "EBF_002",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

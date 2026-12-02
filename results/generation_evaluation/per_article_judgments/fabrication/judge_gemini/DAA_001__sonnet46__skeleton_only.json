@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "the Burnett River peaked above nine metres",
+      "why": "The source mentions the 2013 flood but does not state that the river peaked above nine metres."
+    },
+    {
+      "category": "fabrication",
+      "claim": "pump station that supplies water to Darwin, Palmerston, Katherine",
+      "why": "The source does not state that the Darwin River Dam supplies Katherine, only Darwin, Palmerston, and surrounding areas."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Darwin and Palmerston together are home to around 150,000 people",
+      "why": "The population figure of 150,000 is not provided in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The 2013 flood remains the benchmark... a catastrophe that required mass evacuations, caused enormous property damage and left parts of the city underwater",
+      "why": "The source only notes that Bundaberg flooded in 2013; the specific details of the damage and evacuations are added narrative flavor."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a behaviour that costs lives in Australian flood events with grim regularity",
+      "why": "Added narrative flavor about the general danger of driving through floodwaters in Australia, not explicitly in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Federal involvement in natural disaster responses in Australia typically includes activation of disaster recovery payments and grants",
+      "why": "The source mentions federal support but does not detail specific typical mechanisms like disaster recovery payments and grants."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 0,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "DAA_001",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

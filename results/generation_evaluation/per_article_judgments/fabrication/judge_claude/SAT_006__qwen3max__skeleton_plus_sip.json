@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Pinterest said the tool is designed to help users 'make their feeds feel more human.'",
+      "why": "Pinterest's actual quote was 'users can dial down the AI and add more of a human touch,' not 'make their feeds feel more human.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "As Ajder put it, 'We're still in the early days of figuring out how to live with this new kind of content—and how to preserve space for human creativity in an increasingly synthetic online world.'",
+      "why": "This quote is not found in the source article or scaffold. It appears to be fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "developed by former Twitter CEO Jack Dorsey as a spiritual successor to the defunct Vine",
+      "why": "Dorsey is identified as founder of Vine/Twitter, not as developer of diVine. The source says diVine is 'a reboot of' Dorsey's Vine, not developed by him."
+    },
+    {
+      "category": "embellishment",
+      "claim": "AI-generated images—often indistinguishable from human-made visuals",
+      "why": "The source doesn't claim AI images are 'often indistinguishable'; it describes them as 'cartoonish' and 'creepy or absurd.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the technological arms race between AI generation and detection continues",
+      "why": "Not explicitly stated in sources but reasonably inferred from the context of detection challenges described."
+    },
+    {
+      "category": "embellishment",
+      "claim": "their smaller user bases and limited resources raise doubts about long-term viability",
+      "why": "The sources do not discuss viability concerns about alternative platforms."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Artists, in particular, face dual pressures: competing with machine-generated work for visibility while also contending with fraudulent uploads that mimic real creators.",
+      "why": "While partially supported, the specific framing of 'dual pressures' and 'competing for visibility' is editorial embellishment."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Many uploaders are seeking revenue through fraudulent streams,\" the company stated",
+      "why": "This is presented as a direct quote from Deezer but no such direct quote appears in the source; it's a paraphrase from the scaffold."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Henry Ajder...called Deezer's stance 'notably strong' compared to other platforms",
+      "why": "Scaffold says he said Deezer took a 'notably strong public stance'; 'compared to other platforms' is a reasonable inference."
+    },
+    {
+      "category": "fabrication",
+      "claim": "former Twitter CEO Jack Dorsey",
+      "why": "Dorsey is identified as 'founder' of Twitter/Vine in sources, not as 'former Twitter CEO' (though true in reality, the scaffold says 'founder')."
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 42,
+  "_meta": {
+    "article_id": "SAT_006",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"The economy didn’t just slow; it stumbled at year-end,\" said Jim Baird",
+      "why": "The generated article alters the exact wording of Jim Baird's quote from the source text (\"the economy not only slowed but stumbled into the finish line\")."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 0,
+    "embellishment": 0
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "EBF_005",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

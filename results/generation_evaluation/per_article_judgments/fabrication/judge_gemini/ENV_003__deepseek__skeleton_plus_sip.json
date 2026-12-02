@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“They’re not bush camps, they’re a resort,” Muir said... “If you allow it here, you can justify it anywhere.”",
+      "why": "The article invents direct quotes for Keith Muir by converting paraphrased statements from the source material into quotation marks."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“In just the last few years, state parks agencies have increasingly granted private operators rights to build lodges inside national parks,” Buckley said.",
+      "why": "This is a fabricated direct quote. The source material contains a similar but differently worded quote from Buckley."
+    },
+    {
+      "category": "fabrication",
+      "claim": "while a self-guided option on a different track costs $625.",
+      "why": "The source does not state that the self-guided walk in Tasman National Park is on a 'different track'; this is an invented detail."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The public is effectively excluded from some taxpayer-supported private sites inside parks,” Professor Buckley said.",
+      "why": "The article turns a paraphrased statement from the scaffold into a fabricated direct quote attributed to Buckley."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We are seeing private infrastructure going into wild places right around Australia,” Brown said, criticising the construction of “roads and lodges for the wealthy”",
+      "why": "These direct quotes attributed to Bob Brown are entirely fabricated and do not appear in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Mitchell, said the company “expects more such developments in future and is actively pursuing them as a business.”",
+      "why": "The article turns a paraphrased bullet point from the scaffold into a fabricated direct quote."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "democratise the experience of nature for a wider, and often older, demographic.",
+      "why": "Inferring that the demographic lacking the physical capability to carry heavy packs is 'often older' is a plausible and reasonable deduction."
+    }
+  ],
+  "counts": {
+    "fabrication": 6,
+    "reasonable_inference": 1,
+    "embellishment": 0
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 60,
+  "_meta": {
+    "article_id": "ENV_003",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

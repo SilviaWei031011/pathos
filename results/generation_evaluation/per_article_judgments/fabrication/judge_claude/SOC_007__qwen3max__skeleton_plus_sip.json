@@ -1,0 +1,83 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "creating a widening gap between reported and actual income",
+      "why": "The DWP said the under-accounting has been 'broadly stable over the years,' not widening."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the department confirmed this week that from March onward, child poverty estimates will integrate these administrative datasets",
+      "why": "Neither the scaffold nor the source article says the announcement was made 'this week.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "After years of testing",
+      "why": "No mention of 'years of testing' in the source or scaffold; this is unsupported narration."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Relative poverty in the UK is defined as living in a household with income below 60% of the national median after housing costs",
+      "why": "The source defines it as below 60% of median income but does not specify 'after housing costs.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "a center-left think tank",
+      "why": "The Resolution Foundation is not described as 'center-left' in the source or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a right-leaning think tank",
+      "why": "The Centre for Social Justice is not described as 'right-leaning' in the source or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "She pointed to soaring living costs, stagnant benefit levels, and systemic gaps in support as drivers of deepening need",
+      "why": "Schonegevel's actual quote only says hardship has worsened; these specific drivers are invented."
+    },
+    {
+      "category": "embellishment",
+      "claim": "such as inability to afford essentials like heating or adequate food",
+      "why": "The source says material deprivation measures 'commonly held necessities' but doesn't specify heating or food."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the controversial two-child benefit cap",
+      "why": "The word 'controversial' is editorial characterization not present in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "aimed at preventing families from falling into destitution",
+      "why": "The source says 'prevent families from falling into poverty,' not 'destitution.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "Numbers can go down on a spreadsheet while children still go to bed hungry.",
+      "why": "This quote is fabricated; Schonegevel's actual quotes are different in the source article."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Tom Wernham...called it 'a major improvement in the quality of official income and poverty data.'",
+      "why": "Wernham said 'big improvement' not 'major improvement,' though the meaning is similar."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a technical refinement rather than a policy pivot",
+      "why": "Editorial characterization not in the source, though consistent with the DWP's position."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 1,
+    "embellishment": 7
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 42,
+  "_meta": {
+    "article_id": "SOC_007",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

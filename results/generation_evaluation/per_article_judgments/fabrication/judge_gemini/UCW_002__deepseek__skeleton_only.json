@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "early Tuesday when an Israeli strike injured two Lebanese Red Cross ambulance workers",
+      "why": "The source explicitly states the strike on the ambulance occurred on Monday night, not early Tuesday."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "signaling acute fear that the trauma of the bombing could reignite the kind of popular unrest that has shaken Iran in recent years",
+      "why": "A plausible analytical inference that contextualizes the police chief's preemptive warning against anti-regime protesters."
+    },
+    {
+      "category": "embellishment",
+      "claim": "In Manama, families mourned a civilian death far from the front lines.",
+      "why": "Adds narrative and emotional flavor to the reported death of a woman in Bahrain, which is not explicitly detailed in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "UCW_002",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "extends the company’s strategy beyond its existing European base and into the US capital",
+      "why": "Inferred that the US expansion was new beyond a European base, though the human source notes they already had 45 other US stores."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For coffee chains, energy costs affect everything from roasting and distribution to store operations.",
+      "why": "Adds general industry knowledge about how energy costs impact coffee chains, which is not explicitly stated in the source text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "even if the sharpest phase of the cost-of-living crisis has passed.",
+      "why": "Introduces broader macroeconomic commentary about the cost-of-living crisis that is absent from the provided materials."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "EBF_001",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

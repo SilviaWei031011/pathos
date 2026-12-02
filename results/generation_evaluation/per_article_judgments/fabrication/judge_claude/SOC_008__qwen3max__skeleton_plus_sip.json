@@ -1,0 +1,83 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "20 May 2021",
+      "why": "No specific publication date is stated in the scaffold or source article; this date is invented."
+    },
+    {
+      "category": "embellishment",
+      "claim": "\"These figures are deeply concerning,\" said Melanie Simmonds",
+      "why": "The phrase 'deeply concerning' is not in any source quote from Simmonds; her actual quotes are different."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Families are telling us they're cutting back on essentials like food, heating, and clothing for their children. Many are falling deeper into debt and struggling with stress and anxiety because they simply don't have the resources to support their children's learning at home.",
+      "why": "This merges and paraphrases two separate Simmonds quotes into one fabricated composite quote with altered wording."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "This trend highlights the inadequacy of wages and social security support to meet basic living costs, even for those employed.",
+      "why": "Reasonable editorial inference from the data about working families in poverty, but not explicitly stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "from housing policy to childcare provision",
+      "why": "Harwood said 'public bodies can reduce cost pressures'; specific mention of housing and childcare is not in the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "\"Poverty isn't just a statistic—it damages children's health, education, and future prospects,\" she said.",
+      "why": "Harwood's actual quote mentions 'every aspect of a child's development'; 'health, education, and future prospects' is a reworded fabrication."
+    },
+    {
+      "category": "embellishment",
+      "claim": "acknowledged that his city's 36% child poverty rate was \"expected\" given long-standing economic challenges, particularly in southern parts of the capital",
+      "why": "Thomas said it was 'no surprise'; 'long-standing economic challenges' is added context not in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Yet campaigners counter that relative poverty—which measures income against median household earnings—has risen significantly, especially in Wales, and better reflects the lived reality of exclusion and deprivation.",
+      "why": "No source explicitly makes this argument about relative vs absolute poverty; it is inferred from the debate."
+    },
+    {
+      "category": "fabrication",
+      "claim": "reported by the Trussell Trust and other aid organizations",
+      "why": "The Trussell Trust is not mentioned in the scaffold or source article; this attribution is invented."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Parents describe choosing between heating and eating, skipping meals so their children can eat, and feeling powerless to provide educational materials during remote learning.",
+      "why": "Sources mention cutting back on essentials and debt; 'skipping meals so children can eat' and 'remote learning' specifics are embellished."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"This isn't just about money,\" Simmonds said. \"It's about dignity, opportunity, and the kind of society we want to live in.\"",
+      "why": "This quote does not appear in any source material; it is fabricated."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "ensure all policies are assessed for their impact on low-income families",
+      "why": "The charity called for action but this specific policy-assessment demand is not stated in the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "to help families in crisis",
+      "why": "The Discretionary Assistance Fund is mentioned but 'families in crisis' is added characterization."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 3,
+    "embellishment": 7
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 42,
+  "_meta": {
+    "article_id": "SOC_008",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

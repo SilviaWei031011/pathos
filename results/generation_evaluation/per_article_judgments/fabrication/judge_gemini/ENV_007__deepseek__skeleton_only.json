@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "sourced from Canadian boreal forests",
+      "why": "The source mentions trees from Canada, but does not specifically identify them as being from boreal forests."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“For the average consumer, doing a full life-cycle analysis on a product like toilet paper at the store is not practical,” said Bull.",
+      "why": "This is a fabricated quote. The source paraphrases Bull but does not contain this direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Look for postconsumer recycled content and independent sustainability labels.”",
+      "why": "This is a fabricated quote attributed to Gary Bull, which does not appear in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "elemental chlorine-free (ECF) or totally chlorine-free (TCF) bleaching methods",
+      "why": "The source mentions 'chlorine-free bleaching techniques' but does not specify ECF or TCF methods."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Since we started the scorecard, we’ve seen many more sustainable brands appear on the market,” said Ashley Jordan",
+      "why": "This is a fabricated quote. The source paraphrases Jordan but does not quote her directly."
+    },
+    {
+      "category": "fabrication",
+      "claim": "awarded top “A” grades to several brands, including... Who Gives A Crap.",
+      "why": "The brand 'Who Gives A Crap' is not mentioned in the source or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Manufacturers are responding to market signals and investing in more sustainable practices,” Pitts said.",
+      "why": "This is a fabricated quote not present in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "bamboo products manufactured in China... can have a higher environmental footprint than some recycled options.",
+      "why": "The source states they have a higher impact than U.S.-made toilet paper using imported forest fibers, not recycled options."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The impact is higher because of the coal-based electricity used in production in China and the emissions from transporting the product across the Pacific,”",
+      "why": "Fabricated quote. The source also does not mention emissions from transporting across the Pacific."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“A bidet can significantly lower toilet paper consumption by substituting small amounts of household water for paper production,” Russel said.",
+      "why": "Fabricated quote. The source provides a different direct quote from Russel."
+    },
+    {
+      "category": "embellishment",
+      "claim": "regions like Europe and Asia where bidets are commonplace.",
+      "why": "The source only mentions that bidets are popular in Europe; it does not mention Asia."
+    }
+  ],
+  "counts": {
+    "fabrication": 9,
+    "reasonable_inference": 0,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 75,
+  "_meta": {
+    "article_id": "ENV_007",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

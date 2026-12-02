@@ -1,0 +1,22 @@
+{
+  "lead_type": "soft",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": true,
+    "where": false,
+    "why": true,
+    "how": true
+  },
+  "matches_human_lead_type": false,
+  "differences_vs_human": "Generated lead uses a soft, feature-style opening with background context before the news. Human lead is more concise and direct. Generated lead adds more technical detail (CRISPR, liver genes) but is significantly longer.",
+  "quality_0_to_100": 58,
+  "notes": "Overly long for a lead (two sentences totaling ~50 words). The throat-clearing first sentence delays the news. Good detail but poor economy.",
+  "_meta": {
+    "article_id": "HEA_005",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

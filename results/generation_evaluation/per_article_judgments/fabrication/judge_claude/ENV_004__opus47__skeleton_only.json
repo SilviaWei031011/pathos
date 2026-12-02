@@ -1,0 +1,83 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "customers walk in carrying empty jars, bottles and jugs from home",
+      "why": "The source mentions reusable containers but does not specify 'jars, bottles and jugs' as distinct items brought in."
+    },
+    {
+      "category": "fabrication",
+      "claim": "They pay by the ounce",
+      "why": "The source says 'They're charged by the amount of product added' but does not specify 'by the ounce' as the unit."
+    },
+    {
+      "category": "embellishment",
+      "claim": "topped up with soap, shampoo, laundry detergent or an all-purpose cleaner from bulk dispensers lining the walls",
+      "why": "Source mentions soap, shampoo and cleaning supplies. 'Laundry detergent,' 'all-purpose cleaner,' and 'bulk dispensers lining the walls' are not stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the number of such shops has grown quickly as interest in keeping materials in circulation has spread beyond niche sustainability circles",
+      "why": "Source says hundreds exist and calls them a 'generation of new businesses' but doesn't say interest spread 'beyond niche sustainability circles.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "the offering is heavy on household essentials and personal care products — categories where customers tend to buy the same thing repeatedly, making the return trip to refill a rational habit rather than a novelty",
+      "why": "This characterization of the business model rationale is editorial narration not found in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "bar soaps and solid shampoos, for instance",
+      "why": "Source says Lush sells products 'naked, without packaging' but does not specify bar soaps and solid shampoos as examples."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"These are materials that would otherwise go straight to landfill,\" said Carly Snider",
+      "why": "This quote is not in the source. Snider's actual quotes are different. The source says Snider said Pact diverts 'large volumes of material from landfills' but this exact quote is fabricated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "A refill store that requires a customer to make a separate car trip across town",
+      "why": "Source mentions 'dedicated trips' but not specifically 'car trip across town.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "Most household and personal-care products in the United States are still bought in single-use packaging and, at best, tossed into curbside recycling bins whose contents are only partly recovered",
+      "why": "The source says refillable packaging is a small share but doesn't discuss curbside recycling recovery rates."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the customers she sees most often are the ones whose refill habit has quietly become invisible — just another stop on the weekly round of errands. That, she said, is when the system starts to work.",
+      "why": "This quote/paraphrase attributed to Hawaii is not in the source article."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the shift toward disposable packaging in the mid-20th century",
+      "why": "Source doesn't specify 'mid-20th century' timing for the shift, though it's a reasonable historical inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "lipstick tubes, mascara wands",
+      "why": "Source mentions pumps, droppers and sample-sized containers but not lipstick tubes or mascara wands specifically."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "or replaced too soon, the math can tilt back toward disposables",
+      "why": "Implied by the payback period discussion but not explicitly stated in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 9
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 25,
+  "_meta": {
+    "article_id": "ENV_004",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

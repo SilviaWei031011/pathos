@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "an annual poll of tens of thousands of households",
+      "why": "The source states the survey gathers information from more than 19,000 households, which the model loosely rounded up to 'tens of thousands'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Charities working with low-income families report that demand for their services has grown, not shrunk.",
+      "why": "The source notes a charity stating that hardship is worsening, but does not specifically mention reports of growing demand for charity services."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The Centre for Social Justice, a think tank with roots in Conservative social policy thinking...",
+      "why": "The provided text does not mention the Centre for Social Justice's political roots or alignment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "A household might have an income above the official poverty threshold yet still struggle with debt, poor housing, family breakdown or worklessness...",
+      "why": "The source mentions the CSJ prefers material deprivation measures, but does not list specific examples like debt, poor housing, or family breakdown."
+    },
+    {
+      "category": "embellishment",
+      "claim": "...a policy introduced under the Conservatives that limits child tax credit payments to the first two children... drawing sustained criticism from... Labour backbenchers...",
+      "why": "The source mentions the two-child benefit cap but does not detail its Conservative origins, tax credit mechanics, or specific critics like Labour backbenchers."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Charities and opposition politicians have already signalled they will resist any attempt to present lower statistical estimates as evidence that the problem is receding.",
+      "why": "The source mentions a charity noting worsening hardship, but does not mention opposition politicians signalling resistance to the new estimates."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 5
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "SOC_007",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

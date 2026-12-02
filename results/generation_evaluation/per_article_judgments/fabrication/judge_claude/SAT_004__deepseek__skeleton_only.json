@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "a new code of conduct is emerging",
+      "why": "The article reports existing advice, not an emerging 'new code of conduct' per se."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The key thing is consideration for the other participants,\" said Rupert Wesson",
+      "why": "The actual quote is about 'care and consideration for others'; this is presented as a direct quote but is not verbatim."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the centuries-old British authority on etiquette",
+      "why": "Debrett's is described as 'the British etiquette guide' in the source; 'centuries-old' is not stated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Look at the culture of the group,\" Wesson said. \"See what the accepted norms are.\"",
+      "why": "This is not a direct quote from the source. Wesson said 'err on the side of caution until you are very clear on the purpose and culture.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"You have to be cautious because it can be forwarded,\" he said",
+      "why": "Fabricated direct quote. Actual quote: 'Assume anything messaged can be forwarded and be especially cautious of work chats.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "Broadcasting a 'Thanks!' to a 150-person company announcement channel",
+      "why": "The source uses '50 or more' as the example, not 150. The 150 figure is invented embellishment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "A proportionate response, in such cases, might be a 'like' reaction or no response at all",
+      "why": "The source doesn't mention 'like' reactions, but this is a plausible inference from the advice about proportionate replies."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the silent dread of a perpetually buzzing phone",
+      "why": "Dramatic embellishment; source mentions notifications and discomfort but not 'silent dread.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "A comment meant for a few close colleagues can, with a few taps, find its way to a manager or entire department",
+      "why": "Reasonable inference from Wesson's warning about forwarding and employment tribunals."
+    },
+    {
+      "category": "embellishment",
+      "claim": "digital flocks",
+      "why": "Colorful metaphor not in the source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "polite explanation before leaving is likely the more considerate path",
+      "why": "Source says to notify everyone when leaving a remote work project; 'polite explanation' is a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "geopolitical lives",
+      "why": "The source mentions military/sensitive info but doesn't use the term 'geopolitical.'"
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 3,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "SAT_004",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

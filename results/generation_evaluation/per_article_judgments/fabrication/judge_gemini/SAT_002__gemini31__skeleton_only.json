@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "The defining moment of Watson’s scientific career occurred in London in 1953",
+      "why": "The source does not state the discovery happened in London; London is only mentioned as the location of the Sunday Times Magazine."
+    },
+    {
+      "category": "embellishment",
+      "claim": "how it is flawlessly copied during cell division",
+      "why": "The source explains that DNA is duplicated, but does not characterize the copying process as \"flawless.\""
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Before this discovery, the physical mechanism of heredity was a mystery.",
+      "why": "The source notes the discovery explained how hereditary information is stored and copied, making it a plausible inference that it was previously a mystery."
+    },
+    {
+      "category": "fabrication",
+      "claim": "featuring foundational periods in Chicago",
+      "why": "The source only states that Watson was \"Chicago-born,\" not that he spent a foundational period of his academic or research career there."
+    },
+    {
+      "category": "fabrication",
+      "claim": "His leadership in the field brought him into close orbit with... Francis Collins",
+      "why": "The source only quotes Collins commenting on Watson in 2019; it does not state they worked closely together during Watson's time leading the genome project."
+    },
+    {
+      "category": "fabrication",
+      "claim": "During a promotional tour that year, remarks attributed to Watson surfaced",
+      "why": "The provided text does not mention a promotional tour; it only states he was quoted by the Sunday Times Magazine in 2007."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 45,
+  "_meta": {
+    "article_id": "SAT_002",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

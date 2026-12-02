@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": true,
+    "where": false,
+    "why": false,
+    "how": false
+  },
+  "matches_human_lead_type": false,
+  "differences_vs_human": "Human lead is a soft/explainer lead introducing El Niño/La Niña broadly; generated lead is a hard news headline-style lead focusing on NOAA's 2026 forecast.",
+  "quality_0_to_100": 30,
+  "notes": "This reads like a headline, not a lead paragraph. It's formatted as a bold title rather than a proper opening sentence of an article.",
+  "_meta": {
+    "article_id": "ENV_009",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

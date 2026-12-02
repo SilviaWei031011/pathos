@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "uniting party leaders who rarely align on domestic policy",
+      "why": "Adds narrative flavor about the political dynamics between the party leaders that is not explicitly stated in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Their collective pushback underscores the deeply ingrained cultural importance of physical currency, which is often viewed by lawmakers as a daily reflection of national heritage and pride.",
+      "why": "Provides interpretive commentary on why lawmakers care about currency designs, which is not detailed in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The complex, non-uniform textures found in nature—such as fur, feathers, and natural habitats—are expected to provide an ideal canvas for the advanced printing techniques and security measures",
+      "why": "The source mentions moving elements like a bird flapping its wings; inferring that textures like fur and feathers aid security is a plausible extension."
+    },
+    {
+      "category": "embellishment",
+      "claim": "prompting discussions over whether ubiquitous urban animals deserve the same national recognition as more traditional symbols of nature.",
+      "why": "Adds thematic commentary on the cultural debate sparked by the RSPCA's suggestions, which is not explicitly in the text."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "EBF_008",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

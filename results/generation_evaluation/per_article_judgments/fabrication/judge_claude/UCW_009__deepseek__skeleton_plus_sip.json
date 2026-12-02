@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "laying bare deep divisions over military support, international law, and the continent's future security posture",
+      "why": "Editorializing language ('laying bare') not directly from sources, though the substance is supported."
+    },
+    {
+      "category": "fabrication",
+      "claim": "von der Leyen stated that 'an orderly and credible political transition in Iran was urgently needed'",
+      "why": "The word 'orderly' is added. The source says 'A credible transition in Iran is urgently needed' without 'orderly'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Metsola criticized Europe's defence procurement as 'inefficient, unnecessarily costly and too slow'",
+      "why": "Source says 'Inefficient, expensive and slow'; 'unnecessarily costly' slightly embellishes 'expensive' but is close."
+    },
+    {
+      "category": "fabrication",
+      "claim": "'Both rivals and partners have changed,' he said",
+      "why": "Source says 'our competitors have evolved, as have our partners'; this is presented as a direct quote but alters the wording."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "ad-hoc coalitions of the willing continue to define its foreign policy",
+      "why": "Not stated in sources but is a plausible editorial inference from the fragmented responses described."
+    },
+    {
+      "category": "embellishment",
+      "claim": "they have held up a mirror to Europe's broader strategic predicament",
+      "why": "Metaphorical/editorial language not in sources but not contradicted."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a mercurial American protector",
+      "why": "Source says 'unpredictable'; 'mercurial' is an embellishment of tone."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "This legal questioning touches a nerve in Europe, which prides itself on championing a rules-based international order",
+      "why": "Supported by source material about Europe's claim to uphold rules-based order, but 'touches a nerve' is inferential."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 3,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 22,
+  "_meta": {
+    "article_id": "UCW_009",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

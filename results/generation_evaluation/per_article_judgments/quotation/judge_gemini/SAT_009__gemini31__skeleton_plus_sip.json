@@ -1,0 +1,89 @@
+{
+  "source_quotes": [
+    {
+      "quote": "\"wet dress rehearsal\"",
+      "handling": "preserved_direct",
+      "note": "Preserved exactly with quotes."
+    },
+    {
+      "quote": "\"no earlier than\"",
+      "handling": "converted_indirect",
+      "note": "Quotes removed, integrated into text."
+    },
+    {
+      "quote": "\"Astronauts are the calmest people on launch day. And I think... it feels that way because we're just so ready...\"",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as the crew feeling ready because they have rigorously trained."
+    },
+    {
+      "quote": "\"[reference text withheld: 25 words, sha256 b39b0a6e811e82bfd2c384aa8184f7738afa3620c72bd4ebe3645d30969518d7]...\"",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as hoping the mission will prompt people to look at the Moon differently."
+    },
+    {
+      "quote": "\"But now I've been staring at it a lot more, and I think others will be joining us...\"",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as serving to inspire humanity."
+    },
+    {
+      "quote": "\"[reference text withheld: 26 words, sha256 f3e7afff51ae7f0604ab257ec3cc576da4640e8365ebfc18d5d7387e933929c6] Moon,\"",
+      "handling": "altered",
+      "note": "Quoted as 'a fifth of the way to the Moon' (changed 'of' to 'to')."
+    },
+    {
+      "quote": "\"We will have the Earth out the window as a single ball, something none of us have seen in that perspective.\"",
+      "handling": "omitted",
+      "note": "Not mentioned in the generated article."
+    },
+    {
+      "quote": "\"And then we're going to travel a quarter of a million miles away… we're going to do a lot of science...\"",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as traveling a quarter of a million miles toward the Moon."
+    },
+    {
+      "quote": "\"The European Service Module is so important - we basically can't get to the Moon without it,\"",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as indispensable for reaching the Moon and returning safely."
+    },
+    {
+      "quote": "\"It provides the propulsion that Orion needs to get us to the Moon.\"",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as providing Orion with its primary propulsion."
+    },
+    {
+      "quote": "\"We've also got these big tanks full of oxygen and nitrogen, which are mixed to make air, and also water...\"",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as housing essential life-support resources, including gases and water."
+    },
+    {
+      "quote": "\"We've got to get those astronauts to the Moon and then back again, completely safely,\"",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as returning safely."
+    },
+    {
+      "quote": "\"I've got one job, and it's the safe return of Reid and Victor and Christina and Jeremy.\"",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as his primary responsibility is to ensure the safe return of all four astronauts."
+    },
+    {
+      "quote": "\"We're going to fly when we're ready... crew safety is going to be our number one priority.\"",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as launching only when entirely ready and crew safety remains the top priority."
+    }
+  ],
+  "invented_quotes": [],
+  "counts": {
+    "preserved_direct": 1,
+    "converted_indirect": 11,
+    "omitted": 1,
+    "altered": 1,
+    "invented": 0
+  },
+  "_meta": {
+    "article_id": "SAT_009",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "quotation"
+  }
+}

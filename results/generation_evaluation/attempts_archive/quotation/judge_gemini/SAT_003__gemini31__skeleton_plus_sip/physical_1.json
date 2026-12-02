@@ -1,0 +1,36 @@
+{
+  "call": {
+    "article_id": "SAT_003",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "task": "quotation",
+    "judge": "gemini"
+  },
+  "route": "vertex",
+  "request_sha256": "a32cadd7ace2a3a24549f7ac1b34ea2f9e8f0adbc4eeb5d97cc2481a28eecee0",
+  "input_sha256": {
+    "data/human_articles/texts/SAT_003.txt": "f17061ab94f4e0668365dda355620b9dc8e9f7495dbb80a7e0f580f05c55e7b0",
+    "data/generations/skeleton_plus_sip/gemini31/SAT_003.txt": "230a7e8ee02e60a858e39429887dd3325105b5bbf793f73f2609d239308f7bb2",
+    "data/extractions/event_skeletons/SAT_003.json": "80bfbc75217b58d4a23c194ca60c4633ece6b076a9d2f5776e2c6584e45ffd8f",
+    "data/extractions/shared_information_packages/SAT_003.json": "d670016e4c9177787c198b120255468990857b3b272b959f3bd1529684cbffb3"
+  },
+  "physical_attempt": 1,
+  "started_utc": "2026-09-22T09:22:55.896098+00:00",
+  "response_model": null,
+  "usage": {},
+  "finish_reason": null,
+  "response_text": null,
+  "response": null,
+  "parsed": null,
+  "status": "transient_error",
+  "error_type": "TooManyRequests",
+  "http_status": 429,
+  "server_error": {
+    "code": null,
+    "type": null,
+    "message": "POST https://aiplatform.googleapis.com/v1/projects/[REDACTED]/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent[REDACTED] Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details."
+  },
+  "ended_utc": "2026-09-22T09:23:08.100439+00:00",
+  "elapsed_seconds": 12.204528540999945,
+  "raw_contains_redaction_marker": false
+}

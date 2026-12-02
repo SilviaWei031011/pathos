@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“The defendant planned and executed a scheme to destroy the constitutional order,” prosecutors stated in court",
+      "why": "Invents a direct quote from the prosecutors that does not appear in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Citing unspecified threats to national security, then-President Yoon invoked his authority",
+      "why": "The source states Yoon cited the danger of the liberal opposition Democratic Party, not unspecified national security threats."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Park Ji-hyun, a professor of constitutional law at Seoul National University.",
+      "why": "The named entity and their affiliation are completely invented; the source only mentions lawyer Park SungBae."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“This is a trial not just of a man, but of a principle: can a president unilaterally suspend the constitutional order?” said Park Ji-hyun",
+      "why": "The quote is entirely fabricated and attributed to an invented expert."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "over his brief declaration of martial law nearly a year ago.",
+      "why": "Since Lee took office 'last June' and the probe took 6 months, it is roughly a year since December 2024."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "stripping it of legal effect within hours.",
+      "why": "The source notes lawmakers voted it down 'on the night' of the declaration, implying a timeframe of hours."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "dismissed Yoon from the presidency in the first half of 2025.",
+      "why": "Since the snap election was 'last June' following his dismissal, the dismissal must have occurred in early 2025."
+    },
+    {
+      "category": "embellishment",
+      "claim": "left a lasting scar on the public’s trust in institutions.",
+      "why": "Adds dramatic narrative flavor not explicitly in the source, though consistent with the political turmoil described."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 3,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 75,
+  "_meta": {
+    "article_id": "CLJ_006",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

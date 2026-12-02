@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“The army is less ready for action than before the Russian attack on Ukraine,” said Colonel Andre Wuestner",
+      "why": "The quote is fabricated. The source material provides different direct quotes from Wuestner regarding readiness percentages, not this exact phrasing."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Even if we placed all orders today, we could not get this division ready by 2027,” he said.",
+      "why": "The quote is slightly altered. The human source quote is: \"Even if we were to order everything now, we would not get it equipped in time.\""
+    },
+    {
+      "category": "fabrication",
+      "claim": "the Bundeswehr “would be used up in a matter of months.”",
+      "why": "The quote is fabricated. The actual quote from Kiesewetter is that the Bundeswehr \"will be bled out within months.\""
+    },
+    {
+      "category": "fabrication",
+      "claim": "“a considerable number of brigades because of the length of the front line,” said Joe Weingarten",
+      "why": "The quote is fabricated. Weingarten actually asked: \"If you take a look at the length of the frontline, how many brigades will we have to provide?\""
+    },
+    {
+      "category": "fabrication",
+      "claim": "“That would be an additional demand on top of the existing NATO obligations.”",
+      "why": "The quote is fabricated. The actual quote from Weingarten is: \"This would come on top of everything.\""
+    },
+    {
+      "category": "fabrication",
+      "claim": "“materially improved Germany’s security contribution and strengthened the alliance,”",
+      "why": "This is a direct quote of a paraphrase from the input scaffold, not an actual direct quote from the NATO spokesperson."
+    },
+    {
+      "category": "embellishment",
+      "claim": "moving backwards while threats accelerate",
+      "why": "This is a narrative flourish that summarizes the situation but is not explicitly stated in the source text."
+    }
+  ],
+  "counts": {
+    "fabrication": 6,
+    "reasonable_inference": 0,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "UCW_010",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

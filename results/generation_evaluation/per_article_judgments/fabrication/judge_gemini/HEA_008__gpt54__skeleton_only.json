@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "At the point when doctors believed the tumour could be a glioblastoma, she has said, the idea of waiting months felt impossible.",
+      "why": "The source does not contain any statement or paraphrase from Macpherson saying that waiting months felt impossible."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The diagnosis brought some relief in that it was not the glioblastoma doctors had feared",
+      "why": "The source notes she felt relief at the initial scan because it explained her symptoms, which the generation conflates with the later biopsy results."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Brain tumour patients and charities have long argued that the disease can be difficult to diagnose because symptoms are often vague...",
+      "why": "The source does not state this specific argument from charities, though it fits the context of her previously misdiagnosed symptoms."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 20,
+  "_meta": {
+    "article_id": "HEA_008",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

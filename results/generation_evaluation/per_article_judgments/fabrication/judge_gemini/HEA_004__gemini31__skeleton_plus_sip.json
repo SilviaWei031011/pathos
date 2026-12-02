@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "serve as administrative and educational aides",
+      "why": "The source says chatbots can summarize test results and help prepare for visits; summarizing this as administrative and educational aides is a plausible inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "including prescriptions, age, and doctors' notes",
+      "why": "The source mentions analyzing 'medical records' but does not specifically list prescriptions, age, or doctors' notes as the included data points."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Health Insurance Portability and Accountability Act (HIPAA)",
+      "why": "The source mentions the acronym HIPAA and 'federal privacy law'; the generation correctly expands the acronym using outside knowledge."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "HEA_004",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

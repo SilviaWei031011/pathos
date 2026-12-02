@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The advice pushes back on the rapid expansion of products marketed as upgraded versions of ordinary foods simply because they contain added protein.",
+      "why": "The source mentions skipping the upcharge for protein products, but the specific phrasing about a 'rapid expansion' of 'upgraded versions' is added flavor."
+    },
+    {
+      "category": "embellishment",
+      "claim": "In a wellness market increasingly built around personalization and optimization...",
+      "why": "The source mentions specific tests like microbiome and glucose monitors, but characterizing the broader market trend as 'personalization and optimization' is added."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Even as medicine offers more information and more consumer-facing products than ever, public trust in parts of the health system remains uneven.",
+      "why": "The source notes doubts about established medicine and conflicting advice from politicians, making this a plausible inference about uneven public trust."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "HEA_007",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The meeting came at a moment when Western governments are trying to shape the terms of any future ceasefire before diplomacy overtakes military planning.",
+      "why": "Editorial framing not directly stated in sources, though plausible contextual interpretation."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For Ukraine and its supporters, the central lesson of the war has been that any pause in fighting without credible guarantees risks becoming only an interval before another Russian assault.",
+      "why": "Narrative interpretation not explicitly stated in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "That contrast — between diplomatic planning in Paris and drone strikes inside Russia — captured the dual track on which the conflict now sits.",
+      "why": "Editorial/analytical framing not present in source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Such arrangements could help Ukraine sustain its forces quickly if hostilities resumed, but they would also likely be among the most politically sensitive parts of any settlement.",
+      "why": "Speculative editorial commentary not supported by sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Rather than treating security guarantees as an abstract promise, the discussion focused on who might do what",
+      "why": "Reasonable inference from Zelenskyy's detailed remarks about identifying country roles and force requirements."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Ukraine would emerge from a ceasefire not demilitarized, but reinforced",
+      "why": "Analytical summary/characterization not explicitly stated in sources, though consistent with details."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 5
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "UCW_007",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

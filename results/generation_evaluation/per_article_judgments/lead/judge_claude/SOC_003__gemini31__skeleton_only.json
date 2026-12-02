@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": false,
+    "where": true,
+    "why": false,
+    "how": false
+  },
+  "matches_human_lead_type": true,
+  "differences_vs_human": "Generated text is a headline, not a lead paragraph. Lacks detail on ~1,000 households, rental market context, and the stakes of expiration. Missing when/why/how elements.",
+  "quality_0_to_100": 12,
+  "notes": "This is a headline, not a lead paragraph. It fails to function as an opening sentence/paragraph and omits critical details.",
+  "_meta": {
+    "article_id": "SOC_003",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

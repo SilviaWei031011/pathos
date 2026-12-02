@@ -1,0 +1,28 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "Many of those narrow victories belong to Labour MPs who benefited from a divided vote on the right.",
+      "why": "The source notes Labour's narrow margins and how future right-wing splits could disrupt Reform, making it a plausible inference that splits already helped Labour."
+    },
+    {
+      "category": "embellishment",
+      "claim": "He drew attention earlier this year by convening a self-styled inquiry into the grooming gangs scandal",
+      "why": "The source material mentions he previously set up the inquiry, but does not specify that it occurred 'earlier this year'."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "POL_004",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

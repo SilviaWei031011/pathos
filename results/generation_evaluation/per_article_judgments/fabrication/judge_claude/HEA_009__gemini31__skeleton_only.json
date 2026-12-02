@@ -1,0 +1,83 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Public health experts identify these high-density living environments as critical intervention points to halt the transmission of the disease, which can spread rapidly among young adults who are living in close quarters and mixing with large numbers of new people.",
+      "why": "The source doesn't explicitly describe halls as 'critical intervention points' or mention 'mixing with large numbers of new people' as rationale."
+    },
+    {
+      "category": "embellishment",
+      "claim": "This preventive antibiotic treatment is designed to quickly clear the meningococcal bacteria from the back of the throat",
+      "why": "The source says antibiotics protect individuals and stop transmission; the specific mechanism of 'clearing bacteria from the throat' is inferred/embellished."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Meningitis B can progress with alarming speed, and early intervention is often the difference between life and death.",
+      "why": "Not directly stated in source; a reasonable characterization but not explicitly supported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Medical professionals frequently warn that waiting for the characteristic non-fading rash can be dangerous, as it is often a late sign of the disease; other symptoms such as severe headache, fever, vomiting, muscle pain, and a stiff neck should prompt immediate medical attention.",
+      "why": "Source says 'do not wait for all symptoms or a rash' but doesn't call rash 'a late sign' or list these specific symptoms in this context."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the outbreak has ignited a national conversation about vaccine eligibility",
+      "why": "Plausible inference from the Health Secretary's actions and media coverage, but not explicitly stated in source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Streeting's intervention signals a potential shift in public health policy",
+      "why": "Source quotes Streeting saying he won't prejudice the decision; calling it a 'potential shift' is editorial embellishment."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The JCVI will be tasked with determining whether the epidemiological data from the Kent outbreak, alongside broader trends in meningitis B transmission, warrants a change in who routinely receives the vaccine.",
+      "why": "Source says Streeting asked 'advisers' to re-examine eligibility; it does not specifically say the JCVI was tasked with this review."
+    },
+    {
+      "category": "embellishment",
+      "claim": "UKHSA has initiated a rapid deployment of antibiotics and vaccines to contain the spread",
+      "why": "Source describes antibiotics priority and a vaccination programme starting soon, but 'rapid deployment' is embellished language."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "including university student Meg Draper",
+      "why": "Meg Draper died 'last October' per the source, before the current outbreak; article implies she was one of the two Canterbury deaths in this cluster."
+    },
+    {
+      "category": "fabrication",
+      "claim": "including Meg Draper [as one of the two deaths in Canterbury in the current outbreak]",
+      "why": "Source says Meg Draper died 'last October' — she is not identified as one of the two deaths in the current Canterbury cluster."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Health officials are maintaining a close watch on the hospitalised students and monitoring the broader student population for any new suspected cases.",
+      "why": "Not explicitly stated in source; reasonable but unsupported detail."
+    },
+    {
+      "category": "embellishment",
+      "claim": "This decision hinges on continuous risk assessments over the coming days.",
+      "why": "Source says UKHSA 'continues to assess' but doesn't specify 'over the coming days'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "escalating public health emergency",
+      "why": "Source does not characterize the situation as 'escalating'; UKHSA called it 'unusual' but sought to reassure."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 9
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 42,
+  "_meta": {
+    "article_id": "HEA_009",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

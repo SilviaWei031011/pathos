@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The shallow depth of the fault's movement amplified the destructive energy felt at the surface, contributing to the widespread structural damage",
+      "why": "No source states that shallow depth amplified destructive energy; this is an added technical explanation not in the scaffold or source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the reawakening of a fault line silent for four centuries served as a stark reminder that even long-quiet geological structures can produce catastrophic events with little warning",
+      "why": "Editorial commentary/narration not present in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Buildings, homes, and infrastructure across the affected towns had been rendered uninhabitable",
+      "why": "Sources say buildings were damaged/destroyed but 'rendered uninhabitable' is an unsupported characterization of all structures."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "many residents remained on roadsides or in open areas, unwilling to go back inside for fear of aftershocks",
+      "why": "Sources say many refused to return home due to trauma/fear of aftershocks; being on roadsides/open areas is a plausible inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The loss of Ho, who dedicated his life to helping others in emergencies, underscored the human cost borne even by those trained to respond to disaster",
+      "why": "Editorial narration not directly from source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "disaster officials and humanitarian organizations face the challenge of providing adequate shelter, medical care, and psychological support",
+      "why": "Psychological support is not explicitly mentioned in sources but is a reasonable inference from trauma references."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a small but telling detail about the scale of disruption to daily life",
+      "why": "Editorial commentary not in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The Philippine Red Cross, despite losing one of its own volunteers, continued its work in the affected areas",
+      "why": "Not explicitly stated in sources, though plausible; slightly embellished narration."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For families like Isagani Gelig's, the immediate task of survival has given way to grief",
+      "why": "Narrative embellishment not directly from source materials."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 7
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "DAA_005",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

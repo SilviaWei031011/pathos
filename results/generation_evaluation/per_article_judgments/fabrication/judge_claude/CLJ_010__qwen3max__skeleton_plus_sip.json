@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "while those 16 and older could make the change independently",
+      "why": "Neither the scaffold nor the human source specifies that those 16+ can change gender independently without parental consent."
+    },
+    {
+      "category": "embellishment",
+      "claim": "represents one of Europe's most progressive attempts to streamline legal gender recognition",
+      "why": "Not stated in source materials; the article only compares it to a Scottish bill, not to broader European context."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"They're sabotaging the legislation,\" a Unidas Podemos spokesperson charged",
+      "why": "This is presented as a direct quote from a spokesperson. The source uses the word 'torpedo' not 'sabotaging' and no such direct quote exists."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "polls showing a tight race",
+      "why": "No polling data is mentioned in the scaffold or human source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "described the existing system as dehumanizing",
+      "why": "Sara Laguna is not quoted or described as calling the system 'dehumanizing' in the source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "arguing that the original threshold aligned with international best practices for affirming transgender youth",
+      "why": "No such argument about international best practices is found in the source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "anxiety",
+      "why": "The source mentions depression and self-harm but not anxiety specifically."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "particularly among adolescents",
+      "why": "The source does not specifically single out adolescents in the context of depression and self-harm from lack of recognition."
+    },
+    {
+      "category": "embellishment",
+      "claim": "We've spent hundreds of years building protections for women",
+      "why": "Redondo's actual quote says 'hundreds of years to achieve since the feminist movement has existed' — slightly reworded but close."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "does not retroactively alter legal responsibilities or rights tied to one's sex assigned at birth",
+      "why": "The bill says it doesn't alter the legal framework applicable prior to the change; 'retroactively' and 'sex assigned at birth' are interpretive additions."
+    },
+    {
+      "category": "embellishment",
+      "claim": "In a statement following Thursday's vote",
+      "why": "The source doesn't specify the ministry's response was a formal statement issued after the vote."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 4,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 28,
+  "_meta": {
+    "article_id": "CLJ_010",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

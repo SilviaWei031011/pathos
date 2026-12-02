@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "since the current phase of the war began",
+      "why": "The source says 'the most intense in the past 10 days' — 'current phase' is an added framing not in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Gen Dan Caine offered the most expansive official account yet of the campaign's scale and objectives",
+      "why": "Neither the scaffold nor the source article characterize Caine's statement as 'the most expansive yet.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "making any threat to shipping there a global economic concern as well as a military one",
+      "why": "The source mentions economic impacts but this specific framing is editorial embellishment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a war whose scope is widening faster than its end is coming into view",
+      "why": "Reasonable editorial inference from conflicting US signals and expanding attacks, but not a stated claim in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the fear that the worst may not yet have passed",
+      "why": "Narrative embellishment not directly stated in the source materials."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "UCW_002",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "network of small, interconnected communities in Middle Tennessee",
+      "why": "The source mentions Tennessee and Nashville but does not explicitly use the regional designation 'Middle Tennessee,' though it is geographically accurate."
+    },
+    {
+      "category": "embellishment",
+      "claim": "presents investigators with a complex scene.",
+      "why": "Adds narrative flavor about the difficulty of the investigation that is not explicitly stated in the provided materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "now belong to the record of one of the worst industrial disasters in recent Tennessee history.",
+      "why": "The source states Sheriff Davis called it one of the most devastating incidents of his career, but does not rank it in Tennessee's industrial history."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "DAA_009",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

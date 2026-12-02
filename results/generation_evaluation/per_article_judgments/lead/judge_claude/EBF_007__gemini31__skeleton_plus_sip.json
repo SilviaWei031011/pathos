@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": false,
+    "where": true,
+    "why": true,
+    "how": true
+  },
+  "matches_human_lead_type": true,
+  "differences_vs_human": "Generated lead adds specific context (sluggish confidence, trade tensions), names the dual strategy explicitly, includes BEIJING dateline but omits the legislature meeting context. More interpretive and detailed than the neutral human lead.",
+  "quality_0_to_100": 72,
+  "notes": "Well-written and informative but somewhat editorializes with 'sluggish consumer confidence' and 'mounting trade tensions.' Misses the NPC meeting context.",
+  "_meta": {
+    "article_id": "EBF_007",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

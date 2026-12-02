@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"from former President Donald Trump\"",
+      "why": "The article refers to Trump as 'former President' but both the scaffold and source article identify him as the current U.S. president."
+    },
+    {
+      "category": "embellishment",
+      "claim": "\"When leaders use that kind of language, it gives permission for others to act\"",
+      "why": "This specific quote is not in the source article. Musa's actual quotes were about backlash, hate speech investigation, and leaders not inflaming tensions."
+    },
+    {
+      "category": "embellishment",
+      "claim": "\"The break-in at 161 Child Care has been repaired, the new security cameras installed.\"",
+      "why": "The source says a new security system was installed but does not mention the break-in being 'repaired' specifically."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We have been building this community for decades,\" Hassan Omar said. \"We are part of Columbus. This fear, these threats—they are trying to take that away.\"",
+      "why": "This quote attributed to Hassan Omar does not appear in the source article or scaffold. It is fabricated."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "He did not link the closures to any specific community",
+      "why": "The source doesn't explicitly say DeWine linked or didn't link closures to a specific community, but the scaffold implies a general statement."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Musa 'connects the community's plight directly to national rhetoric'",
+      "why": "The source quotes Musa about backlash and hate speech but doesn't frame her as directly connecting plight to national rhetoric this explicitly."
+    },
+    {
+      "category": "embellishment",
+      "claim": "\"They have families here, homes here. And now they would have to go back\"",
+      "why": "Omar's actual quote was about someone who lived here 36-37 years having to go back; 'families here, homes here' is embellished phrasing."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "one of the largest Somali diasporas in the U.S.",
+      "why": "Not explicitly stated in source but reasonable given the 60,000 figure and context about Columbus's Somali community."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Parents are wary of sending children to school.",
+      "why": "Source mentions school closures due to low attendance but doesn't specifically describe parents as 'wary.'"
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "SOC_002",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

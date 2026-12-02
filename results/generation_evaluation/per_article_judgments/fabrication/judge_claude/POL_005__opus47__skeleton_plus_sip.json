@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "Democrats enter as heavy favorites in what has become a dependably blue state",
+      "why": "Scaffold says 'Democratic stronghold' and most winners 'expected to win in November' — 'heavy favorites' is a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a scramble that quickly became a proxy fight over the direction of the national Democratic Party",
+      "why": "The sources describe divisions over Israel, immigration, crypto, AI but don't explicitly call it a 'proxy fight over the direction of the national Democratic Party.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "Krishnamoorthi... often invoked his connection to central Illinois and to former President Barack Obama",
+      "why": "Source says candidates touted ties to Obama generally; doesn't specifically say Krishnamoorthi 'often invoked' Obama."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Stratton's camp publicized a draft endorsement",
+      "why": "Source says 'Stratton' publicized it; calling it 'Stratton's camp' is a minor reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "election officials have been watching closely for signs of improvement",
+      "why": "Source says 'Election officials hoped to see busy polls' — 'watching closely for signs of improvement' is embellished phrasing."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "which he first voiced last year",
+      "why": "Scaffold says 'Pritzker said he opposed an aggressive federal immigration crackdown in Chicago' with time reference 'last year'; article says he 'first voiced' it then, which is a slight inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "said he hoped to work with Democrats who felt neglected by state government",
+      "why": "Source says 'Democrats who felt left behind' and 'make Illinois government work again'; 'neglected by state government' is a slight rephrasing/embellishment."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Garcia quietly schemed to place his chief of staff... on the ballot without any Democratic competition",
+      "why": "The generated article omits this detail from the source, but it doesn't fabricate — actually the generated article doesn't include this claim. No issue here."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "POL_005",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

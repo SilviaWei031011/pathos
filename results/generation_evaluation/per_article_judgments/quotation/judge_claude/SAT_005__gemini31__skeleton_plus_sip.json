@@ -1,0 +1,74 @@
+{
+  "source_quotes": [
+    {
+      "quote": "could not extract",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'unable to retrieve data' without direct quoting"
+    },
+    {
+      "quote": "optional, extreme",
+      "handling": "altered",
+      "note": "Used as 'optional, extreme-security setting' in intro; later 'optional, highly restrictive' without quotes"
+    },
+    {
+      "quote": "extremely rare and highly sophisticated cyberattacks",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'rare and highly sophisticated digital cyberattacks'"
+    },
+    {
+      "quote": "very few individuals",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'small number of people'"
+    },
+    {
+      "quote": "Most people will never be targeted by attacks of this nature",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'most users are unlikely to ever face the types of attacks'"
+    },
+    {
+      "quote": "It would be wrong to intentionally weaken our products with a government-ordered backdoor",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'fundamentally wrong to weaken its products by building a government-mandated backdoor'"
+    },
+    {
+      "quote": "could not compel her to provide her passcodes",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'could not legally force her to provide the passcodes'"
+    },
+    {
+      "quote": "to use Natanson's biometrics, such as facial recognition or fingerprints, to open her devices",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'use her biometrics to attempt to open the seized devices'"
+    },
+    {
+      "quote": "certain complex web technologies",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'complex web-browsing technologies'"
+    }
+  ],
+  "invented_quotes": [
+    {
+      "quote": "backdoors",
+      "handling": "preserved_direct",
+      "why_flagged": "Source uses 'backdoor access' without quotes around 'backdoors'; generated puts it in quotes"
+    },
+    {
+      "quote": "attack surface",
+      "why_flagged": "Term in quotes not present in source article"
+    }
+  ],
+  "counts": {
+    "preserved_direct": 0,
+    "converted_indirect": 9,
+    "omitted": 0,
+    "altered": 0,
+    "invented": 2
+  },
+  "_meta": {
+    "article_id": "SAT_005",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "quotation"
+  }
+}

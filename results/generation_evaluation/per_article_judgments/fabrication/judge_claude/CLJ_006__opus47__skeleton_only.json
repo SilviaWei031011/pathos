@@ -1,0 +1,83 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "a request without modern precedent in the country's turbulent political history",
+      "why": "The source article states Chun Doo-hwan was sentenced to death in 1996, so there IS modern precedent for a death sentence for a former president."
+    },
+    {
+      "category": "embellishment",
+      "claim": "widely regarded as a principal architect of the martial law plan",
+      "why": "Neither the scaffold nor the source article describes Kim Yong Hyun as 'widely regarded as a principal architect' of the plan."
+    },
+    {
+      "category": "embellishment",
+      "claim": "in a televised address, declared martial law",
+      "why": "Neither the scaffold nor the source article specifies that the declaration was made in a televised address."
+    },
+    {
+      "category": "embellishment",
+      "claim": "stunned a country that has spent decades building its reputation as one of Asia's most stable democracies",
+      "why": "This characterization is not stated in the source materials, though it is broadly plausible editorializing."
+    },
+    {
+      "category": "embellishment",
+      "claim": "South Korea's standing as a consolidated democracy came under strain",
+      "why": "Not stated in source materials; editorial embellishment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Within days, the National Assembly impeached Yoon",
+      "why": "The timeline 'within days' is not specified in the sources, though it is a plausible inference from the sequence of events."
+    },
+    {
+      "category": "embellishment",
+      "claim": "His cooperation, or lack of it, and that of other senior officials, will shape the evidentiary picture as the case moves forward",
+      "why": "Speculative editorial commentary not supported by source materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the country has not carried out an execution in decades",
+      "why": "The source says last execution was 1997 — about 27 years, which is 'decades' but the article omits the specific date. Borderline but acceptable."
+    },
+    {
+      "category": "embellishment",
+      "claim": "is widely regarded as an abolitionist state in practice",
+      "why": "Not stated in source materials, though consistent with the fact that no execution since 1997."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Either side is likely to appeal, and the case could ultimately be decided by the Supreme Court, a process that could extend well beyond next year",
+      "why": "Source says Supreme Court verdict would 'likely come this year,' contradicting 'well beyond next year.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "a process that could extend well beyond next year",
+      "why": "Source article quotes a lawyer saying Supreme Court verdict would likely come this year, contradicting 'well beyond next year.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "prosecutors framed the December events not as a spontaneous response to a political impasse...but as the execution of a premeditated scheme involving the highest levels of the military and police",
+      "why": "The 'involving the highest levels of military and police' framing goes beyond what the source explicitly states about the prosecution's argument."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Lee Jae Myung, his longtime rival",
+      "why": "Not explicitly stated in sources but reasonably inferred from context of Lee leading impeachment bid."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 3,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "CLJ_006",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

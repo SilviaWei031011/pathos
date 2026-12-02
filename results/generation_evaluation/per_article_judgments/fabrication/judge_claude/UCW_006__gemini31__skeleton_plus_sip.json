@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Speaking to reporters from Texas and later at the White House on Friday",
+      "why": "The order is reversed: Trump spoke at the White House earlier in the day and later made comments in Texas, not the other way around."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Rubio will be meeting with Israeli Prime Minister Benjamin Netanyahu",
+      "why": "Neither the scaffold nor the source article states that Rubio will meet Netanyahu specifically; only that he will visit Israel to discuss regional priorities."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a sudden wave of embassy evacuations, travel warnings, and military deployments swept across the Middle East",
+      "why": "\"Sudden wave\" and \"swept across\" are dramatic embellishments not directly supported by the source language."
+    },
+    {
+      "category": "embellishment",
+      "claim": "At the center of the geopolitical storm is profound uncertainty",
+      "why": "Dramatic framing language not present in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the alarming military movements across the region threaten to plunge the Middle East into a broader and more devastating conflict",
+      "why": "The source quotes Dujarric as saying movements are \"extremely concerning\" but does not say they \"threaten to plunge\" the region into a \"more devastating conflict.\""
+    },
+    {
+      "category": "embellishment",
+      "claim": "As the diplomatic window threatens to close",
+      "why": "Editorial characterization not stated in the source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Rubio ratcheted up pressure on Tehran",
+      "why": "Interpretive/editorial framing not present in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a directive heavily amplified by Chinese state media",
+      "why": "Source says it was \"reported by Chinese state media\"; \"heavily amplified\" is a slight inference beyond what's stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Trump acknowledged the gravity of the situation",
+      "why": "Trump's actual quote was casual (\"I guess you could say there's always a risk\"); \"acknowledged the gravity\" adds editorial weight."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 1,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 28,
+  "_meta": {
+    "article_id": "UCW_006",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

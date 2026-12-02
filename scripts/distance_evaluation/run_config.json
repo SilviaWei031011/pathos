@@ -1,0 +1,45 @@
+{
+  "judges": {
+    "gpt54": {"model": "gpt-5.4", "provider": "openai", "temperature": 0, "top_p": 1, "max_tokens": 3000},
+    "sonnet46": {"model": "claude-sonnet-4-6", "provider": "anthropic", "temperature": 0, "top_p": null, "max_tokens": 3000}
+  },
+  "judge_self_bias_targets": {
+    "gpt54": "gpt54",
+    "sonnet46": "sonnet46"
+  },
+  "runs_per_article": 3,
+  "pilot_size": {"human": 9, "per_model_per_condition": 2},
+  "reverse_scored_items": ["Q2", "Q4", "Q7", "Q11"],
+  "dimensions": {
+    "D1_positioning": ["Q1", "Q2", "Q3"],
+    "D2_abstraction": ["Q4", "Q5", "Q6"],
+    "D3_temporal": ["Q7", "Q8", "Q9"],
+    "D4_framing": ["Q10", "Q11", "Q12"]
+  },
+  "generation_models_filesystem": ["deepseekchat", "gemini31", "gpt54", "opus47", "qwen3max", "sonnet46"],
+  "conditions": ["skeleton_only", "skeleton_plus_sip"],
+  "model_display_names": {
+    "deepseekchat": "DeepSeek-V3.2",
+    "gemini31": "Gemini 3.1 Pro Preview",
+    "gpt54": "GPT-5.4",
+    "opus47": "Claude Opus 4.7",
+    "qwen3max": "Qwen3-Max",
+    "sonnet46": "Claude Sonnet 4.6"
+  },
+  "topics": {
+    "POL": "Politics",
+    "HEA": "Health",
+    "ENV": "Environmental Issues",
+    "EBF": "Economy, Business and Finance",
+    "CLJ": "Crime, Law and Justice",
+    "DAA": "Disasters and Accidents",
+    "SAT": "Science and Technology",
+    "SOC": "Social Issues",
+    "UCW": "Unrest, Conflicts and War"
+  },
+  "paths": {
+    "human_root": "data/final_90_fulltexts_cleaned",
+    "generated_root": "data/generations",
+    "generated_layout": "{model}/{condition}/{TOPIC}_{NNN}.txt"
+  }
+}

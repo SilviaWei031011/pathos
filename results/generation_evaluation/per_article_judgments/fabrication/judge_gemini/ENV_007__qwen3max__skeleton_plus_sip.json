@@ -1,0 +1,83 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "By January 2026, a growing number of Americans are confronting an unlikely environmental dilemma",
+      "why": "The source materials specify the timeframe as 2025 based on the NRDC report; 2026 is an invented date."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Once dismissed as a trivial household item, bath tissue has drawn fresh scrutiny...",
+      "why": "Narrative flavor adding context about toilet paper being dismissed as a trivial item, which is not directly supported but doesn't contradict the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“People don’t think about it much because it’s used for just a few seconds before being flushed away,” said Kory Russel...",
+      "why": "Fabricated quote. The source text states toilet paper is used for a few seconds, but does not attribute this as a quote to Russel."
+    },
+    {
+      "category": "fabrication",
+      "claim": "...spare approximately 1.6 million trees annually.",
+      "why": "The source states 1.6 million trees could be saved if every American replaced exactly one roll, not as an annual recurring figure."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“There’s been a real market shift since we launched the scorecard,” said Ashley Jordan... “Dozens of sustainable brands have emerged... giving consumers far more options than before.”",
+      "why": "Fabricated quote. The source paraphrases Jordan noting dozens of brands emerged, but does not provide this direct quote."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Shoppers face a crowded marketplace filled with vague claims like “eco-friendly” or “green,” many of which lack independent verification.",
+      "why": "Plausible inference based on the source stating it 'can be hard to know what to look for' and the need for third-party certifications."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Paper is one of the most recyclable materials we have,” he said. “Using fiber that’s already been through the system once avoids logging, reduces water use, and cuts emissions.”",
+      "why": "Fabricated quote for Gary Bull. The source only quotes him saying paper is 'one of the easiest materials on the planet to recycle.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Bamboo grows quickly and doesn’t require replanting, which sounds great,” Gonzalez said. “But if it’s processed using fossil fuels, those advantages disappear...\"",
+      "why": "Fabricated quote for Ronalds Gonzalez. The source paraphrases his findings but does not contain this direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Sustainability is central to our industry’s future,” Pitts told The Associated Press. “We’re investing in efficiency, responsible sourcing, and innovation...\"",
+      "why": "Fabricated quote for Mark Pitts. The source paraphrases his statement to the AP but does not provide this direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Many people use a small amount of toilet paper after washing with water, but that’s still far less than typical usage,” he said. “It avoids the entire chain of logging, pulping, and shipping.”",
+      "why": "Fabricated quote for Kory Russel. The source provides a completely different direct quote about bidets."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "...simpler clip-on versions fit most standard toilets without professional help.",
+      "why": "Plausible inference from the source stating some bidets are devices added to toilets and only *some* require a plumber."
+    },
+    {
+      "category": "fabrication",
+      "claim": "At stores in Alexandria and Arlington, Virginia, recycled rolls often retail for 20–50% more than leading national brands.",
+      "why": "Completely invented locations (Alexandria and Arlington, VA) and specific price premium statistics (20-50%)."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“When enough people choose greener options, manufacturers respond with larger-scale production, which drives costs down,” he said. “Consumer purchasing power is a real lever for change.”",
+      "why": "Fabricated quote for Kory Russel. The source provides a different direct quote about economies of scale."
+    }
+  ],
+  "counts": {
+    "fabrication": 10,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "ENV_007",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

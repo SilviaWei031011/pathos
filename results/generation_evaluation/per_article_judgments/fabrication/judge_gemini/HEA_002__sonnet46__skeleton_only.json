@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Senator Richard Blumenthal... challenged the framing of the hearing, questioning the evidentiary basis for the proceedings and the absence of the study's authors.",
+      "why": "The source only notes Blumenthal asking a witness if he believes the Covid-19 vaccine is comparable to the Holocaust; it mentions no other challenges."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The study has circulated in anti-vaccine circles for years",
+      "why": "The source explicitly states the study is not available to the public in any form and the only public info comes from the hearing and a trailer."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Henry Ford Health, the Detroit-based healthcare and research institution",
+      "why": "The provided text does not mention that Henry Ford Health is based in Detroit."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Annals of Internal Medicine, one of the field's most prominent peer-reviewed journals",
+      "why": "The source text does not describe the journal's prominence or status in the field."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Aaron Siri... has represented vaccine-skeptic clients in high-profile cases",
+      "why": "The text mentions he represented RFK Jr and ICAN, which implies high-profile cases, though the exact phrase is not used."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Scott's testimony underscored a recurring frustration among public health researchers...",
+      "why": "The text does not mention the broader recurring frustrations of public health researchers."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "HEA_002",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

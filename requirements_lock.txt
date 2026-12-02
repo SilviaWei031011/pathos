@@ -1,0 +1,74 @@
+# Python dependencies pinned for reproducibility.
+# Tested with Python 3.9.6 on macOS.
+# Install via: pip install -r requirements_lock.txt
+#              python -m spacy download en_core_web_sm
+# (or use the wheel URL pinned below for byte-exact reproduction)
+
+# === LLM provider clients ===
+anthropic==0.86.0
+openai==2.29.0
+
+# === Google Vertex AI (Gemini 3.1 Pro Preview) ===
+google-cloud-aiplatform==1.141.0
+google-genai==1.47.0
+
+# === Data + numerical stack ===
+pandas==2.3.3
+numpy==2.0.2
+scipy==1.13.1
+
+# === NLP + emotion models ===
+spacy==3.8.11
+transformers==4.57.6
+torch==2.8.0
+
+# === Utilities ===
+python-dotenv==1.2.1
+requests==2.32.5
+httpx==0.28.1
+websockets==15.0.1
+
+# === Transitive dependencies (pinned for byte-exact reproducibility) ===
+annotated-types==0.7.0
+anyio==4.12.1
+certifi==2026.1.4
+cffi==2.0.0
+charset-normalizer==3.4.4
+cryptography==46.0.3
+distro==1.9.0
+docstring_parser==0.17.0
+google-api-core==2.30.0
+google-auth==2.49.1
+google-cloud-bigquery==3.40.1
+google-cloud-core==2.5.0
+google-cloud-resource-manager==1.16.0
+google-cloud-storage==3.9.0
+google-crc32c==1.8.0
+google-resumable-media==2.8.0
+googleapis-common-protos==1.73.0
+grpc-google-iam-v1==0.14.3
+grpcio==1.78.0
+grpcio-status==1.78.0
+h11==0.16.0
+httpcore==1.0.9
+idna==3.11
+jiter==0.13.0
+packaging==25.0
+proto-plus==1.27.1
+protobuf==6.33.6
+pyasn1==0.6.3
+pyasn1_modules==0.4.2
+pycparser==2.23
+pydantic==2.12.5
+pydantic_core==2.41.5
+python-dateutil==2.9.0.post0
+six==1.17.0
+sniffio==1.3.1
+tenacity==9.1.2
+typing-inspection==0.4.2
+typing_extensions==4.15.0
+urllib3==1.26.20
+
+# === spaCy English model ===
+# Not on PyPI; install from GitHub release URL:
+en_core_web_sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl#sha256=1932429db727d4bff3deed6b34cfc05df17794f4a52eeb26cf8928f7c1a0fb85

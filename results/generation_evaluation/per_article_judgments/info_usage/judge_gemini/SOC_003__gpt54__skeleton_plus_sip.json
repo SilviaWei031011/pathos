@@ -1,0 +1,112 @@
+{
+  "elements": [
+    {
+      "field": "headline_event",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "date_or_period",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "primary_location",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "secondary_locations",
+      "classification": "used_modified",
+      "note": "Omits West Maui and upcountry"
+    },
+    {
+      "field": "core_actors",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "trigger",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "key_developments",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "institutional_responses",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "human_impact",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "unresolved",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "event_summary",
+      "classification": "not_applicable"
+    },
+    {
+      "field": "reporting_materials.key_entities.people",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "reporting_materials.key_entities.organizations",
+      "classification": "used_modified",
+      "note": "Omits Hawaiian Council"
+    },
+    {
+      "field": "reporting_materials.key_entities.locations",
+      "classification": "used_modified",
+      "note": "Omits West Maui"
+    },
+    {
+      "field": "reporting_materials.timeline",
+      "classification": "used_modified",
+      "note": "Omits exact Aug 8 date and 'in the coming weeks'"
+    },
+    {
+      "field": "reporting_materials.key_numbers",
+      "classification": "used_modified",
+      "note": "Omits exact Aug 8 date"
+    },
+    {
+      "field": "reporting_materials.institutional_statements",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "reporting_materials.affected_people",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "reporting_materials.expert_viewpoints",
+      "classification": "not_applicable"
+    },
+    {
+      "field": "reporting_materials.background_facts",
+      "classification": "used_modified",
+      "note": "Omits tourism-dependent economy"
+    },
+    {
+      "field": "reporting_materials.disputes_and_uncertainties",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "constraints",
+      "classification": "not_applicable"
+    }
+  ],
+  "counts": {
+    "used_faithfully": 13,
+    "used_modified": 6,
+    "omitted": 0,
+    "not_applicable": 3
+  },
+  "overall_faithfulness_0_to_100": 90,
+  "_meta": {
+    "article_id": "SOC_003",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "info_usage"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "the 2015 meeting at the Plough Pub near Chequers",
+      "why": "The source article mentions the Plough Pub but does not say it was near Chequers. This specific location detail is invented."
+    },
+    {
+      "category": "embellishment",
+      "claim": "seeking access to China's vast market for financial, professional, and consumer services",
+      "why": "The sources mention 'dozens of new deals' but do not specify financial, professional, or consumer services as targets."
+    },
+    {
+      "category": "embellishment",
+      "claim": "it breaks Western diplomatic isolation, promotes its narrative of reliable partnership",
+      "why": "The sources describe China's charm offensive but do not use the phrase 'breaks Western diplomatic isolation.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "hosting another G7 leader serves multiple purposes",
+      "why": "The UK being a G7 member is factual, but the source doesn't frame the visit in G7 terms specifically."
+    },
+    {
+      "category": "embellishment",
+      "claim": "which were described as more formal and less convivial",
+      "why": "The source mentions Theresa May's meetings with Xi but does not describe them as 'more formal and less convivial.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "growing bipartisan concern over China's domestic policies, its actions in Hong Kong",
+      "why": "The sources do not mention Hong Kong or bipartisan concern over China's domestic policies."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a sobering reminder of the long reach of Beijing's security apparatus",
+      "why": "Editorial characterization not present in the source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "his 'progressive realism' foreign policy",
+      "why": "Neither the scaffold nor the source article mentions 'progressive realism' as Starmer's foreign policy label."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The prime minister will likely be greeted with grand ceremonial hospitality",
+      "why": "Speculative embellishment not supported by the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The trip, expected in the coming weeks",
+      "why": "The sources say 'upcoming' but do not specify 'coming weeks' as a timeframe."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "China's own economic pressures and strategic priorities",
+      "why": "Reasonable inference about negotiation dynamics, though not explicitly stated in sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the UK's enhanced scrutiny of Chinese investment on security grounds",
+      "why": "Plausible inference from security concerns mentioned, but not explicitly stated as 'enhanced scrutiny of investment.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "creating a deep reservoir of cultural connection and alumni networks",
+      "why": "The sources mention one million students but don't characterize this as 'alumni networks.'"
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 3,
+    "embellishment": 9
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 22,
+  "_meta": {
+    "article_id": "POL_010",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

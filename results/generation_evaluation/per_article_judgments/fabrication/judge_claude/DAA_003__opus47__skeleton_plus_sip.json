@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "the explosions...appear to have accelerated the spread of the fire into the upper floors of the adjoining Victorian block",
+      "why": "Neither the scaffold nor the source article states that explosions specifically accelerated the fire's spread into upper floors."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the nail-bar owner who had been open barely four months",
+      "why": "The source says the nail bar opened in November; 'barely four months' is a reasonable inference depending on the current date."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For a city whose 19th-century commercial architecture is a defining feature of its streetscape",
+      "why": "This characterization of Glasgow's architecture is not stated in the source or scaffold, though not contradicted."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the rebuilding, both of businesses and of one of Glasgow's Victorian landmarks, is likely to be long and contested",
+      "why": "The source does not describe rebuilding as 'contested'; this is editorial speculation."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "physically fused to its principal railway station",
+      "why": "The source says the building 'surrounds a corner of the station'; 'physically fused' is a reasonable paraphrase."
+    },
+    {
+      "category": "embellishment",
+      "claim": "On Monday morning, commuters and office workers found themselves diverted around police lines",
+      "why": "Source says police directed commuters/workers unable to reach destinations; 'Monday morning' timing is slightly embellished."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "He did not put a figure on that support",
+      "why": "The source doesn't mention a specific figure either, so this is a reasonable inference from the absence of one."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the staff of the Blue Lagoon",
+      "why": "The source mentions the Blue Lagoon was destroyed but does not specifically mention its staff in the context of lost livelihoods."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 5
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "DAA_003",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

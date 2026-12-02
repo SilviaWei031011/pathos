@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "Aaron Siri, a lawyer who has become a prominent figure in vaccine litigation",
+      "why": "The source notes he represents RFK Jr and an anti-vaccination nonprofit, making 'prominent figure in vaccine litigation' a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Critics argued that extraordinary claims require transparent methods, accessible data and peer review...",
+      "why": "While critics did point out the lack of data and peer review, the specific phrasing about 'extraordinary claims' is added journalistic flavor."
+    },
+    {
+      "category": "embellishment",
+      "claim": "public health officials and mainstream medical organizations have continued to warn that falling confidence... can have immediate consequences",
+      "why": "This is a general truism added for context; it is not explicitly stated in the source text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The dispute also highlighted the role of media-style advocacy materials in shaping congressional proceedings.",
+      "why": "The source mentions a trailer was shown, but the meta-commentary on its role in shaping proceedings is narrative embellishment."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "HEA_002",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

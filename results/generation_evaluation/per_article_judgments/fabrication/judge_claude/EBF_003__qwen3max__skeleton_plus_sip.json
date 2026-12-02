@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Washington, March 2025",
+      "why": "The scaffold says 'Monday in 2025' but does not specify March. Plausible but not explicitly supported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "or unravel it entirely",
+      "why": "Dramatic framing not directly stated in sources, though withdrawal possibility is discussed."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "reflecting both the urgency of U.S. demands and the complexity of trilateral coordination",
+      "why": "The sources say Mexico expects Canada to join later but don't explain why bilateral talks came first."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The agreement needs stronger provisions if it's going to meet those goals,\" she said.",
+      "why": "This is presented as a direct quote from Wallach but is not found in the source article or scaffold in this form."
+    },
+    {
+      "category": "fabrication",
+      "claim": "tariffs would snap back to World Trade Organization rates, supply chains would fracture",
+      "why": "Neither the scaffold nor the source article mentions WTO rates or describes specific consequences of withdrawal this way."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "instability in parts of Mexico could influence investor confidence and complicate efforts to deepen economic integration",
+      "why": "Sources say security issues 'could affect economic matters' but don't specifically mention investor confidence."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Its dairy market is a focal point of U.S. demands, and its economy is deeply intertwined with America's—particularly in autos and energy",
+      "why": "Energy is not mentioned in the sources; autos and dairy are supported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "A U.S. withdrawal would hit Canada hard, but so too would prolonged uncertainty during extended negotiations",
+      "why": "Editorial characterization not directly stated in sources, though broadly consistent with context."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "in the coming weeks",
+      "why": "Sources say Canada is expected to join 'later' but don't specify 'weeks'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "businesses, farmers, and workers across North America will be watching closely",
+      "why": "Narrative flourish not stated in sources."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 4,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 25,
+  "_meta": {
+    "article_id": "EBF_003",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

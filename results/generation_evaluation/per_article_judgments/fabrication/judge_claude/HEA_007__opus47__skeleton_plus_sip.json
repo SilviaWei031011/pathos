@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Grocery aisles now feature protein-enhanced cereals, pastas, drinks and snacks, often at a premium.",
+      "why": "The source article says people don't need products that 'promise some big boost' but doesn't list specific product categories like cereals or pastas."
+    },
+    {
+      "category": "embellishment",
+      "claim": "bodyweight exercises such as push-ups, squats and lunges",
+      "why": "The source article mentions calisthenics/bodyweight workouts but does not list specific exercises like push-ups, squats, and lunges."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "hydration and rest will do",
+      "why": "The source says you can do without IV therapy and vitamins are available in pill form, but doesn't specifically prescribe 'hydration and rest.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the readings are often not actionable and risk turning normal physiological fluctuations into sources of anxiety",
+      "why": "Source says 'scant evidence that you need' one; the anxiety claim is an inference not stated in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Expensive products marketed as transformative rarely deliver more than inexpensive basics.",
+      "why": "The source says you don't need them but doesn't explicitly compare expensive vs inexpensive product efficacy."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "money not spent on things that were never going to help in the first place",
+      "why": "Reasonable inference from the article's tone but not explicitly stated in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "It will not trend. It does, they say, work.",
+      "why": "Editorial flourish not found in the source article."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Continuous glucose monitors, originally designed for people managing diabetes, have been marketed in recent years to healthy users interested in tracking how meals affect blood sugar.",
+      "why": "Source only says 'if you don't have diabetes' you likely don't need one; the marketing context is inferred background."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "generally cannot translate results into meaningful changes a consumer can act on",
+      "why": "Source says doctors 'can't actually act on' microbiome results; 'consumer can act on' is a slight reframing."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 5,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "HEA_007",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "leave millions of people in Dubai and Abu Dhabi unable to hail a taxi, order breakfast, or check their bank balance",
+      "why": "Source says 'food delivery' not specifically 'breakfast' — minor embellishment of the meal type."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The guidance was an acknowledgment of how completely the situation had slipped beyond the company's control.",
+      "why": "Editorial interpretation not stated in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a textbook example of asymmetric warfare adapted for the digital age",
+      "why": "Gorman discussed asymmetric warfare but did not call it a 'textbook example'; this is narrative embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "It was the kind of observation that tends to be noted and then filed away as too extreme for serious planning purposes.",
+      "why": "Narrative color not directly supported by source; Lehdonvirta said similar but this specific framing is added."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "scenarios once discussed only in the abstract had suddenly become operational reality",
+      "why": "Paraphrases Lehdonvirta's point but adds the phrase 'operational reality' which is a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a country whose digital ambitions rest on infrastructure that has not been stress-tested against a determined adversary",
+      "why": "Narrative characterization not directly stated by any source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For the UAE, the timing could scarcely be worse.",
+      "why": "Editorial judgment not present in source materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a single area whose disruption could sever connectivity between the Gulf and the broader global internet",
+      "why": "Gorman said it creates a 'partial geographic chokepoint'; the article escalates this to severing connectivity entirely."
+    },
+    {
+      "category": "embellishment",
+      "claim": "they had walked into people's kitchens and pockets",
+      "why": "Metaphorical embellishment not in source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "data centres — long treated as purely civilian commercial infrastructure — have now been established, in practice, as legitimate targets in a conflict",
+      "why": "Reasonable inference from the source's description of this as a believed first, but 'legitimate targets' is an editorial leap."
+    },
+    {
+      "category": "embellishment",
+      "claim": "somewhere in the United Arab Emirates",
+      "why": "The word 'somewhere' adds a sense of mystery not present in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 8
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "SAT_001",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

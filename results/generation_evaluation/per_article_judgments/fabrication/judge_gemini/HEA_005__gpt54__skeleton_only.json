@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "discussed in Washington, D.C.",
+      "why": "The scaffold lists Washington, D.C. as the primary location, but does not specify that the research was discussed there."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Verve’s PCSK9-targeted program was among the first to suggest that CRISPR might be used not only for rare inherited disorders",
+      "why": "The source material does not mention CRISPR's prior association with rare inherited disorders, though it is true in the broader scientific context."
+    },
+    {
+      "category": "embellishment",
+      "claim": "After years in which CRISPR was most often discussed in connection with rare genetic diseases",
+      "why": "The provided text does not discuss CRISPR's history of being used for rare genetic diseases."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 0,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "HEA_005",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

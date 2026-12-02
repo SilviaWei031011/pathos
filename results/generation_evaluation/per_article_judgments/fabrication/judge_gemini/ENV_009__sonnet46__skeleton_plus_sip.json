@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Harvests failed across multiple continents, livestock died, and communities already living close to the margins were pushed into crisis.",
+      "why": "Adds specific dramatic details about the 2015-16 El Niño impacts that are not in the source, though they align conceptually with food security issues."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Droughts can reduce hydroelectric output in regions that rely on river flows for power generation, while extreme rainfall events can damage roads, bridges...",
+      "why": "Provides plausible, specific examples to explain the source's broad statement that ENSO affects 'infrastructure' and 'energy systems'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "suppressing hurricane formation in the tropical Atlantic",
+      "why": "Equates the source's mention of 'fewer tropical storms' in the Atlantic with suppressed hurricane formation, which is meteorologically accurate."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "ENV_009",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

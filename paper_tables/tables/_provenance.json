@@ -1,0 +1,1074 @@
+{
+ "tabM1_dynamics": {
+  "generated_at": "2026-12-03T03:59:42",
+  "rows_x_cols": [
+   7,
+   8
+  ],
+  "sources": {
+   "results/robustness/paired_tests/emotion_dynamics.csv": {
+    "sha256": "2a42e859fc0f2230",
+    "files": 1
+   },
+   "paper_tables/scripts/tables_reference.py": {
+    "sha256": "d73b63b14e2fa8ab",
+    "files": 1
+   }
+  },
+  "generator_entry": "tables_reference.tabM1_dynamics"
+ },
+ "tabM2_distance": {
+  "generated_at": "2026-12-03T03:59:42",
+  "rows_x_cols": [
+   10,
+   6
+  ],
+  "sources": {
+   "results/robustness/paired_tests/distance_by_model.csv": {
+    "sha256": "4438a1c454b17c54",
+    "files": 1
+   },
+   "paper_tables/stats.json": {
+    "sha256": "3b01f16e183c09b9",
+    "files": 1
+   },
+   "paper_tables/scripts/tables_reference.py": {
+    "sha256": "d73b63b14e2fa8ab",
+    "files": 1
+   }
+  },
+  "generator_entry": "tables_reference.tabM2_distance"
+ },
+ "tabM3_sip": {
+  "generated_at": "2026-12-03T03:59:42",
+  "rows_x_cols": [
+   4,
+   5
+  ],
+  "sources": {
+   "paper_tables/stats.json": {
+    "sha256": "3b01f16e183c09b9",
+    "files": 1
+   },
+   "paper_tables/scripts/tables_M.py": {
+    "sha256": "6af2e8b168e0541a",
+    "files": 1
+   }
+  },
+  "generator_entry": "tables_M.tabM3"
+ },
+ "tabM4_crosstrack": {
+  "generated_at": "2026-12-03T03:59:42",
+  "rows_x_cols": [
+   7,
+   5
+  ],
+  "sources": {
+   "results/cross_track_correlation.csv": {
+    "sha256": "231b444a0fe99430",
+    "files": 1
+   },
+   "paper_tables/stats.json": {
+    "sha256": "3b01f16e183c09b9",
+    "files": 1
+   },
+   "paper_tables/scripts/tables_M.py": {
+    "sha256": "6af2e8b168e0541a",
+    "files": 1
+   }
+  },
+  "generator_entry": "tables_M.tabM4"
+ },
+ "tabJ1_release": {
+  "generated_at": "2026-12-03T16:04:34",
+  "rows_x_cols": [
+   11,
+   3
+  ],
+  "sources": {
+   "README.md": {
+    "sha256": "c429b1adc68adbb8",
+    "files": 1
+   },
+   "LICENSE": {
+    "sha256": "40d173881f3afc13",
+    "files": 1
+   }
+  }
+ },
+ "tabI1_caseA_segments": {
+  "generated_at": "2026-12-03T03:59:42",
+  "rows_x_cols": [
+   8,
+   8
+  ],
+  "sources": {
+   "results/emotion_dynamics/llm_judge/consensus_ekman7_K8.csv": {
+    "sha256": "d519c62c405c9f0f",
+    "files": 1
+   },
+   "results/emotion_dynamics/llm_judge/consensus_vad_K8.csv": {
+    "sha256": "49151cd20d2cf179",
+    "files": 1
+   },
+   "paper_tables/stats.json": {
+    "sha256": "3b01f16e183c09b9",
+    "files": 1
+   }
+  }
+ },
+ "tabI2_caseB_scores": {
+  "generated_at": "2026-12-03T03:59:42",
+  "rows_x_cols": [
+   4,
+   4
+  ],
+  "sources": {
+   "paper_tables/stats.json": {
+    "sha256": "3b01f16e183c09b9",
+    "files": 1
+   }
+  }
+ },
+ "tabH1_track1_hvsllm": {
+  "generated_at": "2026-12-03T03:59:42",
+  "rows_x_cols": [
+   42,
+   9
+  ],
+  "sources": {
+   "results/robustness/paired_tests/emotion_dynamics.csv": {
+    "sha256": "2a42e859fc0f2230",
+    "files": 1
+   },
+   "paper_tables/scripts/tables_reference.py": {
+    "sha256": "d73b63b14e2fa8ab",
+    "files": 1
+   }
+  },
+  "generator_entry": "tables_reference.tabH1_track1_hvsllm"
+ },
+ "tabH2a_entropy_topic": {
+  "generated_at": "2026-12-03T03:59:42",
+  "rows_x_cols": [
+   9,
+   8
+  ],
+  "sources": {
+   "results/emotion_dynamics/cross_method/article_metrics/K8_full_corpus/emotion_dynamics_article_level_K8.csv": {
+    "sha256": "559123ee8a472b80",
+    "files": 1
+   },
+   "results/emotion_dynamics/cross_method/article_metrics/K8_human_corpus/emotion_dynamics_article_level_K8.csv": {
+    "sha256": "33ad2905df83d39b",
+    "files": 1
+   },
+   "results/emotion_dynamics/llm_judge/by_source_headline_K8.csv": {
+    "sha256": "17cd23126bb5a7fb",
+    "files": 1
+   },
+   "paper_tables/stats.json": {
+    "sha256": "3b01f16e183c09b9",
+    "files": 1
+   }
+  }
+ },
+ "tabH2b_peakA_topic": {
+  "generated_at": "2026-12-03T03:59:42",
+  "rows_x_cols": [
+   9,
+   8
+  ],
+  "sources": {
+   "results/emotion_dynamics/cross_method/article_metrics/K8_full_corpus/emotion_dynamics_article_level_K8.csv": {
+    "sha256": "559123ee8a472b80",
+    "files": 1
+   },
+   "results/emotion_dynamics/cross_method/article_metrics/K8_human_corpus/emotion_dynamics_article_level_K8.csv": {
+    "sha256": "33ad2905df83d39b",
+    "files": 1
+   },
+   "results/emotion_dynamics/llm_judge/by_source_headline_K8.csv": {
+    "sha256": "17cd23126bb5a7fb",
+    "files": 1
+   },
+   "paper_tables/stats.json": {
+    "sha256": "3b01f16e183c09b9",
+    "files": 1
+   }
+  }
+ },
+ "tabH3_per_class": {
+  "generated_at": "2026-12-03T03:59:42",
+  "rows_x_cols": [
+   7,
+   8
+  ],
+  "sources": {
+   "results/robustness/paired_tests/emotion_class.csv": {
+    "sha256": "19dc7beb390407d6",
+    "files": 1
+   },
+   "paper_tables/scripts/tables_reference.py": {
+    "sha256": "d73b63b14e2fa8ab",
+    "files": 1
+   }
+  },
+  "generator_entry": "tables_reference.tabH3_per_class"
+ },
+ "tabH4a_dist_models": {
+  "generated_at": "2026-12-03T03:59:42",
+  "rows_x_cols": [
+   7,
+   6
+  ],
+  "sources": {
+   "results/robustness/paired_tests/distance_by_model.csv": {
+    "sha256": "4438a1c454b17c54",
+    "files": 1
+   },
+   "paper_tables/scripts/tables_reference.py": {
+    "sha256": "d73b63b14e2fa8ab",
+    "files": 1
+   }
+  },
+  "generator_entry": "tables_reference.tabH4a_dist_models"
+ },
+ "tabH4b_dist_tests": {
+  "generated_at": "2026-12-03T03:59:42",
+  "rows_x_cols": [
+   12,
+   8
+  ],
+  "sources": {
+   "results/robustness/paired_tests/distance_by_rater.csv": {
+    "sha256": "6b2e7ac547ded834",
+    "files": 1
+   },
+   "paper_tables/scripts/tables_reference.py": {
+    "sha256": "d73b63b14e2fa8ab",
+    "files": 1
+   }
+  },
+  "generator_entry": "tables_reference.tabH4b_dist_tests"
+ },
+ "tabH5a_sip_dynamics": {
+  "generated_at": "2026-12-03T03:59:42",
+  "rows_x_cols": [
+   7,
+   7
+  ],
+  "sources": {
+   "results/emotion_dynamics/cross_method/article_metrics/K8_full_corpus/emotion_dynamics_article_level_K8.csv": {
+    "sha256": "559123ee8a472b80",
+    "files": 1
+   },
+   "results/emotion_dynamics/cross_method/article_metrics/K8_human_corpus/emotion_dynamics_article_level_K8.csv": {
+    "sha256": "33ad2905df83d39b",
+    "files": 1
+   },
+   "results/emotion_dynamics/llm_judge/by_source_headline_K8.csv": {
+    "sha256": "17cd23126bb5a7fb",
+    "files": 1
+   },
+   "paper_tables/stats.json": {
+    "sha256": "3b01f16e183c09b9",
+    "files": 1
+   }
+  }
+ },
+ "tabH5b_sip_distance": {
+  "generated_at": "2026-12-03T03:59:42",
+  "rows_x_cols": [
+   16,
+   8
+  ],
+  "sources": {
+   "results/robustness/paired_tests/distance_so_vs_sip.csv": {
+    "sha256": "cf402d7e5246b092",
+    "files": 1
+   },
+   "paper_tables/scripts/tables_reference.py": {
+    "sha256": "d73b63b14e2fa8ab",
+    "files": 1
+   }
+  },
+  "generator_entry": "tables_reference.tabH5b_sip_distance"
+ },
+ "tabH5c_sip_closure": {
+  "generated_at": "2026-12-03T03:59:42",
+  "rows_x_cols": [
+   7,
+   6
+  ],
+  "sources": {
+   "results/distance_evaluation/scores/combined_dimensions.csv": {
+    "sha256": "98cd9fde34dce5b2",
+    "files": 1
+   },
+   "paper_tables/stats.json": {
+    "sha256": "3b01f16e183c09b9",
+    "files": 1
+   }
+  }
+ },
+ "tabH6_cross_track": {
+  "generated_at": "2026-12-03T03:59:42",
+  "rows_x_cols": [
+   30,
+   9
+  ],
+  "sources": {
+   "results/robustness/cross_track_fdr/correlations.csv": {
+    "sha256": "e8e2b0d5b50f90d5",
+    "files": 1
+   },
+   "paper_tables/scripts/tables_reference.py": {
+    "sha256": "d73b63b14e2fa8ab",
+    "files": 1
+   }
+  },
+  "generator_entry": "tables_reference.tabH6_cross_track"
+ },
+ "tabG1_testplan": {
+  "generated_at": "2026-12-03T03:59:42",
+  "rows_x_cols": [
+   8,
+   7
+  ],
+  "sources": {
+   "paper_tables/scripts/tables_reference.py": {
+    "sha256": "d73b63b14e2fa8ab",
+    "files": 1
+   }
+  },
+  "generator_entry": "tables_reference.fixed_table:tabG1_testplan"
+ },
+ "tabF1_bert": {
+  "generated_at": "2026-12-03T03:59:42",
+  "rows_x_cols": [
+   7,
+   5
+  ],
+  "sources": {
+   "results/emotion_dynamics/llm_judge/cross_method_by_source.csv": {
+    "sha256": "82e1ed787be530bb",
+    "files": 1
+   },
+   "results/emotion_dynamics/llm_judge/cross_method_paired_segment.csv": {
+    "sha256": "7f648bb70e56dcd1",
+    "files": 1
+   }
+  }
+ },
+ "tabF2_k16": {
+  "generated_at": "2026-12-03T03:59:42",
+  "rows_x_cols": [
+   10,
+   2
+  ],
+  "sources": {
+   "results/emotion_dynamics/llm_judge/cross_K_paired_metrics.csv": {
+    "sha256": "95dead7830c8476e",
+    "files": 1
+   }
+  }
+ },
+ "tabF3_selfbias": {
+  "generated_at": "2026-12-03T03:59:42",
+  "rows_x_cols": [
+   12,
+   7
+  ],
+  "sources": {
+   "paper_tables/stats.json": {
+    "sha256": "3b01f16e183c09b9",
+    "files": 1
+   }
+  }
+ },
+ "tabF4_judgerank": {
+  "generated_at": "2026-12-03T03:59:42",
+  "rows_x_cols": [
+   5,
+   6
+  ],
+  "sources": {
+   "results/robustness/judge_ranking/source_rankings_so_sip.csv": {
+    "sha256": "8be9807583c61651",
+    "files": 1
+   },
+   "results/robustness/judge_ranking/rank_correlations_so_sip.csv": {
+    "sha256": "82b8133380584778",
+    "files": 1
+   },
+   "scripts/robustness/make_table_f4.py": {
+    "sha256": "492c90f721d29d10",
+    "files": 1
+   },
+   "paper_tables/scripts/make_tables.py": {
+    "sha256": "b70600204ee4d92b",
+    "files": 1
+   }
+  },
+  "generator_entry": "make_tables.py tabF4_judgerank"
+ },
+ "tabF5_skeleton": {
+  "generated_at": "2026-12-03T03:59:42",
+  "rows_x_cols": [
+   11,
+   5
+  ],
+  "sources": {
+   "results/robustness/skeleton_leakage/llm_llm_summary.csv": {
+    "sha256": "19a8c4a1212399ee",
+    "files": 1
+   },
+   "results/robustness/skeleton_leakage/so_sip_mean_comparison.csv": {
+    "sha256": "a7f761087b5eb55c",
+    "files": 1
+   },
+   "results/robustness/skeleton_leakage/correlations.csv": {
+    "sha256": "64ff7eba84c2fd17",
+    "files": 1
+   },
+   "paper_tables/scripts/make_tables.py": {
+    "sha256": "b70600204ee4d92b",
+    "files": 1
+   },
+   "paper_tables/scripts/tables_H.py": {
+    "sha256": "f0bd084a9efde0d9",
+    "files": 1
+   },
+   "paper_tables/scripts/texsan.py": {
+    "sha256": "3be4b6ead1887b7b",
+    "files": 1
+   }
+  },
+  "generator_entry": "make_tables.py tabF5_skeleton"
+ },
+ "tabF6_thinking": {
+  "generated_at": "2026-12-03T03:59:43",
+  "rows_x_cols": [
+   11,
+   8
+  ],
+  "sources": {
+   "results/robustness/gemini_thinking/analysis/analysis_paired.csv": {
+    "sha256": "6e5359247c921863",
+    "files": 1
+   },
+   "results/robustness/gemini_thinking/analysis/direction_check.csv": {
+    "sha256": "f3802bf2db46c5d9",
+    "files": 1
+   },
+   "scripts/robustness/gemini_thinking_analysis.py": {
+    "sha256": "776aa022885e80c6",
+    "files": 1
+   },
+   "paper_tables/scripts/make_tables.py": {
+    "sha256": "b70600204ee4d92b",
+    "files": 1
+   },
+   "paper_tables/scripts/tables_H.py": {
+    "sha256": "f0bd084a9efde0d9",
+    "files": 1
+   },
+   "paper_tables/scripts/texsan.py": {
+    "sha256": "3be4b6ead1887b7b",
+    "files": 1
+   }
+  },
+  "generator_entry": "make_tables.py tabF6_thinking"
+ },
+ "tabF7_subset": {
+  "generated_at": "2026-12-03T03:59:43",
+  "rows_x_cols": [
+   11,
+   5
+  ],
+  "sources": {
+   "results/robustness/subset_18/representativeness.csv": {
+    "sha256": "5e600fd85e581501",
+    "files": 1
+   },
+   "paper_tables/scripts/make_tables.py": {
+    "sha256": "b70600204ee4d92b",
+    "files": 1
+   },
+   "paper_tables/scripts/tables_H.py": {
+    "sha256": "f0bd084a9efde0d9",
+    "files": 1
+   },
+   "paper_tables/scripts/texsan.py": {
+    "sha256": "3be4b6ead1887b7b",
+    "files": 1
+   }
+  },
+  "generator_entry": "make_tables.py tabF7_subset"
+ },
+ "tabF8_stability": {
+  "generated_at": "2026-12-03T03:59:43",
+  "rows_x_cols": [
+   11,
+   7
+  ],
+  "sources": {
+   "results/robustness/generation_stability/analysis/within_between.csv": {
+    "sha256": "f982ea472e704ff1",
+    "files": 1
+   },
+   "results/robustness/generation_stability/analysis/icc.csv": {
+    "sha256": "0a9c2fa575a14635",
+    "files": 1
+   },
+   "results/robustness/generation_stability/analysis/main_vs_drafts.csv": {
+    "sha256": "05290296491dd14f",
+    "files": 1
+   },
+   "paper_tables/scripts/make_tables.py": {
+    "sha256": "b70600204ee4d92b",
+    "files": 1
+   },
+   "paper_tables/scripts/tables_H.py": {
+    "sha256": "f0bd084a9efde0d9",
+    "files": 1
+   },
+   "paper_tables/scripts/texsan.py": {
+    "sha256": "3be4b6ead1887b7b",
+    "files": 1
+   }
+  },
+  "generator_entry": "make_tables.py tabF8_stability"
+ },
+ "tabF9_promptablation": {
+  "generated_at": "2026-12-03T03:59:43",
+  "rows_x_cols": [
+   5,
+   8
+  ],
+  "sources": {
+   "results/robustness/prompt_ablation/analysis/table_data.csv": {
+    "sha256": "1f1e5dbb5c0086ff",
+    "files": 1
+   },
+   "paper_tables/scripts/make_tables.py": {
+    "sha256": "b70600204ee4d92b",
+    "files": 1
+   },
+   "paper_tables/scripts/texsan.py": {
+    "sha256": "3be4b6ead1887b7b",
+    "files": 1
+   }
+  },
+  "generator_entry": "make_tables.py tabF9_promptablation"
+ },
+ "tabE1_validation_design": {
+  "generated_at": "2026-12-03T03:59:43",
+  "rows_x_cols": [
+   4,
+   7
+  ],
+  "sources": {
+   "human_validation/task_mapping.csv": {
+    "sha256": "e0f8f917ed84abcd",
+    "files": 1
+   },
+   "human_validation/instructions_zh.md": {
+    "sha256": "51c48e0bb0df9c90",
+    "files": 1
+   }
+  }
+ },
+ "tabE2_validation_results": {
+  "generated_at": "2026-12-03T03:59:43",
+  "rows_x_cols": [
+   18,
+   9
+  ],
+  "sources": {
+   "human_validation/recomputed/summary_by_study_recomputed.csv": {
+    "sha256": "5e1f006d06bab89e",
+    "files": 1
+   },
+   "human_validation/recomputed/ai_impression_recomputed.csv": {
+    "sha256": "d4556d1b844e1a0a",
+    "files": 1
+   }
+  }
+ },
+ "tabE3_ai_impressions": {
+  "generated_at": "2026-12-03T03:59:43",
+  "rows_x_cols": [
+   7,
+   7
+  ],
+  "sources": {
+   "human_validation/recomputed/ai_impression_recomputed.csv": {
+    "sha256": "d4556d1b844e1a0a",
+    "files": 1
+   }
+  }
+ },
+ "tabD1_scale": {
+  "generated_at": "2026-12-03T03:59:43",
+  "rows_x_cols": [
+   12,
+   5
+  ],
+  "sources": {
+   "prompts/distance_evaluation/scale_items.json": {
+    "sha256": "b35f9c41b100905e",
+    "files": 1
+   }
+  }
+ },
+ "tabD2_dist_agreement": {
+  "generated_at": "2026-12-03T03:59:43",
+  "rows_x_cols": [
+   4,
+   7
+  ],
+  "sources": {
+   "results/distance_evaluation/scores/combined_dimensions.csv": {
+    "sha256": "98cd9fde34dce5b2",
+    "files": 1
+   },
+   "results/distance_evaluation/quality/final_quality_report.md": {
+    "sha256": "7d6f424adc000630",
+    "files": 1
+   }
+  }
+ },
+ "tabD3_psychometrics": {
+  "generated_at": "2026-12-03T03:59:43",
+  "rows_x_cols": [
+   4,
+   10
+  ],
+  "sources": {
+   "results/distance_evaluation/scores/gpt54_items_median.csv": {
+    "sha256": "4a24fd5c24c8de4e",
+    "files": 1
+   },
+   "results/distance_evaluation/scores/sonnet46_items_median.csv": {
+    "sha256": "2cb1c1b7cdb48b71",
+    "files": 1
+   },
+   "results/distance_evaluation/scores/deepseek_v4_pro_items_median.csv": {
+    "sha256": "b19ebdb2076521ef",
+    "files": 1
+   },
+   "results/distance_evaluation/scores/combined_dimensions.csv": {
+    "sha256": "98cd9fde34dce5b2",
+    "files": 1
+   }
+  }
+ },
+ "tabC4_raters": {
+  "generated_at": "2026-12-03T16:04:34",
+  "rows_x_cols": [
+   6,
+   6
+  ],
+  "sources": {
+   "scripts/emotion_dynamics/llm_judge/utils/api_clients.py": {
+    "sha256": "08143237800376eb",
+    "files": 1
+   },
+   "scripts/distance_evaluation/judge_lib.py": {
+    "sha256": "12222f3da1de3011",
+    "files": 1
+   },
+   "scripts/distance_evaluation/run_deepseek_v4_distance.py": {
+    "sha256": "5e3720f3b58a606f",
+    "files": 1
+   },
+   "results/distance_evaluation/metadata.json": {
+    "sha256": "a1a665d768ebe4e4",
+    "files": 1
+   },
+   "docs/emotion_dynamics_methodology.md": {
+    "sha256": "46f2a989a983676c",
+    "files": 1
+   }
+  }
+ },
+ "tabC1_segmentation_example": {
+  "generated_at": "2026-12-03T03:59:43",
+  "rows_x_cols": [
+   8,
+   4
+  ],
+  "sources": {
+   "paper_tables/inputs/segment_texts_C1.jsonl": {
+    "sha256": "b5c31d9c74f565c2",
+    "files": 1
+   }
+  }
+ },
+ "tabC2_goemotions": {
+  "generated_at": "2026-12-03T03:59:43",
+  "rows_x_cols": [
+   7,
+   3
+  ],
+  "sources": {
+   "prompts/emotion_dynamics/ekman7_prompt.md": {
+    "sha256": "da8b77c06150587f",
+    "files": 1
+   }
+  }
+ },
+ "tabC3_irr": {
+  "generated_at": "2026-12-03T03:59:43",
+  "rows_x_cols": [
+   10,
+   6
+  ],
+  "sources": {
+   "results/emotion_dynamics/llm_judge/irr_K8.csv": {
+    "sha256": "afea1b55e5acaa26",
+    "files": 1
+   },
+   "results/emotion_dynamics/llm_judge/irr_K8_three_judge_overall.csv": {
+    "sha256": "b6d520a76b5fcac5",
+    "files": 1
+   }
+  }
+ },
+ "tabB1_models": {
+  "generated_at": "2026-12-03T03:59:43",
+  "rows_x_cols": [
+   6,
+   7
+  ],
+  "sources": {
+   "scripts/generation/run_generation.py": {
+    "sha256": "bcaa2326bc6f131c",
+    "files": 1
+   },
+   "paper_tables/scripts/make_tables.py": {
+    "sha256": "b70600204ee4d92b",
+    "files": 1
+   },
+   "prompts/generation/system_prompt.md": {
+    "sha256": "4a9533ada0fdef1f",
+    "files": 1
+   }
+  }
+ },
+ "tabB2_length": {
+  "generated_at": "2026-12-03T03:59:44",
+  "rows_x_cols": [
+   13,
+   6
+  ],
+  "sources": {
+   "results/generation_evaluation/aggregates/paragraph_structure_summary.csv": {
+    "sha256": "e903fef33242c495",
+    "files": 1
+   },
+   "data/generations": {
+    "sha256": "e1a2fa0c27ebd4e5",
+    "files": 1080
+   }
+  }
+ },
+ "tabB3_audit": {
+  "generated_at": "2026-12-03T03:59:44",
+  "rows_x_cols": [
+   80,
+   6
+  ],
+  "sources": {
+   "results/generation_evaluation/aggregates/fabrication.csv": {
+    "sha256": "144d686d2c11873c",
+    "files": 1
+   },
+   "results/generation_evaluation/aggregates/info_usage.csv": {
+    "sha256": "5f90319000a9e6e6",
+    "files": 1
+   },
+   "results/generation_evaluation/aggregates/quotation.csv": {
+    "sha256": "fafcff61762dabff",
+    "files": 1
+   },
+   "results/generation_evaluation/aggregates/lead.csv": {
+    "sha256": "7c9840426c6e972c",
+    "files": 1
+   },
+   "paper_tables/scripts/tables_reference.py": {
+    "sha256": "d73b63b14e2fa8ab",
+    "files": 1
+   }
+  },
+  "generator_entry": "tables_reference.tabB3_audit"
+ },
+ "tabB4_generation_record": {
+  "generated_at": "2026-12-03T03:59:44",
+  "rows_x_cols": [
+   6,
+   7
+  ],
+  "sources": {
+   "results/robustness/compliance_record/generation_record.csv": {
+    "sha256": "c5dc769866f70a23",
+    "files": 1
+   }
+  }
+ },
+ "tabB5_model_sizes": {
+  "generated_at": "2026-12-03T03:59:44",
+  "rows_x_cols": [
+   10,
+   5
+  ],
+  "sources": {
+   "results/robustness/compute_footprint/model_sizes.csv": {
+    "sha256": "5475cd106c45b20c",
+    "files": 1
+   }
+  },
+  "generator_entry": "make_tables.py:tabB5_model_sizes"
+ },
+ "tabB6_stage_resources": {
+  "generated_at": "2026-12-03T03:59:44",
+  "rows_x_cols": [
+   11,
+   5
+  ],
+  "sources": {
+   "results/robustness/compute_footprint/stage_resources.csv": {
+    "sha256": "adb4c03901c3e166",
+    "files": 1
+   }
+  },
+  "generator_entry": "make_tables.py:tabB6_stage_resources"
+ },
+ "tabA1_corpus": {
+  "generated_at": "2026-12-03T03:59:44",
+  "rows_x_cols": [
+   10,
+   9
+  ],
+  "sources": {
+   "data/human_articles/sources.csv": {
+    "sha256": "83398fb845d8c22f",
+    "files": 1
+   }
+  }
+ },
+ "tabA2_schema": {
+  "generated_at": "2026-12-03T03:59:44",
+  "rows_x_cols": [
+   5,
+   2
+  ],
+  "sources": {
+   "docs/event_skeleton_template.md": {
+    "sha256": "25be3c7c338f4da7",
+    "files": 1
+   },
+   "docs/shared_information_package_template.md": {
+    "sha256": "11123e02b1a02cc8",
+    "files": 1
+   }
+  }
+ },
+ "tabA3_extraction_review": {
+  "generated_at": "2026-12-03T16:04:34",
+  "rows_x_cols": [
+   5,
+   6
+  ],
+  "sources": {
+   "results/extraction_review/extraction_quality_review_combined.csv": {
+    "sha256": "7ebe7a718e6e8d1d",
+    "files": 1
+   },
+   "results/extraction_review/extraction_quality_review_disagreements.csv": {
+    "sha256": "1b13641cec2ce5d2",
+    "files": 1
+   },
+   "results/extraction_review/adjudication_notes": {
+    "sha256": "11e2d49fd4acfa7e",
+    "files": 19
+   }
+  }
+ },
+ "tabA4_by_outlet": {
+  "generated_at": "2026-12-03T03:59:44",
+  "rows_x_cols": [
+   11,
+   11
+  ],
+  "sources": {
+   "results/robustness/by_outlet/by_outlet_means.csv": {
+    "sha256": "d81872d53316a541",
+    "files": 1
+   },
+   "results/robustness/by_outlet/llm_so_means.csv": {
+    "sha256": "d938dade63479698",
+    "files": 1
+   },
+   "paper_tables/scripts/make_tables.py": {
+    "sha256": "b70600204ee4d92b",
+    "files": 1
+   },
+   "paper_tables/scripts/tables_H.py": {
+    "sha256": "f0bd084a9efde0d9",
+    "files": 1
+   },
+   "paper_tables/scripts/texsan.py": {
+    "sha256": "3be4b6ead1887b7b",
+    "files": 1
+   }
+  },
+  "generator_entry": "make_tables.py tabA4_by_outlet"
+ },
+ "tabA5_same_event": {
+  "generated_at": "2026-12-03T03:59:44",
+  "rows_x_cols": [
+   4,
+   7
+  ],
+  "sources": {
+   "results/robustness/same_event_paired/summary.csv": {
+    "sha256": "5a6ce014bdbeda28",
+    "files": 1
+   },
+   "paper_tables/scripts/tables_reference.py": {
+    "sha256": "d73b63b14e2fa8ab",
+    "files": 1
+   }
+  },
+  "generator_entry": "tables_reference.tabA5_same_event"
+ },
+ "tabA6_daa_subsets": {
+  "generated_at": "2026-12-03T03:59:44",
+  "rows_x_cols": [
+   4,
+   10
+  ],
+  "sources": {
+   "results/robustness/same_event/daa_subsets/peak_position_A.csv": {
+    "sha256": "a73967b3991bd97a",
+    "files": 1
+   },
+   "paper_tables/scripts/make_tables.py": {
+    "sha256": "b70600204ee4d92b",
+    "files": 1
+   },
+   "paper_tables/scripts/tables_H.py": {
+    "sha256": "f0bd084a9efde0d9",
+    "files": 1
+   },
+   "paper_tables/scripts/texsan.py": {
+    "sha256": "3be4b6ead1887b7b",
+    "files": 1
+   }
+  },
+  "generator_entry": "make_tables.py tabA6_daa_subsets"
+ },
+ "tabB7_model_roles": {
+  "generated_at": "2026-12-03T03:59:44",
+  "rows_x_cols": [
+   8,
+   8
+  ],
+  "sources": {
+   "paper_tables/scripts/tables_reference.py": {
+    "sha256": "d73b63b14e2fa8ab",
+    "files": 1
+   }
+  },
+  "generator_entry": "tables_reference.fixed_table:tabB7_model_roles"
+ },
+ "tabC5_metric_reference": {
+  "generated_at": "2026-12-03T03:59:44",
+  "rows_x_cols": [
+   7,
+   4
+  ],
+  "sources": {
+   "paper_tables/scripts/tables_reference.py": {
+    "sha256": "d73b63b14e2fa8ab",
+    "files": 1
+   }
+  },
+  "generator_entry": "tables_reference.fixed_table:tabC5_metric_reference"
+ },
+ "tabE4_units": {
+  "generated_at": "2026-12-03T03:59:44",
+  "rows_x_cols": [
+   12,
+   6
+  ],
+  "sources": {
+   "results/robustness/human_validation_annotator_groups/group_summary.csv": {
+    "sha256": "bafd579d5e21464d",
+    "files": 1
+   },
+   "paper_tables/scripts/tables_reference.py": {
+    "sha256": "d73b63b14e2fa8ab",
+    "files": 1
+   }
+  },
+  "generator_entry": "tables_reference.tabE4_units"
+ },
+ "tabH7a_entropy_checks": {
+  "generated_at": "2026-12-03T03:59:44",
+  "rows_x_cols": [
+   8,
+   8
+  ],
+  "sources": {
+   "results/robustness/emotion_metric_checks/entropy_checks.csv": {
+    "sha256": "81d3201ae0580c2d",
+    "files": 1
+   },
+   "paper_tables/scripts/tables_reference.py": {
+    "sha256": "d73b63b14e2fa8ab",
+    "files": 1
+   }
+  },
+  "generator_entry": "tables_reference.tabH7a_entropy_checks"
+ },
+ "tabH7b_arousal_checks": {
+  "generated_at": "2026-12-03T03:59:44",
+  "rows_x_cols": [
+   8,
+   8
+  ],
+  "sources": {
+   "results/robustness/emotion_metric_checks/arousal_checks.csv": {
+    "sha256": "624e2ba819db91d5",
+    "files": 1
+   },
+   "paper_tables/scripts/tables_reference.py": {
+    "sha256": "d73b63b14e2fa8ab",
+    "files": 1
+   }
+  },
+  "generator_entry": "tables_reference.tabH7b_arousal_checks"
+ },
+ "tabI3_caseC_segments": {
+  "generated_at": "2026-12-03T03:59:44",
+  "rows_x_cols": [
+   8,
+   4
+  ],
+  "sources": {
+   "results/robustness/representative_case/selected_case_segments.csv": {
+    "sha256": "dbf0640a47d7023a",
+    "files": 1
+   },
+   "paper_tables/scripts/tables_reference.py": {
+    "sha256": "d73b63b14e2fa8ab",
+    "files": 1
+   }
+  },
+  "generator_entry": "tables_reference.tabI3_caseC_segments"
+ }
+}

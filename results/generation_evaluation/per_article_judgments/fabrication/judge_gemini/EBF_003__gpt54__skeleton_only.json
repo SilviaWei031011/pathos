@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Some trade analysts see the process as a chance to update rules and address new concerns... Others view the threat of withdrawal as a sign...",
+      "why": "Standard journalistic framing of analytical perspectives not explicitly detailed in the source text."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The agreement’s review mechanism was designed to force periodic political reconsideration rather than allow the pact to continue indefinitely",
+      "why": "Inferred from the pact's 16-year renewal requirement and 2036 expiration deadline."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The review is therefore being watched not only by trade lawyers and government negotiators, but by businesses...",
+      "why": "Adds narrative flavor about who is watching the negotiations, which is plausible but not stated in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "That demand reflects Washington’s concern that products or components from China could gain preferential access through North American trade channels.",
+      "why": "Plausible inference based on the U.S. seeking tighter safeguards against Chinese goods entering under USMCA rules."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "EBF_003",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

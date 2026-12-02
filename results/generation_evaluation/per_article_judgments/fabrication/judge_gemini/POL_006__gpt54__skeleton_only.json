@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "the House approved it earlier in 2026",
+      "why": "The provided texts state the House passed the bill 'earlier this year' ahead of midterm elections, but they never specify the year is 2026."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a broader pattern in Washington in 2026",
+      "why": "The source texts do not mention the year 2026."
+    },
+    {
+      "category": "embellishment",
+      "claim": "By Tuesday evening, the Senate had entered a debate",
+      "why": "The texts confirm the vote happened on Tuesday, but 'Tuesday evening' is an added narrative detail not explicitly supported."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 0,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "POL_006",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

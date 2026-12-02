@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "keeping the focus squarely on the security guarantees",
+      "why": "The source notes Macron declined to answer a question on Greenland while speaking about Ukraine, but does not explicitly state his internal motivation."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a stance that complicates the logistics of international security guarantees and the military hubs proposed by the U.K. and France",
+      "why": "It is a logical deduction that Putin's rejection of NATO troops on Ukrainian soil complicates the U.K. and France's plans to establish military hubs there."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The Paris summit illustrates a dual-track approach by Ukraine and its allies: maintaining military pressure on Russia in the present while attempting to construct a robust, internationally backed deterrent for the future.",
+      "why": "This is a stylistic, summarizing synthesis of the article's events rather than a direct fact provided in the source material."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "UCW_007",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

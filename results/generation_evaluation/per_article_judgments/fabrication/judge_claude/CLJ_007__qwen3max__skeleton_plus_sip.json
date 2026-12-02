@@ -1,0 +1,88 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Colin Gray, 54",
+      "why": "The age 54 for Colin Gray is not stated in the scaffold, shared information package, or the human source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"He knew his son was volatile, anxious, and fixated on mass shooters,\" a Georgia Bureau of Investigation (GBI) agent testified at a pretrial hearing. \"He wrote in a message to a counselor that his son needed help. Yet he still allowed him access to a high-powered firearm.\"",
+      "why": "This direct quote is fabricated. No such quote appears in the source materials. The counseling message quote is from Colin Gray himself, not a GBI agent."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the Crumbleys were convicted in Michigan in 2022",
+      "why": "The source says they were convicted 'months before the shooting at Apalachee High School' (Sept 2024), i.e., in 2024, not 2022."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the AR-15-style rifle",
+      "why": "The source describes it as a 'semiautomatic, assault-style rifle' but never specifies it as an AR-15-style weapon."
+    },
+    {
+      "category": "fabrication",
+      "claim": "complete with photos and memorabilia",
+      "why": "The source says there was a 'shrine' to Nikolas Cruz but does not describe it as containing 'photos and memorabilia.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "both beloved educators at Apalachee High",
+      "why": "The word 'beloved' is not supported by any source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "As potential jurors filed into the Hall County courthouse Monday morning, some expressed awareness of the case but said they could remain fair. Others admitted they'd followed news coverage closely.",
+      "why": "No source material describes jurors' statements or behavior during jury selection."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Community members in Winder have described the shooting as a wound that has yet to heal. Apalachee High School remains open, but security has been heightened, and many students continue to struggle with trauma.",
+      "why": "These details about community reactions, security changes, and student trauma are not in the source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "prosecutors argue could set a precedent in Georgia for holding adults criminally responsible when children commit acts of lethal gun violence",
+      "why": "The sources note this is among a handful of such cases but don't attribute a precedent-setting argument to prosecutors."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Legal experts say the Apalachee case tests whether Georgia's laws can support similar accountability.",
+      "why": "No legal experts are quoted or cited in the source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Defense attorneys are likely to argue that while Colin Gray may have made poor decisions, criminalizing them sets a dangerous precedent",
+      "why": "This is speculative; no such defense argument is described in the sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Voir dire—the process of questioning prospective jurors—is expected to be rigorous",
+      "why": "Not stated in sources; a plausible inference but unsupported."
+    },
+    {
+      "category": "fabrication",
+      "claim": "an extended-capacity magazine",
+      "why": "The source says 'a larger magazine' — 'extended-capacity' is a specific technical term not used in the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Colt Gray allegedly retrieved the rifle from a school bathroom after bringing it onto campus concealed in a book bag",
+      "why": "The source says the barrel was 'sticking out and wrapped in poster board' — 'concealed' overstates what the source describes."
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 4,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 52,
+  "_meta": {
+    "article_id": "CLJ_007",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

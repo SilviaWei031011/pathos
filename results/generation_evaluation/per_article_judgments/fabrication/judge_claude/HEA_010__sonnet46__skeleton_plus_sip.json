@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "by which point two young people had already died",
+      "why": "The timing of the deaths relative to the Sunday evening announcement is not explicitly stated in the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "telling MPs he believed the public health response had been 'quick and competent.'",
+      "why": "The scaffold says he told the House of Commons; referring to the audience as 'MPs' is a reasonable but unsupported embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "That challenge, she said, complicated the contact-tracing effort that is central to any outbreak response.",
+      "why": "The characterization of contact-tracing as 'central to any outbreak response' is added editorial framing not in the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Meningococcal disease...is one of the most rapidly progressing serious illnesses known to medicine. Hours can make a critical difference in both treatment outcomes and the spread of infection to close contacts.",
+      "why": "This medical characterization is not stated in the source materials, though not contradicted."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a gap that, in the view of some observers, represents time that could have been used to alert more contacts, issue earlier public warnings, and begin distributing antibiotics sooner",
+      "why": "The public health source raised similar concerns but the specific framing of 'some observers' and the three-part list is an inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "fear spread across the campus",
+      "why": "Sources say concern/panic spread among students but 'across the campus' is added narrative color."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "No clear public guidance resolving that uncertainty was issued during the period in question.",
+      "why": "The scaffold says 'no clear public guidance resolving that uncertainty was described in the article' — the generated text converts this into a factual claim."
+    },
+    {
+      "category": "embellishment",
+      "claim": "from journalists",
+      "why": "The source says the trust 'did not answer questions' but doesn't specify they were from journalists specifically, though it's implied."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 5
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "HEA_010",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

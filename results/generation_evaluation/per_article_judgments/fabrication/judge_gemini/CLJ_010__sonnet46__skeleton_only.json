@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "with the plenary calendar already crowded",
+      "why": "The source text does not mention the status or crowdedness of the plenary calendar."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The measure represents a significant departure from existing rules in several Spanish regions",
+      "why": "The source only explicitly mentions the rules in the Madrid region, though it is plausible other regions have similar rules."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Silvia Claveria... has pointed to the coalition divisions as a significant factor in the bill's troubled progress",
+      "why": "The source attributes comments about the PP's request and a gender violence law to Claveria, but not comments about coalition divisions."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a concern shared by a number of legal scholars",
+      "why": "The source does not mention legal scholars sharing the concern about legal loopholes."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Scottish government's Gender Recognition Reform Bill",
+      "why": "The specific name of the Scottish bill is not provided in the source text or scaffold; this is hallucinated external knowledge."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Given the current polling landscape",
+      "why": "The source mentions a potential victory by the People's Party but does not reference current polling data."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "CLJ_010",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

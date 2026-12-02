@@ -1,0 +1,83 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "sweeping new powers",
+      "why": "The word 'sweeping' is editorializing not supported by source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The stark duality in Australia's immigration apparatus unfolded rapidly on Tuesday",
+      "why": "Narrative framing/editorializing not present in source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "allowing five players who had already arrived in Australia to formally lodge asylum applications",
+      "why": "Source says Burke 'facilitated' five asylum applications; it does not say visas were granted to allow them to lodge applications."
+    },
+    {
+      "category": "embellishment",
+      "claim": "emergency amendments",
+      "why": "Source says 'urgent amendments'; 'emergency' is an unsupported intensification."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Under current law, the government lacks a streamlined mechanism to halt these arrivals",
+      "why": "Implied by Hill's statements about needing new powers, but not explicitly stated in source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Karapanagiotidis denounced the bill as deeply troubling",
+      "why": "Source quotes him calling it 'truly appalling', not 'deeply troubling'. The scaffold says 'extremely alarming'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Taylor praised the football players, noting they had shown immense courage",
+      "why": "Source says 'great courage'; 'immense' is an unsupported intensification."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Refugee advocacy groups warned that the urgent legislation represents a dark turn in Australia's immigration policy",
+      "why": "Characterization as 'dark turn' is editorializing not in source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The Greens mounted a scathing attack on the moral foundations of the bill",
+      "why": "Editorializing language not present in source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a government offering safe harbor to a celebrated few, while racing to bolt the door against the rest",
+      "why": "Editorializing/narrative flourish not in source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Tony Burke, who stands to inherit the new arrival control powers if the bill passes",
+      "why": "Burke already is home affairs minister; 'inherit' is slightly misleading but the inference that he'd wield the power is supported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "fiercely criticized",
+      "why": "Intensifying adverb not supported by source language."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "that some high-profile individuals are deemed deserving of protection, while ordinary civilians fleeing the same conditions are not",
+      "why": "Paraphrase adds 'high-profile' and 'ordinary civilians' which are inferences from the source's 'who is worthy of protection and who is not'."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 3,
+    "embellishment": 8
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 25,
+  "_meta": {
+    "article_id": "SOC_001",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

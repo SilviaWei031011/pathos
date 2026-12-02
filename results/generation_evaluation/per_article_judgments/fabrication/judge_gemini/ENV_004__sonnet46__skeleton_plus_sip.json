@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "On a Wednesday morning in Tampa",
+      "why": "The specific day of the week and time of day are not provided in the source materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Aaralyn Holt was also at Lufka, refilling containers of laundry detergent and essential oils.",
+      "why": "The customer Aaralyn Holt and the specific products (laundry detergent, essential oils) are completely invented."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The act of making a positive choice feels rewarding,\" she said",
+      "why": "This is a fabricated quote. The source provides a different direct quote from Hughes about getting a dopamine hit."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Reusable containers are not automatically better environmentally,\" Miller said.",
+      "why": "This is a fabricated quote. The source paraphrases this idea but does not provide it as a direct quote from Miller."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"It gives me a sense of control,\" she said, \"over at least some of this.\"",
+      "why": "This is a fabricated quote. The source has Hughes saying 'we do have control over our choices' but not this exact phrasing."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 0,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "ENV_004",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

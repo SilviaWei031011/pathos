@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": false,
+    "what": true,
+    "when": true,
+    "where": true,
+    "why": true,
+    "how": false
+  },
+  "matches_human_lead_type": false,
+  "differences_vs_human": "Human lead uses a soft, character-driven approach centered on Palwasha Hamzad; generated lead is a broad hard-news summary with no individual focus and uses editorializing language.",
+  "quality_0_to_100": 35,
+  "notes": "Overly editorialized ('deeply polarized', 'paralyzing'), lacks specific sourcing, misses the human angle, and reads more like an essay intro than a news lead.",
+  "_meta": {
+    "article_id": "SOC_006",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

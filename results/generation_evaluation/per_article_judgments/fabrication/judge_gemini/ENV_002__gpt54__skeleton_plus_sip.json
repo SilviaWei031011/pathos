@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The sale offers one of the clearest recent tests of the economics behind corporate purchases of Scottish estates for carbon capture.",
+      "why": "This is a journalistic framing device that adds narrative significance to the event, though it is not explicitly stated in the source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "On one reading, BrewDog exited a project that had failed to deliver the corporate narrative originally built around it... On another, Oxygen Conservation has acquired... a long-term carbon asset",
+      "why": "A plausible analytical summary of the two sides of the transaction based on the provided facts about BrewDog's losses and Oxygen's future profit expectations."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "While distinct from the Kinrara transaction, that deal adds to the picture of a company retrenching after a period in which high-profile environmental branding formed part of its public identity.",
+      "why": "A logical synthesis connecting the sale of the brewery assets and the Kinrara estate to describe BrewDog's broader corporate trajectory."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For Scotland’s land debate, Kinrara has become more than a straightforward property sale. It is now a case study in the promises and uncertainties of carbon-led estate ownership...",
+      "why": "Narrative flavor used to conclude the article and summarize the broader themes of the story, not directly sourced from the provided text."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "ENV_002",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

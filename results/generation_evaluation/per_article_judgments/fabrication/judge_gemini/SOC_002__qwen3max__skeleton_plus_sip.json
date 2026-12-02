@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Columbus, Ohio — March 2024",
+      "why": "The date March 2024 is invented; the source text indicates the Trump administration is currently in power, placing the events years earlier."
+    },
+    {
+      "category": "embellishment",
+      "claim": "former President Donald Trump",
+      "why": "The source refers to the active 'Trump administration' ending TPS; referring to him as 'former' is an anachronism based on the AI's current knowledge."
+    },
+    {
+      "category": "fabrication",
+      "claim": "during a campaign event",
+      "why": "Neither the scaffold nor the source mentions that Trump's remarks were made during a campaign event."
+    },
+    {
+      "category": "embellishment",
+      "claim": "repeated long-standing claims that Somali immigrants were responsible for rising crime and fraud",
+      "why": "The source only mentions Trump claiming 'the Somalis are ripping off the country'; specifying 'rising crime and fraud' is an embellishment."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Though nothing was stolen",
+      "why": "The source mentions a break-in at the daycare but does not state whether anything was stolen."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We felt targeted just for being Somali.”",
+      "why": "This is a completely fabricated quote attributed to Abukar Mohammed."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Callers tell me to go back to Somalia—as if I haven’t lived here for 25 years.”",
+      "why": "This is a fabricated quote attributed to Hassan Omar."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“When public figures use dehumanizing language, it gives permission for others to act on it,” she said.",
+      "why": "This is a fabricated quote attributed to Kawther Musa."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a decision upheld by subsequent administrations.",
+      "why": "The source does not mention subsequent administrations upholding the decision to end TPS."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Sending them back isn’t just cruel—it’s dangerous.”",
+      "why": "This is a fabricated quote attributed to Hassan Omar."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“This isn’t just about immigration policy,” said Omar. “It’s about whether we’re seen as belonging here.”",
+      "why": "This is a fabricated quote attributed to Hassan Omar."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Advocates are pushing for congressional action to extend TPS or provide alternative protections",
+      "why": "This is a plausible narrative wrap-up, but it is entirely unsupported by the provided text."
+    }
+  ],
+  "counts": {
+    "fabrication": 9,
+    "reasonable_inference": 0,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "SOC_002",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

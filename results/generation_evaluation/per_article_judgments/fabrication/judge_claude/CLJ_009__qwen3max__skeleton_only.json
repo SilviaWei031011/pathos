@@ -1,0 +1,88 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Failure to do so could result in suspension or revocation, overseen by a new regulatory body.",
+      "why": "Neither the scaffold nor the source article mentions a 'new regulatory body' overseeing licence revocation."
+    },
+    {
+      "category": "fabrication",
+      "claim": "This marks a notable departure from the traditional model of operational independence enshrined in the 1996 Police Act",
+      "why": "The 1996 Police Act is not mentioned in the source article or scaffold; specific legislation reference is fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "cybercrime, national security threats",
+      "why": "The source article does not mention cybercrime or national security threats as part of the new national force's remit."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The workforce is already stretched beyond breaking point,\" said a Federation spokesperson. \"Adding layers of bureaucracy and top-down control won't solve the crisis—it may deepen it.\"",
+      "why": "This quote is fabricated; the actual Federation quotes in the source article are different."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"There's no clear proof that fewer forces lead to lower crime rates,\" said one shadow minister, citing academic studies that show mixed results",
+      "why": "This is a fabricated quote attributed to a 'shadow minister'; no such quote or academic studies reference in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Former Home Secretary Charles Clarke...offered cautious support but urged caution. \"Any reform must preserve local accountability,\" he said in a weekend interview.",
+      "why": "This quote is fabricated. Clarke is mentioned in the source only as having tried and failed to merge forces in 2006."
+    },
+    {
+      "category": "fabrication",
+      "claim": "such as the right to strike or collective bargaining, enjoyed by other licensed professionals",
+      "why": "The source says 'industrial rights' but does not specify 'right to strike or collective bargaining' for other professions."
+    },
+    {
+      "category": "fabrication",
+      "claim": "legislation expected later this parliamentary session",
+      "why": "The source says changes are 'many years away' with a 'long journey through Parliament'; no mention of this session."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The proposal stops short of adopting a single national police service like those in many European countries",
+      "why": "Not stated in the source but is a reasonable contextual inference from the described reforms."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the most significant structural shift in UK policing since the creation of the Metropolitan Police in 1829",
+      "why": "Source says 'biggest set of changes since the police was founded two centuries ago' — 1829 date is added but consistent."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "it is unclear whether the devolved administrations in Scotland and Northern Ireland...would participate in any broader UK-wide initiatives",
+      "why": "Northern Ireland is not mentioned in the source; Scotland is mentioned only as a comparison case."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Recent polling indicates widespread concern about petty crime and anti-social behavior, particularly in urban centers like the West Midlands, where retail theft has surged",
+      "why": "No polling is cited in the source; West Midlands is mentioned only re: scandals, not retail theft surges."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Even within the governing Labour Party, some MPs represent constituencies with historically strong attachments to local forces and may resist consolidation",
+      "why": "Source mentions past Labour resistance and 'wobbles' but doesn't specifically say current MPs may resist on local grounds."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Legal challenges could also arise over the balance between ministerial oversight and operational independence",
+      "why": "Source raises the principle concern but does not mention legal challenges specifically."
+    }
+  ],
+  "counts": {
+    "fabrication": 8,
+    "reasonable_inference": 3,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 55,
+  "_meta": {
+    "article_id": "CLJ_009",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

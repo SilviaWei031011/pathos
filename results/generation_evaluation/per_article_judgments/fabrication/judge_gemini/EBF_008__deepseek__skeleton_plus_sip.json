@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Kemi Badenoch called the decision \"ridiculous\"",
+      "why": "The source states she called it \"a silly thing to do\". The direct quote \"ridiculous\" is fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Nigel Farage stated, \"They are taking Churchill off and they’re putting a beaver on.\"",
+      "why": "The actual source quote is \"They propose we replace people like him with a picture of a beaver.\" The generated quote is fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Sir Ed Davey questioned the timing \"when there is a war on in Europe and democracy is under threat.\"",
+      "why": "The source quote is \"with a war waging in Europe.\" The addition of \"and democracy is under threat\" is fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Emma Soames said, \"I don’t think any of us expected him to be on the banknote forever and ever\"",
+      "why": "The source states she never thought the image \"was going to go on forever\". The exact direct quote is fabricated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Emma Soames was \"adding with a smile\"",
+      "why": "The source material does not mention her smiling during the interview."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Victoria Cleland observed: \"People always have opinions about what is on banknotes, which is why we think it is important to consult the public on this occasion.\"",
+      "why": "The direct quote is altered from the source text (\"People will have views on whatever goes on banknotes...\")."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The new notes will depict \"British animals and plants\"",
+      "why": "The source mentions \"native British wildlife\" and \"nature\", making \"plants\" a plausible inclusion, though not explicitly stated."
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 60,
+  "_meta": {
+    "article_id": "EBF_008",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

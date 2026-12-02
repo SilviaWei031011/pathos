@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "Kaja Kallas, the EU’s foreign policy chief, and member states’ foreign ministers were working within a framework that stopped short of endorsing regime change.",
+      "why": "The source notes foreign ministers stopped short of advocating regime change; as EU foreign policy chief, grouping Kallas with them is a plausible inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Britain's decision suggested that the distinction between direct participation and support for defensive action was being interpreted broadly.",
+      "why": "Journalistic analysis and interpretation of the UK's decision to allow the US to use its bases for defensive strikes."
+    },
+    {
+      "category": "embellishment",
+      "claim": "That attack appeared to sharpen the French government’s focus on force protection and regional deterrence...",
+      "why": "Plausible analytical flavor added to explain France's decision to increase its military presence after its base was struck."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Foreign ministers’ reluctance to endorse regime change indicated a desire to keep the EU’s official line focused on de-escalation and immediate security concerns.",
+      "why": "Analytical interpretation of the motives behind the foreign ministers' statement avoiding calls for regime change."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "UCW_009",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "particularly for children, the elderly, pregnant women and those with underlying conditions",
+      "why": "Pregnant women are not mentioned in either the scaffold or the human source article as a vulnerable group."
+    },
+    {
+      "category": "embellishment",
+      "claim": "burned-out oil tankers lay on their sides, buildings stood scorched and partly collapsed",
+      "why": "Source says 'burned out oil tankers, blackened buildings and blazing fires' — 'on their sides' and 'partly collapsed' are not stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "as crews attempted to bring them under control",
+      "why": "Source says emergency workers were inspecting damage, not specifically attempting to bring fires under control."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The sun, normally sharp over the capital at this time of year",
+      "why": "No source supports the characterization of Tehran's sun as 'normally sharp' at this time of year."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Some have spoken of headaches and tiredness setting in after relatively brief time outdoors; others have described the taste of smoke lingering indoors despite closed windows",
+      "why": "Source mentions fatigue and burning smell but not headaches, brief outdoor exposure, or smoke taste indoors with closed windows."
+    },
+    {
+      "category": "fabrication",
+      "claim": "headaches",
+      "why": "No source mentions headaches as a reported symptom."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Tehran, a city of several million people sitting in a basin ringed by mountains, is already prone to accumulating air pollution",
+      "why": "The basin/mountain geography and pre-existing pollution proneness are not mentioned in the sources provided."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "volatile organic compounds and heavy metals",
+      "why": "Source mentions 'harmful hydrocarbons, metallic compounds' — VOCs and heavy metals are reasonable paraphrases/inferences."
+    },
+    {
+      "category": "embellishment",
+      "claim": "function almost as improvised chemical weapons when ignited",
+      "why": "This characterization is not in any source; it is editorial embellishment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the chain of responsibility for individual strikes on oil infrastructure around the capital remains unclear",
+      "why": "Reasonable inference from the IDF's contradictory statements and Pentagon's non-response."
+    },
+    {
+      "category": "fabrication",
+      "claim": "pregnant women",
+      "why": "Pregnant women are not listed as a vulnerable group in either source; the WHO quote mentions children, older people, and those with pre-existing conditions."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the taste of smoke lingering indoors despite closed windows",
+      "why": "Not supported by any source material."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 2,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 25,
+  "_meta": {
+    "article_id": "ENV_008",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

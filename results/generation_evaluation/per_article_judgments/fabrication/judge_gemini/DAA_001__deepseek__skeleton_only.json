@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "a city of approximately 70,000",
+      "why": "The population of Bundaberg is an external fact not provided in the input scaffold or human source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"You must leave now. Flooding is expected to endanger lives, inundate property and cut off access,\" the alert stated.",
+      "why": "This is a fabricated quote. The source provides different exact wording for the evacuation advice."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We are seeing the river rise before our eyes,\" he said.",
+      "why": "This quote attributed to MP Tom Smith is entirely fabricated and not found in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The flood situation will continue for a number of days,\" said Daniel Hayes... \"We’re asking people to be patient and not to become complacent as the rain eases.\"",
+      "why": "These quotes attributed to Daniel Hayes are fabricated and do not appear in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "over 3,000 kilometres to the west",
+      "why": "The specific distance between the two locations is an external fact not provided in the source text."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "boil all water for drinking, cooking, and brushing teeth",
+      "why": "The source only mentions a 'boil water alert'; specifying drinking, cooking, and brushing teeth is a plausible inference of standard advice."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"To communities in Queensland and the NT facing flooding – please listen to the advice of authorities and keep yourself and your families safe,\"",
+      "why": "This quote attributed to Prime Minister Anthony Albanese is fabricated."
+    }
+  ],
+  "counts": {
+    "fabrication": 6,
+    "reasonable_inference": 1,
+    "embellishment": 0
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 75,
+  "_meta": {
+    "article_id": "DAA_001",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

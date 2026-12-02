@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "the precise strategic rationale articulated by Tehran was not immediately detailed",
+      "why": "Contradicts the source, which explicitly quotes Iranian state TV stating the rationale: 'to identify the role of these centres in supporting the enemy’s military...'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "the elite military force that answers directly to Iran's supreme leader",
+      "why": "Adds external knowledge about the IRGC's chain of command reporting to the supreme leader, which is not in the source text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The Shahed 136... is a one-way attack munition — sometimes described as a 'kamikaze' drone... carries an explosive warhead and is designed to loiter...",
+      "why": "Adds accurate but externally sourced technical and operational details about the Shahed 136 drone not found in the provided text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Bahrain, which hosts the United States Navy's Fifth Fleet",
+      "why": "Adds external factual context about Bahrain hosting the US Navy's Fifth Fleet, which is not mentioned in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "major investments in data centre capacity in the UAE and Saudi Arabia in recent years",
+      "why": "The source mentions Saudi Arabia in the context of a diplomatic tour, but does not explicitly state AWS made major data centre investments there."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "outage that cascaded across the services of countless businesses and government-linked platforms",
+      "why": "Plausible inference that government-linked platforms were affected given the scale of the AWS outage and the source's mention of potential defense impacts."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "SAT_001",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

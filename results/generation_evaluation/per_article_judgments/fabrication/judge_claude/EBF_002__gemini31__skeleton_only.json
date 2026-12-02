@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "sent profound shockwaves through the global economy",
+      "why": "Editorializing language not directly stated in sources, though the general sentiment is supported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "reflecting market panic over a protracted supply crisis",
+      "why": "Characterization as 'market panic' is editorial embellishment not directly stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The direct targeting of energy infrastructure has exponentially increased international concern",
+      "why": "'Exponentially increased' is unsupported editorializing; sources say 'intensified concerns.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "many oil tankers halting their journeys entirely to avoid being caught in the crossfire",
+      "why": "Source says tankers halted after IRGC threats; 'caught in the crossfire' is embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The sudden strangulation of this vital transit bottleneck quickly bled into global equities",
+      "why": "Colorful narration not directly from sources but not contradicted."
+    },
+    {
+      "category": "fabrication",
+      "claim": "an attack set its primary refinery ablaze",
+      "why": "Source says 'its refinery' — the word 'primary' is not in the source and could be inaccurate."
+    },
+    {
+      "category": "embellishment",
+      "claim": "shipping companies that are willing to brave the perilous waters of the Persian Gulf",
+      "why": "Dramatic language not in sources; sources just say 'extending government-backed insurance to shipping companies.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "President Lee Jae Myung's government announced an immediate cap on domestic fuel prices",
+      "why": "Source says 'for the first time in nearly 30 years'; 'immediate' is a reasonable inference but not explicitly stated."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "authorities in Dhaka are bringing forward the Eid al-Fitr holidays",
+      "why": "Source doesn't name 'Dhaka' specifically as the authority, but it's the capital, so reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "effectively shutting down large segments of public life to weather the energy shortfall",
+      "why": "Editorial characterization not directly stated in sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the global market may be forced to adapt to a reality where oil prices remain entrenched well above the $100 mark, threatening a broader, sustained global economic downturn",
+      "why": "Speculative conclusion not directly stated but a plausible inference from the sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "whether major Gulf producers will face wider, forced shutdowns",
+      "why": "Supported by Qatar energy minister's prediction in source, but framed more speculatively here."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 4,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "EBF_002",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

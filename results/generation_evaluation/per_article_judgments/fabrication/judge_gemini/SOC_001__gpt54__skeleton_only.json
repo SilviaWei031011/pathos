@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Labor argued the legislation was designed for exceptional situations rather than as a general migration tool.",
+      "why": "The source notes the law responds to rapidly changing global circumstances, but does not explicitly contrast it with a 'general migration tool'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Labor has framed that distinction as one between managing entry and processing protection claims.",
+      "why": "The text infers Labor's framing from the mechanics of the bill (preventing travel vs onshore protection), though not explicitly stated in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The government did not present the bill as a broad redesign of migration law but as an urgent response to a specific international crisis.",
+      "why": "The source mentions closing loopholes and urgent amendments for the Middle East, making this a plausible summary of the government's presentation."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "SOC_001",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

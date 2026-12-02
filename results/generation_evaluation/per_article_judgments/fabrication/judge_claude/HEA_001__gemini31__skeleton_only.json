@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The threat of losing access to federal healthcare dollars—a financial lifeline for modern medical institutions—has prompted swift compliance from providers.",
+      "why": "The source does not characterize the closures as 'swift compliance' driven by financial threat; this is editorial framing."
+    },
+    {
+      "category": "embellishment",
+      "claim": "items that advocates and medical professionals consider standard components of social transition and basic psychological well-being",
+      "why": "Source does not describe clothing/toiletries as 'standard components of social transition and basic psychological well-being'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The international body maintains that conflating the biological attributes of sex with the socially constructed roles of gender misrepresents both medical science and human sociology.",
+      "why": "Source only says WHO 'warns against conflating gender with sex'; the elaboration about 'human sociology' is added."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Because medical coding and billing systems are deeply intertwined, broad federal bans on specific hormone treatments or procedures can inadvertently flag and block other essential care.",
+      "why": "Source does not mention medical coding/billing systems as the mechanism; this explanation is invented."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the abrupt withdrawal of care could possibly lead to an increase in deaths within that vulnerable population",
+      "why": "Source quotes McCreight saying 'at worst, possibly dying'; 'increase in deaths' is a reasonable paraphrase."
+    },
+    {
+      "category": "embellishment",
+      "claim": "pitting the administration's regulatory authority against the consensus of major medical and scientific institutions",
+      "why": "Source does not explicitly frame this as administration vs. 'consensus of major medical and scientific institutions'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Dr. Mehmet Oz...cited the high costs of youth phalloplasty as a reason to cut federal payments",
+      "why": "Source says Oz 'spoke about trans youth getting phalloplasty for $150,000' but doesn't say he cited it as a reason to cut payments."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "HEA_001",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "a single infusion that permanently rewires the liver's DNA",
+      "why": "\"Rewires the liver's DNA\" is dramatic phrasing not used in source materials; the sources say \"switching off\" or \"disabling\" genes."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Both companies use tiny lipid nanoparticles to ferry the CRISPR components into liver cells",
+      "why": "The source says \"tiny particles\" but never specifies them as \"lipid nanoparticles.\" This is a specific technical claim not in the scaffold or source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Eli Lilly's expansion of Verve's research into U.S. sites will allow American patients to participate for the first time",
+      "why": "The source says initial studies were done overseas and U.S. sites are opening, so this is a reasonable inference, though not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The response to the published ANGPTL3 results illustrated just how hungry some patients are for an alternative",
+      "why": "Editorializing language (\"hungry\") not in source, though the underlying fact about patient interest is supported."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "\"What happens in people who naturally have these genes switched off gives us a real-world indication of what might happen if we deliberately do the same thing with gene editing,\" said Nissen",
+      "why": "Source paraphrases Nissen as saying naturally occurring gene loss offers a real-world indication; the generated quote is a close reconstruction but not the exact words."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "\"We need much larger and longer studies,\" he said",
+      "why": "Musunuru is described as saying this in the scaffold but no direct quote is provided; this is presented as a direct quote."
+    },
+    {
+      "category": "embellishment",
+      "claim": "those rare individuals who go through life with a silenced ANGPTL3 or PCSK9 gene and hearts that seem to benefit from it, offer a kind of existence proof",
+      "why": "\"Existence proof\" is editorial framing language not found in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "CRISPR Therapeutics' planned next-stage trial is expected to enroll more participants and provide more systematic safety data",
+      "why": "Source says a next-step study is planned but doesn't explicitly say it will enroll more participants or provide more systematic safety data, though this is a natural inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 4,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "HEA_005",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

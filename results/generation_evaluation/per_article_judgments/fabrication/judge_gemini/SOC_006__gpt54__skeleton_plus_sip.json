@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "Wilders' asylum proposal has also run into a legal challenge.",
+      "why": "The source mentions a legal analysis by the Dutch Order of Lawyers stating the proposal breaches treaties, rather than a formal legal challenge in court."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a proposal that has energized supporters",
+      "why": "The source does not explicitly state that the proposal has energized supporters, though it is a plausible narrative addition for a campaign pledge."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the Dutch case is especially closely watched",
+      "why": "The source notes the Dutch election echoes wider European debates, but does not state it is being 'especially closely watched' internationally."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "SOC_006",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

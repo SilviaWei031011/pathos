@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "having twice resigned from Tony Blair's cabinet",
+      "why": "The source says 'previous sackings from government', not resignations. The scaffold says 'earlier removals from government'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The strategic calculation was that Mandelson possessed the political gravity required to engage effectively with figures such as Mike Waltz",
+      "why": "The source mentions Karen Pierce's call with Waltz but doesn't say Mandelson was appointed specifically to engage with Waltz."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the transcript of a fact-finding call",
+      "why": "The source describes it as a 'fact-finding call' with recorded notes, not a 'transcript'. Calling it a transcript is unsupported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The sudden dismissal triggered an immediate internal review and a scramble to manage the ensuing diplomatic and financial fallout",
+      "why": "The source doesn't describe an 'immediate internal review' or 'scramble'; this is narrative embellishment."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the fact-finding call that took place on 12 September 2025, following Mandelson's dismissal",
+      "why": "The source says the call was 'the day after Lord Mandelson's sacking on September 11, 2025', making the call on Sept 12. This matches the scaffold but the article says 'following' dismissal which is correct. However, the sacking date is Sept 11 per the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "provides concrete evidence of the depth of Mandelson's historical ties to Epstein, validating the very warnings that Starmer's government chose to overlook",
+      "why": "Editorial characterization not directly supported by the source documents as described."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the vetting exchange that could shed further light on exactly who approved the decision to bypass the reputational warnings",
+      "why": "The source says the missing vetting exchange involved questions McSweeney asked Mandelson about Epstein ties, not about who approved bypassing warnings."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the full extent of the civil service's internal correspondence regarding the approval process remains obscured by the current redactions and omissions",
+      "why": "The source mentions missing documents and future releases but doesn't specifically reference 'redactions'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "an administration that bypassed explicit internal warnings in pursuit of political expediency, only to face a costly, highly public diplomatic collapse",
+      "why": "Editorial/opinion framing not directly stated in the source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "As the government prepared to replace Karen Pierce, the outgoing UK ambassador to the United States",
+      "why": "The source identifies Pierce as 'former ambassador' but doesn't explicitly say Mandelson was her direct replacement."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 25,
+  "_meta": {
+    "article_id": "POL_009",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "The initiative, named to signify that time is running out...",
+      "why": "The source mentions the campaign warned the system was 'counting down to doomsday,' making the explanation of the name 'Five to Twelve' a logical inference."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The intelligence windfall from the Sky ECC breach... flooded the Belgian justice system with a staggering caseload.",
+      "why": "The source notes the system is at a 'breaking point' and mentions 1,206 convictions and 5,000 suspects from Sky ECC, making this a plausible connection."
+    },
+    {
+      "category": "embellishment",
+      "claim": "...frequently coordinated by cartel figures operating out of safe havens such as Dubai.",
+      "why": "The source mentions the criminal organization stretched 'from Dubai to South America,' but does not explicitly label Dubai as a 'safe haven' for cartel figures."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "CLJ_002",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

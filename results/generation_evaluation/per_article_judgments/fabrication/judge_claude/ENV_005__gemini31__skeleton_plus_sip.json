@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "amounting to 6 million homes",
+      "why": "The article states 60 million households use gas; 1 in 10 = 6 million. This is a correct calculation but not explicitly stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The sheer volume of U.S. traffic—illustrated by a July 30, 2025, file photo showing vehicles crowding a highway in Cincinnati, Ohio—demonstrates the scale of the opportunity.",
+      "why": "The photo is referenced in the scaffold but 'crowding' and 'demonstrates the scale of the opportunity' are embellishments not in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The simplicity of this swap was captured in a June 12, 2024, file photo showing a man eating a chicken wing at a barbecue restaurant in Cincinnati.",
+      "why": "Editorial framing ('simplicity of this swap was captured') is embellishment; the photo exists in the scaffold but this narration is added."
+    },
+    {
+      "category": "embellishment",
+      "claim": "By purchasing used clothing, consumers can bypass these production emissions entirely.",
+      "why": "The claim that secondhand buying bypasses emissions 'entirely' is an embellishment; sources don't make this absolute claim."
+    },
+    {
+      "category": "embellishment",
+      "claim": "showed shopper Miranda Lewin doing exactly that, browsing for clothes at Pib's Exchange",
+      "why": "The scaffold says she 'appears in image illustrating secondhand clothing shopping'; 'doing exactly that' is editorial narration."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a minority of Americans could collectively prevent hundreds of billions of pounds of greenhouse gases from warming the planet each year",
+      "why": "The total across all four categories sums to ~200.5 billion lbs; 'hundreds of billions' slightly overstates the combined figure."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 5
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "ENV_005",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

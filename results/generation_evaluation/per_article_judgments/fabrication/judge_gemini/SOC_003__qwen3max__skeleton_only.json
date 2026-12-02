@@ -1,0 +1,98 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Keahi now lives in one of the temporary modular units at Kilohana",
+      "why": "The source states Keahi rents an apartment through FEMA, not a modular unit at Kilohana."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We’re just trying to survive day to day,” Keahi said. “If FEMA leaves, I don’t know where we’ll go. There’s nowhere to rent.”",
+      "why": "This is a fabricated quote not found in the source text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "most of them renters with no insurance or savings to fall back on.",
+      "why": "The source notes they were renters but does not mention their insurance or savings status."
+    },
+    {
+      "category": "fabrication",
+      "claim": "with fewer than 100 homes rebuilt in Lahaina",
+      "why": "The source explicitly states that 109 residential construction projects have been completed."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Recovery is not linear, and in this case, it’s been exceptionally slow,” said James Barros...",
+      "why": "This is a fabricated quote not found in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“No decision has been made,” he [Daniel Llargues] said. “But if the program ends as currently scheduled...",
+      "why": "Fabricated quote. The source attributes the program ending details to an agency notice, not a direct quote from Llargues."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“These families have already endured unimaginable trauma,” she [Nicole Huguenin] said...",
+      "why": "This is a fabricated quote not found in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "FEMA-supported modular units like Kilohana and Ka La’i Ola",
+      "why": "The source states Ka La'i Ola was created through a state-philanthropic partnership, not FEMA."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We’re exploring every option to prevent people from being pushed onto the streets,” she [Laksmi Abraham] said.",
+      "why": "This is a fabricated quote not found in the source text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "exacerbated by decades of tourism-driven development and underinvestment in affordable units.",
+      "why": "Adds historical framing about decades of underinvestment not explicitly detailed in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Former President Donald Trump, a leading contender in the 2024 presidential race...",
+      "why": "Anachronistic; the article is set in 2026 and the source refers to the 'Trump administration' making the decision."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Administrator Deanne Criswell has not publicly commented...",
+      "why": "Deanne Criswell is an invented named entity not present in the provided source or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "agency guidelines allow for extensions when “recovery milestones have not been met due to circumstances beyond the applicant’s control”",
+      "why": "Fabricated quote and guideline not found in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“But ‘transitional’ assumes there’s something to transition to,” he [Kimo Carvalho] said...",
+      "why": "This is a fabricated quote not found in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "She [Keahi] recently enrolled in a job training program...",
+      "why": "The source states Keahi is a program deputy at a nonprofit, not enrolled in a job training program."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“This unit is all we have,” she said. “If they take it away, what’s left?”",
+      "why": "This is a fabricated quote not found in the source text."
+    }
+  ],
+  "counts": {
+    "fabrication": 14,
+    "reasonable_inference": 0,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 90,
+  "_meta": {
+    "article_id": "SOC_003",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

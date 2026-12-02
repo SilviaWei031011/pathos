@@ -1,0 +1,83 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Blue Mountains, New South Wales — June 2024",
+      "why": "The date 'June 2024' is not supported by any source material; the specific month and year are invented."
+    },
+    {
+      "category": "embellishment",
+      "claim": "capping weeks of mounting opposition from environmental advocates",
+      "why": "The sources do not mention 'weeks of mounting opposition'; the timeline of opposition is not specified."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "following decades of campaigning to protect its unique pagoda rock formations",
+      "why": "The source mentions pagoda landforms and the 2022 declaration but doesn't explicitly say 'decades of campaigning.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Calling these cabins 'bush camps' is misleading,\" Muir said. \"Eighteen twin cabins—that's 36 beds—in a pristine conservation area? That's a resort.\"",
+      "why": "This specific quote with '36 beds' calculation is not in the source; Muir's actual words differ from this fabricated quote."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a boutique ecotourism company that specializes in high-end guided experiences in remote natural settings",
+      "why": "The source does not describe Wild Bush Luxury's specialization or characterize it as 'boutique.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Many national parks in Australia are underfunded,\" Mitchell said. \"Well-managed, low-impact tourism can generate revenue, create jobs, and even fund on-ground conservation work.\"",
+      "why": "This is a fabricated composite quote; Mitchell's actual words differ, and 'create jobs' and 'on-ground conservation work' are from other sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a partnership between traditional owners, government, and tourism operators",
+      "why": "The source mentions the Larapinta trail celebrating traditional owners but doesn't explicitly describe it as a three-way partnership."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"But in recent years, there's been a shift toward granting private operators exclusive rights to build lodges, tracks, and other infrastructure—often with public subsidies—and restricting access to paying guests.\"",
+      "why": "This is a fabricated composite quote attributed to Buckley; his actual words in the source are different."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"These are public lands, held in trust for all Australians,\" Brown said. \"Turning them into private playgrounds for the wealthy compromises their integrity and sets a precedent we'll come to regret.\"",
+      "why": "This quote is fabricated; Brown's actual quotes in the source are quite different from this."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"You're creating two-tier access: one for those who can afford thousands of dollars, and another for everyone else,\" he said.",
+      "why": "This quote attributed to Buckley is fabricated; the source does not contain these words."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Not everyone has the experience, confidence, or physical capacity to undertake demanding self-supported walks,\" Lynch said. \"Our model allows more people to experience wilderness safely and respectfully.\"",
+      "why": "This is a fabricated quote; Lynch's actual words in the source differ, and 'safely and respectfully' is invented."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "And once you allow this here, what stops similar developments elsewhere?",
+      "why": "Paraphrases Muir's argument from the source but presented as a direct quote with invented wording."
+    },
+    {
+      "category": "embellishment",
+      "claim": "raising urgent questions about equity, access, and the soul of Australia's wild places",
+      "why": "Editorializing language ('soul of Australia's wild places') not found in source material."
+    }
+  ],
+  "counts": {
+    "fabrication": 7,
+    "reasonable_inference": 3,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 52,
+  "_meta": {
+    "article_id": "ENV_003",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

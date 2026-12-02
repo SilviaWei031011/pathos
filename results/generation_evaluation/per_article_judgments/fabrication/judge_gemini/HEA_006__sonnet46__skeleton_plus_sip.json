@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "the most common serious heart-rhythm disorder in the United States",
+      "why": "The source texts describe A-fib as \"a common heart-rhythm disorder,\" but do not state it is the \"most common serious\" one."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For someone whose career depends on precision and focus, the physical toll is difficult to ignore.",
+      "why": "Adds narrative flavor about Moore's career as a radiologist requiring precision and focus, which is unsupported by the text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "may initially seem like stress or anxiety rather than a cardiac event.",
+      "why": "The source texts do not mention that A-fib symptoms can be mistaken for stress or anxiety."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a distinction he said matters as misinformation about the vaccines continues to circulate.",
+      "why": "Falsely attributes a statement about circulating vaccine misinformation to Dr. Joglar, which is not in the provided text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "risk factors such as obesity, diabetes, and hypertension remain widespread",
+      "why": "Obesity is not mentioned as a risk factor in the provided source texts."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 0,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "HEA_006",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

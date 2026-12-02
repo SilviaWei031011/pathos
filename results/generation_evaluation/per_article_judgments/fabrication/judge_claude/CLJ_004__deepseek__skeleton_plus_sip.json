@@ -1,0 +1,83 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"We are in the presence of a set of clues that do not make proof,\" he told the court",
+      "why": "This quote attributed to Bosselut is not found in the source article or scaffold. The scaffold only contains his quote about entrusting the work of her life."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Prosecutor Stéphane Madoz-Blanchet argued that \"public funds were steadily diverted through a concealed system directed by Marine Le Pen\"",
+      "why": "This is a fabricated paraphrase/quote. The actual quote was about money \"siphoned off drop by drop until it formed a river\" and \"a system\" led by Le Pen."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the party itself, which faces a financial penalty",
+      "why": "The sources say the party was convicted and is appealing, but do not specifically mention a financial penalty for the party."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a judicial finale that now enters a tense three-month pause",
+      "why": "Characterizing it as 'tense' and 'three-month pause' is narrative embellishment not directly stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The European Parliament, which has since tightened its rules, was the unwitting financier",
+      "why": "No source mentions the European Parliament tightening its rules since the case."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Any ban from elected office would apply to all levels, from municipal to national",
+      "why": "This specific claim about the scope of the ban is not stated in the source article or scaffold."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Le Pen could still attempt a final appeal to the Court of Cassation, France's highest court for judicial matters",
+      "why": "Not stated in sources, though it is a factual aspect of the French legal system; a plausible inference from the rehearing right mentioned."
+    },
+    {
+      "category": "embellishment",
+      "claim": "such a process would likely extend deep into 2026, perilously close to the presidential election campaign, creating prolonged uncertainty",
+      "why": "Speculative timeline not supported by sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the political world is left in a state of suspended animation",
+      "why": "Narrative embellishment not in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "catalyze a generational shift within France's most powerful opposition force",
+      "why": "Editorial characterization not supported by sources."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Nothing was hidden,\" she has asserted",
+      "why": "The actual quote is \"We have never concealed anything.\" This is presented as a direct quote but is not the actual wording."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "her third presidential bid",
+      "why": "Sources mention two runoffs (2017, 2022) and a potential 2027 run, making this a reasonable inference, though not explicitly called her 'third bid.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "Jordan Bardella, the 30-year-old National Rally president",
+      "why": "Sources call Bardella Le Pen's 'protege' but do not identify him as 'National Rally president.'"
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 3,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 42,
+  "_meta": {
+    "article_id": "CLJ_004",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

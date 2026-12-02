@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "The disruption, which began last week",
+      "why": "Neither the scaffold nor the source article specifies when the disruption began; 'last week' is invented."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The guidance hasn't changed from last year or the year before that,\" one adviser noted",
+      "why": "This quote is fabricated; no such quote or unnamed adviser appears in the source or scaffold."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "If they are under age 59½, such a move could trigger taxes and a possible 10% early-withdrawal penalty",
+      "why": "The age threshold 59½ is standard tax knowledge but is not stated in the source or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the market's most severe energy shock in years",
+      "why": "Characterization not directly stated in source materials, though implied by the price levels cited."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a theater of whiplash-inducing swings",
+      "why": "Colorful narration not in the source, though consistent with described volatility."
+    },
+    {
+      "category": "embellishment",
+      "claim": "forcing a frantic scramble for alternative supplies and reserves",
+      "why": "Not mentioned in source or scaffold; speculative embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The current crisis echoes, but potentially surpasses, past shocks",
+      "why": "The source does not claim this crisis potentially surpasses past shocks."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the patience of investors worldwide is becoming a strategic resource as critical as the crude now trapped behind a war zone",
+      "why": "Editorial flourish not in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The volatility emanating from the Persian Gulf is a stark reminder of the interconnectedness of global security and financial stability",
+      "why": "Editorial commentary not present in source or scaffold."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Financial professionals are overwhelmingly advocating for the former",
+      "why": "Source says 'many professional investors and strategists'; 'overwhelmingly' is a slight overstatement but reasonable."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 28,
+  "_meta": {
+    "article_id": "EBF_004",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

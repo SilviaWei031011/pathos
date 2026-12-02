@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "coastal town of La Teste-de-Buch and the inland village of Landiras",
+      "why": "Adds specific geographic descriptors (coastal town, inland village) that are accurate world knowledge but not provided in the source text."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "with the latest figures on Monday showing more than 16,000 residents and holidaymakers displaced",
+      "why": "The source mentions 16,000 evacuees and forecasts for Monday; the generation infers the timeline to frame the 16,000 figure as Monday's latest update."
+    },
+    {
+      "category": "embellishment",
+      "claim": "scant rainfall, even small sparks have been enough to ignite fast-moving fires that leap across firebreaks",
+      "why": "Adds dramatic, specific details about fire behavior and ignition sources that are not mentioned in the provided text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "rugged terrain and strong winds have complicated efforts to contain the flames",
+      "why": "Introduces specific topographical and meteorological challenges in Morocco that are not supported by the source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "destabilising the glaciers and permafrost that normally hold the mountain's flanks together",
+      "why": "Plausibly infers the geological mechanism behind the Mont Blanc rockfalls caused by exceptional climatic conditions."
+    },
+    {
+      "category": "embellishment",
+      "claim": "whether by lightning, sparks from machinery, discarded cigarettes or arson",
+      "why": "Lists hypothetical causes for the wildfires that are not referenced in the source text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Hot winds carry embers over long distances, while low overnight humidity prevents the temporary reprieves",
+      "why": "Adds specific meteorological mechanics regarding fire spread and overnight firefighting conditions not found in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 5
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "DAA_010",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "In 2005, former Home Secretary Charles Clarke championed a similar initiative",
+      "why": "The source article does not specify 2005; it mentions 2006 for SOCA. The Clarke merger attempt date is not given as 2005."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Clarke argued that smaller constabularies were fundamentally ill-equipped to handle major investigations and cross-border crime, proposing a reduction to a similar number of 'strategic forces.'",
+      "why": "Source says Clarke wanted to scrap more than 20 forces; it doesn't say he proposed reducing to 'a similar number' (~dozen) or use 'strategic forces' term."
+    },
+    {
+      "category": "embellishment",
+      "claim": "rampant phone theft",
+      "why": "Source mentions phone theft but does not describe it as 'rampant'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a patchwork system that has remained largely unchanged for decades",
+      "why": "Source says policing was founded two centuries ago but doesn't specifically say the 43-force structure has been unchanged for decades."
+    },
+    {
+      "category": "embellishment",
+      "claim": "epidemic levels of shoplifting",
+      "why": "Source quotes 'epidemic of everyday crime' generally, not 'epidemic levels of shoplifting' specifically."
+    },
+    {
+      "category": "embellishment",
+      "claim": "unprecedented powers to directly intervene in local policing",
+      "why": "The word 'unprecedented' is not supported by the source; the source describes the powers but doesn't characterize them as unprecedented."
+    },
+    {
+      "category": "embellishment",
+      "claim": "critics warn that the disruption of a massive reorganization could paralyze forces just when the public needs them most",
+      "why": "Source does not contain this specific warning about paralysis of forces."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Transitioning the Met's national counter-terrorism remit into a standalone national agency would represent a historic shift in the distribution of British law enforcement power",
+      "why": "Reasonable inference from the source's description of the merger, though 'historic shift' language is editorial."
+    },
+    {
+      "category": "embellishment",
+      "claim": "inviting feedback from local leaders, police chiefs, and community representatives",
+      "why": "Source mentions consultation but doesn't specify these particular groups being invited."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "will only accelerate the exodus of experienced personnel",
+      "why": "Plausible inference from Federation's complaints about resignations and lack of industrial rights, but not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "effectively taking over management and operational direction until performance improves",
+      "why": "Source says 'send crack teams into forces that are failing' but doesn't describe full management takeover."
+    },
+    {
+      "category": "fabrication",
+      "claim": "those plans were ultimately abandoned following fierce pushback from local authorities and political disputes",
+      "why": "Source says 'objections from some forces, opposition politicians' — not specifically 'local authorities and political disputes'."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 2,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 28,
+  "_meta": {
+    "article_id": "CLJ_009",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

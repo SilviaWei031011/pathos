@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Payal Arora, a researcher of digital cultures based at Erasmus University Rotterdam",
+      "why": "The source article says she is 'Amsterdam-based'; Erasmus University Rotterdam is not mentioned anywhere in the sources."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"I just list out the ingredients I have in my pantry, and it gives me a recipe,\" she explained.",
+      "why": "This is a fabricated quote. The source article quotes her differently about pinning a tabular meal plan to the fridge."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Once you put this information into a chatbot, it becomes part of the training data for the model,\" he explained. \"The question is, how do you get it out?\"",
+      "why": "Fabricated quote. Singh's actual quote discusses pulling information back out of a trained model but is worded differently."
+    },
+    {
+      "category": "embellishment",
+      "claim": "religious dietary restrictions, or regional ingredient availability",
+      "why": "Religious dietary restrictions and regional ingredient availability are not specifically mentioned in the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a quiet revolution is unfolding in the domestic sphere",
+      "why": "Narrative embellishment not stated in the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "This emerging trend... highlights both the rapid adoption of AI in India and its complex entanglements with culture, privacy, and gender roles",
+      "why": "Editorializing language not directly from the sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a real-world pressure point for millions of women",
+      "why": "The sources don't quantify 'millions'; this is an inference from India's large urban population."
+    },
+    {
+      "category": "embellishment",
+      "claim": "they are pioneering a new domain of human-computer interaction—one centered on the household rather than the office",
+      "why": "Narrative framing not present in the sources."
+    },
+    {
+      "category": "fabrication",
+      "claim": "which came into effect in 2023",
+      "why": "The DPDPA was enacted in 2023 but its implementation/rules were not fully in effect; the source says '2023' law but not 'came into effect.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The effectiveness of the 'right to erasure' in the context of massive AI training datasets remains a major unresolved question",
+      "why": "Reasonable inference from Singh's quote about pulling information out of trained models."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 42,
+  "_meta": {
+    "article_id": "SAT_010",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

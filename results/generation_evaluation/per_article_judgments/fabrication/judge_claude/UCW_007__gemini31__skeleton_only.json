@@ -1,0 +1,93 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "to hammer out the architecture of a postwar reality",
+      "why": "Dramatic framing not directly stated in sources, though not contradicted."
+    },
+    {
+      "category": "embellishment",
+      "claim": "transition abstract promises of support into concrete, operational plans that could be immediately activated should the fighting stop",
+      "why": "Characterization not directly stated in sources; embellishes the nature of the meeting's objective."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "These measures are viewed as critical to ensuring that a ceasefire does not merely serve as a tactical pause for Russian President Vladimir Putin to reconstitute his forces for a future offensive",
+      "why": "Plausible inference from the deterrence language, but not explicitly stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a massive force that would serve as the primary bulwark against future Russian incursions",
+      "why": "Editorializing language; sources say 'first line of defense and deterrence' but not 'bulwark' or 'massive force.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "facilitating rapid resupply, equipment maintenance, and training",
+      "why": "Sources mention protected facilities for weapons/equipment and training, but 'rapid resupply' and 'equipment maintenance' are inferred."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Starmer and Macron have been central to pushing these robust European security commitments",
+      "why": "Sources show their involvement but don't characterize them as 'central to pushing' commitments."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "which would place American oversight at the center of verifying compliance with any future peace deal",
+      "why": "Sources say U.S.-led ceasefire monitoring; 'verifying compliance' is a reasonable inference but not explicitly stated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "exact force sizes from partner nations and the specific legal mechanisms of the guarantees, were not publicly disclosed",
+      "why": "Sources say size of supporting forces not made public; 'specific legal mechanisms' is fabricated detail not in sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a process that could face domestic political obstacles in various capitals",
+      "why": "Not stated in sources but a plausible editorial inference about ratification."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the plans discussed in Paris represent a unilateral allied strategy",
+      "why": "Characterizing as 'unilateral' is editorial framing not in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "highlighting the complex transatlantic dynamics and territorial sensitivities that European leaders are currently navigating alongside the war in Eastern Europe",
+      "why": "Editorial commentary not present in sources."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a series of coordinated drone strikes",
+      "why": "Sources describe separate strikes; the word 'coordinated' is not used and may misrepresent the nature of the attacks."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the sustained secondary explosions suggest significant destruction of stored munitions",
+      "why": "Sources say explosions lasted hours; 'significant destruction of stored munitions' is inferred, not stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "determined to build a fortress state capable of deterring a repeat of the invasion",
+      "why": "'Fortress state' is dramatic editorializing not in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "signaling that until a settlement is reached, the conflict will continue to exact a heavy toll on Russian soil",
+      "why": "Editorial interpretation not stated in sources."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 5,
+    "embellishment": 8
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "UCW_007",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“It seemed like something was going on,” Stew said, describing his reasoning.",
+      "why": "This quote is completely invented; neither the scaffold nor the source article contains this statement."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“What we’ve seen is the expansion of gambling on almost anything,” said Craig Holman... “And some of the most disturbing [markets] are tied to the possible death of a head of state.”",
+      "why": "The article turns a paraphrase from the scaffold into a fabricated direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The question is not whether gambling should exist,” said Ben Schiffrin... “It’s that if it is gambling, it should be regulated as gambling by the states.”",
+      "why": "The article turns a paraphrase from the scaffold into a fabricated direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "criticizing state actions as “overly aggressive.”",
+      "why": "The article puts the scaffold's paraphrase ('overly aggressive') in quotation marks, fabricating a direct quote. The source uses 'overzealous'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“US-regulated entities could not offer a market that settles directly on a person’s death,” the company said",
+      "why": "The article turns a paraphrase from the scaffold into a fabricated direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“They’ve hidden the rule,” he said... “Calling it contract trading doesn’t change the fact that it’s still betting.”",
+      "why": "The article turns a paraphrase from the scaffold into fabricated direct quotes."
+    },
+    {
+      "category": "embellishment",
+      "claim": "noting that given Khamenei’s age and position... most involving his death.",
+      "why": "The source and scaffold do not mention Khamenei's age and position as part of Stew's reasoning, though it adds plausible flavor."
+    }
+  ],
+  "counts": {
+    "fabrication": 6,
+    "reasonable_inference": 0,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 60,
+  "_meta": {
+    "article_id": "EBF_009",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

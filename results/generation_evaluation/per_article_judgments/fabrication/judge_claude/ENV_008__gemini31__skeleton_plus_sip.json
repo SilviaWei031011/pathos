@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Massive fires at major oil storage and refining facilities around Tehran have blanketed the Iranian capital in toxic smoke",
+      "why": "\"Toxic smoke\" is an embellishment; sources say smoke/pollution but don't use the word \"toxic\" as a descriptor for the smoke itself."
+    },
+    {
+      "category": "embellishment",
+      "claim": "emergency workers inspecting a devastated landscape of burned oil tankers",
+      "why": "\"Devastated landscape\" is narrative embellishment not found in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the environmental hazard took a visible and alarming turn",
+      "why": "Editorializing language not present in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "highlighting the physical exhaustion caused by the deteriorating air quality",
+      "why": "The resident said she was tired; attributing it specifically to air quality is an inference (she mentioned smoke but source doesn't explicitly link fatigue to air quality)."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the crisis stems from a broader wave of US-Israeli attacks",
+      "why": "\"Broader wave\" is narrative framing not in the source, though the underlying facts are supported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a hazardous cocktail of sulphur oxides, nitrogen oxides, harmful hydrocarbons, metallic compounds, and unburned oil droplets",
+      "why": "\"Hazardous cocktail\" is embellishment; the source lists these chemicals without that characterization."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "such as a catastrophic refinery explosion",
+      "why": "Source says \"a very, very severe industrial accident where an entire refinery explodes\" — \"catastrophic\" is a slight paraphrase/inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "posing a lingering threat to the millions of residents in Tehran long after the fires...are finally extinguished",
+      "why": "Narrative embellishment; source discusses re-entrainment but doesn't frame it as \"lingering threat long after fires extinguished.\""
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "mitigating the immediate human exposure to such massive chemical fires",
+      "why": "The source says oil field sites are \"quite far out in the countryside\" — \"mitigating immediate human exposure\" is a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "thick plumes of smoke continued to drift across Tehran",
+      "why": "\"Thick\" is not specified in the source; source says smoke plumes drifted across Tehran."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "These toxic substances can contaminate local waterways",
+      "why": "Source says \"rivers and other waterways\" — \"local\" is a minor inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 4,
+    "embellishment": 7
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "ENV_008",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

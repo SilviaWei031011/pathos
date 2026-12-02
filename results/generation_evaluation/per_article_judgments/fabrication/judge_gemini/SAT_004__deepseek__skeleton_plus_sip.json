@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"The etiquette of digital communication is exactly the same as the etiquette of any other communication,\" said Rupert Wesson... \"It’s about being considerate to the people who are receiving your messages.\"",
+      "why": "The author invented direct quotes for Wesson that do not appear in the source material, which only paraphrases these concepts."
+    },
+    {
+      "category": "embellishment",
+      "claim": "What was once coordinated through phone trees...",
+      "why": "The source mentions using the phone, but \"phone trees\" is an added narrative detail."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Before you post, think about the nature of the group,\" Wesson advised.",
+      "why": "This is a fabricated direct quote attributed to Wesson; the source does not contain this exact phrasing."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Lurk, as it were, for a little while,\" he suggested",
+      "why": "This is another fabricated direct quote attributed to Wesson that does not exist in the source text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "say, three people planning dinner",
+      "why": "The source mentions a group of three, but \"planning dinner\" is an added flavor detail."
+    },
+    {
+      "category": "embellishment",
+      "claim": "replying to every message with \"thanks\" or \"got it\"",
+      "why": "The source mentions replying with \"thanks,\" but \"got it\" is an added detail not present in the original text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The golden rule is, if you wouldn’t say it in the office environment, then don’t put it on a work chat,\" Wesson said.",
+      "why": "This is a completely fabricated direct quote attributed to Wesson."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 0,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 45,
+  "_meta": {
+    "article_id": "SAT_004",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

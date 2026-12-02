@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Congressman Wesley Hunt",
+      "why": "The scaffold and source describe Wesley Hunt as a 'Republican Senate primary candidate' but do not call him a congressman."
+    },
+    {
+      "category": "embellishment",
+      "claim": "told reporters that people had privately confided they were not Democrats",
+      "why": "Source says Talarico said this to supporters while campaigning, not specifically 'told reporters'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The primary outcome renewed questions — ones that the reporting materials note remain unresolved",
+      "why": "Meta-reference to 'reporting materials' is an editorial framing choice not in the source, though the underlying claim is supported."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "CBS did not publicly confirm that explanation",
+      "why": "The source and scaffold say CBS's side was not provided, but the article doesn't explicitly say CBS didn't confirm; this is a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "His campaign was not without turbulence",
+      "why": "Narrative flavor not directly stated in source but consistent with the facts presented."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Crockett disputed the account",
+      "why": "Source says Crockett called the reporter 'a top-notch hater' and then tried to 'deny it'; scaffold says 'disputing the account'. Generated article omits the insult and simplifies."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a fact that Paxton's campaign has sought to use against him",
+      "why": "Not explicitly stated in source or scaffold, but a plausible inference from the competitive dynamic described."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a figure that strategists in both parties will be watching closely",
+      "why": "Speculative editorial framing not in the source material."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "POL_003",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

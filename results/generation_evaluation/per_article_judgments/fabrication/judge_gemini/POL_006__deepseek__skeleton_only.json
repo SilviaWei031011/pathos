@@ -1,0 +1,83 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“We are going to take this time to make the case to the American people... The House did its work. Now it’s time for the Senate to have this debate, and for every senator to be on the record.”",
+      "why": "This quote attributed to John Thune is fabricated. The source only quotes him saying the debate will 'put Democrats on the record'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We need this bill. It’s about the integrity of our elections... Any Republican who isn’t willing to fight for it shouldn’t expect a fight from me.”",
+      "why": "This quote attributed to Donald Trump is entirely fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The president has made his priorities clear... This is about responding to the concerns of millions of Americans about election security.”",
+      "why": "This quote attributed to Mike Lee is fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“This isn’t about security; it’s about suppression... It will make it harder for millions of Americans to vote...”",
+      "why": "This quote attributed to Chuck Schumer is fabricated, improperly converting the source's background prose into a direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The Department of Homeland Security... has repeatedly stated that the 2024 election was 'the most secure in American history'",
+      "why": "This statement and the reference to the 2024 election are fabricated and not present in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We’re going to put a spotlight on this, and on who stands where,” a senior Republican aide said.",
+      "why": "Both the quote and the anonymous senior Republican aide are fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Murkowski cited concerns about the bill’s impact on voting access in remote Alaskan communities.",
+      "why": "The source notes Murkowski voted against opening debate but does not provide this specific rationale."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Its core provisions include... limitations on mail-in balloting.",
+      "why": "The source states Trump wants a ban on mail-in ballots added to the bill, not that it is already a core provision."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Trump has made election integrity a central plank of his post-presidency",
+      "why": "This contradicts the scaffold and source, which explicitly identify Donald Trump as the current President."
+    },
+    {
+      "category": "fabrication",
+      "claim": "reiterating his unfounded claims of widespread fraud in the 2024 election.",
+      "why": "The source does not mention the 2024 election or claims of fraud specific to it."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Many have expressed reservations about the bill’s specific provisions... but few are willing to openly defy Trump",
+      "why": "A plausible inference given the GOP's lack of votes and their decision to hold a show debate to appease Trump."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "several other Republicans who are skeptical of the bill voted to begin debate, viewing it as a concession to the president",
+      "why": "A plausible inference explaining why only Murkowski voted no despite broader GOP skepticism."
+    },
+    {
+      "category": "embellishment",
+      "claim": "plunged the Senate into a procedural marathon",
+      "why": "Flavorful narration describing the extended debate."
+    }
+  ],
+  "counts": {
+    "fabrication": 10,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "POL_006",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

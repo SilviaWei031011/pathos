@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "he is expected to face intense, polarized questioning",
+      "why": "The article infers the nature of questioning; the source doesn't describe the hearing's expected tone in these terms."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Democrats, including Richard Blumenthal of Connecticut and Brian Schatz of Hawaii, are likely to press the nominee on how he plans to adjust the department's immigration enforcement practices and whether he will hold federal officers accountable for the deaths in Minneapolis",
+      "why": "Source quotes Blumenthal and Schatz criticizing policy, but doesn't say they will specifically press on Minneapolis accountability."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Republicans like Sen. John Kennedy of Louisiana will be weighing Mullin's commitment to executing the administration's border priorities and maintaining the pace of the large-scale deportation effort",
+      "why": "Kennedy discussed auditing DHS, not specifically weighing commitment to deportation pace."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Observers and former officials are closely monitoring the transition, noting the unprecedented combination of operational and political pressures",
+      "why": "The word 'unprecedented' and 'closely monitoring' are editorial embellishments not stated in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "severe limits on the use of masks by federal officers",
+      "why": "Source says Democrats want 'a ban on masks,' not merely 'severe limits.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "leaving the agency in a state of administrative paralysis",
+      "why": "Source says the council is behind schedule but doesn't characterize FEMA as in 'administrative paralysis.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Lawmakers anticipate that Mullin will attempt to leverage his Capitol Hill relationships to break the funding impasse without conceding to the Democrats' operational demands for ICE",
+      "why": "Source says Republicans hope Mullin will improve relations; 'without conceding' is an inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The deaths of the two demonstrators instantly intensified nationwide demands for a fundamental overhaul",
+      "why": "'Instantly' and 'nationwide' are embellishments; source says 'sparked calls for reform' without those qualifiers."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The central question for analysts is whether Mullin has the administrative capacity to manage the massive deportation apparatus while simultaneously de-escalating the public and political outrage",
+      "why": "This frames Sandweg and Labowitz's concerns more broadly than their actual quotes support."
+    },
+    {
+      "category": "embellishment",
+      "claim": "stalled construction, vulnerable infrastructure, and prolonged recovery timelines for disaster victims",
+      "why": "Source mentions delayed funding but doesn't specifically describe stalled construction or vulnerable infrastructure."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 4,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "POL_007",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

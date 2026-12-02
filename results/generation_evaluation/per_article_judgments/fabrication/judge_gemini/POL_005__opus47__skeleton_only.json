@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "opened the state's first competitive Senate primary in decades",
+      "why": "The source texts state the primary was competitive but do not claim it was the first competitive Senate primary in decades."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Krishnamoorthi and Kelly each making the case that their records in Washington made them better prepared for the Senate than a lieutenant governor",
+      "why": "The provided text does not mention Kelly debating or either candidate arguing their Washington records made them better prepared than Stratton."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a figure consistent with historical patterns for Illinois primaries",
+      "why": "The source notes that statewide turnout was the lowest in over five decades, which contradicts the claim that turnout was consistent with historical patterns."
+    },
+    {
+      "category": "embellishment",
+      "claim": "signaling that she intends to nationalize the general election and lean into her party's core messaging on federal issues.",
+      "why": "Plausible narrative flavor based on her pledge to fight Trump, but not explicitly stated in the source texts."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Stratton's alliance with Pritzker, her Chicago base and her ability to consolidate key Democratic constituencies proved decisive.",
+      "why": "Adds narrative summary about what proved decisive that is not explicitly detailed in the source texts."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Cook County, home to Chicago and a Democratic stronghold, played its customary outsized role in shaping the statewide Democratic ballot.",
+      "why": "Adds political commentary about Cook County's historical role that is not mentioned in the source texts."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a state that has been reliably blue in federal races for years",
+      "why": "Inferred from the source stating Illinois last had a Republican in the Senate a decade ago."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "pitting a prominent North Shore progressive against a GOP challenger in a district that has leaned Democratic.",
+      "why": "Inferred from Biss being the Evanston mayor and asking if they will \"double down on our progressive values.\""
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a matchup that revives a familiar name in suburban Chicago politics.",
+      "why": "Inferred from Melissa Bean being a former U.S. Representative running in a suburban district."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 3,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "POL_005",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

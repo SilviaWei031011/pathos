@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "increasing fiber intake by eating whole foods. Furthermore, experts highlighted the simple but effective habit of eating more slowly, a basic practice that can contribute to better overall digestion and health.",
+      "why": "The source says 'eat slower' but does not specifically link it to 'better overall digestion'; that is an inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the guidance stresses that getting in shape does not require an expensive gym membership or specialized equipment",
+      "why": "Source says gym/equipment aren't required but doesn't mention 'expensive gym membership' specifically."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "By removing the financial and logistical barriers of a gym, bodyweight exercises offer a straightforward path to maintaining consistency",
+      "why": "Source mentions building consistency and confidence but doesn't explicitly frame it as removing 'financial and logistical barriers.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "boutique treatments, and at-home testing kits",
+      "why": "Source doesn't use the term 'boutique treatments'; this is editorial flavor."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "which often promise optimization but deliver little actionable health data for the general public",
+      "why": "Source says microbiome kits generate info doctors can't act on; 'optimization' framing is an inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a treatment that has gained popularity in wellness circles",
+      "why": "Source doesn't explicitly state IV therapy has 'gained popularity in wellness circles,' though it's implied."
+    },
+    {
+      "category": "embellishment",
+      "claim": "This environment of doubt makes it increasingly difficult for individuals to separate legitimate medical advice from unfounded fears or marketing spin",
+      "why": "Editorial narration not directly stated in the source article."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "HEA_007",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

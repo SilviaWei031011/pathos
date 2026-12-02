@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "make the clearest case yet that his party is preparing not simply to campaign for power in May's Senedd election, but to exercise it",
+      "why": "Editorializing characterization ('clearest case yet') not supported by sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a less polished operation than those of larger parties",
+      "why": "Subjective characterization not stated in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "That positioning appears designed to widen Plaid's appeal beyond voters already committed to independence",
+      "why": "Plausible inference from ap Iorwerth's framing, but not explicitly stated in sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Plaid is trying to present itself less as a party of protest or cultural sentiment alone and more as one capable of combining national identity with a programme for public services",
+      "why": "Reasonable editorial inference from the roadmap and conference messaging, not directly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the polling picture has sharpened the stakes of the election",
+      "why": "Narrative embellishment not directly supported by source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "it is also trying to persuade anti-Reform voters that it is the most credible vehicle for doing so",
+      "why": "Reasonable inference from ap Iorwerth's comments about needing one party bigger than Reform, but not explicitly stated."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "POL_002",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

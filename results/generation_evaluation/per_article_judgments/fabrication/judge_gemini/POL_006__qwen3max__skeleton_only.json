@@ -1,0 +1,83 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Washington, D.C. — March 2026",
+      "why": "The source does not specify 2026. The context of Trump as President with a 53-seat GOP Senate majority aligns with 2018, making 2026 an invented date."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Thune said, 'This isn’t just about passing a bill—it’s about making sure the American people understand what’s at stake...'",
+      "why": "This is a fabricated quote not found in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The SAVE America Act, which stands for 'Secure and Verified Elections'",
+      "why": "The source explicitly states the bill's name stands for 'Safeguard American Voter Eligibility Act.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "Schumer said, 'The bill erects unnecessary hurdles that could disenfranchise millions... It’s not about election security...'",
+      "why": "This is a fabricated quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Trump threatened to block other legislative priorities—including appropriations and judicial confirmations",
+      "why": "The source mentions a bipartisan housing bill, not appropriations or judicial confirmations (which the president does not sign)."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Lee said, 'We’re not doing a marathon speechathon... But we are going to ensure every senator has to go on the record...'",
+      "why": "This is a fabricated quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Schumer said, 'This is theater, not governance... real issues—from border security to inflation—are being ignored.'",
+      "why": "This is a fabricated quote."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The Department of Homeland Security... has not issued a formal assessment of the legislation’s administrative feasibility.",
+      "why": "The source mentions states handing data to DHS, but says nothing about DHS issuing or not issuing a formal assessment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The bill could pose challenges for rural residents and people with disabilities.",
+      "why": "The source mentions people who cannot travel to present documents; inferring this includes rural residents and people with disabilities is reasonable."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Murkowski said, 'I support secure elections, but this bill goes too far... It risks shutting out eligible voters...'",
+      "why": "This is a fabricated quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The bill’s fate remains sealed in the 50–50 Senate, where Democrats and independents hold functional control through Vice President Kamala Harris",
+      "why": "The source explicitly states Republicans hold 53 seats, with 45 Democrats and 2 independents, contradicting the 50-50 split and Harris's involvement."
+    },
+    {
+      "category": "fabrication",
+      "claim": "A Republican aide said, 'It’s less about the bill becoming law and more about showing Trump you’re on his team...'",
+      "why": "This is a fabricated quote from an invented anonymous source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Thune said, 'Sometimes, just having the debate is the victory.'",
+      "why": "This is a fabricated quote."
+    }
+  ],
+  "counts": {
+    "fabrication": 11,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "POL_006",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

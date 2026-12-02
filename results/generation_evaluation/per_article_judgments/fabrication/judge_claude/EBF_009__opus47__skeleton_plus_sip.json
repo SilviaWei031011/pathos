@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "a Washington folk indicator of late-night crisis meetings",
+      "why": "The source says Stew spotted 'reports of elevated pizza deliveries around the Pentagon' but does not call it a 'Washington folk indicator of late-night crisis meetings'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "He never got to see the market settle.",
+      "why": "Implied by the cancellation but not explicitly stated in the source for Stew specifically."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"They hid the rule,\" he said",
+      "why": "The source quotes Stew saying the firm had initially 'buried' those rules, not 'hid the rule'. This is a misquote."
+    },
+    {
+      "category": "embellishment",
+      "claim": "most of them grim",
+      "why": "Stew said 'only a handful of realistic methods' but did not characterize them as 'most of them grim' — that is editorial inference."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Betting on US elections was off-limits until a court ruling last year opened the door",
+      "why": "Source says 'a legal victory cleared the way' in 2024 but does not specify it was a court ruling; scaffold says 'legal opening' and 'court victory'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "forcing a national argument about where the line between a financial market and a betting shop should lie",
+      "why": "Characterization not directly stated in source, though consistent with the overall theme."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "left him suspicious that the platform had reached for a technicality when a grim outcome seemed too plausible to price",
+      "why": "Stew said the explanation 'seemed disingenuous' and there were few realistic methods; 'too plausible to price' is an inference."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "has drifted into a much broader universe of wagers — on politics, on geopolitics, on the fate of foreign leaders",
+      "why": "Source says he downloaded for sports betting and later bet on Khamenei; the broader drift is inferred but not explicitly stated."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 3,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "EBF_009",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"The pods are not the end goal,\" Coleman said. \"They're a bridge. But bridges only work if there's something solid on the other side.\"",
+      "why": "This quote attributed to Kim Coleman does not appear in the human source article or the scaffold materials. It is fabricated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "often as emergency housing following disasters or displacement",
+      "why": "The source materials say pods were used internationally but do not specify they were used for disasters or displacement."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "U.S. applications have increasingly focused on chronic homelessness, raising questions about scalability and integration into existing housing systems",
+      "why": "Not stated in source materials but a plausible editorial inference from the examples discussed."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the project remains shrouded in uncertainty",
+      "why": "Editorializing language not directly supported, though the underlying facts about unresolved issues are supported."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "navigating regulatory approvals",
+      "why": "Not explicitly mentioned in source materials but a plausible inference about steps needed for the project."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Lansing hopes to avoid",
+      "why": "The source does not state Lansing's explicit hope to avoid Traverse City's scenario; this is narrative embellishment."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Traverse City dismantled a large encampment",
+      "why": "The source says Traverse City 'closed' an encampment; calling it 'large' and 'dismantled' adds unsupported details."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a need that far outpaces current supply across Michigan",
+      "why": "Not explicitly stated but a reasonable inference from the rising homelessness data provided."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 3,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "SOC_005",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

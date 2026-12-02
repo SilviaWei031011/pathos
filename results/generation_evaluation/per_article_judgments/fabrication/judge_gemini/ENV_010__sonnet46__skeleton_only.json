@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Africa contributes least to the greenhouse gas emissions driving climate change but faces some of its most severe consequences",
+      "why": "The source notes Africa lacks climate finance, but does not explicitly state it contributes the least emissions while facing the most severe consequences."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Carbon credits are generated through projects such as clean cooking stove programmes.",
+      "why": "The source mentions planting trees and switching to cleaner fuels, but does not specifically mention clean cooking stove programs."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Africa holds vast natural resources including grasslands that could generate carbon credits.",
+      "why": "The source mentions solar, wind, hydro, and planting trees, but does not specifically mention grasslands."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Kenya has made significant investments in geothermal and wind power.",
+      "why": "The source does not mention Kenya's specific historical investments in geothermal and wind power."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The voluntary carbon market faces scrutiny over whether emissions reductions are real, additional, and permanent.",
+      "why": "The source mentions a lack of standards undermining integrity, but does not use the specific terms 'real, additional, and permanent'."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 0,
+    "embellishment": 5
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "ENV_010",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

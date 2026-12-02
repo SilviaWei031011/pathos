@@ -1,0 +1,98 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "roughly 250 million Americans eat beef at least once a week",
+      "why": "Mathematically inferred from the source stating that 10% of this group equals about 25 million people."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“It’s not about eliminating beef entirely,” he said. “It’s about frequency and volume. Swapping one meal makes a measurable difference.”",
+      "why": "Fabricated quote attributed to Dave Gustafson; does not match the provided source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Even with today’s grid mix, EVs produce far fewer lifecycle emissions than internal combustion engines,” said Dillon Fitch-Polse... “And as the grid gets greener, those benefits only increase.”",
+      "why": "Fabricated quote attributed to Dillon Fitch-Polse."
+    },
+    {
+      "category": "fabrication",
+      "claim": "EV sales in the U.S. surpassed 1 million in 2023",
+      "why": "Unsupported specific statistic not found in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "about 49 million U.S. households heat primarily with natural gas",
+      "why": "Contradicts the source, which states about 60 million U.S. households rely on natural gas furnaces."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Recent federal incentives, including rebates under the Inflation Reduction Act, have made heat pumps more affordable.",
+      "why": "Plausible real-world context added by the model, but not mentioned in the provided source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We’re seeing a real inflection point,” said Leah Stokes... “Heat pumps used to be niche, but now they’re becoming mainstream—even in cold climates.”",
+      "why": "Fabricated quote attributed to Leah Stokes."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The fashion industry accounts for an estimated 2–8% of global emissions",
+      "why": "Unsupported specific statistic not found in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Buying used extends the life of a garment and avoids the emissions of making a new one,” said Constance Ulasewicz... “It’s a simple act of reuse with a real climate impact.”",
+      "why": "Fabricated quote attributed to Constance Ulasewicz."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Thrift shopping, clothing swaps, and online resale platforms have surged in popularity, especially among younger consumers.",
+      "why": "Flavor and narration added that is not supported by the source text."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "equivalent to taking more than 19 million gasoline-powered cars off the road for a year",
+      "why": "Inferred from the source's conversion rate of roughly 100,000 cars per 1 billion pounds of CO2 avoided."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Personal choices matter, but they’re not a substitute for systemic change,” Stokes cautioned. “We need policies that make the sustainable choice the easy choice.”",
+      "why": "Second fabricated quote attributed to Leah Stokes."
+    },
+    {
+      "category": "embellishment",
+      "claim": "U.S. greenhouse gas emissions fell during the pandemic but have since rebounded",
+      "why": "Unsupported contextual flavor/narration not present in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Culture changes before policy does,” Ulasewicz noted. “Individual actions help build the social momentum needed for larger transformations.”",
+      "why": "Second fabricated quote attributed to Constance Ulasewicz."
+    },
+    {
+      "category": "fabrication",
+      "claim": "cutting emissions 50–52% below 2005 levels by 2030—a target enshrined in the Biden administration’s climate agenda",
+      "why": "Unsupported specific statistics and policy details not found in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“This isn’t about perfection,” said Gustafson. “It’s about participation. If enough people take one step, we move the needle.”",
+      "why": "Second fabricated quote attributed to Dave Gustafson."
+    }
+  ],
+  "counts": {
+    "fabrication": 11,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 90,
+  "_meta": {
+    "article_id": "ENV_005",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

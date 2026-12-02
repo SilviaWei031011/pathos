@@ -1,0 +1,88 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "the application of millions of tons of salt",
+      "why": "Neither the scaffold nor the source article mentions 'millions of tons' of salt being applied."
+    },
+    {
+      "category": "fabrication",
+      "claim": "they cost substantially more",
+      "why": "This is presented as a direct quote from Tirado, but the source article does not attribute this specific quote to him."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Ahead of a recent expected winter storm, the Nashville Department of Transportation applied salt brine to roads... 'The goal is to be proactive and use our materials in the most efficient way possible,' a department representative said.",
+      "why": "Nashville DOT, its salt brine application, and the quoted representative are entirely fabricated — not in source or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The mindset of 'more is better' is not only wasteful but actively harmful,\" said Orr. \"We need to think in terms of effective rates for the conditions, not just spreading product until the ice looks gone.\"",
+      "why": "This quote is fabricated. Orr's actual quotes in the source are different."
+    },
+    {
+      "category": "fabrication",
+      "claim": "some research has indicated they may contribute to nutrient pollution in waterways",
+      "why": "No mention of beet-based additives contributing to nutrient pollution in the source or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Cities like Portland, Oregon, which experiences fewer but often impactful winter storms, have grappled with policies that limit salt use to protect watersheds, sometimes facing public backlash when roads remain slippery.",
+      "why": "Portland, Oregon is not mentioned in the source or scaffold; this example is entirely fabricated."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "particularly for large-scale municipal operations",
+      "why": "Not stated in source but a reasonable inference from rock salt being cheapest and most common."
+    },
+    {
+      "category": "embellishment",
+      "claim": "This has led to increased advisories for pet owners to wipe paws after walks",
+      "why": "Source doesn't mention increased advisories or wiping paws; this is added narrative color."
+    },
+    {
+      "category": "fabrication",
+      "claim": "David Orr...pointed out that these materials 'may harm freshwater ecosystems and soil conditions when they wash away or accumulate.'",
+      "why": "This quote is attributed to Orr but in the source, sand/freshwater harm is attributed to Tirado, not Orr."
+    },
+    {
+      "category": "embellishment",
+      "claim": "They can silt up streams, degrade water quality, and simply move the problem of cleanup from the road to the storm drain.",
+      "why": "Silting up streams and storm drain language not in source; embellished detail."
+    },
+    {
+      "category": "fabrication",
+      "claim": "A key tactic is pre-treatment with salt brine—a solution of salt in water.",
+      "why": "Pre-treatment with salt brine is not discussed in the source article or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "As winter weather becomes more volatile in many regions",
+      "why": "Climate volatility is not discussed in the source or scaffold."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "municipalities are experimenting with strategies to optimize use and minimize waste",
+      "why": "Not explicitly stated but a plausible inference from the expert advice given."
+    },
+    {
+      "category": "fabrication",
+      "claim": "accounting for ground temperature (which can be colder than the air)",
+      "why": "Source says ground temp matters but does not say it 'can be colder than the air' — source doesn't specify this relationship."
+    }
+  ],
+  "counts": {
+    "fabrication": 8,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 62,
+  "_meta": {
+    "article_id": "ENV_006",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

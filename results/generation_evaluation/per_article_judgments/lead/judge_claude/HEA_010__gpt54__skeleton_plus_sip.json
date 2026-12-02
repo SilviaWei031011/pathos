@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": true,
+    "where": true,
+    "why": false,
+    "how": false
+  },
+  "matches_human_lead_type": true,
+  "differences_vs_human": "Omits specific actors (parents, students, health secretary, UKHSA). Uses vague 'growing scrutiny' instead of naming accusers and the government's defense. Misses the health secretary's rebuttal.",
+  "quality_0_to_100": 62,
+  "notes": "Captures core facts but lacks specificity about who is criticizing and the official response, which are key elements of the story.",
+  "_meta": {
+    "article_id": "HEA_010",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

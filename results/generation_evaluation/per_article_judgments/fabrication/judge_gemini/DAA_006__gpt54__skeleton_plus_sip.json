@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "For many families, the evacuation came with almost no time to prepare.",
+      "why": "Adds narrative flavor about the suddenness of the evacuation, which is plausible given the context but not explicitly stated in the source texts."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "That cross-border hydrology is one reason officials are reluctant to declare the worst over.",
+      "why": "Infers the officials' reluctance to declare the worst over based on the mayor's stated fears about upstream dam discharges in South Africa."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The spread of those effects shows how a localised flood emergency can quickly become a national logistical problem...",
+      "why": "Synthesizes the facts about the N1 highway closure and distant shortages into a broader analytical statement about national logistics."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "DAA_006",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "worsening air pollution in a city already vulnerable to poor air quality",
+      "why": "The source notes Tehran is a densely populated city of 10 million, making existing vulnerability to poor air quality a plausible inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The immediate effect for residents was visible and visceral.",
+      "why": "Adds narrative flavor to describe the residents' experience, which is supported by their quotes but not explicitly stated in these terms."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Emergency activity at the Shahran site pointed to the difficulty of containing the damage.",
+      "why": "The source mentions emergency workers inspecting blazing fires, but the specific difficulty of containing the damage is a narrative addition."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "ENV_008",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"The fire spread extremely fast,\" said Manon Jacquart... \"I’m still frightened,\" she added...",
+      "why": "The generated text invents direct quotes. The source quotes are 'Everything went so fast...' and 'I'm just worried, I'm afraid...'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Rising temperatures are a clear sign of climate change,\" said Dr. Eunice Lo... \"Heatwaves are becoming more frequent...\"",
+      "why": "The text alters Dr. Lo's actual quotes, changing 'signature' to 'clear sign' and misattributing a background fact as her direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "...saying the \"whole street\" began moving...",
+      "why": "The phrase 'whole street' is presented as a direct quote, but the source quote is 'everybody along the street was on the move'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Everyone was outside or on their balconies watching,\" said Ashley Baker...",
+      "why": "The generated text alters the direct quote. The source quote is 'everyone was really nervous and standing outside or on balconies watching it'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "...which continued to spread through tinder-dry pine forests.",
+      "why": "The source mentions forest fires and dry vegetation, but does not specify that they were pine forests."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "She warned of risks ranging from heatstroke and overwhelmed health systems...",
+      "why": "The source mentions risks of heatstroke and heat exhaustion, but does not mention overwhelmed health systems."
+    },
+    {
+      "category": "embellishment",
+      "claim": "...strained firefighting resources to their limits...",
+      "why": "The source mentions thousands of firefighters deployed, but does not explicitly state resources were strained to their limits."
+    },
+    {
+      "category": "embellishment",
+      "claim": "...one near the coastal area of Teste-de-Buch...",
+      "why": "The source does not explicitly state that Teste-de-Buch is a coastal area, though it mentions the Atlantic coast generally."
+    },
+    {
+      "category": "embellishment",
+      "claim": "...in the agricultural Po Valley...",
+      "why": "The source mentions the Po Valley but does not explicitly describe it as agricultural."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 1,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 45,
+  "_meta": {
+    "article_id": "DAA_010",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

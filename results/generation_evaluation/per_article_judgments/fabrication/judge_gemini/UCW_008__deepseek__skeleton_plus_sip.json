@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "the semi-official Fars News Agency",
+      "why": "The source material identifies Fars News Agency as a 'hardline' news agency, whereas Mehr News Agency is described as 'semi-official'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The government has not officially confirmed these casualties.",
+      "why": "The source states the casualty numbers were based on 'unofficial counts,' making it a logical deduction that there is no official confirmation."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a familiar tactic used during the January protests",
+      "why": "The provided text does not explicitly state that internet shutdowns were utilized during the January protests, though it discusses their general impact."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Iranian authorities have long accused foreign adversaries, including Israel, of fomenting internal dissent.",
+      "why": "Plausible context given the source mentions authorities warning against acting at the 'behest of the enemy' and Netanyahu urging Iranians to rise up."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The January protests, triggered by socio-economic grievances and political discontent, revealed profound fissures in Iranian society.",
+      "why": "The source material does not detail the specific underlying causes or triggers of the January protests."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 20,
+  "_meta": {
+    "article_id": "UCW_008",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

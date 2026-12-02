@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Debrett's — founded in 1769",
+      "why": "The founding year 1769 is not mentioned in either the scaffold or the human source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a role that falls to many people almost by accident",
+      "why": "Not stated in source material; editorial color added by the generator."
+    },
+    {
+      "category": "embellishment",
+      "claim": "A blurry photo nobody asked for. A string of one-word replies pinging through at midnight.",
+      "why": "Specific illustrative examples not found in the source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "quietly departing a work-related chat without explanation can send an unintended message",
+      "why": "Wesson advises notifying people when leaving work chats; the inference about 'unintended message' is plausible but not stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "in an age when the average person belongs to multiple group chats across multiple platforms",
+      "why": "Not stated in source; general editorial commentary."
+    },
+    {
+      "category": "embellishment",
+      "claim": "That contrast, between a local sailing club and the upper reaches of the American defense establishment",
+      "why": "Calling the windsurfing club a 'sailing club' is slightly inaccurate but mainly editorial framing not in source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "sharing details of airstrike plans",
+      "why": "Source says 'details of airstrikes', not 'airstrike plans'. The word 'plans' changes the meaning."
+    },
+    {
+      "category": "embellishment",
+      "claim": "long associated with the formalities of British high society",
+      "why": "Not stated in source; editorial characterization of Debrett's."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 1,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 22,
+  "_meta": {
+    "article_id": "SAT_004",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

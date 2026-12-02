@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"They're calling them bush camps, but what you're actually talking about is a resort in a protected area... The Gardens of Stone is a place of extraordinary ecological and cultural value. It was set aside for protection, not for private profit.\"",
+      "why": "The article invents direct quotes for Keith Muir that do not appear in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The Liffey Valley in Tasmania has also been the site of similar debates.",
+      "why": "The source states Bob Brown donated his private home in Liffey Valley for conservation; it does not say the valley was the site of similar public land debates."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Buckley's research suggests... The sustainability of private tourism operations inside parks depends heavily on the specific terms of lease arrangements...",
+      "why": "The article invents specific research findings and conclusions for Ralf Buckley that are not present in the source text."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "NPWS obscured the scale and nature of what was being proposed, potentially shaping the responses it received.",
+      "why": "A plausible inference based on Muir's argument that labeling the development as 'bush camps' in public consultation was misleading."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Brown has argued that... once built, such facilities are rarely removed.",
+      "why": "The source notes Brown argues these facilities despoil wild places, but does not mention him arguing they are rarely removed."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The area's declaration as a conservation area in 2022 was itself the product of years of advocacy by conservationists...",
+      "why": "While likely true, the source does not mention the years of advocacy leading up to the 2022 declaration."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "ENV_003",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

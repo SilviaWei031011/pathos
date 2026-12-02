@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "She also vowed to 'take the fight directly to Donald Trump,' framing the coming general election as a defense of democratic norms against what she described as rising authoritarianism.",
+      "why": "The source material does not state that Stratton described the situation as 'rising authoritarianism'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“My story—from India to Central Illinois—is proof of America’s promise,” he said. “Now we must come together to protect that promise.”",
+      "why": "This is a fabricated quote. Krishnamoorthi's actual quote was about how 'only in this country can a kid like me serve in the halls of Congress'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Bean, speaking to The Associated Press, said voters “want change and a Congress that actually works.”",
+      "why": "This is a misquote. The source quote is: 'People are ready for change, they want to see a functional Congress.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "Biss... declared that “progressive values are not optional—they’re essential.”",
+      "why": "This is a fabricated quote. Biss actually asked, 'Are we going to double down on our progressive values...?'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "Brockenborough said she chose Stratton because “I don’t want my tax dollars funding bombs in Gaza, and I don’t want candidates taking AIPAC money.”",
+      "why": "This is a fabricated quote. The source does not mention 'bombs in Gaza'; she said U.S. tax dollars shouldn't be used to support Israel."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Pritzker, in his own victory speech, warned that “core priorities—from reproductive rights to economic fairness—are under attack from Washington”",
+      "why": "This is a fabricated quote. Pritzker actually said, 'Everything we care about is under siege from Washington,' without mentioning reproductive rights."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "since Mark Kirk lost to Tammy Duckworth in 2014",
+      "why": "The source says 'a decade ago' (from 2024), making 2014 a reasonable factual inference."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "faces an uphill battle in a general election where Democrats hold a significant registration advantage.",
+      "why": "The source notes Illinois is a 'Democratic stronghold,' making a registration advantage a reasonable inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 6,
+    "reasonable_inference": 2,
+    "embellishment": 0
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "POL_005",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

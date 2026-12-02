@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"These are not abstract predictions. People are being paid to guess whether bombs will drop or leaders will be killed,\" said Craig Holman",
+      "why": "This quote is fabricated. The actual Holman quote in the source article is different, about gambling on death of a head of state."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Ben Schiffrin...warning that the contracts create financial incentives tied to real-world violence and raise acute risks of insider trading",
+      "why": "Schiffrin's actual quote was about gambling being regulated as gambling. This paraphrased claim attributes different arguments to him."
+    },
+    {
+      "category": "embellishment",
+      "claim": "A separate challenge in Montana has drawn attention as one of several state-level efforts to assert authority over the platforms.",
+      "why": "Montana is mentioned only as where the bettor 'Stew' lives, not as a state-level regulatory challenge. No Montana challenge is described."
+    },
+    {
+      "category": "embellishment",
+      "claim": "which critics read as confirmation that the problem is widespread",
+      "why": "The source does not attribute this interpretation to critics; this is editorial embellishment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the most informed participants may be precisely those the public would least want to see trading",
+      "why": "Reasonable inference from the source's discussion of insider trading risks and the Venezuela incident."
+    },
+    {
+      "category": "embellishment",
+      "claim": "That expansion has delivered the industry's most uncomfortable moment.",
+      "why": "Narrative embellishment not directly supported by the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Michael Selig...has presided over that more permissive stance",
+      "why": "Reasonable inference from his op-ed defending event contracts and the CFTC's withdrawal of the proposed ban."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "EBF_009",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

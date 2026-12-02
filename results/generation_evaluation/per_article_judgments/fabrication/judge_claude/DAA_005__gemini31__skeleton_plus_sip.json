@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "Because of the recent storm, President Ferdinand Marcos Jr. was already in the central Philippines when the earthquake struck.",
+      "why": "The source says he was in the central region 'just days ago' for the storm, not necessarily still there when the quake hit."
+    },
+    {
+      "category": "embellishment",
+      "claim": "tearing through residential neighborhoods and commercial districts alike",
+      "why": "The source doesn't specifically mention 'commercial districts' being torn through; this is narrative embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "As daylight broke on Thursday",
+      "why": "No source mentions daylight breaking on Thursday; this is narrative embellishment for scene-setting."
+    },
+    {
+      "category": "embellishment",
+      "claim": "opting to sleep out in the open rather than risk being crushed in compromised structures",
+      "why": "Source says residents refused to return home due to trauma/fear of aftershocks but doesn't specify sleeping in the open."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The international community has mobilized to offer support",
+      "why": "The word 'mobilized' adds dramatic flair; the source only says countries offered assistance or expressed condolences."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The United States government formally offered assistance",
+      "why": "The word 'formally' is not supported by the source; the source just says the US 'offered assistance.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "seeking connection and information amid the ruins",
+      "why": "Source says residents charged phones but doesn't describe their motivations in this way."
+    },
+    {
+      "category": "embellishment",
+      "claim": "medical triage",
+      "why": "Source mentions 'medical aid' but not 'medical triage' specifically."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a community gathering turned fatal in a matter of seconds",
+      "why": "Narrative embellishment; the source doesn't specify the timeframe as 'seconds.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "His colleagues found him dead",
+      "why": "Source says 'a Red Cross team' found him; calling them 'colleagues' is a reasonable inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 7
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "DAA_005",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

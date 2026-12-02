@@ -1,0 +1,72 @@
+{
+  "article_id": "DAA_008",
+  "judge_assessment": "gemini_more_correct",
+  "final_verdict": "minor_fixes",
+  "applied_fixes": [
+    {
+      "target_file": "event_skeleton",
+      "target_field": "date_or_period",
+      "issue": "The exact date '25 April 2015' is not stated in the source article, which only refers to 'Saturday'. Including the specific date constitutes introducing external knowledge.",
+      "action": "apply_gemini_fix",
+      "final_value": "Saturday and subsequent days"
+    }
+  ],
+  "revised_extraction": {
+    "event_skeleton": {
+      "event_id": "DAA_008",
+      "topic": "Disasters and Accidents",
+      "headline_event": "A 7.8 magnitude earthquake struck central Nepal, triggering avalanches near Mount Everest, killing more than 2,000 people and trapping numerous climbers including several British nationals.",
+      "date_or_period": "Saturday and subsequent days",
+      "primary_location": "Nepal (central region between Kathmandu and Pokhara)",
+      "secondary_locations": [
+        "Mount Everest",
+        "Annapurna region",
+        "Tansen",
+        "Sikkim",
+        "Kathmandu",
+        "North Base Camp Everest"
+      ],
+      "core_actors": [
+        "Alex Schneider and Sam Chappatte – British honeymooning couple stranded at Everest camp",
+        "Philip Hammond – UK Foreign Secretary",
+        "David Cameron – UK Prime Minister",
+        "Daniel Mazur – expedition leader from Bristol at Everest Camp 1",
+        "Sean James – British climber on north ridge of Everest",
+        "Gareth Douglas – British climber at north base camp from Albrighton, Shropshire",
+        "Alex Staniforth – 19-year-old British climber from Chester stranded at Camp 1",
+        "Dan Fredinburg – American Google executive killed in avalanche",
+        "Simon Lowe – Managing director of Jagged Globe adventure company",
+        "Jacqueline Toal – British national from Glasgow feared missing in Kathmandu",
+        "Barry Torrens – British trekker from Portrush, Northern Ireland",
+        "Tom Elphinstone and Zara Carey – British hikers in western Nepal",
+        "Charles Malcolm-Brown – Chairman of The Mountain Trust charity",
+        "UK Foreign Office – British government department",
+        "Nepalese government – national authority managing disaster response"
+      ],
+      "trigger": "A 7.8 magnitude earthquake struck central Nepal on Saturday morning during the spring climbing season.",
+      "key_developments": [
+        "A 7.8 magnitude earthquake struck between Kathmandu and Pokhara on Saturday morning, causing widespread destruction and killing more than 2,000 people.",
+        "The earthquake triggered avalanches in the Everest region, devastating base camp and leaving many climbers and guides cut off.",
+        "British honeymooners Alex Schneider and Sam Chappatte survived an avalanche at a Mount Everest camp but were cut off from base camp.",
+        "A 6.7 magnitude aftershock struck on Sunday, prompting further avalanches near Everest and continued danger for stranded climbers.",
+        "American Google executive Dan Fredinburg was killed in an avalanche; two other Jagged Globe team members sustained non-life-threatening injuries.",
+        "Helicopters rescued seriously injured climbers from base camp and later retrieved some climbers from Camp 1.",
+        "British charities assembled disaster response teams and UK experts traveled to Nepal overnight to assess damage.",
+        "The Nepalese government confirmed no climbers or trekkers were stranded in the Annapurna region."
+      ],
+      "institutional_responses": [
+        "UK Foreign Office released an emergency assistance number for British nationals and advised them to remain in a place of safety.",
+        "British Embassy in Nepal offered assistance to Nepalese authorities.",
+        "UK Prime Minister David Cameron pledged the UK would do all it could to help.",
+        "British Army Everest team indicated plans to pull back to Kathmandu to assist with relief efforts.",
+        "Helicopters operated rescue missions retrieving injured and stranded climbers from base camp and Camp 1.",
+        "British charities assembled disaster response teams and dispatched experts to Nepal."
+      ],
+      "human_impact": "More than 2,000 people died. Numerous climbers and guides were stranded at various Everest camps, cut off from base camp. One American climber was killed. Two climbers sustained non-life-threatening injuries. Multiple British nationals were stranded or displaced across Nepal. Survivors reported experiencing avalanches, rockfalls, and continuous aftershocks. Local infrastructure including roads was damaged.",
+      "unresolved": "Jagged Globe's managing director had not yet made contact with one group of 13 people and was uncertain whether they were aware of the extent of the disaster. The fate of the Gurkha team members at different locations on Everest remained unclear. It was uncertain whether stranded climbers would continue their ascents or descend to assist relief efforts."
+    },
+    "shared_information_package": null
+  },
+  "rationale": "Gemini correctly identified that the specific date '25 April 2015' does not appear anywhere in the source article, which only refers to 'Saturday' and 'Sunday'. Including the exact date constitutes introducing external knowledge, violating the factual boundary constraint. Claude rated factual fidelity at 5/5 and gave a 'pass' verdict, overlooking this issue. While the extraction is otherwise excellent across all dimensions, this minor hallucination warrants a 'minor_fixes' verdict with the date field corrected to remove the specific date.",
+  "_extraction_source": "rerun"
+}

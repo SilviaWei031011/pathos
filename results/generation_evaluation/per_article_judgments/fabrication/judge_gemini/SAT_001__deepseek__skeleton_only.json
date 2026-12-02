@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "unable to hail rides using popular apps like Careem or Uber",
+      "why": "The source mentions people were unable to pay for a taxi, but does not specifically name the apps Careem or Uber."
+    },
+    {
+      "category": "fabrication",
+      "claim": "stating its purpose was to retaliate against the UAE for its perceived cooperation with Israeli security operations. The UAE has recently normalized diplomatic relations with Israel as part of the Abraham Accords.",
+      "why": "The source text does not mention Israel, the Abraham Accords, or retaliation for cooperation with Israeli security operations."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The IRGC has previously launched missile and drone attacks against UAE targets it alleges are linked to Israel",
+      "why": "The source text does not mention any previous IRGC missile or drone attacks against UAE targets linked to Israel."
+    },
+    {
+      "category": "embellishment",
+      "claim": "In Bahrain, home to a major U.S. naval base",
+      "why": "The source mentions Bahrain but does not state that it is home to a major U.S. naval base."
+    },
+    {
+      "category": "fabrication",
+      "claim": "targeting government websites, banks, and industrial control systems",
+      "why": "The source mentions Iranian cyber operations but does not specify these historical targets."
+    },
+    {
+      "category": "fabrication",
+      "claim": "proliferation of cheap, effective drone technology to proxies in Yemen and Iraq",
+      "why": "The source text does not mention Iran providing drone technology to proxies in Yemen and Iraq."
+    },
+    {
+      "category": "embellishment",
+      "claim": "hosting everything from streaming services and corporate websites to essential government functions and stock exchanges",
+      "why": "The source discusses AWS and cloud computing but does not list these specific types of hosted services."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 0,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "SAT_001",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

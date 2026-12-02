@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "a row of ground-floor businesses within the Forsyth building",
+      "why": "The source does not specify these were 'ground-floor' businesses or arranged in a 'row'; this is added descriptive detail."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "had raised more than £100,000 for the affected small-business owners by Monday",
+      "why": "The timing 'by Monday' is not explicitly stated in the sources, though it is a reasonable inference from the timeline."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The cordoned-off streets, the silent station, and the shell of a historic building serve as a stark reminder of the fragility of urban infrastructure",
+      "why": "Editorializing/narration not present in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the incident has already ignited a pressing debate about how to better protect the past from the emerging risks of the present",
+      "why": "Editorializing language not directly supported by sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "He and others are likely to press for a review of planning and safety rules for high-risk retail units in sensitive locations",
+      "why": "Speculative inference about future actions, not stated in sources but plausible."
+    },
+    {
+      "category": "embellishment",
+      "claim": "with alarming speed",
+      "why": "Sources say 'quickly' not 'alarming speed'; minor embellishment of language."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "led to speculation that lithium-ion batteries used in vape devices, stored on the premises, may have been a factor",
+      "why": "Sources say 'believed to have been caused by lithium batteries'; calling it 'speculation' is a slight recharacterization."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a nail bar that had opened just last November, a makeup salon, and a cafe",
+      "why": "The source lists the nail bar, tattooists, and makeup salon as GoFundMe beneficiaries, not necessarily as businesses in the Forsyth building specifically destroyed. The salon and cafe are mentioned separately in the source as destroyed businesses."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Visiting the scene on Monday",
+      "why": "The source says Swinney 'spoke to reporters at the scene' on Monday but doesn't explicitly frame it as a 'visit'; minor embellishment."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 3,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "DAA_003",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

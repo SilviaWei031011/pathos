@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": false,
+    "where": true,
+    "why": false,
+    "how": true
+  },
+  "matches_human_lead_type": false,
+  "differences_vs_human": "Human lead is soft, weaving in scientist quotes and broader framing about misrepresented science. Generated lead is a concise hard news summary focusing on policy actions and clinic closures, omitting the science-misrepresentation angle central to the human lead.",
+  "quality_0_to_100": 62,
+  "notes": "Competent hard lead but misses the article's core thesis: that science of sex/gender is being misrepresented, with broader healthcare implications.",
+  "_meta": {
+    "article_id": "HEA_001",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

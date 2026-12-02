@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "ScotRail warned that \"knock-on disruption was likely to continue for several days.\"",
+      "why": "The article places a third-person paraphrase from the scaffold into direct quotation marks."
+    },
+    {
+      "category": "fabrication",
+      "claim": "First Minister John Swinney hailed the avoidance of casualties as a \"major relief\"",
+      "why": "The article places a third-person paraphrase from the scaffold into direct quotation marks (the human source actually says \"huge relief\")."
+    },
+    {
+      "category": "fabrication",
+      "claim": "First Minister Swinney responded, stating, \"the Scottish government wanted to indicate its willingness to support Glasgow City Council financially...\"",
+      "why": "The article places a third-person paraphrase from the scaffold into direct quotation marks."
+    },
+    {
+      "category": "fabrication",
+      "claim": "John Swinney told reporters that... \"it would raise broader questions about the safety of such premises and should be examined through a detailed investigation.\"",
+      "why": "The article places a third-person paraphrase from the scaffold into direct quotation marks."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Paul Sweeney said, \"The incident exposed a major regulatory gap, especially regarding vape shops operating in historic buildings and near critical infrastructure,\"",
+      "why": "The article places a third-person paraphrase from the scaffold into direct quotation marks."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The cordoned-off streets, the silent station, and the shell of a historic building serve as a stark reminder of the fragility of urban infrastructure...",
+      "why": "Adds narrative flavor and concluding remarks not strictly present in the source material but acceptable as journalistic framing."
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 0,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 50,
+  "_meta": {
+    "article_id": "DAA_003",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

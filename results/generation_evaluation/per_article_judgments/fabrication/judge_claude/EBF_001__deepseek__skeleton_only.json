@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "finance costs nearly doubled to almost £78 million",
+      "why": "Finance costs rose from £69m to nearly £78m, which is about a 13% increase, not 'nearly doubled'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "This double-digit growth reflects a sustained post-pandemic recovery in footfall",
+      "why": "Post-pandemic recovery in footfall is not mentioned in the source; growth is attributed to acquisitions and organic factors."
+    },
+    {
+      "category": "embellishment",
+      "claim": "This marks a serious foray into the United States, the home turf of global giant Starbucks",
+      "why": "Source says Caffè Nero already had US outlets (total now 60); this is not a new 'foray' but an expansion of existing presence."
+    },
+    {
+      "category": "fabrication",
+      "claim": "which include Turkey, Poland, Brazil, and Colombia",
+      "why": "Brazil and Colombia are coffee-growing regions mentioned for crop issues, not countries where Caffè Nero operates stores."
+    },
+    {
+      "category": "embellishment",
+      "claim": "This international push underscores a search for growth beyond a saturated British high street",
+      "why": "Ford explicitly said 'No market is saturated at all' in the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Coffee prices are unlikely to fall,\" he said",
+      "why": "This is presented as a direct quote but does not appear verbatim in the source article; Ford's actual quotes differ."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Consumers, already grappling with a prolonged cost-of-living crisis",
+      "why": "Cost-of-living crisis is not mentioned in the source or scaffold; this is added editorial framing."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a high-interest-rate environment",
+      "why": "Source mentions higher interest rates contributing to finance costs; calling it a 'high-interest-rate environment' is a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Caffè Nero's situation acts as a bellwether for the broader hospitality and retail sector",
+      "why": "Not stated in source; editorial characterization added by the article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a long-term bet that its European cafe model can find an American audience",
+      "why": "Source does not frame the US expansion as a 'European cafe model' bet."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the domestic path of interest rates, which affect both Caffè Nero's debt costs and consumer disposable income",
+      "why": "Plausible inference from the discussion of finance costs and debt, though not explicitly stated."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 2,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 42,
+  "_meta": {
+    "article_id": "EBF_001",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

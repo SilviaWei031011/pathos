@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "triggered a towering tsunami that obliterated towns",
+      "why": "\"towering\" and \"obliterated\" are dramatic embellishments not directly from the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Frantic relatives and friends in the UK have flooded the FCO's emergency helpline",
+      "why": "\"Frantic\" and \"flooded\" are embellishments; source says people \"contacted\" the helpline."
+    },
+    {
+      "category": "embellishment",
+      "claim": "With local infrastructure decimated and communications networks strained",
+      "why": "Source mentions phone lines cut off in some areas, but \"decimated infrastructure\" is embellished."
+    },
+    {
+      "category": "embellishment",
+      "claim": "navigating unstable structures and the widespread destruction left by the retreating floodwaters",
+      "why": "Specific detail about \"unstable structures\" and \"retreating floodwaters\" not in source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "methodically searching through damaged buildings and massive piles of debris",
+      "why": "\"Methodically\" and \"massive piles\" are narrative embellishments not in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "with oversight from Prime Minister David Cameron and Foreign Secretary William Hague, has formally offered assistance",
+      "why": "Source doesn't say Cameron had \"oversight\" of the nuclear offer; he was to update MPs, not oversee the nuclear offer."
+    },
+    {
+      "category": "embellishment",
+      "claim": "whether British technical experts will be called upon to help mitigate the nuclear threat",
+      "why": "\"Technical experts\" and \"mitigate the nuclear threat\" are embellishments not specified in source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The funds raised will go toward providing emergency shelter, medical care, and basic necessities to the hundreds of thousands of Japanese citizens displaced",
+      "why": "Source says appeals were launched but doesn't specify what funds would be used for or cite \"hundreds of thousands.\""
+    },
+    {
+      "category": "embellishment",
+      "claim": "coordinate evacuations",
+      "why": "Source says teams were at airports to help nationals and liaise with airlines, not specifically \"coordinate evacuations.\""
+    },
+    {
+      "category": "embellishment",
+      "claim": "the philanthropic response has mobilized rapidly",
+      "why": "Characterization as \"rapid\" is not stated in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "adding a dangerous dimension to the recovery efforts",
+      "why": "Editorial characterization not directly from the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 9
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "DAA_007",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

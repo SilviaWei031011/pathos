@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Former President Donald Trump, who is running for office again, has previously advocated for reducing FEMA's responsibilities",
+      "why": "The source article describes Trump as the current President, not a former president running for office again."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Ending this assistance would send hundreds of households into a rental market that is already strained beyond capacity... The likely outcomes are increased homelessness and more of our community members being forced to relocate off-island.",
+      "why": "This is a fabricated extended quote attributed to Huguenin. The source only quotes her saying the rental market impact 'scares me a lot.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "an effort to convert tourist accommodations into local housing",
+      "why": "The source doesn't explicitly state the purpose was to 'convert tourist accommodations into local housing,' though it's a reasonable characterization."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "county data shows only 109 residential rebuilding projects have been completed",
+      "why": "The source doesn't attribute the 109 figure specifically to 'county data.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "Speaking of her goal to return to her pre-fire rent",
+      "why": "The source quotes her goal as paying what she was before, not specifically 'pre-fire rent,' though the meaning is similar."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Keahi, a Lahaina fire survivor and renter who was housed through FEMA's direct lease program",
+      "why": "The source says she 'rents an apartment through FEMA' but doesn't explicitly say it was the 'direct lease program.'"
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 52,
+  "_meta": {
+    "article_id": "SOC_003",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

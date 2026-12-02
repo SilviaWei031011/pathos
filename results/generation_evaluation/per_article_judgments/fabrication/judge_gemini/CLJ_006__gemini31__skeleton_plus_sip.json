@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "Yoon’s decree collapsed within hours.",
+      "why": "The source states the decree was 'short-lived' and voted down 'on the night of' its declaration, making 'within hours' a highly plausible inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The prosecution’s demand for the death penalty marks the climax of a legal and political crisis...",
+      "why": "Characterizing the death penalty request as the 'climax' of the crisis adds narrative flavor not explicitly stated in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The institutional backlash was swift.",
+      "why": "Added as a narrative transition to describe the rapid sequence of the parliamentary vote and impeachment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "...the current administration is maintaining a measured public stance regarding the prosecution of its predecessor.",
+      "why": "Narrative framing used to introduce the president's office's statement about expecting a ruling according to law and principle."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "CLJ_006",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

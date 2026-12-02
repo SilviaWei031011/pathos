@@ -1,0 +1,90 @@
+{
+  "call": {
+    "article_id": "SOC_007",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  },
+  "request_sha256": "10e7344287b58b1986400b04d9f83f779e4740b8cdd475ad4ffed192bb73d39b",
+  "input_sha256": {
+    "data/human_articles/texts/SOC_007.txt": "2edf931a5d38658fb3d27a397f603d5bd360949717586992e00698a813fe4c75",
+    "data/generations/skeleton_only/sonnet46/SOC_007.txt": "2cd1aff318255e1b64c4641712354f9b33aaf300113ac23647ee5882da975150",
+    "data/extractions/event_skeletons/SOC_007.json": "570c45612af3052440c4776ee4c83c34e6f410ff09dc55aeaaec6ab7cc768019"
+  },
+  "route": "openrouter",
+  "physical_attempt": 5,
+  "started_utc": "2026-11-27T18:16:46.631928+00:00",
+  "response_model": "anthropic/claude-opus-4.6",
+  "usage": {
+    "completion_tokens": 790,
+    "prompt_tokens": 4145,
+    "total_tokens": 4935
+  },
+  "finish_reason": "stop",
+  "response_text": "```json\n{\n  \"issues\": [\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"the government's decision to maintain a two-child benefit cap\",\n      \"why\": \"The source article states the government is 'scrapping the two-child limit' and lifting the cap, not maintaining it.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"Britain's official count of children living in poverty is expected to drop significantly\",\n      \"why\": \"The word 'significantly' is not supported; the source says figures will be 'lower' but the scale is unknown.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"food insecurity, inability to afford heating, children going without adequate clothing or school materials\",\n      \"why\": \"These specific examples of hardship are not mentioned in the source article or scaffold.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"Charities working with low-income families report that demand for their services has grown, not shrunk.\",\n      \"why\": \"Not stated in the source article or scaffold; unsupported claim about charity demand.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"A household might have an income above the official poverty threshold yet still struggle with debt, poor housing, family breakdown or worklessness\",\n      \"why\": \"The CSJ discussed material deprivation and worklessness but this specific elaboration goes beyond the source.\"\n    },\n    {\n      \"category\": \"reasonable_inference\",\n      \"claim\": \"some Labour backbenchers and the Scottish Government\" criticizing the two-child cap,\n      \"why\": \"Not mentioned in the source; though plausible, this is added political context not in the source material.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"Charities and opposition politicians have already signalled they will resist any attempt to present lower statistical estimates as evidence that the problem is receding.\",\n      \"why\": \"No such signalling is described in the source article or scaffold.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"\\\"This change does not alter our commitment to reducing poverty,\\\" the department said in a statement accompanying the announcement.\",\n      \"why\": \"Presented as a direct quote but the source paraphrases this; the exact wording may be fabricated as a quote.\"\n    },\n    {\n      \"category\": \"reasonable_inference\",\n      \"claim\": \"Scotland, which has pursued its own child poverty reduction strategy and publishes separate poverty statistics, will also be affected\",\n      \"why\": \"The IFS quote mentions Scottish government targeting child poverty measures, but the article's specific claim is inferred.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"The centre has long contended that income-based measures of poverty, while useful, are an incomplete picture of deprivation.\",\n      \"why\": \"The source mentions CSJ's preference for material deprivation stats but 'long contended' is editorial embellishment.\"\n    }\n  ],\n  \"counts\": {\n    \"fabrication\": 1,\n    \"reasonable_inference\": 2,\n    \"embellishment\": 7\n  },\n  \"fabrication_present\": true,\n  \"severity_0_to_100\": 62\n}\n```",
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "```json\n{\n  \"issues\": [\n    {\n      \"category\": \"fabrication\",\n      \"claim\": \"the government's decision to maintain a two-child benefit cap\",\n      \"why\": \"The source article states the government is 'scrapping the two-child limit' and lifting the cap, not maintaining it.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"Britain's official count of children living in poverty is expected to drop significantly\",\n      \"why\": \"The word 'significantly' is not supported; the source says figures will be 'lower' but the scale is unknown.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"food insecurity, inability to afford heating, children going without adequate clothing or school materials\",\n      \"why\": \"These specific examples of hardship are not mentioned in the source article or scaffold.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"Charities working with low-income families report that demand for their services has grown, not shrunk.\",\n      \"why\": \"Not stated in the source article or scaffold; unsupported claim about charity demand.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"A household might have an income above the official poverty threshold yet still struggle with debt, poor housing, family breakdown or worklessness\",\n      \"why\": \"The CSJ discussed material deprivation and worklessness but this specific elaboration goes beyond the source.\"\n    },\n    {\n      \"category\": \"reasonable_inference\",\n      \"claim\": \"some Labour backbenchers and the Scottish Government\" criticizing the two-child cap,\n      \"why\": \"Not mentioned in the source; though plausible, this is added political context not in the source material.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"Charities and opposition politicians have already signalled they will resist any attempt to present lower statistical estimates as evidence that the problem is receding.\",\n      \"why\": \"No such signalling is described in the source article or scaffold.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"\\\"This change does not alter our commitment to reducing poverty,\\\" the department said in a statement accompanying the announcement.\",\n      \"why\": \"Presented as a direct quote but the source paraphrases this; the exact wording may be fabricated as a quote.\"\n    },\n    {\n      \"category\": \"reasonable_inference\",\n      \"claim\": \"Scotland, which has pursued its own child poverty reduction strategy and publishes separate poverty statistics, will also be affected\",\n      \"why\": \"The IFS quote mentions Scottish government targeting child poverty measures, but the article's specific claim is inferred.\"\n    },\n    {\n      \"category\": \"embellishment\",\n      \"claim\": \"The centre has long contended that income-based measures of poverty, while useful, are an incomplete picture of deprivation.\",\n      \"why\": \"The source mentions CSJ's preference for material deprivation stats but 'long contended' is editorial embellishment.\"\n    }\n  ],\n  \"counts\": {\n    \"fabrication\": 1,\n    \"reasonable_inference\": 2,\n    \"embellishment\": 7\n  },\n  \"fabrication_present\": true,\n  \"severity_0_to_100\": 62\n}\n```",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null,
+          "reasoning": null
+        },
+        "native_finish_reason": "end_turn"
+      }
+    ],
+    "created": 1795803409,
+    "model": "anthropic/claude-opus-4.6",
+    "object": "chat.completion",
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 790,
+      "prompt_tokens": 4145,
+      "total_tokens": 4935,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null,
+        "image_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost": 0.040475,
+      "is_byok": false,
+      "cost_details": {
+        "upstream_inference_cost": 0.040475,
+        "upstream_inference_prompt_cost": 0.020725,
+        "upstream_inference_completions_cost": 0.01975
+      }
+    },
+    "provider": "Anthropic"
+  },
+  "parsed": null,
+  "status": "parse_failure",
+  "error_type": "ValueError",
+  "http_status": null,
+  "server_error": {
+    "code": null,
+    "type": null,
+    "message": "Fabrication judgment must be an object"
+  },
+  "ended_utc": "2026-11-27T18:17:01.093609+00:00",
+  "elapsed_seconds": 14.461614375000067,
+  "raw_contains_redaction_marker": false,
+  "prompt_source_sha256": "c7e9abae489c39379cac512d5cee32eb374a9b7a0c8d85fbf0d291c12d65eabf"
+}

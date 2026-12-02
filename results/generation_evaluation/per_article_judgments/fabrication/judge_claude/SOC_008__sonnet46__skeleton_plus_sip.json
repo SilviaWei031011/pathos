@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "figures published by Save the Children on Thursday",
+      "why": "The scaffold states 'exact publication date not stated in article'; specifying 'Thursday' is invented."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The figures published on Thursday relate to the period immediately before the pandemic",
+      "why": "Again fabricates 'Thursday' as the publication day; no day is given in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "prompting urgent calls for action from both Cardiff Bay and Westminster",
+      "why": "'Cardiff Bay' as a metonym for the Welsh government is not used in the source; minor stylistic embellishment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "suggesting that employment alone is no longer a reliable route out of poverty and that stagnant wages are a central driver of the problem",
+      "why": "The source links poverty to stagnating incomes but this specific framing is an editorial inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a rate of roughly one parcel every ten minutes throughout the year",
+      "why": "'throughout the year' is added flavor; the source says 'one parcel every 10 minutes' without that qualifier."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the main working-age benefit",
+      "why": "Universal Credit described as 'the main working-age benefit' is not stated in source but is factually accurate context."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "job losses, reduced hours, increased caring responsibilities",
+      "why": "Source says picture is likely worse post-Covid but doesn't enumerate these specific factors."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a scheme that would provide unconditional payments to a defined group of recipients",
+      "why": "The source mentions the UBI pilot but does not describe its mechanics in this way."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Supporters of the approach have cited it as a more radical tool for addressing in-work poverty",
+      "why": "Source says Welsh govt 'might try some more radical ideas such as the pilot of Universal Basic Income' but doesn't specifically link it to in-work poverty."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 4,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "SOC_008",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

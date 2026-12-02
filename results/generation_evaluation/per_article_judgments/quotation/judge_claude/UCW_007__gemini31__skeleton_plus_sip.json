@@ -1,0 +1,89 @@
+{
+  "source_quotes": [
+    {
+      "quote": "excellent progress",
+      "handling": "omitted",
+      "note": "Starmer's exact phrase 'excellent progress' not used; article says 'substantial progress' generically"
+    },
+    {
+      "quote": "the hardest yards are still ahead",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'difficult negotiations lie ahead'"
+    },
+    {
+      "quote": "Putin is not showing that he is ready for peace.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'Putin is currently not demonstrating a readiness for peace'"
+    },
+    {
+      "quote": "will establish military hubs across Ukraine and build protected facilities for weapons and military equipment to support Ukraine's defensive needs.",
+      "handling": "preserved_direct",
+      "note": "Closely preserved in article, attributed to Starmer"
+    },
+    {
+      "quote": "[reference text withheld: 27 words, sha256 8002a2d38cda224c506c4660c7c026a0d3c3dc5cad7a24755fae77da5cf7d520]",
+      "handling": "converted_indirect",
+      "note": "Paraphrased without direct quotes"
+    },
+    {
+      "quote": "We determined what forces are needed. We determined, how these forces will be operated and at what levels of command.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as covering force requirements, operational methods, and command levels"
+    },
+    {
+      "quote": "strongly stands behind",
+      "handling": "converted_indirect",
+      "note": "Changed to 'strongly supports' without direct quotes"
+    },
+    {
+      "quote": "a very, very, big milestone.",
+      "handling": "altered",
+      "note": "Changed to 'major milestone' in quotes — different wording"
+    },
+    {
+      "quote": "This does not mean we will make peace, but peace would not be possible without the progress that we have made today",
+      "handling": "converted_indirect",
+      "note": "Paraphrased: 'progress made does not by itself guarantee peace... peace would be impossible without such foundational steps'"
+    },
+    {
+      "quote": "significant step",
+      "handling": "converted_indirect",
+      "note": "Macron's 'significant step' paraphrased as 'an important move'"
+    },
+    {
+      "quote": "will remain the first line of defense and deterrence",
+      "handling": "preserved_direct",
+      "note": "Closely preserved as 'primary line of defense and deterrence' — slight wording change"
+    },
+    {
+      "quote": "binding commitments",
+      "handling": "preserved_direct",
+      "note": "Phrase preserved in the generated article"
+    },
+    {
+      "quote": "coalition of the willing",
+      "handling": "preserved_direct",
+      "note": "Preserved in quotes in the generated article"
+    }
+  ],
+  "invented_quotes": [
+    {
+      "quote": "major milestone",
+      "why_flagged": "Source says 'a very, very, big milestone' — wording changed but presented in quotes"
+    }
+  ],
+  "counts": {
+    "preserved_direct": 4,
+    "converted_indirect": 7,
+    "omitted": 1,
+    "altered": 1,
+    "invented": 1
+  },
+  "_meta": {
+    "article_id": "UCW_007",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "quotation"
+  }
+}

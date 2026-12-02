@@ -1,0 +1,325 @@
+{
+  "experiment": "field_order_shuffle_scoring",
+  "condition": "skeleton_only",
+  "generation_protocol_sha256": "688a59aa9fc1a4ccec6c7c445bad2dfe1c5f607d9bb4ed23dd9d56b793ed9709",
+  "main_source_sha256": {
+    "scripts/emotion_dynamics/core/segment.py": "66ed1e317ab0b57baec6e41532d53192a07502e789cd6e7ac7580035912115cf",
+    "scripts/emotion_dynamics/core/structural_metrics.py": "d0535fc8e864e47146609523469339c0645ce2f0f14664540f045b9801027ab2",
+    "scripts/emotion_dynamics/llm_judge/utils/api_clients.py": "08143237800376ebc7bfe718d4109789e558912c5a075ae941cb686af1ea289e",
+    "scripts/emotion_dynamics/llm_judge/utils/validators.py": "341b63cbcff41bd57ba140744e0cd40bd58849eb4281ebe22cf205b4436a7142",
+    "scripts/emotion_dynamics/llm_judge/run_judges_K8.py": "2de95ac3a222e7d9296d019c09758bdb82ddb4b418af2af321eb65c55d7813e5",
+    "scripts/emotion_dynamics/llm_judge/by_source_headline.py": "8eccef79915139f2c026226d4505e5d3c84eea338ed2d7d01b70d43685f502d4",
+    "scripts/emotion_dynamics/llm_judge/compute_consensus_K8.py": "2022c95d4702243a55d32a226856ab646d6af6c678817f3993b48a24aee2303b",
+    "scripts/distance_evaluation/judge_lib.py": "2b6a24de649fd8fc1ea8b5056f8123f437605a048a5b167fd63b91feab259e8e",
+    "scripts/distance_evaluation/run_deepseek_v4_distance.py": "5e3720f3b58a606f3f67927e76a9291b4c1e672fdc0ca3c1b19e11a37521954f",
+    "scripts/distance_evaluation/aggregate_distance_judgments.py": "e02cd3a2e063771a9c718c8ec3df49e0cdaa4d60f528ff105ca0757f7b2b4f41"
+  },
+  "subset_path": "results/robustness/subset_18/subset_ids.csv",
+  "subset_sha256": "b08dfdfc9d4634290965f79391945c0e82950a19dbe5e2887fd4187c8d634876",
+  "profiles": {
+    "gpt54": {
+      "expected_response_model": "gpt-5.4-2026-03-05",
+      "emotion": {
+        "parameters": {
+          "model": "gpt-5.4",
+          "reasoning": {
+            "effort": "none"
+          },
+          "text": {
+            "format": {
+              "type": "json_object"
+            }
+          },
+          "max_output_tokens": 512
+        },
+        "endpoint": "https://api.openai.com/v1/responses",
+        "api_kind": "responses",
+        "main_wrapper_request_verified_offline": true,
+        "gemini_ledger_sha256": "38e1d22152bdf177940e4c419d88ed58010def3081a566b4ea195d0a3eef97a0",
+        "gemini_successful_records": 576
+      },
+      "distance": {
+        "parameters": {
+          "model": "gpt-5.4",
+          "temperature": 0,
+          "top_p": 1,
+          "max_completion_tokens": 3000
+        },
+        "endpoint": "https://api.openai.com/v1/chat/completions",
+        "api_kind": "chat",
+        "main_wrapper_request_verified_offline": true,
+        "gemini_ledger_sha256": "7a2343274636e92ac81b3c887837b0a1a752ad6c072822eb1a1a63c5ec7e1848",
+        "gemini_successful_records": 108
+      }
+    },
+    "sonnet46": {
+      "expected_response_model": "anthropic/claude-sonnet-4.6",
+      "emotion": {
+        "parameters": {
+          "model": "anthropic/claude-sonnet-4.6",
+          "max_tokens": 512,
+          "temperature": 0.0,
+          "extra_body": {
+            "provider": {
+              "order": [
+                "anthropic"
+              ],
+              "allow_fallbacks": false
+            }
+          }
+        },
+        "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+        "api_kind": "chat",
+        "main_wrapper_request_verified_offline": true,
+        "gemini_ledger_sha256": "ba466dd1cc5d7275bacef2f797d7f6a7bf30530f2e5ddfb82aa9b7cad7797d5d",
+        "gemini_successful_records": 576
+      },
+      "distance": {
+        "parameters": {
+          "model": "anthropic/claude-sonnet-4.6",
+          "max_tokens": 3000,
+          "temperature": 0.0,
+          "extra_body": {
+            "provider": {
+              "order": [
+                "anthropic"
+              ],
+              "allow_fallbacks": false
+            }
+          }
+        },
+        "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+        "api_kind": "chat",
+        "main_wrapper_request_verified_offline": true,
+        "gemini_ledger_sha256": "dbd4fea037f674d0914891156a00216051d9753c864b4a130eaa65c2e4cd3b3a",
+        "gemini_successful_records": 108
+      }
+    },
+    "deepseek_v4_pro": {
+      "expected_response_model": "deepseek-v4-pro",
+      "emotion": {
+        "parameters": {
+          "model": "deepseek-v4-pro",
+          "max_tokens": 512,
+          "temperature": 0.0,
+          "response_format": {
+            "type": "json_object"
+          },
+          "extra_body": {
+            "thinking": {
+              "type": "disabled"
+            }
+          }
+        },
+        "endpoint": "https://api.deepseek.com/chat/completions",
+        "api_kind": "chat",
+        "main_wrapper_request_verified_offline": true,
+        "gemini_ledger_sha256": "c0991071221da9bd34899a0f386314206011d70815366ca0cb0cdd74c91379fd",
+        "gemini_successful_records": 576
+      },
+      "distance": {
+        "parameters": {
+          "model": "deepseek-v4-pro",
+          "temperature": 0.0,
+          "max_tokens": 2500,
+          "response_format": {
+            "type": "json_object"
+          },
+          "extra_body": {
+            "thinking": {
+              "type": "disabled"
+            }
+          }
+        },
+        "endpoint": "https://api.deepseek.com/chat/completions",
+        "api_kind": "chat",
+        "main_wrapper_request_verified_offline": true,
+        "gemini_ledger_sha256": "b0a7099b5e44cbe04e6a57fee3af524c556ea1a6bc45fa71adcba06cdee0ed90",
+        "gemini_successful_records": 108
+      }
+    }
+  },
+  "prompt_checks": {
+    "vad": {
+      "path": "prompts/emotion_dynamics/vad_prompt.md",
+      "sha256": "6a412ae927dd1f0b3c4e0368d248dbd7dd48553bac23449fb0713f51ce727415",
+      "gemini_ledger_sha256": [
+        "6a412ae927dd1f0b3c4e0368d248dbd7dd48553bac23449fb0713f51ce727415"
+      ]
+    },
+    "ekman7": {
+      "path": "prompts/emotion_dynamics/ekman7_prompt.md",
+      "sha256": "da8b77c06150587f3fe00e578ac11d8c4efee30afa109f67657ec6c44895a979",
+      "gemini_ledger_sha256": [
+        "da8b77c06150587f3fe00e578ac11d8c4efee30afa109f67657ec6c44895a979"
+      ]
+    },
+    "distance": {
+      "path": "prompts/distance_evaluation/prompt_template.txt",
+      "sha256": "dda0796afdbd4ea56213fbbd434540da33010e2f791875f917601a9af07134ec",
+      "gemini_ledger_sha256": [
+        "dda0796afdbd4ea56213fbbd434540da33010e2f791875f917601a9af07134ec"
+      ]
+    }
+  },
+  "scale_items_sha256": "b35f9c41b100905ec9e89304bafe1c8f5fd178ccdd3349ff10836b6424a8f697",
+  "manifest_sha256": "dc5bacceb56499e586fbb67d3a9d34c5fe101a8c68982fe0ec7ae0f3914bc555",
+  "segments_sha256": "8c314ff35bedce6db8b49e9733babc33a5501988048c20e4cc977fe76ee52534",
+  "source_parameters": "Canonical wrappers are called through capture proxies; emotion parameters come from function bodies. Parameterized GPT distance arguments 0/1/3000 match the explicit user instruction and Gemini archives; Sonnet distance 0/None/3000 matches Gemini archives. No external missing run_config is synthesized.",
+  "sonnet_distance_parameter_evidence": {
+    "main_max_tokens": "外置配置，未能核实",
+    "main_top_p": "外置配置，未能核实",
+    "adopted_max_tokens": 3000,
+    "adopted_top_p": "not sent",
+    "gemini_successful_request_count": 108,
+    "basis": "主实验的 Sonnet 距离调用透传外置配置，其 max_tokens / top_p 的历史值无法从代码独立核实。本实验按用户确认沿用 Gemini 消融 108 条成功请求的记录值，与消融保持可比；temperature=0 与模型名不变。"
+  },
+  "deepseek_distance_max_tokens_evidence": "2500: runner default and Gemini archived request; historical main launch parameters were not recorded.",
+  "samples": {
+    "emotion": "8 segments × VAD/Ekman7, sample_idx=0",
+    "distance": "three whole-article runs (1,2,3)",
+    "calls_per_draft_per_judge": 19,
+    "smoke_draft": "qwen3max/CLJ_003/draft_1",
+    "calls_per_judge": 342,
+    "calls_three_judges": 1026,
+    "smoke_arm": "field_order_shuffle"
+  },
+  "retry": {
+    "statuses": "HTTP 429 and all 500–599",
+    "transport": [
+      "APITimeoutError",
+      "APIConnectionError"
+    ],
+    "backoff_seconds": [
+      60,
+      120,
+      240,
+      480,
+      600
+    ],
+    "stop_at_cumulative_transient_error": 6,
+    "budget": "one logical judge/track/model_key/article_id/draft_no/segment/task/sample or run call",
+    "sdk_max_retries": 0,
+    "normal_request_interval_seconds": 0,
+    "timeout_defaults_changed": false,
+    "other_failures": "archive then stop on non-transient API error, missing usage metadata, returned model mismatch, or inconsistent archives/ledgers; every parse_failure uses parse_failure_recovery and stops only after five content responses fail; sixth cumulative transient error stops",
+    "parse_failure_recovery": {
+      "policy": "all_calls_parse_retry_v1",
+      "max_content_attempts": 5,
+      "max_additional_content_attempts": 4,
+      "retry_delay_seconds": [
+        2,
+        4,
+        6,
+        8
+      ],
+      "legacy_failures": [],
+      "budget": "每个逻辑调用最多5次内容响应（首次+最多4次额外解析重试）；瞬时错误不计入内容预算，仍按原独立累计预算处理。所有请求均有连续transport_attempt，不因重启重置任一预算。",
+      "request_invariance": "每次物理尝试使用相同模型、请求参数、完整提示词和请求指纹；不修补响应，不从失败响应计算分数。",
+      "archive": "保留原失败正文及账本行；每次新响应独立归档，失败进入 failures，成功进入 raw/parsed，账本每次一行，transport_attempt 连续递增。",
+      "other_stop_conditions": "模型串不符、非瞬时 API 错误、用量元数据缺失、第六次瞬时错误、档案或账本不一致仍立即归档/停止。不得沿用主实验专用 runner 对非瞬时 API 错误的一般重试。",
+      "parse_failure_stage_field": "parse_failure_stage",
+      "parse_failure_stages": {
+        "main_parser_failure": "主实验解析函数抛错，或主实验调用返回parse_ok=False。",
+        "sanitized_parse_mismatch": "原调用解析结果与脱敏文本的重解析结果不一致。",
+        "wrapper_exception": "有效模型及用量响应后，主实验调用包装函数抛出异常。",
+        "sanitized_reparse_failure": "脱敏实际改变正文后，对脱敏正文调用主实验解析函数抛错；与原解析结果不一致的相等性校验分支区分。"
+      },
+      "legacy_note": "两份旧parse_failure存档无分支字段，不回写、不推断；按明确列出的路径、字节SHA、请求指纹与状态恢复。后续parse_failure必须记录实际触发分支。",
+      "recorded_utc": "2026-09-21T08:22:17.199583+00:00"
+    }
+  },
+  "storage": "Only scoring/; source snapshots are byte-identical; response metadata is allowlisted and sensitive values removed.",
+  "consensus": "Canonical compute_consensus_K8 in-memory AST adapter: only three fixed row counts and CSV output precision adapted; 48-segment equivalence gate first. Three-judge per-segment means, no Ekman normalization; canonical arc/entropy; distance three-run item median, reverse scoring, dimensions, then equal judge mean. Command implemented, not executed during preparation.",
+  "api_key_presence": {
+    "OPENAI_API_KEY": true,
+    "DEEPSEEK_API_KEY": true,
+    "ANTHROPIC_API_KEY": true,
+    "OPENROUTER_API_KEY": true
+  },
+  "experiment_configuration": {
+    "name": "field_order_shuffle",
+    "experiment_root": "results/robustness/skeleton_leakage/field_order_shuffle",
+    "scoring_root": "results/robustness/skeleton_leakage/field_order_shuffle/scoring",
+    "source_root": "results/robustness/skeleton_leakage/field_order_shuffle/generations",
+    "model_keys": [
+      "qwen3max"
+    ],
+    "arms": [
+      "field_order_shuffle"
+    ],
+    "draft_numbers": [
+      1
+    ],
+    "expected_drafts": 18
+  },
+  "sonnet_openrouter_transition": {
+    "route_mode": "openrouter_all_calls",
+    "experiment": "field_order_shuffle",
+    "first_openrouter_logical_call": 1,
+    "legacy_accepted_calls": 0,
+    "first_call": {
+      "model_key": "qwen3max",
+      "article_id": "CLJ_003",
+      "draft_no": 1,
+      "arm": "field_order_shuffle",
+      "judge": "sonnet46",
+      "condition": "skeleton_only",
+      "track": "emotion",
+      "segment_idx": 1,
+      "task": "vad",
+      "sample_idx": 0,
+      "call_key": "seg01_vad_sample0"
+    },
+    "base_url": "https://openrouter.ai/api/v1",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "model": "anthropic/claude-sonnet-4.6",
+    "expected_response_model": "anthropic/claude-sonnet-4.6",
+    "api_kind": "chat",
+    "key_variable": "OPENROUTER_API_KEY",
+    "parameters": {
+      "emotion": {
+        "model": "anthropic/claude-sonnet-4.6",
+        "max_tokens": 512,
+        "temperature": 0.0,
+        "extra_body": {
+          "provider": {
+            "order": [
+              "anthropic"
+            ],
+            "allow_fallbacks": false
+          }
+        }
+      },
+      "distance": {
+        "model": "anthropic/claude-sonnet-4.6",
+        "max_tokens": 3000,
+        "temperature": 0.0,
+        "extra_body": {
+          "provider": {
+            "order": [
+              "anthropic"
+            ],
+            "allow_fallbacks": false
+          }
+        }
+      }
+    },
+    "evidence_path": "reports/frozen_scoring_settings.json",
+    "evidence_sha256": "faf3f8af324bbf4ab939a154b1bc4e3578b014b2f97bd605decf78d78d87760e",
+    "source_protocol_path": "results/robustness/generation_stability/scoring/protocol.json",
+    "source_protocol_sha256": "f400d130cdd6cdae4ac7edd17d28048feffdb9b24ee4eb06e564440c459ee9ed"
+  },
+  "network_retry_budget": {
+    "scope_article_ids": [
+      "CLJ_010",
+      "ENV_001",
+      "SAT_010"
+    ],
+    "max_transient_errors_per_round": 6,
+    "post_exhaustion_pause_seconds": 600,
+    "post_exhaustion_probe_attempts": 1,
+    "sonnet_max_concurrency": 1,
+    "retired_transient_grants": []
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "The diagnosis brought some relief in that it was not the glioblastoma doctors had feared",
+      "why": "The source says she felt relief earlier when the tumour was first found, not specifically when glioblastoma was ruled out."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the idea of waiting months felt impossible",
+      "why": "The source describes 'survival instinct' kicking in and shock, but doesn't explicitly say waiting felt 'impossible'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Brain tumour patients and charities have long argued that the disease can be difficult to diagnose because symptoms are often vague",
+      "why": "The source doesn't include this general claim about diagnostic difficulty from charities, though it's a reasonable contextual addition."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "underlining the fragmented nature of drug access decisions across the UK",
+      "why": "Editorial characterization not stated in source, though implied by the different approval statuses across nations."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Her story has since become entwined with calls for better treatment options",
+      "why": "Narrative framing not explicitly stated in source but not contradicted either."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "HEA_008",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

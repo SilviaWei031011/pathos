@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "presented at the American Heart Association's scientific sessions in Washington, D.C.",
+      "why": "The scaffold lists Washington D.C. as primary location but does not say results were presented at AHA scientific sessions. The source article does not mention this either."
+    },
+    {
+      "category": "embellishment",
+      "claim": "results reported this month",
+      "why": "The scaffold says results were reported in November; 'this month' is not supported and may be inaccurate depending on timing."
+    },
+    {
+      "category": "embellishment",
+      "claim": "That is not unusual for early-phase gene therapy research, where regulatory pathways and patient recruitment can vary significantly across jurisdictions",
+      "why": "Editorial commentary not found in source or scaffold."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "participants whose cholesterol remained dangerously elevated despite existing treatments",
+      "why": "Source says 'people at high risk from uncontrolled cholesterol' but doesn't explicitly say 'despite existing treatments' for the 15 enrolled."
+    },
+    {
+      "category": "embellishment",
+      "claim": "No pills to remember each morning. No injections every few weeks.",
+      "why": "Rhetorical flourish not in source material, though implied by the one-time treatment concept."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Dr. Steven Nissen...has been among those watching the field closely",
+      "why": "Source says Nissen oversaw/co-led the ANGPTL3 study, not merely 'watched closely.' This understates his direct involvement."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a significant number of patients either cannot tolerate those treatments or fail to achieve safe cholesterol levels",
+      "why": "Reasonable inference from source discussing people who struggle to lower cholesterol and quit due to side effects."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Gene therapies have a complicated history — early promise followed by setbacks, safety concerns",
+      "why": "General editorial commentary not in source or scaffold."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "results that keep researchers and investors alike paying close attention",
+      "why": "Mention of investors is not in source but is a plausible inference given biotech company involvement."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Laffin noted that the current focus of testing is appropriately narrow: people at genuinely high risk",
+      "why": "Source attributes the flood-of-queries comment to Laffin; the 'appropriately narrow' focus language is not attributed to him in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "so-called off-target effects that could have consequences not immediately apparent",
+      "why": "Source mentions unknown whether edits hit only intended target; 'off-target effects' terminology and elaboration is added detail."
+    },
+    {
+      "category": "embellishment",
+      "claim": "when foreign genetic material is introduced into the body",
+      "why": "Source says particles carrying gene-editing tool can irritate liver; 'foreign genetic material' is an editorial characterization."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 3,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "HEA_005",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

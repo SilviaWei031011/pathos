@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "a trial that drew national attention for its scope and the prominence of the defendants",
+      "why": "Neither the scaffold nor the source article explicitly state the trial drew 'national attention.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "whose names had been synonymous with luxury real estate and wealth in New York and Miami",
+      "why": "Miami is not mentioned in the source article or scaffold. The source mentions New York and Douglas Elliman but not Miami."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the glossy social circuits in which the brothers had long moved with ease",
+      "why": "Embellished narration not directly stated in source or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a geography that tracked closely with the social calendar of their elite clientele and personal network",
+      "why": "Narrative embellishment not stated in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Tracy Tutor...also figured in the case; early civil lawsuits filed by women...helped set the stage for the federal criminal investigation",
+      "why": "The article implies Tutor's suit was among the early ones; the source says hers was filed last week, after the criminal case."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The prosecution was led in court by Elizabeth Espinosa and other assistant U.S. attorneys",
+      "why": "Source only names Espinosa as a prosecutor; 'other assistant U.S. attorneys' is assumed but not stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "drawing on contemporaneous communications, physical evidence",
+      "why": "Source mentions video evidence but not 'contemporaneous communications' specifically."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "signaling challenges that may focus on evidentiary rulings, the admission of uncharged-conduct testimony, or other aspects",
+      "why": "Speculative about specific appeal grounds; not stated in source or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Several described in court how the assaults they endured had altered their lives",
+      "why": "Source describes specific testimony but doesn't broadly state 'several' described life-altering impacts."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The men who had once navigated the upper reaches of New York and Miami real estate",
+      "why": "Miami is not mentioned in the source article or scaffold as a location of their real estate work."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "CLJ_003",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

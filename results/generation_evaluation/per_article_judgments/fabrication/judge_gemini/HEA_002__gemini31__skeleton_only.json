@@ -1,0 +1,28 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "arriving in September 2025",
+      "why": "The source material mentions the year 2025 and a study published in July, but does not state that the hearing or events occurred in September."
+    },
+    {
+      "category": "fabrication",
+      "claim": "drew sharp criticism from other medical experts present",
+      "why": "The human source explicitly notes that Jake Scott was 'the only physician who served as a witness,' contradicting the claim of multiple medical experts."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 0,
+    "embellishment": 0
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "HEA_002",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "the semi-official Fars News Agency",
+      "why": "The source and scaffold explicitly identify Fars News Agency as a \"hardline\" news agency, whereas Mehr is the \"semi-official\" one."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the January protests, which erupted over economic hardship and political repression",
+      "why": "The provided texts do not state the underlying causes (economic hardship and political repression) of the January protests."
+    },
+    {
+      "category": "fabrication",
+      "claim": "access encrypted platforms like WhatsApp and Signal",
+      "why": "WhatsApp and Signal are not mentioned in the source or scaffold, which only refer generally to encrypted messaging apps."
+    },
+    {
+      "category": "embellishment",
+      "claim": "history suggests that prolonged blackouts and militarized urban control can fuel resentment as much as compliance.",
+      "why": "This is a narrative conclusion added for flavor at the end of the article, not supported by the source text."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 0,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "UCW_008",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

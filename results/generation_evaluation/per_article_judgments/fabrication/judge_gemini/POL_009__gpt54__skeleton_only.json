@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "they suggest a process in which political calculations about access and influence in Washington overrode warnings about the risks",
+      "why": "Plausible analytical conclusion based on the fact that he was appointed for his political experience despite warnings."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "is likely to intensify scrutiny of why any payment was made at all after an appointment that the documents suggest carried obvious warnings",
+      "why": "Plausible journalistic projection of public and political reaction to the severance settlement."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the post of ambassador to the United States is among the most sensitive in British diplomacy. It sits at the intersection of foreign policy...",
+      "why": "Adds flavor and context about the nature of the ambassadorial role not explicitly stated in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "critics are likely to ask whether normal scrutiny was compressed for political reasons and whether that helped produce a failure of judgment.",
+      "why": "Plausible inference based on Powell's comment that the appointment process was 'weirdly rushed'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "That sequence underscores how the affair has moved from a personnel controversy into a wider question about transparency, accountability...",
+      "why": "Journalistic narration framing the broader implications of the document release."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The article’s underlying record states that Mandelson is under criminal investigation and disputes suggestions of criminal conduct.",
+      "why": "The generation breaks the fourth wall by referring to the 'article's underlying record' (the scaffold), though the facts themselves are accurate."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "POL_009",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

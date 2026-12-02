@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": false,
+    "where": true,
+    "why": true,
+    "how": true
+  },
+  "matches_human_lead_type": false,
+  "differences_vs_human": "Human lead uses a soft, anecdotal opening with a personal story; generated lead uses a hard news summary style covering the broader trend of atrial fibrillation diagnoses.",
+  "quality_0_to_100": 35,
+  "notes": "Mismatches the human article's narrative tone entirely. Overly generic and reads like a different article. Too long for a lead paragraph.",
+  "_meta": {
+    "article_id": "HEA_006",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

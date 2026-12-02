@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "a level not seen since the summer of 2022 following Russia’s invasion of Ukraine",
+      "why": "The source mentions the summer of 2022, but adding the context of Russia's invasion of Ukraine is external historical flavor not found in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The market is trying to price in a geopolitical risk premium that is very fluid and very uncertain,” said Anthony Saglimbene...",
+      "why": "This is a completely fabricated quote. The source contains a different quote from Saglimbene about volatility."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The channel, only 21 miles wide at its narrowest point, is the transit route for nearly all the oil exports from Saudi Arabia, Iran, the United Arab Emirates, Kuwait, and Iraq.",
+      "why": "The specific width of 21 miles and the list of exporting countries are external facts not provided in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The Fed has been navigating a path toward lower interest rates after a historic tightening cycle to combat inflation.",
+      "why": "The source mentions the Fed in the context of stagflation, but the specific details about its current path toward lower interest rates are invented."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“For investors with long time horizons... history shows you are generally better served by staying invested through the turbulence...” Saglimbene noted.",
+      "why": "This is a second fabricated quote attributed to Saglimbene. While the sentiment matches the article's advice, the quote itself is fake."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Emerging economies that are net importers of energy are particularly vulnerable, facing heightened risks of balance-of-payments crises and social unrest.",
+      "why": "The specific impacts on emerging economies, balance-of-payments crises, and social unrest are external claims not supported by the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 0,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "EBF_004",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

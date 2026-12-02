@@ -1,0 +1,83 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The week began with a striking image of disarray",
+      "why": "Editorializing language not present in source materials, though the underlying facts are supported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Somewhere between those two developments lies the fractured reality of European security policy in 2026",
+      "why": "Narrative flourish not in source materials, though consistent with the overall theme."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a significant step that drew no equivalent support from its continental partners",
+      "why": "The source doesn't explicitly say the UK's base decision 'drew no equivalent support' but this is inferable from the divergent responses."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a direct provocation that gave Paris its own operational justification for a stronger posture",
+      "why": "The source says France bolstered presence after the strike but doesn't characterize it as 'operational justification' or 'direct provocation.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "It was the sharpest dissent from any European leader",
+      "why": "Characterization not explicitly stated in source, though inferable from the contrast with other leaders' positions."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "EU foreign ministers, meeting to coordinate a collective response",
+      "why": "Source says they issued a statement but doesn't explicitly say they 'met' to coordinate; this is a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The gap between those two positions is not merely semantic",
+      "why": "Analytical commentary not in source, though consistent with the described divergence."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Food prices are also expected to rise as the disruption spreads through supply chains",
+      "why": "Source mentions impact on food prices but doesn't specifically mention 'supply chains' as the mechanism."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a reversal from the early months of the war",
+      "why": "Source describes Germany's earlier hesitation but doesn't use the word 'reversal'; this is a reasonable characterization."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a transformation that would have seemed improbable to earlier generations",
+      "why": "Editorial commentary not in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "reflecting anxiety about a strategic landscape",
+      "why": "Source says countries approached France but doesn't explicitly attribute it to 'anxiety'; reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the reliability of the American umbrella has become a subject of genuine uncertainty",
+      "why": "Source says 'changing priorities in Washington have made Europeans nervous' but 'genuine uncertainty' is an embellishment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "decades of nationally siloed procurement decisions",
+      "why": "Source describes fragmentation but doesn't use the phrase 'nationally siloed'; reasonable inference from context."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 7,
+    "embellishment": 6
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "UCW_009",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

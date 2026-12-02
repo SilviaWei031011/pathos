@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Protesters and counter-protesters alike were therefore caught in an atmosphere that was politically charged and physically unstable before authorities said the two defendants introduced explosive devices into the scene.",
+      "why": "Editorializing/narration not directly supported by source materials, though not contradicted."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The case also revived memories of earlier bomb attacks in New York and beyond.",
+      "why": "Narrative framing not stated in sources; the sources mention prior attacks as factual context, not as 'revived memories.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the allegations, if proven, would place the incident among the most serious terrorism-related cases in New York in recent years",
+      "why": "Plausible editorial inference but not explicitly stated in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "That distinction matters because officials have so far described the alleged motive in ideological terms tied to Islamic State rather than to any demonstrated international operational link.",
+      "why": "Analytical framing not explicitly stated but reasonably inferred from the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The case quickly escalated from a disorderly protest scene into a federal terrorism investigation.",
+      "why": "Narrative characterization not directly stated in sources, though consistent with the facts."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the danger came not from a hoax or a symbolic gesture but from real explosive devices introduced into a live protest scene",
+      "why": "Narrative framing; sources say devices were real but don't use 'symbolic gesture' or 'live protest scene' phrasing."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "CLJ_001",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

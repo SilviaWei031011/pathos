@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "For the second time in three months, the Inkomati River has burst its banks",
+      "why": "Neither source mentions a previous flood three months ago; the source only notes a similar disaster in the 1990s."
+    },
+    {
+      "category": "fabrication",
+      "claim": "conducting life-saving operations by boat and helicopter",
+      "why": "The sources mention rescue boats, but there is no mention of helicopters being used."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We left everything behind,” said Tomaz Antonio Mlau",
+      "why": "This is a fabricated quote. Mlau actually said they 'had to abandon all our belongings'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We lost our houses, our possessions, our livestock and our fields,” he [Chivindzi] said.",
+      "why": "This is a fabricated quote. Chivindzi's actual quote lists specific items like TV sets, fridges, and cattle."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We are suffering here due to a lack of food,” she [Mivinga] said.",
+      "why": "This is a fabricated quote. Mivinga actually said, 'There isn't yet enough food to eat.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "In the central city of Tete",
+      "why": "The source explicitly describes Tete as a 'north-western city', not central."
+    },
+    {
+      "category": "fabrication",
+      "claim": "In November, the same Inkomati River overflowed, killing at least two people and displacing hundreds in Marracuene.",
+      "why": "This entire event, including the specific death toll and displacement numbers, is invented and not in the sources."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The nation is still recovering from the catastrophic cyclones Idai and Kenneth in 2019, which killed over 600 people.",
+      "why": "The sources do not mention cyclones Idai and Kenneth or the 600 deaths; this introduces external facts and numbers."
+    },
+    {
+      "category": "embellishment",
+      "claim": "one of Africa’s most climate-threatened nations to increasingly volatile weather patterns",
+      "why": "Adds narrative flavor about climate vulnerability not explicitly stated in the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Scientists have long warned that a warming atmosphere intensifies the hydrological cycle...",
+      "why": "Adds external scientific context about climate change not present in the sources."
+    }
+  ],
+  "counts": {
+    "fabrication": 8,
+    "reasonable_inference": 0,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 90,
+  "_meta": {
+    "article_id": "DAA_006",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

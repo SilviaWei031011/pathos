@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Oil is not just a commodity price on a trading screen. Higher crude prices can feed into transportation costs, consumer prices and business expenses more broadly.",
+      "why": "General economic reasoning not stated in source or scaffold, though not contradicted."
+    },
+    {
+      "category": "embellishment",
+      "claim": "investors are rapidly repositioning as each new development shifts expectations",
+      "why": "Narrative color about investor behavior not directly supported by source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Investors are no longer simply reacting to company earnings or domestic economic data",
+      "why": "Characterization of prior investor focus not stated in source or scaffold."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "companies that rely heavily on fuel and transportation could face higher costs, while households could feel pressure through broader price increases",
+      "why": "Plausible inference from high oil prices discussion but not explicitly stated in source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "A sustained rise in oil prices would complicate that balancing act by threatening to reaccelerate price pressures",
+      "why": "Reasonable inference from stagflation discussion in source, but not explicitly stated this way."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Energy producers may benefit from higher prices in some cases",
+      "why": "Not stated in source; plausible economic inference but not supported."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "EBF_004",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

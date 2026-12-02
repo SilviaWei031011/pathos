@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Water can seep into cracks, and repeated traffic and cold weather can make the damage worse.",
+      "why": "General explanation of pothole formation not stated in source or scaffold; added background detail."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The different local responses reveal a familiar tension in the politics of road maintenance",
+      "why": "Editorial commentary/narration not present in source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "complaints from road users continue to mount",
+      "why": "The source doesn't explicitly say complaints are 'mounting'; this is editorial framing."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the deterioration has outpaced reassurance",
+      "why": "Editorial/narrative framing not directly supported by source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The reference to third-party works points to another pressure on road surfaces in urban areas, where utility or other external works can leave roads more vulnerable to wear.",
+      "why": "Plausible inference elaborating on Cardiff Council's statement about third-party works."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Those figures indicate the scale of intervention required in just one local authority area, and help explain why businesses such as DJ Tyres are seeing an increase in pothole-related trade.",
+      "why": "Reasonable editorial inference connecting Caerphilly stats to local business impact."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "SOC_009",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

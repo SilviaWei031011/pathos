@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "These conflict-related energy costs are directly impacting the daily operations of roasting facilities, international logistics, and the energy-intensive task of running hundreds of retail stores.",
+      "why": "The source mentions energy costs driven up by Middle East conflict but does not specifically mention roasting facilities, logistics, or retail stores."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the business is left with little choice but to pass a portion of these mounting expenses onto the consumer",
+      "why": "The source says prices are unlikely to fall and may go up, but doesn't explicitly frame it as 'passing costs onto consumers' with no choice."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the latter benefiting from the vast financial resources of its parent company, Coca-Cola",
+      "why": "Source says Coca-Cola owns Costa but doesn't characterize Costa as 'benefiting from vast financial resources' — in fact Costa had widening losses."
+    },
+    {
+      "category": "embellishment",
+      "claim": "signaling a confident push to establish a stronger foothold in the American capital",
+      "why": "Interpretive narration not directly stated in the source; the source simply says they plan to convert stores to the main brand."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The delicate balancing act of servicing £481 million in debt while funding new international sites requires strict capital discipline",
+      "why": "Reasonable inference from the financial data but not explicitly stated in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Consumers craving their daily caffeine fix should brace for further price increases",
+      "why": "Editorializing language ('craving their daily caffeine fix') not in the source, though the price warning is supported."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the cost of fulfilling that demand has skyrocketed",
+      "why": "Reasonable inference from the reported cost pressures, but 'skyrocketed' is not a characterization used in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "aiming to cut redundant costs while maintaining the unique customer-facing identities of the local chains",
+      "why": "Source says they centralize purchasing/back-office and keep brands, but 'cut redundant costs' and 'unique customer-facing identities' is embellished."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 6
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "EBF_001",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

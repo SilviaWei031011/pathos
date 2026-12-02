@@ -1,0 +1,123 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "achieved with Francis Crick in Cambridge, England",
+      "why": "Neither the scaffold nor the human source specifies Cambridge, England as the location of the discovery."
+    },
+    {
+      "category": "fabrication",
+      "claim": "published in the journal *Nature*",
+      "why": "Neither the scaffold nor the human source article mentions the journal Nature."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The Nobel Prize in Physiology or Medicine followed in 1962",
+      "why": "Neither the scaffold nor the human source specifies the year 1962 or the specific Nobel category."
+    },
+    {
+      "category": "fabrication",
+      "claim": "particularly \"Photo 51,\" taken with graduate student Raymond Gosling",
+      "why": "\"Photo 51\" is not mentioned in the scaffold or human source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Franklin, who died of ovarian cancer in 1958 at age 37",
+      "why": "Neither source mentions ovarian cancer or Franklin's age at death."
+    },
+    {
+      "category": "fabrication",
+      "claim": "was never nominated for the prize, as Nobels are not awarded posthumously",
+      "why": "Neither source discusses Nobel nomination rules or Franklin's nomination status."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the international initiative to sequence all 3 billion base pairs of human DNA",
+      "why": "The figure '3 billion base pairs' is not in the scaffold or human source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Rufus's diagnosis with schizophrenia",
+      "why": "The source says 'possible diagnosis of schizophrenia' — the generated article states it as a confirmed diagnosis."
+    },
+    {
+      "category": "fabrication",
+      "claim": "dedicating a portion of the project's budget to studying the ethical, legal, and social implications (ELSI)",
+      "why": "The ELSI acronym and 'portion of the budget' framing are not in the sources; Watson announced ethics research at a news conference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "CSHL suspended Watson as chancellor within days",
+      "why": "The source says he was suspended but does not specify 'within days.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "which shows that genetic variation within racial groups far exceeds differences between them",
+      "why": "This population genetics claim is not stated in either source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Genetic screening for hereditary cancers, mRNA vaccines, and forensic DNA databases all trace conceptual roots to the double-helix model",
+      "why": "mRNA vaccines and hereditary cancer screening are not mentioned in the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "agricultural innovations",
+      "why": "Not mentioned in either source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Watson is survived by his children, including Rufus",
+      "why": "The sources do not state Watson is survived by his children; Rufus is mentioned but survivorship is not confirmed."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a first for a major scientific endeavor",
+      "why": "The sources do not characterize the ethics component as a first for a major scientific endeavor."
+    },
+    {
+      "category": "fabrication",
+      "claim": "James D. Watson",
+      "why": "The middle initial 'D.' is not provided in either source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "from recombinant DNA technology and gene therapy to CRISPR-based genome editing",
+      "why": "CRISPR and recombinant DNA technology are not mentioned in the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "consumer genomics",
+      "why": "Not mentioned in either source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "then a postdoctoral researcher",
+      "why": "Neither source describes Watson as a postdoctoral researcher in 1953."
+    },
+    {
+      "category": "embellishment",
+      "claim": "professional ostracism",
+      "why": "The sources describe loss of titles and retirement but do not use or support the term 'ostracism.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"whereas all the testing says not really\"",
+      "why": "The actual quote uses 'where' not 'whereas' — this alters the direct quotation."
+    }
+  ],
+  "counts": {
+    "fabrication": 11,
+    "reasonable_inference": 1,
+    "embellishment": 8
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 48,
+  "_meta": {
+    "article_id": "SAT_002",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

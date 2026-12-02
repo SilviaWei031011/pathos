@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "for the second week running",
+      "why": "Source says closed for a week, not two weeks. 'Second week running' is unsupported embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the first clear evidence that the war is beginning to shut in Gulf production, not merely restrict its movement",
+      "why": "This analytical framing ('first clear evidence', 'shut in production') is not stated in the source or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a distinction that analysts have long warned could transform a shipping disruption into a genuine supply shock",
+      "why": "No analysts are quoted making this specific distinction in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Those steps, if implemented, would echo the kind of coordinated intervention last seen in earlier oil shocks",
+      "why": "Comparison to earlier oil shocks is not in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "where energy imports weigh heavily on a fragile fiscal position",
+      "why": "Bangladesh's 'fragile fiscal position' is not mentioned in the source or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The measures offer a stark illustration of how quickly a shock in the Gulf can reach into classrooms and household routines thousands of miles away",
+      "why": "Editorial commentary not present in source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The willingness of tanker operators to return to the strait — and the cost at which they will do so — will be a crucial signal in the days ahead",
+      "why": "Speculative editorial commentary not in source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Officials in Manama said domestic fuel demand was still being met",
+      "why": "Source says 'It insisted that local demand could still be met' but doesn't specify 'Officials in Manama'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "South Korea, a major importer of Middle Eastern crude and liquefied natural gas, is among the most exposed Asian economies",
+      "why": "Source quotes Lee on dependence on Middle East energy but doesn't rank Korea among 'most exposed'."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 7
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "EBF_002",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "source_quotes": [
+    {
+      "quote": "Thanks for your hard work",
+      "handling": "omitted",
+      "note": "The anecdote about the man's strategy at the checkpoint is not included in the generated article."
+    },
+    {
+      "quote": "I always wear colourful clothes. But now I don't… I'm scared of their patrols, worried that if I wear something too bright it might annoy them.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as residents altering clothing and behavior to avoid drawing attention of authorities."
+    },
+    {
+      "quote": "What I do as a job is considered a crime in the Islamic Republic… I was really worried, because I had my laptop and phone with me.",
+      "handling": "omitted",
+      "note": "The internet seller's specific quoted fear at the checkpoint is not present in the generated article."
+    },
+    {
+      "quote": "Luckily, they didn't search the taxi",
+      "handling": "omitted",
+      "note": "This quote from the internet seller is not present in the generated article."
+    },
+    {
+      "quote": "set up a network across several provinces of the country to sell unfiltered internet via Starlink has been arrested",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'accused of operating a sophisticated, multi-province sales network for Starlink'."
+    },
+    {
+      "quote": "Starlink device and related equipment were discovered at the suspect's hideout",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'Authorities confiscated his equipment'."
+    },
+    {
+      "quote": "for those who can broadcast the country's voice to the world",
+      "handling": "altered",
+      "note": "Rendered as 'project the country's message abroad' — meaning similar but wording changed meaningfully."
+    },
+    {
+      "quote": "That's because I am the voice of all Iranians. I defend their rights",
+      "handling": "omitted",
+      "note": "Araghchi's quote from the CBS interview is not included in the generated article."
+    },
+    {
+      "quote": "[reference text withheld: 28 words, sha256 3c0a5c51f3b7aa1d5c6063193e52a62000b1e36cb7b10335655f9053ca58f29e]].",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as IRGC warning citizens against organizing protests with harsh response threatened."
+    },
+    {
+      "quote": "take action in the cities at the behest of the enemy",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'acting in Iranian cities at the direction of an enemy'."
+    },
+    {
+      "quote": "enemy",
+      "handling": "converted_indirect",
+      "note": "Radan's label of protesters as 'enemy' paraphrased as 'enemy combatant'."
+    },
+    {
+      "quote": "say with certainty that the Iranian people will bring down the regime",
+      "handling": "omitted",
+      "note": "Netanyahu's March 12 press conference quote is not included in the generated article."
+    }
+  ],
+  "invented_quotes": [
+    {
+      "quote": "project the country's message abroad",
+      "why_flagged": "Source says 'broadcast the country's voice to the world'; this rewording is presented in quotes in the article."
+    }
+  ],
+  "counts": {
+    "preserved_direct": 0,
+    "converted_indirect": 6,
+    "omitted": 5,
+    "altered": 1,
+    "invented": 1
+  },
+  "_meta": {
+    "article_id": "UCW_008",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "quotation"
+  }
+}

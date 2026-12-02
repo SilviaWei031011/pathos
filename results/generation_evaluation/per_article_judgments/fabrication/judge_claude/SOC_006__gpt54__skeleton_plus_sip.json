@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "a proposal that has energized supporters, drawn legal objections and intensified a wider national argument",
+      "why": "The scaffold/source don't specifically say the proposal 'energized supporters' or 'intensified' the argument — this is narrative framing."
+    },
+    {
+      "category": "embellishment",
+      "claim": "protesters lighting flares and sometimes waving a tricolor flag adopted by Dutch Nazi sympathizers around World War II",
+      "why": "This detail is in the human source but the generated article omits it; not an issue per se. No fabrication here."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "asylum-seekers have become a politically useful symbol in a much larger structural crisis",
+      "why": "Analytical inference from the refugee council's and government's positions; not directly stated in sources but plausible editorial framing."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "whether the collapse of the last coalition will be seen by some voters as proof that confrontation did not produce results",
+      "why": "Reasonable inference from de Jonge's comment that voters may punish Wilders for failing to deliver, but not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the debate is no longer abstract. It is about who belongs, who gets a home, and whether the next government can persuade voters it has an answer to both",
+      "why": "Narrative/editorial flourish not directly supported by source material but not contradicted either."
+    },
+    {
+      "category": "embellishment",
+      "claim": "one felt in municipal offices, village shops and overcrowded housing lists alike",
+      "why": "Evocative narration adding color beyond what sources explicitly state."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the Netherlands could face another period of political complexity after an election already defined by frustration",
+      "why": "Plausible inference from the coalition difficulty and housing/migration tensions, but 'defined by frustration' is editorial."
+    },
+    {
+      "category": "embellishment",
+      "claim": "He has now opened his new campaign with a pledge to impose a total halt to asylum-seekers",
+      "why": "The word 'opened' implies it was his campaign launch statement; sources say he 'launched his campaign' with the pledge, so this is close but slightly embellished."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 5
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "SOC_006",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

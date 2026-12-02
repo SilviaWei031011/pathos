@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": true,
+    "where": true,
+    "why": false,
+    "how": true
+  },
+  "matches_human_lead_type": false,
+  "differences_vs_human": "Human lead is soft/trend-focused, setting broad context. Generated lead is hard news, naming specific companies (OpenAI, Anthropic), products, date (January), and location (Washington).",
+  "quality_0_to_100": 62,
+  "notes": "Factually detailed but overly long for a lead (3 sentences). Loses the human lead's broader framing of the trend. WASHINGTON dateline seems forced.",
+  "_meta": {
+    "article_id": "HEA_004",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

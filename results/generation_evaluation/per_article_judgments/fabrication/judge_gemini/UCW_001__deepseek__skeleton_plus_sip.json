@@ -1,0 +1,28 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Russia's swift and bloodless seizure of Crimea in 2014",
+      "why": "The source text describes the seizure of Crimea as 'swift', but does not use the word 'bloodless'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the failed attempt to seize an airport near Kyiv",
+      "why": "The source says the operation 'ended in heavy losses' or 'ended badly', from which 'failed' is a reasonable inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "UCW_001",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

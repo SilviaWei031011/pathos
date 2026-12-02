@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Canada's previous relationship with Beijing had been frozen for close to a decade following a bitter dispute over the detention of a Huawei executive.",
+      "why": "The provided text mentions the decade-long freeze but does not attribute it to a dispute over the detention of a Huawei executive."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The image — two leaders, a British pub, a very deliberate informality — was designed to signal that the relationship had moved beyond mere diplomatic courtesy...",
+      "why": "The source notes the photo defined the 'golden era' but does not explicitly analyze the deliberate informality or its specific signaling intent."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The decision to go to Beijing... signals that the UK has concluded that the costs of continued estrangement from China outweigh the risks of re-engagement.",
+      "why": "A plausible analytical conclusion drawn from the UK's willingness to approve the embassy to secure the trip and pursue economic deals."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "POL_010",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

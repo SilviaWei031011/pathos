@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Tomaz Antonio Mlau, 24, had only minutes to decide what to save.",
+      "why": "The source states the rescue boat came 'a few hours afterwards,' making the 'minutes to decide' an embellishment for dramatic effect."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a rescue boat arrived at his doorstep",
+      "why": "The source notes their house was inundated and they boarded a boat, but 'arrived at his doorstep' is a narrative embellishment."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We didn’t think twice,” Mlau said",
+      "why": "Fabricated quote. The actual source quote is 'we did not hesitate to board it'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“I don’t know if I will go back, even if the water goes down.”",
+      "why": "Fabricated quote. The actual source quote is 'Even if waters subside, I am not sure I'll go back there.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "“This is the worst flooding I have seen in my life,” echoed Aninha Vicente Mivinga",
+      "why": "Fabricated quote. The actual source quote is 'It is the first time since I was born that we've been affected by flooding of this dimension.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Hearing that my children and relatives were surrounded by water was devastating,” she said.",
+      "why": "Fabricated quote. The actual source quote is 'To learn that my children... were on floodwaters and at risk of dying was horrific. I was devastated...'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Mayor Sidat... said rescue operations were ongoing, with some residents still stranded on rooftops or clinging to trees.",
+      "why": "The detail about clinging to trees/roofs was mentioned by Chivindzi, not Sidat, though Sidat confirmed people were refusing to abandon risk areas."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“I want to tell them to save their lives first, not their belongings.”",
+      "why": "Fabricated quote. The actual source quote from Chivindzi is 'We should value life more than the goods'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“There was almost no food. The children went to sleep having only eaten biscuits.”",
+      "why": "Fabricated quote. The actual source quote is 'there was almost nothing to eat. It was painful to see children sleeping without anything to eat, except biscuits.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Marracuene is the last town downstream before the river reaches the Indian Ocean,” Sidat explained",
+      "why": "Fabricated quote. The actual source quote is 'Our town is the last one downstream... Before the waters flow into the Indian Ocean...'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "“I will start from zero,” he said",
+      "why": "Fabricated quote. The actual source quote from Chivindzi is 'We'll restart life from scratch'."
+    }
+  ],
+  "counts": {
+    "fabrication": 8,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "DAA_006",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

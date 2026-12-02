@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Group messaging apps have become the digital town squares of modern life",
+      "why": "This is a stylistic metaphor used for flavor that is not present in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“It’s about thinking how your message will land with the people receiving it,” said Rupert Wesson",
+      "why": "The article invents a direct quote for Wesson. The source text contains a similar sentiment but not this exact quote."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the centuries-old British guide to social conduct",
+      "why": "The source material identifies Debrett's as a British etiquette guide but does not mention that it is 'centuries-old'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "messages can be forwarded, archived, and even used as evidence in employment disputes",
+      "why": "The source mentions messages being forwarded and used in tribunals; inferring that they are 'archived' is a plausible logical step."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Just because it feels informal doesn’t mean it isn’t permanent,” he warned.",
+      "why": "This is a fabricated direct quote attributed to Wesson, paraphrasing his actual advice about the risks of informal work chats."
+    },
+    {
+      "category": "fabrication",
+      "claim": "While Signal offers end-to-end encryption",
+      "why": "The fact that Signal offers end-to-end encryption is external knowledge not provided in the source material or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "from neighborhood soccer teams to national security councils",
+      "why": "This is a stylistic exaggeration added for narrative flavor, not supported by the provided text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Don’t get upset if someone doesn’t respond,” the club advises. “If you need an answer from a specific person, contact them directly.”",
+      "why": "The article alters the actual direct quote from the Trent Windsurfing Club while keeping it in quotation marks."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Clarity and concision matter more than perfect grammar,” Wesson added",
+      "why": "This is a fabricated direct quote. The source actually quotes Wesson as saying: 'Just let brevity and clarity be your guide.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Different symbols mean very different things to different people,” Wesson said",
+      "why": "Another fabricated direct quote attributed to Wesson that paraphrases his actual statement about emojis."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Replies should be proportionate,” Wesson advised. “Ask yourself: does everyone really need to see this?”",
+      "why": "The article invents a direct quote for Wesson regarding how to handle replies in large groups."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The same principles that apply to writing a letter or speaking at a dinner party apply here—just adapted for speed and scale.”",
+      "why": "The article invents a concluding direct quote for Wesson that does not appear in the source text."
+    }
+  ],
+  "counts": {
+    "fabrication": 8,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "SAT_004",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

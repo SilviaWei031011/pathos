@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "savings that would otherwise have had to come from the party's own resources",
+      "why": "The source mentions 'substantial savings made at the expense of the European Parliament,' making it a logical deduction that it saved the party's own money."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "framing the legal proceedings as an attack on her political movement and its supporters",
+      "why": "The source states she called the conviction a 'democratic scandal,' which strongly implies she views it as an attack on her movement and voters."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The gap between the end of the trial and the scheduled ruling — roughly two months",
+      "why": "The exact current month isn't stated, but given the March 2025 lower court ruling and July 7 verdict date, a two-month gap is a plausible deduction."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "it could overturn the conviction entirely, uphold it with the same or different penalties, or modify the terms of any ban from office",
+      "why": "These are standard legal outcomes for an appeal, logically inferred from the context of the defendants seeking a full rehearing."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The case carries implications that extend well beyond the courtroom.",
+      "why": "Narrative transition that adds flavor but is supported by the broader political context provided."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For Le Pen and her party, the wait until July 7 prolongs a period of significant legal and political uncertainty.",
+      "why": "Flavorful narration summarizing the stakes of the waiting period."
+    },
+    {
+      "category": "embellishment",
+      "claim": "will be one of the most consequential judicial decisions in recent French political history — one that will reverberate through the National Rally...",
+      "why": "Dramatic concluding narration that emphasizes the importance of the event without adding new factual claims."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 4,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "CLJ_004",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"Modular pods can be a useful tool... But their value really depends on the goals of the homelessness response system. They are one option among many...\"",
+      "why": "The generated article turns a paraphrased statement from the scaffold into a direct quote attributed to Nick Cook."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Using land the city already owns would remove a major obstacle that had hindered the earlier Kalamazoo effort,\"",
+      "why": "The generated article turns a paraphrased statement from the scaffold into a direct quote attributed to Peter Spadafore."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The initiative places Lansing at the center of a national debate over the role of \"quick-build\" transitional shelters.",
+      "why": "The term \"quick-build\" and the characterization of Lansing being at the center of a national debate are added flavor not supported by the source text."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Contractors would provide services for the pod community, \"such as case management and site security.\"",
+      "why": "The source materials mention \"service contractors\" but do not specify case management or site security, though these are highly plausible examples."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We are not disclosing them yet so no location assumes it has been selected before officials can explain the plan and expectations directly,\"",
+      "why": "The generated article turns a paraphrased statement from the scaffold into a direct quote attributed to Kim Coleman."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The danger is that communities may start treating modular housing as the answer instead of a temporary measure... The real objective should be permanent...\"",
+      "why": "The generated article turns a paraphrased statement from the scaffold into a direct quote attributed to Deyanira Nevárez Martínez."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Whether it succeeds will depend on how much the city invests in it and who is chosen to manage housing support services,\"",
+      "why": "The generated article turns another paraphrased statement from the scaffold into a direct quote attributed to Deyanira Nevárez Martínez."
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 60,
+  "_meta": {
+    "article_id": "SOC_005",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"The villages are gone,\" said one local man, his voice strained with exhaustion as he and neighbors dug through the rubble of a collapsed house with their hands. \"We are looking for our families, but there is no machinery, no help. We are alone.\"",
+      "why": "This quote is fabricated. The source article has a different unnamed villager quote about children/elderly/young people under rubble."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Access is the biggest challenge,\" said Sherine Ibrahim... \"Some of our teams have had to walk for hours to reach survivors because the roads are impassable. The needs are immediate and vast, but getting to people is a struggle.\"",
+      "why": "This quote is fabricated. Ibrahim's actual quotes in the source are about casualties reported in 12 hours and strain on humanitarian response."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The needs are acute,\" said Filippo Grandi... \"We must mobilize resources quickly to prevent further suffering.\"",
+      "why": "This quote is fabricated. Grandi's actual quote references drought and forced returns, posted on X."
+    },
+    {
+      "category": "embellishment",
+      "claim": "combining civil defense workers, army soldiers, and medical teams dispatched from Kunar, Nangarhar, and the capital, Kabul",
+      "why": "The source mentions medical teams from those locations but does not mention 'civil defense workers' or 'army soldiers' specifically."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The smell of dust hangs in the air, mixed with the scent of crushed herbs from collapsed garden walls.",
+      "why": "Entirely invented sensory detail not found in any source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "A father carries his bandaged child along a broken path. A woman sits silently beside a row of bodies covered in blankets.",
+      "why": "Invented narrative scenes not described in the source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Community elders coordinate the little resources they have, directing helpers to where voices were last heard.",
+      "why": "Invented narrative detail not in any source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The country sits atop a complex web of fault lines where the Indian and Eurasian tectonic plates collide",
+      "why": "General geological knowledge not in the source, but factually accurate and contextually reasonable."
+    },
+    {
+      "category": "fabrication",
+      "claim": "In June 2022, a magnitude 6.1 earthquake struck a remote region in Paktika province, killing over 1,000 people.",
+      "why": "The source mentions an Oct 7, 2023 earthquake (mag 6.3), not a June 2022 Paktika quake. While a 2022 quake did occur, it's not in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "With winter months not far off, providing shelter, medical care, and sustenance to displaced thousands becomes a race against time.",
+      "why": "No mention of winter or seasonal timing in the source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the scale of the injuries threatens to overwhelm the local healthcare system, which was fragile even before the disaster",
+      "why": "Reasonable inference from context about humanitarian challenges, though not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a gesture of humanitarian diplomacy in a region often marked by political tension",
+      "why": "Editorial characterization not in the source, though not contradicted."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 2,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 55,
+  "_meta": {
+    "article_id": "DAA_004",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

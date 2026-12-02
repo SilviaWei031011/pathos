@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "a commercial bet that audiences will pay a premium for products they can trust were made by people",
+      "why": "The scaffold mentions 'economic premium' via Paul Yates but framing it as a 'commercial bet' by all initiatives is editorializing."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "according to a review of the sector",
+      "why": "The source says 'BBC News has counted at least eight'; the generated article obscures the source attribution."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a certification mark is both a defensive measure and a commercial signal in a market flooded with synthetic alternatives",
+      "why": "Characterization not directly stated in sources, though broadly consistent with the tone."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "national certifiers planning cross-border expansion into one another's territory",
+      "why": "Proudly Human plans expansion into new sectors; 'cross-border expansion into one another's territory' is an inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "from word processors to editing software to search tools",
+      "why": "Luccioni said AI is embedded in 'platforms and services'; specific examples like word processors and search tools are not in sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Some certifiers focus narrowly on generative AI use, effectively permitting the spell-checkers and editing tools that writers have used for years",
+      "why": "Sources mention some draw the line at generative AI; the spell-checker inference is plausible but not explicitly stated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Its founder, Alan Finkel",
+      "why": "Source calls Finkel 'Company boss' / scaffold says 'head of Proudly Human'; he is not identified as founder."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Whether any of them will become the industry benchmark — or whether consumers will simply learn to distrust all of them — remains an open question",
+      "why": "Speculative framing not in sources, though not contradicted."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 3,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "SAT_008",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

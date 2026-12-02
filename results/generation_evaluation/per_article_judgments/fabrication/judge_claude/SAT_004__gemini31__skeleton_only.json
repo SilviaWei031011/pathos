@@ -1,0 +1,83 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "From the ping of a casual weekend planning thread on iMessage to the steady hum of a corporate Slack channel",
+      "why": "Narrative flavor not present in source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the rules of engagement have struggled to keep pace, leaving users to navigate a digital landscape fraught with social and professional landmines",
+      "why": "Dramatic framing not in the source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Just as one would not walk into a physical room and begin shouting without understanding the tone of the gathering",
+      "why": "Analogy invented by the generated article, not from source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Forcing dozens of people to read a question that has already been answered demonstrates a lack of respect for the collective time of the group",
+      "why": "Editorial commentary not present in source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "to maintain digital harmony among its members",
+      "why": "Plausible inference about the club's motivation, not explicitly stated in source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a chorus of individual acknowledgments can quickly become a deluge of unnecessary notifications",
+      "why": "Colorful elaboration not directly from source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "messages can easily be forwarded or screenshotted",
+      "why": "Source says 'Assume anything messaged can be forwarded' but does not mention screenshotting."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a move that can cause real-world drama and hurt feelings",
+      "why": "Editorial embellishment not stated in source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "potentially causing permanent harm to a person's career",
+      "why": "Source says 'career limiting,' not 'permanent harm.' This overstates the claim."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Group chats are best suited for quick updates and simple logistics, not nuanced professional debates",
+      "why": "Reasonable inference from advice to use other channels for longer discussions, but not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "When a communication medium is utilized by both local sports enthusiasts organizing a meetup and senior government officials coordinating military action, the need for a universally understood code of conduct becomes apparent",
+      "why": "Editorial framing not in source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "who recently used a Signal chat to share details regarding airstrikes",
+      "why": "The word 'recently' is not supported; the source does not specify when this occurred."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "A poorly judged joke or an overly blunt criticism could quickly circulate beyond the intended audience and jeopardize employment",
+      "why": "Reasonable inference from Wesson's warning about employment tribunals, but specific examples are invented."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 3,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "SAT_004",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

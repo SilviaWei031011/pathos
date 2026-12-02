@@ -1,0 +1,28 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "enabling the DWP to link anonymised survey responses with actual records",
+      "why": "The source texts do not state that the survey responses are anonymised when linked to administrative records."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a common issue in household surveys known as 'measurement error.'",
+      "why": "The source texts refer to 'respondent misreporting' but do not use the specific statistical term 'measurement error.'"
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "SOC_007",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

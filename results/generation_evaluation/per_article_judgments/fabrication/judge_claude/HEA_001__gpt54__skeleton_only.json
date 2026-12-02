@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "families in some parts of the country are left with fewer options or none at all",
+      "why": "Plausible inference from hospital closures but not explicitly stated in source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "especially when providers depend on federal reimbursement or fear legal and political exposure",
+      "why": "Source doesn't mention providers fearing 'legal and political exposure' specifically."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Even providers that do not primarily serve minors can be affected if they are part of larger systems that rely heavily on federal insurance payments",
+      "why": "Plausible inference from the rule's structure but not explicitly stated in source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the message sent by federal policy: that gender-related healthcare is suspect or illegitimate",
+      "why": "Editorial framing not directly stated in source, though consistent with critics' views."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Because Medicaid and CHIP cover large numbers of children, the policy could have especially broad effects on lower-income families",
+      "why": "Plausible inference but not stated in source article."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "suggesting that the current moves on gender-affirming care may be part of a broader strategy rather than an isolated initiative",
+      "why": "Inference from source's mention of abortion restrictions; source quotes McCreight on broader attacks but doesn't frame it this way."
+    },
+    {
+      "category": "embellishment",
+      "claim": "care that can include hormones, puberty-related treatment and mental health support",
+      "why": "Source mentions puberty blockers and hormones but not 'mental health support' as part of restricted care."
+    },
+    {
+      "category": "embellishment",
+      "claim": "They are already being felt in clinics, hospitals, prisons and families across the country",
+      "why": "Dramatic closing flourish; source doesn't mention families directly experiencing effects beyond care access."
+    },
+    {
+      "category": "embellishment",
+      "claim": "who gets to define medical reality in federal policy, how far reimbursement rules can be used to reshape clinical practice",
+      "why": "Editorial framing and analysis not present in source article."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 4,
+    "embellishment": 5
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "HEA_001",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

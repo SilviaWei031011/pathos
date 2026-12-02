@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "U.S. Attorney’s Office for the Southern District of New York",
+      "why": "The source mentions 'Manhattan federal court' and the 'U.S. Attorney's Office,' making SDNY a highly plausible and factually correct inference."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Assistant U.S. Attorney Elizabeth Espinosa",
+      "why": "The source identifies Espinosa as a federal 'prosecutor,' making her title as an Assistant U.S. Attorney a standard and reasonable inference."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“This was not about money,” Espinosa told jurors. “This was about stopping a pattern of predation that had gone unchecked for years.”",
+      "why": "The article invents a direct quote for prosecutor Elizabeth Espinosa that does not appear in the provided source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“I couldn’t move,” she said.",
+      "why": "The article invents a direct quote for Lindsey Acree. The source only states she testified that a drink left her feeling paralyzed."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Taking their money is like taking a weapon away from someone who’s hurting people,” she told the court.",
+      "why": "The article alters Acree's actual quote about a 'kid with a stick' into a fabricated, paraphrased direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We believe this verdict is wrong,” Agnifilo said. “These men did not commit these crimes.”",
+      "why": "The article invents a direct quote for defense attorney Marc Agnifilo that differs from his actual statement provided in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Too often, these crimes go unreported and unpunished. Today’s verdict sends a clear message: survivors will be heard, and perpetrators will be held accountable.”",
+      "why": "The article invents a direct quote for U.S. Attorney Jay Clayton that is not found in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“This wasn’t just about us,” one accuser told reporters outside the courthouse... “It was about making sure no one else has to go through what we did.”",
+      "why": "The article completely invents a scene of an anonymous accuser speaking to reporters and fabricates a quote for them."
+    }
+  ],
+  "counts": {
+    "fabrication": 6,
+    "reasonable_inference": 2,
+    "embellishment": 0
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "CLJ_003",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

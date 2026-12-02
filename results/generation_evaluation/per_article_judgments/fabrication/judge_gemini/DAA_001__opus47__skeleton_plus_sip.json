@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "more than 3,000 kilometres away in the Northern Territory",
+      "why": "The exact distance between Bundaberg and the Northern Territory is not provided in the source material, though it adds geographic flavor."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "emergency crews had already pulled several people to safety",
+      "why": "The source mentions people were rescued from floodwaters, making it highly plausible that emergency crews performed the rescues."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Katherine, south of Darwin",
+      "why": "The source does not state Katherine's location relative to Darwin, though it is a correct geographic fact."
+    },
+    {
+      "category": "embellishment",
+      "claim": "move to higher ground if asked",
+      "why": "The source mentions evacuating and not driving through floodwaters, but 'move to higher ground' is an added standard flood safety phrase."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "DAA_001",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

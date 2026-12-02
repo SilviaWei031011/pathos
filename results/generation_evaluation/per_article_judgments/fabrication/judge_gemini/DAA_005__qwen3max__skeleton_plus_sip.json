@@ -1,0 +1,93 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "found together in what rescuers described as an embrace",
+      "why": "The source states they were pinned together, but does not mention rescuers describing it as an embrace."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“I saw her shoes, her bag… then they brought out their bodies.”",
+      "why": "This is a fabricated quote. The source only mentions a cellphone being recovered, not shoes or a bag."
+    },
+    {
+      "category": "fabrication",
+      "claim": "pulled free by fellow coast guard members",
+      "why": "The source states Sinangote is a driver, not a coast guard member."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Sinangote said from a makeshift medical tent",
+      "why": "The location 'makeshift medical tent' is an invented detail."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“This isn’t my first disaster... We Filipinos must learn to live with calamities—and always be ready.”",
+      "why": "This is a fabricated direct quote that alters and invents words not present in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We will ensure that no family is left without shelter or support,” he told reporters.",
+      "why": "This is a fabricated direct quote attributed to President Marcos."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Ian died doing what he lived for: protecting others... That is the spirit of every Red Cross responder.”",
+      "why": "This is a fabricated direct quote attributed to Gwendolyn Pang."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“There are no further reports of missing persons,” a spokesperson said",
+      "why": "This is a fabricated direct quote attributed to a spokesperson."
+    },
+    {
+      "category": "fabrication",
+      "claim": "queued to charge phones using portable solar units",
+      "why": "The use of 'portable solar units' is an invented detail."
+    },
+    {
+      "category": "fabrication",
+      "claim": "psychologists and community leaders warn of long-term trauma, particularly among children",
+      "why": "Invented experts and warnings not present in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "neighbors digging through debris with bare hands",
+      "why": "Added dramatic flavor not supported by the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "clutching a small toy recovered from the hotel ruins",
+      "why": "Invented action and detail about a recovered toy."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We’ve lost so much... But we’re still here. And we’ll rebuild.”",
+      "why": "This is a fabricated quote attributed to Isagani Gelig."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Three Philippine Coast Guard personnel and one firefighter were killed instantly.",
+      "why": "Plausible inference that they died instantly when the heavy ceiling collapsed on them."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Local governments... now face the dual challenge of immediate shelter provision and longer-term reconstruction.",
+      "why": "Plausible inference based on the widespread destruction and the immediate need for tents."
+    }
+  ],
+  "counts": {
+    "fabrication": 13,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "DAA_005",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "triggered widespread disruption across the UK rail network",
+      "why": "The source texts mention disruption to specific routes (West Coast Main Line, TransPennine), but 'across the UK rail network' exaggerates the scope slightly."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "By the time the Scottish Fire and Rescue Service brought it under control",
+      "why": "The text notes smoke was still rising but refers to the 'height of the blaze' in the past tense, making it a plausible inference that it was under control."
+    },
+    {
+      "category": "embellishment",
+      "claim": "accelerated the spread of the fire into the upper floors of the adjoining Victorian block",
+      "why": "The source notes the fire spread quickly and gutted the building, but does not specifically mention it spreading into the 'upper floors'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For a city whose 19th-century commercial architecture is a defining feature of its streetscape",
+      "why": "Adds flavor about Glasgow's architecture being a defining feature of its streetscape, which is not mentioned in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the nail-bar owner who had been open barely four months",
+      "why": "The source text says the nail bar opened in November but does not state the current month, making the 'four months' calculation an invented detail."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the rebuilding, both of businesses and of one of Glasgow's Victorian landmarks, is likely to be long and contested",
+      "why": "The source text does not mention that the rebuilding process will be 'contested'."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 25,
+  "_meta": {
+    "article_id": "DAA_003",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

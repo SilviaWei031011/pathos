@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "which diplomats warned could fatally undermine a two-state outcome",
+      "why": "The source says 'threat to prospects of a two-state solution'; 'fatally undermine' is an embellishment not directly supported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "seeking to solidify an international consensus ahead of the Washington talks",
+      "why": "The source says they requested discussion before traveling to Washington; 'solidify an international consensus' is added narration."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the staggering post-war needs of the civilian population",
+      "why": "The source says aid is 'insufficient' but does not use 'staggering post-war needs' language."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the besieged enclave",
+      "why": "The source article does not describe Gaza as 'besieged enclave'; this is added characterization."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the hostage crisis has seen resolution",
+      "why": "Source says Hamas released all hostages it held; calling it a 'crisis' that 'has seen resolution' is editorial framing."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Gaza's devastated infrastructure",
+      "why": "Source says 'rebuilding Gaza' without specifically describing 'devastated infrastructure'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Their presence underscores the multi-layered effort required to transition from a temporary cessation of hostilities to a durable political arrangement",
+      "why": "Qasas and Tamir briefed the council; characterizing their role as underscoring multi-layered effort is inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "international forces beginning to marshal",
+      "why": "Source says Indonesia's troops 'could be ready by end of June'; 'beginning to marshal' overstates current status."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The U.S. delegation, represented at the U.N. by Ambassador Mike Waltz, and allied nations like the United Kingdom...are navigating a complex array of unresolved steps",
+      "why": "This framing groups the US and UK as jointly navigating issues, which is editorial narration not in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 8
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "UCW_004",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

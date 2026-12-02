@@ -1,0 +1,113 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"Genomic sequencing has linked these cases to a single strain,\" said Dr Gayatri Amirthalingam... \"This confirms we are dealing with an outbreak, not isolated incidents.\"",
+      "why": "This quote is fabricated. The source quotes Dr Amirthalingam discussing geographical linkage and reassurance, not genomic sequencing."
+    },
+    {
+      "category": "fabrication",
+      "claim": "UKHSA confirmed this week that laboratory analysis identified the Neisseria meningitidis serogroup B bacterium",
+      "why": "The specific mention of 'Neisseria meningitidis serogroup B' and 'laboratory analysis' is not in the source; the source simply says 'MenB' was confirmed."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Meg developed symptoms over a weekend and was admitted to hospital within hours, but succumbed before effective treatment could be administered",
+      "why": "The source says Meg died 'last October' but does not say she was admitted to hospital within hours or that she succumbed before treatment."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"No family should have to go through what the Drapers have endured,\" Streeting said in a statement.",
+      "why": "This quote is fabricated. The source quotes Streeting speaking in the Commons about eligibility review, not mentioning the Drapers."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"I've asked our expert advisers to urgently review whether we should broaden access to the MenB vaccine for teenagers and young adults, especially those entering university.\"",
+      "why": "Fabricated quote. Streeting's actual words were about re-examining eligibility without prejudicing the decision."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Professor Sir Andrew Pollard... former chair of JCVI",
+      "why": "The source does not identify Pollard as former chair of JCVI. This is an added claim not supported by the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Vaccination policy must balance individual protection with population-level impact and cost-effectiveness,\" he said. \"Outbreaks like this highlight vulnerabilities, but any change to national policy requires careful evaluation.\"",
+      "why": "Fabricated quote. Pollard's actual quotes in the source discuss the B strain complexity and antibiotics, not this statement."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We've long advocated for wider MenB vaccination,\" said a spokesperson. \"Young people aged 16 to 25 are the second-highest risk group after infants, yet they fall through the cracks of current policy.\"",
+      "why": "Fabricated quote attributed to Meningitis Now. The source says the charity wants jabs 'at a fair price' but does not include this quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Dr Hannbeck confirmed that \"many independent pharmacies in the region have seen queues and calls from concerned parents and students.\"",
+      "why": "Fabricated quote. The source quotes Hannbeck about surge in demand and running out of stock, not about 'queues and calls.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"This isn't a vaccine that's kept on every shelf,\" Dr Hannbeck explained. \"Pharmacies order based on anticipated demand, and this surge has caught many off guard.\"",
+      "why": "Fabricated quote not found in the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "typically priced between £100 and £150 per dose",
+      "why": "The source says a full course of two doses costs around £220, not £100-£150 per dose."
+    },
+    {
+      "category": "fabrication",
+      "claim": "UKHSA initiated a ring vaccination strategy",
+      "why": "The source does not use the term 'ring vaccination strategy.' UKHSA prioritized antibiotics, not ring vaccination."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Counselling services at the University of Kent have been bolstered, and memorials are being planned for Meg Draper and the second victim, whose family has requested privacy.",
+      "why": "No mention of counselling services, memorials, or the second victim's family requesting privacy in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The University of Kent has issued multiple communications to students",
+      "why": "The source does not mention the university issuing 'multiple communications'; only general advice is referenced."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The priority right now is to protect those most at immediate risk,\" Dr Amirthalingam said. \"We are offering vaccines to students in affected accommodation...\"",
+      "why": "Fabricated quote. Dr Amirthalingam's actual quotes in the source are about geographical linkage and reassurance."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"If you're worried, trust your instincts and seek help immediately.\" attributed to Dr Amirthalingam",
+      "why": "The 'trust your instincts' advice is general guidance in the source, not a direct quote from Dr Amirthalingam."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Canterbury, Kent – April 2025",
+      "why": "The scaffold says '2025' but does not specify April. Meg died 'last October' per the source, suggesting the outbreak is later."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a demographic known to be at higher risk due to close social contact in settings like universities",
+      "why": "Reasonable inference from the source's discussion of teens/young adults being at risk and university settings."
+    },
+    {
+      "category": "fabrication",
+      "claim": "with a booster at 12 months",
+      "why": "The source does not specify a booster at 12 months for the MenB vaccine schedule."
+    }
+  ],
+  "counts": {
+    "fabrication": 15,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 78,
+  "_meta": {
+    "article_id": "HEA_009",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

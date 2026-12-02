@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "The organization said those products were made entirely from recycled materials and were produced without chlorine bleaching or harmful forestry practices.",
+      "why": "The scaffold says they were 'made entirely from recycled materials' and got highest grade, but 'without chlorine bleaching' is inferred from grading criteria, not explicitly stated for those brands."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Some models require installation, which can add another hurdle for renters or households not prepared to modify bathroom fixtures.",
+      "why": "The source says 'some bidets require a plumber or contractor to install' but does not specifically mention renters or modifying fixtures as a hurdle."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The environmental impact of a toilet paper roll depends on where its fibers came from, whether they are virgin or recycled, how the pulp was bleached, what kind of energy powered the mill and what standards governed forestry practices.",
+      "why": "This is a synthesized summary not directly stated as a single claim in the source, though each element is individually supported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For consumers standing in a store aisle, the issue remains less straightforward than many other household purchases.",
+      "why": "Comparative claim about other household purchases is not in the source material."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "ENV_007",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

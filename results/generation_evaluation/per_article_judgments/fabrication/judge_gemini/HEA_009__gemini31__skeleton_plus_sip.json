@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"At the current time, there is no evidence of spread beyond the region,\" she said.",
+      "why": "The article places a paraphrase into direct quotation marks, creating a fake quote that does not exactly match the human source's words."
+    },
+    {
+      "category": "embellishment",
+      "claim": "anxiety has driven a surge in demand for private vaccinations",
+      "why": "The source notes a surge in demand following the outbreak, but attributing it specifically to 'anxiety' is an added narrative flourish."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "allowing the bacteria to spread through close contact—such as in university halls of residence",
+      "why": "It is a logical deduction that the bacteria spreads through close contact in places like university halls, given the context of the outbreak."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The UKHSA has launched an urgent public health intervention",
+      "why": "Describing the targeted vaccination programme and antibiotic distribution as an 'urgent public health intervention' is a stylistic narration."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 25,
+  "_meta": {
+    "article_id": "HEA_009",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

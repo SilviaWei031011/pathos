@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "The report did not indicate any concrete U.S. role in the talks",
+      "why": "This is a reasonable inference from the absence of details about U.S. involvement, but not explicitly stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a ceasefire that mostly holds, talks that repeatedly stall, and a border where civilians continue to bear the cost",
+      "why": "Narrative/editorial flourish summarizing the situation; not directly stated in sources but not contradicted."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The talks' collapse does not mean the diplomatic track is over",
+      "why": "Editorial inference/commentary not directly supported by any source statement."
+    },
+    {
+      "category": "embellishment",
+      "claim": "That deadlock has left the truce vulnerable",
+      "why": "Interpretive narration not explicitly stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "adding an ethnic and political dimension to a security dispute already shaped by insurgency and mistrust",
+      "why": "Narrative embellishment; the ethnic dimension is supported but the phrasing is editorial."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "UCW_003",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

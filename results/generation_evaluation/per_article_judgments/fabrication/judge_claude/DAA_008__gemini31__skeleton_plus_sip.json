@@ -1,0 +1,59 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "In Kathmandu, widespread power outages and the structural instability of buildings have left many sleeping outdoors.",
+      "why": "The scaffold mentions Jacqueline Toal having no power, but 'widespread power outages' and 'many sleeping outdoors' are not stated in sources."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the BBC has set up a WhatsApp number, +44 7525 900971, to gather accounts and information from people affected in the region",
+      "why": "No BBC WhatsApp number is mentioned in the scaffold or the human source article. This appears to be fabricated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the couple said (attributing the quote to both Alex Schneider and Sam Chappatte jointly)",
+      "why": "The source says the 'newly-weds explained' via their blog; attributing the quote as a joint spoken statement is a minor embellishment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the charity is considering shifting its focus to relief work",
+      "why": "Malcolm-Brown discussed possible relief efforts but didn't explicitly say the charity was 'shifting its focus'; this is a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a country grappling with a soaring death toll and shattered infrastructure",
+      "why": "Dramatic language not directly supported but not contradicted by the sources; editorial embellishment."
+    },
+    {
+      "category": "fabrication",
+      "claim": "both 26 and from Battersea, south London",
+      "why": "Only Tom Elphinstone is described as from Battersea; Zara Carey's hometown is not specified. Attributing Battersea to both is inaccurate."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the ground began to heave",
+      "why": "Dramatic narration not directly from the source; Torrens described 'a guttural shake underneath the feet' but not 'heaving'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "killing at least one climber",
+      "why": "Dan Fredinburg was killed; saying 'at least one' is a reasonable inference given the scale of the disaster."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "DAA_008",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication",
+    "_repair": "manual_quote_fix"
+  }
+}

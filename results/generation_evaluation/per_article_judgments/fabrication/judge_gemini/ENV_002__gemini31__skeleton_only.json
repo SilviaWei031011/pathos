@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "When subtracting the estimated £4.8 million value of the transferred carbon-credit assets from the £8.85 million final sale price, the implied value of the physical land itself appears to have stagnated, or potentially even depreciated...",
+      "why": "The source provides the numbers (£8.85m sale, £4.8m in credits, £8.5m initial purchase) but does not explicitly do this math; it is a logical deduction."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "...similar natural capital initiatives have been established at the Dorback estate, as well as at Blackburn & Hartsgarth...",
+      "why": "The source notes Oxygen Conservation bought these estates, but does not explicitly state they established 'natural capital initiatives' there."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For now, the Kinrara estate stands as a high-profile monument to the complexities and controversies of Scotland’s nascent carbon economy...",
+      "why": "This is a stylistic, narrative conclusion that adds flavor without introducing new factual claims."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "ENV_002",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

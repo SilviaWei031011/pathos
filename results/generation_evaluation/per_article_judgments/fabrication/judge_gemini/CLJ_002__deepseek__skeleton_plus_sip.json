@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“I agree with that judge,” Vermeiren told The Guardian.",
+      "why": "Presents a paraphrase from the source text as a direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "remains under “sustained pressure from this criminal evolution.”",
+      "why": "Presents a paraphrase from the input scaffold as a direct quote."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The surge in traffic from source countries like Colombia has turned the port into a battleground.",
+      "why": "Adds dramatic flair ('battleground') not supported by the source texts."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“They send letters, photos of their children. They attack their homes with homemade explosives,” Vermeiren said.",
+      "why": "Alters the original quote from the source and presents the modified version as a direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“They use children, 13-year-olds, to break into the port to steal cocaine,” he added",
+      "why": "Presents a paraphrase from the input scaffold as a direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The money is large enough to corrupt and bribe people and therefore threatens the stability of Belgian society,” he said.",
+      "why": "Presents a paraphrase from the input scaffold as a direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“It is possible that judges might avoid convictions through procedural errors under intense pressure,” Willocx said",
+      "why": "Presents a paraphrase from the input scaffold as a direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "suggesting the scale of the threat “may already be unconsciously influencing judges.”",
+      "why": "Presents a paraphrase from the input scaffold as a direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The government acknowledges the problem but has not moved beyond recognition to adequate action,” Vermeiren said.",
+      "why": "Presents a paraphrase from the input scaffold as a direct quote."
+    }
+  ],
+  "counts": {
+    "fabrication": 8,
+    "reasonable_inference": 0,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "CLJ_002",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

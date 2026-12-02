@@ -1,0 +1,87 @@
+{
+  "script": "scripts/robustness/same_event_paired.py",
+  "script_sha256": "b215171da8ed166cc505971191d4c3dc1aa6950d363a1b3b52a7f085ceeae254",
+  "inputs": [
+    {
+      "path": "results/emotion_dynamics/cross_method/article_metrics/K8_full_corpus/emotion_dynamics_article_level_K8.csv",
+      "sha256": "559123ee8a472b8092fca054635c6c363d0281bd433e8277f9ef59c164ba4b98"
+    },
+    {
+      "path": "results/emotion_dynamics/cross_method/article_metrics/K8_human_corpus/emotion_dynamics_article_level_K8.csv",
+      "sha256": "33ad2905df83d39bcc189b0dea21f9c06c0739d192fa590810acd0bc0a84ea0c"
+    },
+    {
+      "path": "results/emotion_dynamics/llm_judge/by_source_headline_K8.csv",
+      "sha256": "17cd23126bb5a7fb735ce4242cbc2fa2d7ba8733afe3ee42696eed4e7a7086f0"
+    },
+    {
+      "path": "results/emotion_dynamics/llm_judge/consensus_ekman7_K8.csv",
+      "sha256": "d519c62c405c9f0f3407fff39272538ace318d58c9aa56bbad497a92e05459b0"
+    },
+    {
+      "path": "results/distance_evaluation/scores/gpt54_dimensions.csv",
+      "sha256": "80871e98dbe01bbf18990338f519312a3fe6b12ed13da2de8e1c22ed2eabca22"
+    },
+    {
+      "path": "results/distance_evaluation/scores/sonnet46_dimensions.csv",
+      "sha256": "e2dd0dd4ab1d60affc2001cb56dcdc15ee7e341ba49e2823de6e68a3b95ade55"
+    },
+    {
+      "path": "results/distance_evaluation/scores/deepseek_v4_pro_dimensions.csv",
+      "sha256": "622cf467a7ce97bd70d951c70f4d837c1bdecaafc497e2c6a48c0101c8791042"
+    },
+    {
+      "path": "results/emotion_dynamics/condition_comparisons/human_vs_llm_SO_only.csv",
+      "sha256": "73026bdfc292084151823909142cf25e38e85f5e2f0cf29133b914d9f9824453"
+    },
+    {
+      "path": "results/distance_evaluation/condition_comparisons/human_vs_llm_SO_only.csv",
+      "sha256": "3a7b0cf7ca0103f3d4f0a523848ac2db8b7c2d82bda977b5e41343c4d828a98d"
+    },
+    {
+      "path": "results/distance_evaluation/condition_comparisons/SO_vs_SIP_paired.csv",
+      "sha256": "dfc2a76d54e289278003fbcca23cf68e1791daf717af132c03fd238fa7caad57"
+    },
+    {
+      "path": "results/robustness/paired_tests/emotion_dynamics.csv",
+      "sha256": "2a42e859fc0f22306cbd292bc347845c8b79f59faa701c211cecee0231608af3"
+    },
+    {
+      "path": "results/robustness/paired_tests/distance_by_model.csv",
+      "sha256": "4438a1c454b17c54d4ff63a6ada893ede95e445fede959446ffb79939409dfa0"
+    },
+    {
+      "path": "results/robustness/paired_tests/distance_by_rater.csv",
+      "sha256": "6b2e7ac547ded834e57f47e6b52eb9ac4a75b371acb1d267ac268f120ebf3839"
+    }
+  ],
+  "exclusion_sets": [
+    [
+      "DAA_003",
+      "HEA_010"
+    ],
+    [
+      "DAA_002",
+      "HEA_010"
+    ],
+    [
+      "DAA_003",
+      "HEA_009"
+    ],
+    [
+      "DAA_002",
+      "HEA_009"
+    ]
+  ],
+  "condition": "skeleton_only",
+  "tests": "scipy.stats.ttest_rel on per-reference differences; Cohen's d with pooled SD",
+  "multiple_comparisons": "scipy.stats.false_discovery_control(method='bh') within family",
+  "max_abs_difference_from_paired_tests": 0.0,
+  "started_at_utc": "2026-12-02T17:04:23.612779+00:00",
+  "completed_at_utc": "2026-12-02T17:04:23.941429+00:00",
+  "environment": {
+    "python": "3.9.6",
+    "numpy": "2.0.2",
+    "scipy": "1.13.1"
+  }
+}

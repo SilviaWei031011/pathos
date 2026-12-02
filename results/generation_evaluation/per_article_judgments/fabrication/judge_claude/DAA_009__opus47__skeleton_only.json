@@ -1,0 +1,88 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "the catastrophic explosion that leveled the Accurate Energetic Systems munitions plant in Hickman County last Friday",
+      "why": "Oct 10 was a Friday only if the Monday briefing was Oct 13; the source doesn't call it 'last Friday' and the day-of-week is not confirmed."
+    },
+    {
+      "category": "embellishment",
+      "claim": "scattered debris across the surrounding countryside, complicating the recovery effort",
+      "why": "The source mentions a 'debris field' but does not say debris was scattered across the countryside."
+    },
+    {
+      "category": "embellishment",
+      "claim": "shaking homes for miles around and sending a plume of smoke high into the sky above Hickman County",
+      "why": "Neither the scaffold nor the source article mentions homes shaking or a smoke plume."
+    },
+    {
+      "category": "embellishment",
+      "claim": "ongoing hazards typical of an industrial site handling energetic materials — conditions that slowed the initial search and forced crews to secure the area before any systematic recovery could begin",
+      "why": "No source mentions hazards slowing the search or crews needing to secure the area first."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The company has not publicly addressed the cause of the incident in detail, and questions about operational practices, safety protocols and the specific activities underway at the moment of the blast are expected to form a central part of the federal investigation.",
+      "why": "Speculative editorial content not supported by either source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Investigators typically begin such inquiries by securing the blast site, mapping debris patterns, and attempting to trace the origin of the detonation through physical evidence — a process that can take weeks or months",
+      "why": "General background on ATF procedures not found in any source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a task expected to rely heavily on DNA comparisons given the condition of the debris field",
+      "why": "DNA comparisons are not mentioned in either source; this is speculative."
+    },
+    {
+      "category": "embellishment",
+      "claim": "producing materials used by defense and commercial customers",
+      "why": "Source says 'development, manufacture, handling and storage of explosives' but doesn't specify defense and commercial customers."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We owe it to these families to get this right,\" one of the sheriffs said, \"and we owe it to them to take whatever time that takes.\"",
+      "why": "This quote does not appear in the source article or scaffold; it appears to be fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Naming them today is not the same as having identified them,\" authorities emphasized",
+      "why": "This specific quote is not found in the source material; it appears fabricated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a familiar pattern in a part of Tennessee that has weathered more than its share of tragedy in recent years, including the deadly 2021 Waverly flood in nearby Humphreys County",
+      "why": "The 2021 Waverly flood is real but is not mentioned in either source; added editorial context."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the Nashville area roughly an hour to the east",
+      "why": "Source says 56 miles SW of Nashville; 'roughly an hour' is a reasonable inference from that distance."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "By the weekend, officials had determined that 16 people were unaccounted for",
+      "why": "Plausible timeline inference but not explicitly stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "churches in Waverly, McEwen and surrounding communities opening their doors to those seeking comfort",
+      "why": "Source mentions community mourning but doesn't specifically say churches opened their doors Monday evening."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 2,
+    "embellishment": 9
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "DAA_009",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

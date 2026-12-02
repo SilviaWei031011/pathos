@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "authorities warned on Monday, Sept. 1, 2025",
+      "why": "The specific date 'Sept. 1, 2025' is not provided in the source materials, which only mention 'Monday'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Civil defense workers, local residents, and army soldiers are working together to evacuate the injured.",
+      "why": "The sources mention rescuers and medical teams, but do not specifically identify civil defense workers or army soldiers."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The Nangarhar Media Center released images showing intense preparations at the airport",
+      "why": "The 'Nangarhar Media Center' and its release of images are entirely invented and not found in the provided text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the Ministry of Public Health circulated images of citizens donating blood at Nangarhar Regional Hospital",
+      "why": "There is no mention of blood donations or the Ministry of Public Health circulating such images in the source materials."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 0,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 45,
+  "_meta": {
+    "article_id": "DAA_004",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Craig Holman said: 'These are contracts based on war, terrorism, and assassination... They are not only in extraordinarily bad taste, but we also believe they violate CFTC rules.'",
+      "why": "The quote is entirely fabricated. The source provides a different quote from Holman about gambling on the death of a head of state."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Polymarket operates outside traditional CFTC oversight by using cryptocurrency.",
+      "why": "Neither the input scaffold nor the human source article mentions cryptocurrency."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Polymarket saw heavy trading on questions like whether the U.S. or Israel would strike specific targets in Iran.",
+      "why": "The source mentions bets on 'when US forces will enter Iran', not specifically striking targets."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Ben Schiffrin said: 'These are gambling platforms, full stop' and argued the CFTC is enabling 'legalized gambling on steroids'.",
+      "why": "These quotes are fabricated. The source provides a different quote from Schiffrin."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Lawmakers warned: 'Allowing betting on events like terrorist attacks or assassinations is dangerous and could allow individuals with advance knowledge...'",
+      "why": "This is a fabricated quote attributed to lawmakers."
+    },
+    {
+      "category": "fabrication",
+      "claim": "A bettor said: 'It felt a bit strange to be betting on it… but the market was there.'",
+      "why": "This quote is fabricated. The source provides a different quote from the bettor (Stew)."
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 0,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "EBF_009",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

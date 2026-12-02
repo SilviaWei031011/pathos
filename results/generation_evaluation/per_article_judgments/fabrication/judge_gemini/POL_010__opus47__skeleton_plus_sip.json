@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "proclaimed by his Conservative predecessors",
+      "why": "The source names Cameron and May as his predecessors but does not explicitly state their political party, though it is accurate external knowledge."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For weeks, Chinese officials had signaled",
+      "why": "The source states that Chinese officials had warned their counterparts, but does not specify that this signaling went on 'for weeks'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the Plough Pub outside London",
+      "why": "The source mentions the Plough Pub but does not specify its geographic location relative to London."
+    },
+    {
+      "category": "embellishment",
+      "claim": "China was a rising power eager for Western validation",
+      "why": "The source notes China was less economically powerful then, but does not characterize it as 'eager for Western validation'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Yoker, on the western edge of Glasgow",
+      "why": "The source mentions Yoker in Glasgow but does not specify that it is located on the 'western edge' of the city."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "POL_010",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

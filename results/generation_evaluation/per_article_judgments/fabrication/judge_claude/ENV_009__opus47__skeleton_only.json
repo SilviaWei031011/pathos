@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "from the Gulf of Mexico to the rice paddies of southeast Asia",
+      "why": "\"rice paddies\" is a narrative embellishment not found in the source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "A shift back toward El Niño conditions later next year would complete a full cycle in just over two years",
+      "why": "Plausible inference from the timeline (La Niña started mid-to-late 2024, El Niño expected later 2026) but not stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "nudging jet streams, rainfall belts, and storm tracks thousands of miles from the Pacific itself",
+      "why": "Source mentions jet stream and regional effects but doesn't use this specific framing of 'thousands of miles'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "while pushing heavier rainfall toward equatorial South America and the southern United States",
+      "why": "Source says El Niño brings wetter weather to southern US, but wetter equatorial South America is a La Niña effect per the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "reducing stocks of the small fish on which local economies depend",
+      "why": "Source says 'marine species like squid and salmon' — not 'small fish'. Squid and salmon are not small fish."
+    },
+    {
+      "category": "embellishment",
+      "claim": "from southern Africa to Central America and southeast Asia",
+      "why": "Source does not specify these particular regions as affected by the 2015-16 El Niño food security crisis."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The most recent El Niño, which ran into 2024, did not produce humanitarian impacts on that documented scale",
+      "why": "Not stated in sources but a reasonable inference from the absence of such claims."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a chance to prepare reservoirs, adjust planting decisions, position relief supplies, and brace power grids",
+      "why": "Specific preparedness actions not mentioned in source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "which has been operating for thousands of years",
+      "why": "Source mentions variability since the 1400s; 'thousands of years' is unsupported embellishment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "South Asia, whose monsoon can be modulated by Pacific conditions, is another region where ENSO shifts are monitored with care",
+      "why": "Source mentions South Asia only in context of wildfires/CO2, not monsoon modulation specifically."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 3,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 28,
+  "_meta": {
+    "article_id": "ENV_009",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

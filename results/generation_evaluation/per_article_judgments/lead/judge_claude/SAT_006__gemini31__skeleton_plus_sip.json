@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": true,
+    "where": true,
+    "why": true,
+    "how": true
+  },
+  "matches_human_lead_type": false,
+  "differences_vs_human": "Human lead is soft/conversational with a rhetorical question; generated lead is more formal hard-news style summarizing platform responses. Generated lead adds specifics about platform tools not in human lead.",
+  "quality_0_to_100": 68,
+  "notes": "Well-written but shifts tone from human's casual, engaging style to a drier summary. Accurately captures article theme but less inviting.",
+  "_meta": {
+    "article_id": "SAT_006",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

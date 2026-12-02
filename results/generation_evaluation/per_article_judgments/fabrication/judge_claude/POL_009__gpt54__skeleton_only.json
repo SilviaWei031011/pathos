@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "a process in which political calculations about access and influence in Washington overrode warnings about the risks attached to Mandelson's past associations",
+      "why": "Editorial interpretation not directly stated in source documents; the sources show warnings were given but don't characterize the decision this way."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The eventual settlement...is likely to intensify scrutiny of why any payment was made at all",
+      "why": "Speculative editorial commentary not found in source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Those documents add historical depth to the questions now being asked about what was known inside government",
+      "why": "Editorial framing/narration not directly supported by source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The disclosures place Starmer's government in an awkward position",
+      "why": "Editorial characterization not stated in source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "It sits at the intersection of foreign policy, security and domestic politics",
+      "why": "Editorial characterization of the ambassador role not in source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "critics are likely to ask whether normal scrutiny was compressed for political reasons",
+      "why": "Speculative editorial commentary not in source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Mandelson's downfall was not simply the result of information surfacing unexpectedly after he arrived in Washington",
+      "why": "Editorial narrative framing; sources show warnings existed but don't use this characterization."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the government's own papers suggest that the decision to install Mandelson there was shaped by a belief that his political standing and experience would help the UK navigate relations with Trump's team",
+      "why": "Supported by Starmer's statement about 'unrivalled experience' and the scaffold's rationale, but 'shaped by' is inferential."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The article's underlying record states that Mandelson is under criminal investigation",
+      "why": "Odd self-referential phrasing ('the article's underlying record') but the fact itself is supported; not a factual fabrication per se."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 7
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "POL_009",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

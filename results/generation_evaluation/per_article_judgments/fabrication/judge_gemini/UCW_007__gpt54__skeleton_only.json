@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "The joint statement made clear that while there had been “substantial progress,” the package is still incomplete.",
+      "why": "The phrase \"substantial progress\" is presented as a direct quote from the joint statement, but neither source provides this as a direct quote."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For Ukraine and its supporters, the central lesson of the war has been that any pause in fighting without credible guarantees risks becoming only an interval before another Russian assault.",
+      "why": "This is a narrative addition providing analytical flavor and historical context not explicitly stated in the provided sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Such arrangements could help Ukraine sustain its forces quickly if hostilities resumed, but they would also likely be among the most politically sensitive parts of any settlement.",
+      "why": "A plausible analysis of the implications of building military hubs in Ukraine, though not explicitly stated in the sources."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "UCW_007",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

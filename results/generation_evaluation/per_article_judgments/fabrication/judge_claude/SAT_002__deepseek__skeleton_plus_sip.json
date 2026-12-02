@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "working at the University of Cambridge",
+      "why": "Neither the scaffold nor the human source article mentions the University of Cambridge as the location of the discovery."
+    },
+    {
+      "category": "fabrication",
+      "claim": "for which they shared the 1962 Nobel Prize",
+      "why": "The year 1962 is not mentioned in the scaffold or human source article. While historically accurate, it is an invented detail relative to provided materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "targeted cancer therapies",
+      "why": "Neither the scaffold nor the human source mentions targeted cancer therapies specifically as an application of the DNA discovery."
+    },
+    {
+      "category": "fabrication",
+      "claim": "chancellor emeritus, honorary trustee, and professor emeritus",
+      "why": "These specific honorary titles are not named in the scaffold or human source; they are invented specifics."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Dr. Watson's statements are reprehensible, unsupported by science, and in no way represent the views of CSHL,\" the institution stated.",
+      "why": "The phrase 'in no way represent the views of CSHL' is not in the source materials; this is a fabricated extension of the actual quote."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The lab's board stated that his remarks were 'reprehensible' and 'unsupported by science.'",
+      "why": "The source says the lab said this when revoking titles in 2019, not necessarily at the time of the 2007 suspension. Conflation of timeline."
+    },
+    {
+      "category": "embellishment",
+      "claim": "developing mRNA vaccines",
+      "why": "mRNA vaccines are not mentioned in the scaffold or human source article as an application of the DNA discovery."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a long, self-inflicted descent into public disgrace over racist and sexist remarks",
+      "why": "While supported in substance, 'self-inflicted descent into public disgrace' is editorial embellishment not in the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For a time, a fragile peace held. Watson made occasional public appearances and retained honorary titles at the lab.",
+      "why": "The 'fragile peace' and 'occasional public appearances' are narrative embellishments not supported by the sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "I wish that Watson's understanding of society and humanity had been equal to his scientific insight",
+      "why": "Slight paraphrase of Collins' quote; original says 'Jim's views' not 'Watson's understanding' — minor but acceptable paraphrase."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a question for which his own double helix offers no easy code to decipher",
+      "why": "Metaphorical flourish not in the source materials."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 2,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "SAT_002",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

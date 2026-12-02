@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "That uncertainty has become a recurring feature of Dutch politics, where fragmented election results often require lengthy coalition negotiations",
+      "why": "General commentary about Dutch politics not stated in source or scaffold, though broadly true."
+    },
+    {
+      "category": "embellishment",
+      "claim": "parties can gain by taking hard-line positions even if those positions later prove difficult to implement",
+      "why": "Editorial analysis not present in source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Wilders' current campaign appears to fit that pattern: a maximalist promise on asylum",
+      "why": "Characterization as 'maximalist' and fitting a 'pattern' is editorial framing not in source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "many voters appear to experience the issue as a zero-sum competition over scarce space",
+      "why": "Plausible inference from Vergauwen's quotes and Wilders' framing, but not explicitly stated in source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Municipalities, often tasked with finding places to house people who have already been granted protection, are caught between legal obligations, limited housing supply and community opposition",
+      "why": "Reasonable synthesis but adds detail about municipalities' position not explicitly in source."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "SOC_006",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

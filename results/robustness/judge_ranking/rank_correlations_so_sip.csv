@@ -1,0 +1,67 @@
+# SO is primary; SIP is a separate ablation comparison.
+# Input: results/distance_evaluation/scores/combined_dimensions.csv
+# Input SHA256: 98cd9fde34dce5b2e9703b76713adb30c7f1b179ba1876258593116d1e47714e
+# Method: Spearman rho=Pearson correlation of average source ranks; Kendall tau-b=(concordant-discordant)/sqrt((C+D+ties_a_only)*(C+D+ties_b_only)). D1-D4 and article total_mean separately, SO/SIP separately, seven sources with human and six LLMs only. n_sources is the correlation sample size; no article-level p-values. Ranking uses full source means, with only <=1e-12 float noise treated as a tie.
+# Precision: round-trip float parsing; no score rounding before calculation; full float output.
+# SO is primary and SIP is separate. Each LLM has n=180 pooled or n=90 per condition; human n=90 throughout. Current means and ranks come from saved unrounded outputs; no historical ordering or correlation is required. Dimension-specific and family comparisons have separate definitions. Overlapping marginal CIs are descriptive, not a formal test of equality or absence of self-bias.
+condition,universe,metric,n_sources,judge_a,judge_b,spearman_rho,kendall_tau_b,concordant_pairs,discordant_pairs,ties_judge_a_only,ties_judge_b_only,ties_both
+SO,with_human,D1_positioning,7,gpt54,sonnet46,0.9642857142857145,0.9047619047619048,20,1,0,0,0
+SO,with_human,D1_positioning,7,gpt54,deepseek_v4_pro,1.0,1.0,21,0,0,0,0
+SO,with_human,D1_positioning,7,sonnet46,deepseek_v4_pro,0.9642857142857145,0.9047619047619048,20,1,0,0,0
+SO,with_human,D2_abstraction,7,gpt54,sonnet46,0.8928571428571429,0.8095238095238095,19,2,0,0,0
+SO,with_human,D2_abstraction,7,gpt54,deepseek_v4_pro,0.702731220902536,0.5855400437691199,16,4,0,1,0
+SO,with_human,D2_abstraction,7,sonnet46,deepseek_v4_pro,0.8829187134416479,0.7807200583588266,18,2,0,1,0
+SO,with_human,D3_temporal,7,gpt54,sonnet46,0.9285714285714288,0.8095238095238095,19,2,0,0,0
+SO,with_human,D3_temporal,7,gpt54,deepseek_v4_pro,0.9456108576893005,0.8510644963469901,18,1,0,2,0
+SO,with_human,D3_temporal,7,sonnet46,deepseek_v4_pro,0.981980506061966,0.9511897312113419,19,0,0,2,0
+SO,with_human,D4_framing,7,gpt54,sonnet46,0.900937462695559,0.7807200583588266,18,2,1,0,0
+SO,with_human,D4_framing,7,gpt54,deepseek_v4_pro,0.8829187134416479,0.7807200583588266,18,2,1,0,0
+SO,with_human,D4_framing,7,sonnet46,deepseek_v4_pro,0.9285714285714288,0.8095238095238095,19,2,0,0,0
+SO,with_human,total_mean,7,gpt54,sonnet46,0.9642857142857145,0.9047619047619048,20,1,0,0,0
+SO,with_human,total_mean,7,gpt54,deepseek_v4_pro,0.8571428571428573,0.7142857142857143,18,3,0,0,0
+SO,with_human,total_mean,7,sonnet46,deepseek_v4_pro,0.8928571428571429,0.8095238095238095,19,2,0,0,0
+SO,llm_only,D1_positioning,6,gpt54,sonnet46,0.942857142857143,0.8666666666666667,14,1,0,0,0
+SO,llm_only,D1_positioning,6,gpt54,deepseek_v4_pro,1.0,1.0,15,0,0,0,0
+SO,llm_only,D1_positioning,6,sonnet46,deepseek_v4_pro,0.942857142857143,0.8666666666666667,14,1,0,0,0
+SO,llm_only,D2_abstraction,6,gpt54,sonnet46,0.8285714285714287,0.7333333333333333,13,2,0,0,0
+SO,llm_only,D2_abstraction,6,gpt54,deepseek_v4_pro,0.5217939320872036,0.41403933560541256,10,4,0,1,0
+SO,llm_only,D2_abstraction,6,sonnet46,deepseek_v4_pro,0.8116794499134278,0.6900655593423543,12,2,0,1,0
+SO,llm_only,D3_temporal,6,gpt54,sonnet46,0.8857142857142858,0.7333333333333333,13,2,0,0,0
+SO,llm_only,D3_temporal,6,gpt54,deepseek_v4_pro,0.9121593238215745,0.7877263614433762,12,1,0,2,0
+SO,llm_only,D3_temporal,6,sonnet46,deepseek_v4_pro,0.9710083124552246,0.9309493362512627,13,0,0,2,0
+SO,llm_only,D4_framing,6,gpt54,sonnet46,0.8406680016960503,0.6900655593423543,12,2,1,0,0
+SO,llm_only,D4_framing,6,gpt54,deepseek_v4_pro,0.8116794499134279,0.6900655593423543,12,2,1,0,0
+SO,llm_only,D4_framing,6,sonnet46,deepseek_v4_pro,0.8857142857142858,0.7333333333333333,13,2,0,0,0
+SO,llm_only,total_mean,6,gpt54,sonnet46,0.942857142857143,0.8666666666666667,14,1,0,0,0
+SO,llm_only,total_mean,6,gpt54,deepseek_v4_pro,0.7714285714285715,0.6,12,3,0,0,0
+SO,llm_only,total_mean,6,sonnet46,deepseek_v4_pro,0.8285714285714287,0.7333333333333333,13,2,0,0,0
+SIP,with_human,D1_positioning,7,gpt54,sonnet46,0.5357142857142858,0.42857142857142855,15,6,0,0,0
+SIP,with_human,D1_positioning,7,gpt54,deepseek_v4_pro,0.7142857142857144,0.6190476190476191,17,4,0,0,0
+SIP,with_human,D1_positioning,7,sonnet46,deepseek_v4_pro,0.8928571428571429,0.8095238095238095,19,2,0,0,0
+SIP,with_human,D2_abstraction,7,gpt54,sonnet46,1.0,1.0,21,0,0,0,0
+SIP,with_human,D2_abstraction,7,gpt54,deepseek_v4_pro,0.9642857142857145,0.9047619047619048,20,1,0,0,0
+SIP,with_human,D2_abstraction,7,sonnet46,deepseek_v4_pro,0.9642857142857145,0.9047619047619048,20,1,0,0,0
+SIP,with_human,D3_temporal,7,gpt54,sonnet46,0.7500000000000002,0.6190476190476191,17,4,0,0,0
+SIP,with_human,D3_temporal,7,gpt54,deepseek_v4_pro,0.8214285714285715,0.7142857142857143,18,3,0,0,0
+SIP,with_human,D3_temporal,7,sonnet46,deepseek_v4_pro,0.9642857142857145,0.9047619047619048,20,1,0,0,0
+SIP,with_human,D4_framing,7,gpt54,sonnet46,0.9642857142857145,0.9047619047619048,20,1,0,0,0
+SIP,with_human,D4_framing,7,gpt54,deepseek_v4_pro,1.0,1.0,21,0,0,0,0
+SIP,with_human,D4_framing,7,sonnet46,deepseek_v4_pro,0.9642857142857145,0.9047619047619048,20,1,0,0,0
+SIP,with_human,total_mean,7,gpt54,sonnet46,1.0,1.0,21,0,0,0,0
+SIP,with_human,total_mean,7,gpt54,deepseek_v4_pro,0.9642857142857145,0.9047619047619048,20,1,0,0,0
+SIP,with_human,total_mean,7,sonnet46,deepseek_v4_pro,0.9642857142857145,0.9047619047619048,20,1,0,0,0
+SIP,llm_only,D1_positioning,6,gpt54,sonnet46,0.2571428571428572,0.2,9,6,0,0,0
+SIP,llm_only,D1_positioning,6,gpt54,deepseek_v4_pro,0.5428571428571429,0.4666666666666667,11,4,0,0,0
+SIP,llm_only,D1_positioning,6,sonnet46,deepseek_v4_pro,0.8285714285714287,0.7333333333333333,13,2,0,0,0
+SIP,llm_only,D2_abstraction,6,gpt54,sonnet46,1.0,1.0,15,0,0,0,0
+SIP,llm_only,D2_abstraction,6,gpt54,deepseek_v4_pro,0.942857142857143,0.8666666666666667,14,1,0,0,0
+SIP,llm_only,D2_abstraction,6,sonnet46,deepseek_v4_pro,0.942857142857143,0.8666666666666667,14,1,0,0,0
+SIP,llm_only,D3_temporal,6,gpt54,sonnet46,0.6,0.4666666666666667,11,4,0,0,0
+SIP,llm_only,D3_temporal,6,gpt54,deepseek_v4_pro,0.7142857142857143,0.6,12,3,0,0,0
+SIP,llm_only,D3_temporal,6,sonnet46,deepseek_v4_pro,0.942857142857143,0.8666666666666667,14,1,0,0,0
+SIP,llm_only,D4_framing,6,gpt54,sonnet46,0.942857142857143,0.8666666666666667,14,1,0,0,0
+SIP,llm_only,D4_framing,6,gpt54,deepseek_v4_pro,1.0,1.0,15,0,0,0,0
+SIP,llm_only,D4_framing,6,sonnet46,deepseek_v4_pro,0.942857142857143,0.8666666666666667,14,1,0,0,0
+SIP,llm_only,total_mean,6,gpt54,sonnet46,1.0,1.0,15,0,0,0,0
+SIP,llm_only,total_mean,6,gpt54,deepseek_v4_pro,0.942857142857143,0.8666666666666667,14,1,0,0,0
+SIP,llm_only,total_mean,6,sonnet46,deepseek_v4_pro,0.942857142857143,0.8666666666666667,14,1,0,0,0

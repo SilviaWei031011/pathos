@@ -1,0 +1,88 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "expected in the coming weeks",
+      "why": "The scaffold says 'Upcoming' but does not specify 'coming weeks' as a timeframe."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a longstanding planning issue",
+      "why": "Neither the scaffold nor the source describe the embassy project as a 'longstanding' issue."
+    },
+    {
+      "category": "embellishment",
+      "claim": "According to officials familiar with the matter",
+      "why": "The source does not attribute the warning to unnamed officials familiar with the matter; it states it directly."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the 'golden age' of relations championed by former Prime Minister David Cameron and Chancellor George Osborne in the mid-2010s",
+      "why": "George Osborne is not mentioned in the scaffold or the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "That era was defined by a fervent British pursuit of Chinese investment in UK infrastructure, most notably in the nuclear energy sector.",
+      "why": "Neither the scaffold nor the source mention nuclear energy or infrastructure investment specifically."
+    },
+    {
+      "category": "fabrication",
+      "claim": "human rights issues in Xinjiang and Hong Kong",
+      "why": "Neither the scaffold nor the source article mentions Xinjiang or Hong Kong."
+    },
+    {
+      "category": "fabrication",
+      "claim": "including lawyers, activists, and Uyghur intellectuals",
+      "why": "The source mentions Chinese nationals who fled but does not specify lawyers, activists, or Uyghur intellectuals."
+    },
+    {
+      "category": "fabrication",
+      "claim": "harassment, even on British soil, from actors believed to be linked to the Chinese state",
+      "why": "The source says they 'face threats' but does not specify harassment on British soil or actors linked to the Chinese state."
+    },
+    {
+      "category": "embellishment",
+      "claim": "confidence-building memorandums of understanding rather than transformative trade deals",
+      "why": "Neither source mentions memorandums of understanding specifically."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "such as clean energy and financial services",
+      "why": "Neither source specifies clean energy or financial services as areas of mutual interest."
+    },
+    {
+      "category": "embellishment",
+      "claim": "high-level ministerial contact becoming rare and business confidence waning",
+      "why": "Not stated in the source or scaffold; embellishes the description of the relationship's decline."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Washington threatened to impose 100% tariffs on Canadian goods if Ottawa proceeded to conclude a comprehensive trade deal with Beijing",
+      "why": "The source says 'trade deal' not 'comprehensive trade deal'; 'Canadian goods' is not specified—the threat was '100% tariff on Canada'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Beijing may see them as a vindication of its economic indispensability and a crack in a united Western front",
+      "why": "Plausible inference from the source's discussion of China's charm offensive, but not directly stated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The German Chancellor is due next month",
+      "why": "This is in the source article but not in the generated article—wait, checking... it's not in the generated article. No issue."
+    }
+  ],
+  "counts": {
+    "fabrication": 7,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 38,
+  "_meta": {
+    "article_id": "POL_010",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

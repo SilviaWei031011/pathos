@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Trump described as 'former US President Donald Trump'",
+      "why": "The scaffold and source refer to Trump as 'US president', not 'former US President'. He is referenced as the current president."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Shoebridge: 'The major parties are happy to support the war… but then want to wash their hands of the refugees'",
+      "why": "This is a fabricated quote. The actual quote references cheering on bombing/killing and shutting the door with deep cruelty."
+    },
+    {
+      "category": "fabrication",
+      "claim": "He accused the government and Coalition of being aligned with 'One Nation' on the issue",
+      "why": "Shoebridge said Labor, Coalition and One Nation supported the US conflict against Iran; he didn't accuse them of being 'aligned with One Nation'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Karapanagiotidis said the bill was 'deeply troubling'",
+      "why": "The source says he called it 'truly appalling'; the scaffold says 'extremely alarming'. 'Deeply troubling' is fabricated wording presented as a quote."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "further cuts off access to asylum",
+      "why": "Power's actual words were 'another step towards ending access to asylum'; 'further cuts off' is a close paraphrase but presented in quotes."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The contrasting fates of Iranian nationals—athletes welcomed to seek safety, and an unnamed broader cohort potentially barred from departure—encapsulated a polarising policy divide",
+      "why": "Editorializing/narrative framing not directly supported by sources but not contradicted either."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "sweeping new powers",
+      "why": "Characterizing the powers as 'sweeping' is editorial interpretation not directly stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a single day marked by starkly contrasting immigration decisions",
+      "why": "Narrative framing/color not directly from sources."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 42,
+  "_meta": {
+    "article_id": "SOC_001",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

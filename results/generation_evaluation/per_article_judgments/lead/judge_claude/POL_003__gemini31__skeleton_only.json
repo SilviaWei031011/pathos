@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": true,
+    "where": true,
+    "why": false,
+    "how": true
+  },
+  "matches_human_lead_type": false,
+  "differences_vs_human": "Human lead is soft/analytical, opening with thematic commentary ('Never write off the voter'). Generated lead is a straightforward hard news summary of results. Generated lead is more concise and factual; human lead weaves in broader political context and narrative.",
+  "quality_0_to_100": 72,
+  "notes": "Solid hard news lead covering key results accurately. Lacks the analytical depth and thematic framing of the human version. Clean and informative but conventional.",
+  "_meta": {
+    "article_id": "POL_003",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

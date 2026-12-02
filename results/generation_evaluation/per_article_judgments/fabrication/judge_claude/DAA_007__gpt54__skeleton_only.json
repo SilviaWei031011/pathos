@@ -1,0 +1,59 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "the uncertainty created by the situation at the Fukushima nuclear plant as a reason for the travel advice update",
+      "why": "The source says travel advice was updated but doesn't explicitly link it to Fukushima; this is editorial inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "communications breakdowns and the sheer scale of the emergency had made contact impossible",
+      "why": "Source mentions phone lines cut off in some areas, but the article generalizes this more broadly as an explanation for calls."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a catastrophe that had swept away homes, transport links and local records across a broad stretch of coastline",
+      "why": "Source doesn't specifically mention transport links or local records being swept away."
+    },
+    {
+      "category": "embellishment",
+      "claim": "survivors faced displacement, loss and the breakdown of basic services",
+      "why": "Source doesn't explicitly mention breakdown of basic services; this is added narrative color."
+    },
+    {
+      "category": "embellishment",
+      "claim": "deepening concern about conditions in shelters and communities cut off by damage",
+      "why": "Source doesn't mention shelter conditions or communities cut off; this is embellishment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Their mission underlined the shift from immediate shock to an intensive search operation",
+      "why": "Reasonable editorial framing not explicitly stated in source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Japan confronted one of the largest disaster operations in its modern history",
+      "why": "Plausible inference given the scale described, but not stated in source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "British authorities were racing on Monday to trace unaccounted-for UK nationals",
+      "why": "The word 'racing' adds urgency not explicitly conveyed in the source's tone."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 6
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "DAA_007",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication",
+    "_repair": "manual_quote_fix"
+  }
+}

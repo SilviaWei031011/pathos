@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "contending with weak consumer spending, persistent property-sector troubles and heightened trade tensions",
+      "why": "The source mentions a prolonged period of sluggishness but does not specifically identify or mention property-sector troubles."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Capital Economics... is among those watching closely to see whether Beijing's stimulus and demand-side measures translate into durable momentum or function primarily as a cushion",
+      "why": "The source attributes the view about keeping the economy afloat to generic analysts, whereas Capital Economics specifically commented on tech and industrial policy."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Capital Economics, the London-based research firm",
+      "why": "The headquarters location of Capital Economics is not provided in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "narrow-body passenger jet",
+      "why": "The source describes the C919 as a homegrown passenger jet, but does not specify that it is a narrow-body aircraft."
+    },
+    {
+      "category": "embellishment",
+      "claim": "essential for everything from smartphones to electric-vehicle motors to guided missiles",
+      "why": "The source mentions advanced tech and military products, but does not list these specific examples for rare earth applications."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Jobs in automobile plants in Europe, semiconductor foundries in East Asia, and mining towns in Africa and Latin America",
+      "why": "The source says China's choices affect jobs around the world, but does not name these specific regions and industries."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "sharpened the urgency in Beijing to both retaliate with its own leverage — of which rare earths are among the most potent",
+      "why": "The source mentions maintaining a competitive edge in rare earths amid US actions, from which a desire for leverage and retaliation can be plausibly inferred."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 1,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "EBF_007",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

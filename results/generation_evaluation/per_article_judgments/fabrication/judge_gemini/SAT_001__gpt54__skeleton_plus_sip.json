@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "underscoring the seriousness of the outage and the company’s concern that further disruption could follow.",
+      "why": "A logical deduction from Amazon's unprecedented advice to customers to move or secure their data outside the region."
+    },
+    {
+      "category": "embellishment",
+      "claim": "where digital platforms are deeply embedded in transport, food delivery and personal finance.",
+      "why": "Adds narrative flavor based on the fact that millions could not use apps for taxis, food delivery, or banking."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "For now, there has been no reported strike on those cables",
+      "why": "The source notes the cables are a vulnerability and closely watched, but does not explicitly state they haven't been struck yet; it's a safe assumption."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Facilities once marketed mainly in terms of power costs, land, cooling and connectivity are now also being discussed in terms of air defence...",
+      "why": "A rhetorical summary of the shift in data center priorities discussed by the experts in the source material."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "SAT_001",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

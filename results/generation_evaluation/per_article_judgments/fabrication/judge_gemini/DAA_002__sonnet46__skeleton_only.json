@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "adjacent to one of Scotland's busiest railway stations",
+      "why": "The source mentions Glasgow Central but does not state it is one of Scotland's busiest railway stations."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a phenomenon known in fire science as thermal runaway",
+      "why": "The source describes the intense heat and reignition of battery fires but does not use the specific term 'thermal runaway'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "power everything from electric vehicles to consumer electronics",
+      "why": "The source mentions lithium-ion batteries in vaping devices but does not list electric vehicles or consumer electronics."
+    },
+    {
+      "category": "embellishment",
+      "claim": "vulnerability of the city's Victorian and Edwardian fabric",
+      "why": "The source mentions Victorian and Georgian heritage, but does not mention Edwardian architecture."
+    },
+    {
+      "category": "embellishment",
+      "claim": "often with timber floors, concealed voids",
+      "why": "The source mentions a lack of compartmentalisation but does not specifically detail timber floors or concealed voids."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a masterpiece of Charles Rennie Mackintosh",
+      "why": "The source names the Mackintosh building but does not explicitly name the architect Charles Rennie Mackintosh or call it a masterpiece."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a Category A-listed Victorian building on Union Street",
+      "why": "The source mentions the Egyptian Halls but does not specify that they are located on Union Street."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Investigations into fires of this kind can take days or weeks to complete",
+      "why": "A plausible inference about the timeline of fire investigations, though not explicitly stated in the source text."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 7
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "DAA_002",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

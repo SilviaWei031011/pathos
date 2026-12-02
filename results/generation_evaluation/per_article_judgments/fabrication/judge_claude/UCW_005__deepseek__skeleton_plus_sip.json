@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Trump told the gathering at a Washington hotel",
+      "why": "The venue being a 'hotel' is not stated in the scaffold or source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"These pledges represent a monumental investment, not just in bricks and mortar, but in lasting stability and peace\"",
+      "why": "This is a fabricated quote. The actual Trump quote was about 'every dollar spent' being 'an investment in stability and the hope of new and harmonious (region).'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "casting the board as a vehicle for efficient action",
+      "why": "Not directly supported by source material; editorial characterization."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "in-person attendance by the leaders of Indonesia, Argentina, Hungary, and Pakistan",
+      "why": "Pakistan's PM Sharif spoke at the meeting but the source says only Subianto, Milei, and Orbán 'traveled to Washington'; Sharif's physical presence is implied but not confirmed the same way."
+    },
+    {
+      "category": "fabrication",
+      "claim": "reconstruction \"must not begin before demilitarization occurs\"",
+      "why": "Presented as a direct Netanyahu quote but the actual quote was 'there will be no reconstruction' before demilitarization. The wording is altered."
+    },
+    {
+      "category": "fabrication",
+      "claim": "which has governed Gaza since 2007",
+      "why": "This fact about Hamas governing since 2007 is not in the scaffold or source article; it is externally sourced information."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"A serious agreement is necessary,\" Trump said",
+      "why": "This is presented as a direct quote but the actual Trump quote was 'We have to make a meaningful deal. Otherwise bad things happen.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "A senior administration official, speaking on condition of anonymity, said the recognition of this \"major unresolved issue\" underpinned the cautious sequencing of the entire plan.",
+      "why": "The source says the official spoke about 'challenges regarding demilitarization' and encouragement from mediators, not about 'cautious sequencing of the entire plan.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "Rafah, the intended initial focus, is described in U.S. briefings as a ghost city",
+      "why": "The term 'ghost city' and 'U.S. briefings' are not in the source; Rafah is described as 'largely destroyed and mostly depopulated.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "the path to deploying those 32,000 security personnel",
+      "why": "The 32,000 figure is a reasonable arithmetic sum (20,000+12,000) but was not stated as a combined figure in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "whether it would be drawn from existing budgets, require new appropriations, or be redirected from other foreign aid",
+      "why": "These specific possibilities are not in the source; they are plausible editorial speculation about funding."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Trump expressed frustration with \"holdouts\"",
+      "why": "Trump's actual words were about countries 'playing a little cute'; the word 'holdouts' is used in the scaffold but not as a Trump quote."
+    }
+  ],
+  "counts": {
+    "fabrication": 6,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 38,
+  "_meta": {
+    "article_id": "UCW_005",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“The public are rightly worried about theft, burglary, and whether the police will respond when called,” a government source said. “These reforms are about...",
+      "why": "Invents a direct quote from a 'government source' based on a paraphrase of voter questions mentioned in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "represents over 130,000 officers in England and Wales",
+      "why": "The specific number of officers represented by the Police Federation is not provided in the source text or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Before we talk about licences and mergers, we need to talk about the officer standing in front of you,” said a Federation spokesperson. “Morale is on the floor...",
+      "why": "Fabricates a direct quote from a Federation spokesperson, including an unsupported claim that officers do not have the right to resign."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“While we always look at proposals to improve policing, there is little evidence that simply reducing the number of forces leads to lower crime rates,” a Conservative...",
+      "why": "Invents a direct quote from a Conservative spokesperson based on the party's general stance mentioned in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Sir Mark Rowley... has yet to comment publicly ahead of the official announcement.",
+      "why": "Directly contradicts the source text, which states Rowley 'argued for these changes on our programme months ago'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "ongoing fitness to practise assessments",
+      "why": "A plausible inference of what renewable professional licences for police officers would entail, drawing a parallel to doctors or lawyers."
+    },
+    {
+      "category": "embellishment",
+      "claim": "mandate spanning organised crime, terrorism, cyber-attacks, and economic crime.",
+      "why": "Adds 'cyber-attacks' as flavor to the new national force's mandate, which is not explicitly mentioned in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "CLJ_009",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

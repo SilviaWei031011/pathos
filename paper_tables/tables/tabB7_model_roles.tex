@@ -1,0 +1,22 @@
+\begin{table*}[tp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lccccccc}
+\toprule
+Model & Text cleaning & Extraction & Extraction review & Adjudication & Generation & Rating & Quality audit \\
+\midrule
+GPT-5.4 &  & \checkmark &  &  & \checkmark & \checkmark &  \\
+Claude Opus 4.7 &  &  &  &  & \checkmark &  &  \\
+Claude Sonnet 4.6 & \checkmark &  &  &  & \checkmark & \checkmark &  \\
+Gemini 3.1 Pro & \checkmark &  & \checkmark &  & \checkmark &  & \checkmark \\
+DeepSeek-V3.2 &  &  &  &  & \checkmark &  &  \\
+Qwen3-Max &  &  &  &  & \checkmark &  &  \\
+\midrule
+DeepSeek V4 Pro &  &  &  &  &  & \checkmark &  \\
+Claude Opus 4.6 &  &  & \checkmark & \checkmark &  &  & \checkmark \\
+\bottomrule
+\end{tabular}
+\caption{Language models used in this work and their roles. Text cleaning means flagging non-news material in the reference texts, with every change decided by the authors (Appendix~\ref{app:A.4}). Extraction review and adjudication are described in Appendix~\ref{app:A.4} and the quality audit in Appendix~\ref{app:B.4}. The two GoEmotions classifiers of Appendix~\ref{app:F.1} are not language models and are omitted.}
+\label{tab:modelroles}
+\end{table*}

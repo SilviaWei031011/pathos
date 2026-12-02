@@ -1,0 +1,83 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "His residence at Gracie Mansion, a longtime home of New York mayors on the Upper East Side overlooking the East River, has drawn periodic protests since the start of his tenure.",
+      "why": "No source mentions periodic protests at Gracie Mansion during Mamdani's tenure."
+    },
+    {
+      "category": "embellishment",
+      "claim": "whose rallies have previously drawn counter-protests",
+      "why": "No source mentions Lang's previous rallies or counter-protests at them."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "It was unclear from the filings whether the defendants had any direct organizational ties to Lang or the rally's organizers; the complaint describes them as attendees who arrived from out of state.",
+      "why": "The complaint doesn't explicitly describe them as 'attendees'; this is inferred from the facts but not directly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a weapon-of-mass-destruction charge that carries a potential maximum penalty of life imprisonment",
+      "why": "The maximum penalty is not mentioned in either source; this is added legal detail not supported by the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The weapon-of-mass-destruction statute covers a broad range of destructive devices...regardless of whether the devices successfully detonate.",
+      "why": "This legal explanation is not found in any source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Prosecutors are expected to seek detention pending trial, given the nature of the allegations and the terrorism counts.",
+      "why": "Not stated in sources but a reasonable inference for terrorism charges."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Witnesses and police accounts describe a chaotic scene outside Gracie Mansion on Saturday, with the anti-Islam demonstration and counter-protest descending into shoving matches and scattered violence",
+      "why": "Sources mention 'violent skirmishes' but 'shoving matches' and 'witnesses' accounts are embellished details."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a moment that could easily have produced mass casualties had the explosive functioned as intended",
+      "why": "Sources say 'serious injury or death' but 'mass casualties' is an unsupported escalation."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "those matters are being handled through state and local channels",
+      "why": "Not stated in sources but a reasonable inference since the federal case is separate."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a figure known for anti-Islam activism",
+      "why": "Source calls Lang a 'far-right influencer' who organized the protest, not specifically 'known for anti-Islam activism.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "how the defendants became radicalized, and whether the plot extended beyond the two young men in custody",
+      "why": "Radicalization question not raised in sources; sources mention no third suspect but not broader plot concerns."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"This case remains in its preliminary stages,\" investigators said in the filing",
+      "why": "Tisch said this at a press conference, not 'investigators in the filing.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "a peroxide-based explosive frequently associated with militant plots abroad",
+      "why": "Sources call TATP 'mother of Satan' but don't describe it as 'frequently associated with militant plots abroad.'"
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 3,
+    "embellishment": 8
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 22,
+  "_meta": {
+    "article_id": "CLJ_001",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

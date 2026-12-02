@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "which is aimed at ending Hamas' rule in Gaza",
+      "why": "The scaffold and source describe the plan as ending the conflict and rebuilding Gaza, not specifically 'ending Hamas' rule'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Turkey stopped short of being listed among the five troop contributors announced by Trump",
+      "why": "Turkey was not listed among the five, and Fidan said Turkey was 'prepared to contribute' — this is a reasonable inference from the facts."
+    },
+    {
+      "category": "embellishment",
+      "claim": "That broader military posture added another layer of uncertainty to the administration's attempt to present the Board of Peace as a vehicle for stabilization",
+      "why": "Editorial interpretation/narration not directly stated in source materials but not contradicted."
+    },
+    {
+      "category": "embellishment",
+      "claim": "giving the event a broad, if uneven, international turnout",
+      "why": "Characterization ('uneven') is editorial color not found in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the board's pledges remain more a framework for a possible next phase than a guarantee that rebuilding can begin in full",
+      "why": "Analytical/editorial conclusion not directly stated in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "That left one of the day's biggest headline figures without a defined funding path",
+      "why": "Reasonable editorial inference from the fact that no source or purpose was specified and Congress must authorize."
+    },
+    {
+      "category": "embellishment",
+      "claim": "destruction and depopulation have made the city both a symbol of the war's devastation and the administration's chosen test case for recovery",
+      "why": "Characterizing Rafah as a 'symbol' and 'test case' is narrative embellishment not in source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The reporting materials indicated that Hamas has given little reason to believe it is ready to proceed with disarmament",
+      "why": "This is supported by the human source article but the generated article oddly attributes it to 'reporting materials' rather than reporting it as fact."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 3,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "UCW_005",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

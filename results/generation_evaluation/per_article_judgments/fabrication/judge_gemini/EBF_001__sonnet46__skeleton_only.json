@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "moved into the United States for the first time by acquiring Compass Coffee",
+      "why": "The source states the acquisition takes their total US outlets to 60, meaning they already had a presence in the US."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Brazil and Colombia, two markets where Caffè Nero itself operates",
+      "why": "The source identifies Brazil and Colombia as coffee growing regions, not countries where Caffè Nero operates stores."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "partly as a result of rises in the national minimum wage",
+      "why": "The source mentions increased UK employment costs; attributing this to minimum wage increases is a plausible inference."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Energy prices, already elevated since the disruption caused by Russia's invasion of Ukraine",
+      "why": "The source mentions high energy costs; referencing the Ukraine war as a prior cause is a plausible contextual inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "attracted younger consumers who might otherwise avoid the larger chains",
+      "why": "Adds demographic details about 200 Degrees' customer base that are not found in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a market that is both enormous and notoriously difficult for foreign coffee brands to crack",
+      "why": "Adds narrative flavor about the US market's difficulty for foreign brands, which is unsupported by the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "EBF_001",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

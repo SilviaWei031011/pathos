@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "Unidas Podemos, the junior partner in Spain’s ruling coalition",
+      "why": "The source mentions Unidas Podemos and the Socialist party as part of the ruling coalition, but identifying UP as the 'junior partner' relies on world knowledge."
+    },
+    {
+      "category": "embellishment",
+      "claim": "It has become a test of the government’s ability to manage ideological differences within its own ranks while facing an energized opposition.",
+      "why": "This is a narrative framing of the political situation that adds flavor not explicitly stated in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Instead of moving quietly through committee, the proposal will now be debated before the full parliament, where every division... is likely to be on open display.",
+      "why": "Characterizing the committee process as moving 'quietly' and stating divisions will be on 'open display' is journalistic narration."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "CLJ_010",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

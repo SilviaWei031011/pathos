@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": true,
+    "where": true,
+    "why": true,
+    "how": false
+  },
+  "matches_human_lead_type": true,
+  "differences_vs_human": "Generated lead is a concise single-sentence summary; human lead is much longer with multiple quotes and detailed specifics. Generated lead omits specific expert names, CDC details, and counterpoints from HHS.",
+  "quality_0_to_100": 72,
+  "notes": "Solid summary lead capturing key themes but lacks specificity, quotes, and the HHS rebuttal present in the human version. Accurate but generic.",
+  "_meta": {
+    "article_id": "HEA_003",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

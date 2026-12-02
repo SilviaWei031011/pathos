@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"What we do know is that when El Niño occurs on top of a warming baseline, its impacts are magnified,\" said a NOAA spokesperson. \"The 2023–2024 El Niño contributed significantly to record global temperatures, even though it was not among the strongest on instrumental record.\"",
+      "why": "This quote is entirely fabricated. No such spokesperson quote appears in the source article or scaffold materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "even during the current La Niña, global temperatures remain exceptionally high due to the accumulated heat trapped by rising carbon dioxide levels",
+      "why": "Not stated in source materials. Plausible but unsupported specific claim about current temperatures during this La Niña."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The current La Niña offers a brief counterbalance, but forecasters caution against interpreting it as a reversal of climate trends",
+      "why": "No forecaster caution of this kind is mentioned in the source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Early warning systems, adaptive agricultural practices, and resilient infrastructure are increasingly vital",
+      "why": "Not mentioned in source materials; editorial commentary added by the generator."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "creating a feedback loop that further stresses the climate system",
+      "why": "Source mentions CO2 release from wildfires but does not characterize it as a 'feedback loop'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "these tendencies are probabilistic rather than deterministic, they inform seasonal forecasting and preparedness efforts across sectors from agriculture to energy",
+      "why": "Source does not discuss seasonal forecasting or preparedness efforts in these sectors."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "populations and economies more interconnected than ever",
+      "why": "Not stated in source materials; general inference added for narrative effect."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The 2023–2024 El Niño contributed significantly to record global temperatures, even though it was not among the strongest on instrumental record",
+      "why": "Source does not characterize the 2023-2024 El Niño's relative strength. This specific claim is invented."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Scientists have also found that El Niño episodes can reduce global economic growth",
+      "why": "This is actually in the human source article, so it is supported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "following the planet's hottest year on record",
+      "why": "The temporal framing ('following') is slightly embellished; source says 2024 was hottest but doesn't frame La Niña as 'following' it."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 45,
+  "_meta": {
+    "article_id": "ENV_009",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"Changing who runs the department doesn't change what we're asking for,\" Schatz said",
+      "why": "This is a fabricated direct quote. Schatz's actual quote was about it being 'a question of law,' not this phrasing."
+    },
+    {
+      "category": "embellishment",
+      "claim": "in remarks summarizing the Democratic position",
+      "why": "This framing/attribution is added editorial context not in the source materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"There are voices in the administration that want to maximize arrest and deportation totals,\" Sandweg said, \"and there are others who argue enforcement should remain more targeted toward people with serious criminal records.\"",
+      "why": "Fabricated direct quote. Sandweg's actual quote was about 'numbers or quality,' not this specific phrasing."
+    },
+    {
+      "category": "embellishment",
+      "claim": "\"Trust in the system has to be rebuilt,\" she said, noting that the current combination of funding delays, management uncertainty, and unresolved policy questions has left states in a difficult position.",
+      "why": "Labowitz's actual quote was 'There's a lot of work to be done to reearn trust.' The paraphrase after 'she said' is editorial embellishment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "His confirmation hearing Wednesday will be the first major opportunity for lawmakers to press him on those issues.",
+      "why": "Reasonable inference given he has declined to answer questions since nomination."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Whether that proves true will be one of the first tests of his tenure if he is confirmed.",
+      "why": "Editorial analysis not directly stated in sources but reasonable."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "POL_007",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

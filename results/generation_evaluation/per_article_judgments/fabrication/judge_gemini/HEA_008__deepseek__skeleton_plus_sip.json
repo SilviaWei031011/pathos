@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "a crowded train",
+      "why": "The sources mention she was on a train, but do not state that it was crowded."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"In a weird way, it made sense,\" Ms Macpherson said",
+      "why": "This is a fabricated quote. The text turns a paraphrase from the scaffold into a direct quotation."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "its progression is typically slower",
+      "why": "Inferred from the 10-12 year life expectancy compared to the 2 years for the more aggressive glioblastoma."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The distress it has caused my family has been the hardest part,\" she said. \"They look like they wish they could take it from me.\"",
+      "why": "This is a fabricated quote. It invents direct dialogue based on a paraphrase in the scaffold."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "fertility treatment—a step often taken before starting certain cancer medications",
+      "why": "Plausible context added using general medical knowledge to explain the fertility treatment."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"While trial data indicate that vorasidenib can slow tumour progression, they do not yet clearly show that it extends survival.\"",
+      "why": "This is a fabricated quote. It places a paraphrase from the scaffold into direct quotation marks."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"chose private treatment instead.\"",
+      "why": "This is a fabricated quote. It places a paraphrase from the scaffold into direct quotation marks."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 60,
+  "_meta": {
+    "article_id": "HEA_008",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

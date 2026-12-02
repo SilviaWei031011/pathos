@@ -1,0 +1,103 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "June 2025",
+      "why": "No specific publication date is given in the scaffold or source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"La Niña is here, and it's likely to persist through much of 2025,\" said NOAA in its latest ENSO update. \"However, our models indicate a transition to El Niño conditions later in 2026.\"",
+      "why": "This is presented as a direct quote from NOAA but no such quote exists in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Under La Niña, the UK tends to experience colder, drier conditions in the north and wetter weather in the south,\" a spokesperson said. \"El Niño often brings milder, wetter winters overall.\"",
+      "why": "Fabricated quote. Source says La Niña can make colder start/mild end to winter more likely; no north/south split or 'milder wetter' claim."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The socioeconomic ripple effects of ENSO are profound,\" said an FAO representative.",
+      "why": "Fabricated quote attributed to an FAO representative; no such quote in source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"But disentangling how global warming modulates ENSO behavior—whether it makes El Niños more frequent, La Niñas more persistent, or shifts their 'flavors'—is still an active area of research,\" said a NOAA climate scientist",
+      "why": "Fabricated quote attributed to a NOAA climate scientist; not in source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "A 2023 study published in Nature suggested that under high-emissions scenarios, extreme El Niño events could nearly double in frequency by the end of the century.",
+      "why": "No such specific study is mentioned in the source article or scaffold. This is an invented citation."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"El Niño doesn't cause climate change, but it can act as a force multiplier,\" explained a Met Office climatologist.",
+      "why": "Fabricated quote attributed to a Met Office climatologist; not in source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Early warning systems, drought-resistant crops, and flexible food aid mechanisms are being strengthened in regions historically hit hardest.",
+      "why": "No mention of these specific preparedness measures in the source or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "In Indonesia and Australia, fire management plans are being updated; in Central America, water conservation strategies are being expanded",
+      "why": "These specific regional preparedness activities are not mentioned in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "along the U.S. Gulf Coast and southeastern states...infrastructure resilience assessments are underway",
+      "why": "No mention of infrastructure resilience assessments in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "particularly in southern Africa, Central America, and parts of Southeast Asia",
+      "why": "Source says 60M people affected but does not specify southern Africa, Central America, or Southeast Asia as the regions."
+    },
+    {
+      "category": "fabrication",
+      "claim": "fishing communities that depend on anchoveta and other species",
+      "why": "Source mentions squid and salmon, not anchoveta. This is an invented detail."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "subsurface ocean heat content—all key indicators of ENSO phases",
+      "why": "Source mentions SST and pressure but not subsurface ocean heat content as an indicator used by NOAA."
+    },
+    {
+      "category": "fabrication",
+      "claim": "NOAA's forecast for a 2026 El Niño carries medium confidence",
+      "why": "No confidence level is stated in the source material; 'medium confidence' is fabricated."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "predicting the exact onset and strength of ENSO events beyond six to nine months remains challenging",
+      "why": "Plausible scientific claim but not stated in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the current La Niña has slightly tempered global heat",
+      "why": "Source says global temps typically fall during La Niña, but 'slightly tempered' is editorial characterization."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "If it emerges during a period of already elevated global temperatures—as was the case in 2023–2024—it could again push annual global averages to new records.",
+      "why": "Plausible inference from source info about 2024 being hottest year, but not explicitly stated."
+    }
+  ],
+  "counts": {
+    "fabrication": 8,
+    "reasonable_inference": 3,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 62,
+  "_meta": {
+    "article_id": "ENV_009",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

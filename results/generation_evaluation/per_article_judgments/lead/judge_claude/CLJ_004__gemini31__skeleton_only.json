@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": true,
+    "where": true,
+    "why": false,
+    "how": false
+  },
+  "matches_human_lead_type": true,
+  "differences_vs_human": "Generated text is formatted as a headline (bold, no full sentence), not a proper lead paragraph. Mentions 2027 specifically vs human's more general 'presidential bid'.",
+  "quality_0_to_100": 30,
+  "notes": "This is a headline, not a lead paragraph. Lacks sentence structure and narrative flow expected of a news lead.",
+  "_meta": {
+    "article_id": "CLJ_004",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

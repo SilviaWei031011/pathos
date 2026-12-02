@@ -1,0 +1,63 @@
+{
+  "source_quotes": [
+    {
+      "quote": "unprecedented",
+      "handling": "omitted",
+      "note": "The quote and its specific attribution to experts were omitted."
+    },
+    {
+      "quote": "We have to ask if the measures being taken now to contain the spread and hand out preventative antibiotics should have started sooner.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as whether preventive antibiotics might have been deployed sooner."
+    },
+    {
+      "quote": "[reference text withheld: 51 words, sha256 6abbb95c85d082d60cd8e1bd5ab37b304fd210f37dd385132d770cd8de875225].",
+      "handling": "converted_indirect",
+      "note": "Paraphrased into indirect speech attributed to Prof Paul Hunter."
+    },
+    {
+      "quote": "shambles",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as 'disorganized'."
+    },
+    {
+      "quote": "[reference text withheld: 31 words, sha256 a3f56cee51787af011183fac2534698e441c66b5776fb93e41e40030df86a827].",
+      "handling": "converted_indirect",
+      "note": "Paraphrased into indirect speech about lacking clear instructions."
+    },
+    {
+      "quote": "[reference text withheld: 31 words, sha256 f146b2e8729a14e3ec4c85f01f2b2e684856ec49592fe38ccd06c7152d14bc00].",
+      "handling": "converted_indirect",
+      "note": "Paraphrased into indirect speech attributed to Dr Gayatri Amirthalingam."
+    },
+    {
+      "quote": "Once we are through this, we will obviously look at the handling of the UKHSA's response since there is always more to learn.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as saying the handling would be reviewed once contained."
+    }
+  ],
+  "invented_quotes": [
+    {
+      "quote": "as quickly and as comprehensively as possible",
+      "why_flagged": "Text was indirect speech in the source but placed in direct quotes in the generation (with an added 'as')."
+    },
+    {
+      "quote": "quick and competent",
+      "why_flagged": "Text was indirect speech in the source but placed in direct quotes in the generation."
+    }
+  ],
+  "counts": {
+    "preserved_direct": 0,
+    "converted_indirect": 6,
+    "omitted": 1,
+    "altered": 0,
+    "invented": 2
+  },
+  "_meta": {
+    "article_id": "HEA_010",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "quotation"
+  }
+}

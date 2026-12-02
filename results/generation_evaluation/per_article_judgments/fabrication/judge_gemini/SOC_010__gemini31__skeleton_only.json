@@ -1,0 +1,28 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "a coalition of researchers and relationship experts is pushing back",
+      "why": "The source cites various independent experts but does not state they formed a 'coalition' working together."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "leading to sudden doubts and breakups",
+      "why": "The source mentions doubting commitment after conflict, from which breakups is a plausible logical extension, though not explicitly stated."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "SOC_010",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

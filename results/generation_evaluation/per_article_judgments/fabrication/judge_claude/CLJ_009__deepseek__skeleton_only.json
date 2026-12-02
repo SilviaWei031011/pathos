@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"The public are rightly worried about theft, burglary, and whether the police will respond when called,\" a government source said. \"These reforms are about creating a police service that is more effective, efficient, and accountable.\"",
+      "why": "This is a fabricated direct quote attributed to a \"government source\" not found in the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Before we talk about licences and mergers, we need to talk about the officer standing in front of you,\" said a Federation spokesperson.",
+      "why": "Fabricated direct quote not found in the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"While we always look at proposals to improve policing, there is little evidence that simply reducing the number of forces leads to lower crime rates,\" a Conservative spokesperson said.",
+      "why": "Fabricated direct quote attributed to a Conservative spokesperson not found in the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The Police Federation, which represents over 130,000 officers in England and Wales",
+      "why": "The specific figure of 130,000 officers is not mentioned in the source article or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "officers are held to a higher standard of accountability without the basic industrial rights others enjoy... they are held to a higher standard of accountability without the right to strike or even to resign",
+      "why": "The source mentions lack of industrial rights but not inability to resign or strike specifically in a direct quote."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a mandate spanning organised crime, terrorism, cyber-attacks, and economic crime",
+      "why": "Cyber-attacks not specifically mentioned in the source article or scaffold as part of the new force's mandate."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The NCA, often dubbed 'Britain's FBI,' currently operates under its own statutory framework and with specific powers distinct from those of police forces.",
+      "why": "The source mentions the FBI nickname; the statutory framework detail is a reasonable inference but not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Sir Mark Rowley...has yet to comment publicly ahead of the official announcement",
+      "why": "Source says Rowley argued for changes months ago on a programme; the article implies he hasn't commented, which is misleading."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "accelerate an exodus of experienced personnel",
+      "why": "Source mentions record resignations; 'exodus of experienced personnel' is a plausible inference but not directly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "an already contentious, opening move for the new Labour administration on criminal justice",
+      "why": "Characterization as 'opening move' and 'new Labour administration' adds narrative flavor not in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 52,
+  "_meta": {
+    "article_id": "CLJ_009",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

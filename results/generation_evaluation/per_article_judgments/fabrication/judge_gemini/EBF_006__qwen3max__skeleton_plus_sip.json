@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“This is the long-feared worst-case scenario,” said Maurice Obstfeld... “The closure of the Strait doesn’t just threaten energy security—it disrupts fertilizer flows that underpin food production worldwide...”",
+      "why": "The article invents direct quotes for Maurice Obstfeld that do not appear in the source material, which only paraphrased these specific points."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“There’s little room for maneuver,” said Gareth Leather of Capital Economics. “With inflation already elevated, more expensive energy could push it higher...”",
+      "why": "The article invents a direct quote for Gareth Leather, who is only paraphrased in the provided source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Central bankers are acutely aware of that history,” Johnson said. “This surge in energy prices makes near-term rate cuts far less likely, even if growth slows.”",
+      "why": "The article invents a direct quote for Simon Johnson regarding central bankers and rate cuts."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“It’s hard to imagine Iran backing down now,” Johnson said. “And it’s equally unclear what the United States is trying to achieve or when President Trump might declare victory.”",
+      "why": "The article alters and invents parts of a direct quote for Simon Johnson, combining paraphrased ideas into fabricated dialogue."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The system has buffers,” he said. “But sustained prices above $100 would strain them significantly.”",
+      "why": "The article invents a direct quote for Neil Shearing that does not appear in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "farmers from Southeast Asia to sub-Saharan Africa confront rising costs",
+      "why": "Sub-Saharan Africa is not specifically mentioned in the source material, though low-income countries are."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Washington, March 4, 2025",
+      "why": "The dateline date is plausibly inferred from the timeline (Feb 28, early Monday) and the year 2025 mentioned in the text."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "American Automobile Association (AAA)",
+      "why": "Expanding the acronym AAA to its full, correct name is a standard factual addition."
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "EBF_006",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

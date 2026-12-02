@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": false,
+    "where": true,
+    "why": true,
+    "how": true
+  },
+  "matches_human_lead_type": true,
+  "differences_vs_human": "Generated lead adds more detail (CRISPR, liver genes, clinical trials, WASHINGTON dateline) and is two sentences vs one. Mentions 'promising early results' which adds specificity not in human lead.",
+  "quality_0_to_100": 78,
+  "notes": "Well-written and informative but slightly overloaded for a lead. WASHINGTON dateline feels generic. Captures core story accurately.",
+  "_meta": {
+    "article_id": "HEA_005",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

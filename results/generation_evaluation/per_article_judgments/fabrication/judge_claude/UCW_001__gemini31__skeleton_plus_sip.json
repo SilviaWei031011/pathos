@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "US officials have engaged in rhetorical gymnastics to avoid labeling the campaign a war",
+      "why": "\"Rhetorical gymnastics\" is editorializing not present in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Trump has dramatically shifted the administration's public goalposts",
+      "why": "\"Dramatically\" and \"goalposts\" are embellishments not in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The president was reportedly encouraged to consider such bold maneuvers",
+      "why": "\"Bold maneuvers\" is embellishment; source says \"buoyed up by the apparent success.\""
+    },
+    {
+      "category": "embellishment",
+      "claim": "to highlight the absurdity of the phrasing",
+      "why": "Source says New Yorker \"quipped\" but doesn't explicitly say it was to highlight \"absurdity.\""
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "initial plans failed",
+      "why": "Source implies this (heavy losses, war dragged on) but doesn't explicitly say \"initial plans failed.\""
+    },
+    {
+      "category": "embellishment",
+      "claim": "foreshadowing a grueling conflict",
+      "why": "Narrative embellishment; source doesn't use this characterization."
+    },
+    {
+      "category": "embellishment",
+      "claim": "stumbling into a similarly disastrous quagmire",
+      "why": "\"Disastrous quagmire\" is embellishment not in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "some critics of the administration finding themselves in the uncomfortable position of supporting the military effort while opposing the architects of the policy",
+      "why": "Source describes this dynamic but doesn't explicitly call it \"uncomfortable\" or frame it exactly this way."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the geopolitical stakes continue to rise",
+      "why": "Editorializing not directly stated in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "plunge the region into a protracted war of attrition",
+      "why": "Source warns of \"war of attrition\" but \"plunge the region\" adds geographic scope not explicitly stated."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 7
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "UCW_001",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

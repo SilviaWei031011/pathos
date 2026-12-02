@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": false,
+    "what": true,
+    "when": false,
+    "where": true,
+    "why": true,
+    "how": false
+  },
+  "matches_human_lead_type": true,
+  "differences_vs_human": "Omits key figures (Swinney, financial pledge), no timing details, no mention of injuries or station closure duration. More summary/overview style than the human lead which leads with the political response.",
+  "quality_0_to_100": 52,
+  "notes": "Reads more like a feature lede than a news lede. Missing who, when, and specific details. No attribution or quotes. Overly dramatic language.",
+  "_meta": {
+    "article_id": "DAA_003",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

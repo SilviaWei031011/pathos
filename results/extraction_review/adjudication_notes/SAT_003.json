@@ -1,0 +1,181 @@
+{
+  "article_id": "SAT_003",
+  "judge_assessment": "both_partly_right",
+  "final_verdict": "pass",
+  "applied_fixes": [],
+  "revised_extraction": {
+    "event_skeleton": null,
+    "shared_information_package": null
+  },
+  "rationale": "AP dateline present in the source article; primary_location retained by explicit author adjudication as a reasonable inference; extraction and generation inputs retained",
+  "_extraction_source": "final",
+  "adjudication_status": "approved",
+  "decision": "pass",
+  "author_approved": true,
+  "approval_basis": "explicit_author_approval",
+  "decision_summary": "AP dateline present in the source article; primary_location retained by explicit author adjudication as a reasonable inference; extraction and generation inputs retained",
+  "review_scope": "The author explicitly approved this article without changing the extraction or generation inputs. The original AP fulltext first line directly verifies the dateline, so Gemini's absent-dateline premise does not hold. Claude's distinct location-role concern is preserved, including its exact characterization as a minor inferential stretch rather than a factual error. Acceptance of the primary_location inference is an author judgment; the source is not represented as directly proving institution headquarters or announcement location.",
+  "source_evidence": [
+    {
+      "judge": "claude",
+      "issue_index": 0,
+      "review_path": "archive_working/audits/reference_corpus_step3/A4/parsed/judge_claude/SAT_003.json",
+      "review_sha256": "a116bf0fe0acdfbbe3b9b19d3fc855babc04b8ef8aa83c638dbbc5436cf1b070",
+      "accepted_path": "archive_working/audits/reference_corpus_step3/A4/accepted/SAT_003/claude.json",
+      "accepted_sha256": "2681052c572a6832643536f87aac8a80f33a2a4b701e8feed141944073fe214b",
+      "target_file": "event_skeleton",
+      "target_field": "primary_location",
+      "issue": "The article does not establish New York City as the primary location of the event. 'New York' appears only as a likely AP dateline and in reference to a state law. The announcement's location is not specified.",
+      "suggested_fix_not_applied": "Change to \"United States\" or remove the city-level specificity, e.g., \"Not specified in article (AP dateline: New York)\"",
+      "source_path": "data/human_articles/texts/SAT_003.txt",
+      "source_sha256": "0a090428eba574c6cb5531530cd18766795ab530f4819302b5db59295f706969",
+      "line_number": 1,
+      "quote": "[withheld; verify against quote_sha256]",
+      "direct_source_support": "The original first-line AP dateline explicitly reads NEW YORK (AP). This directly supports the SIP dateline statement and refutes the alleged absence of that dateline.",
+      "adjudication_type": "explicit author acceptance of location inference",
+      "author_adjudication": "The author accepts primary_location as a reasonable inference based on the dateline and the institution location. This is the author's adjudication, not a claim that this source sentence explicitly establishes the institution location or the announcement event location.",
+      "finding": "AP dateline present in the source article; primary_location retained by explicit author adjudication as a reasonable inference; extraction and generation inputs retained",
+      "quote_sha256": "369bcc628493f76efd584e05f87772d0c0ea947bae3f725e9a986d0977ca73b6"
+    },
+    {
+      "judge": "gemini",
+      "issue_index": 0,
+      "review_path": "archive_working/audits/reference_corpus_step3/A4/parsed/judge_gemini/SAT_003.json",
+      "review_sha256": "ec07b8a910bb85499aac32ea468ba4e70129f1dd9d55318c91804a08a28aaeda",
+      "accepted_path": "archive_working/audits/reference_corpus_step3/A4/accepted/SAT_003/gemini.json",
+      "accepted_sha256": "183c991316510830699b46b109083986b0c5eef82612d92a6807fba8afad65e8",
+      "target_file": "shared_information_package",
+      "target_field": "reporting_materials.key_entities.locations[0].relevance",
+      "issue": "Hallucinates that New York is the 'Dateline of the AP report', which is not present in the source text.",
+      "suggested_fix_not_applied": "Remove the reference to the AP dateline.",
+      "source_path": "data/human_articles/texts/SAT_003.txt",
+      "source_sha256": "0a090428eba574c6cb5531530cd18766795ab530f4819302b5db59295f706969",
+      "line_number": 1,
+      "quote": "[withheld; verify against quote_sha256]",
+      "direct_source_support": "The original first-line AP dateline explicitly reads NEW YORK (AP). This directly supports the SIP dateline statement and refutes the alleged absence of that dateline.",
+      "adjudication_type": "explicit author approval of source-supported dateline",
+      "author_adjudication": "Retain the SIP dateline reference: the original AP dateline is directly present.",
+      "finding": "AP dateline present in the source article; primary_location retained by explicit author adjudication as a reasonable inference; extraction and generation inputs retained",
+      "quote_sha256": "369bcc628493f76efd584e05f87772d0c0ea947bae3f725e9a986d0977ca73b6"
+    },
+    {
+      "judge": "gemini",
+      "issue_index": 1,
+      "review_path": "archive_working/audits/reference_corpus_step3/A4/parsed/judge_gemini/SAT_003.json",
+      "review_sha256": "ec07b8a910bb85499aac32ea468ba4e70129f1dd9d55318c91804a08a28aaeda",
+      "accepted_path": "archive_working/audits/reference_corpus_step3/A4/accepted/SAT_003/gemini.json",
+      "accepted_sha256": "183c991316510830699b46b109083986b0c5eef82612d92a6807fba8afad65e8",
+      "target_file": "event_skeleton",
+      "target_field": "primary_location",
+      "issue": "Lists 'New York, New York' as the primary location based on the hallucinated dateline.",
+      "suggested_fix_not_applied": "Change to 'United States' or remove.",
+      "source_path": "data/human_articles/texts/SAT_003.txt",
+      "source_sha256": "0a090428eba574c6cb5531530cd18766795ab530f4819302b5db59295f706969",
+      "line_number": 1,
+      "quote": "[withheld; verify against quote_sha256]",
+      "direct_source_support": "The original first-line AP dateline explicitly reads NEW YORK (AP). This directly supports the SIP dateline statement and refutes the alleged absence of that dateline.",
+      "adjudication_type": "explicit author acceptance of location inference",
+      "author_adjudication": "The author accepts primary_location as a reasonable inference based on the dateline and the institution location. This is the author's adjudication, not a claim that this source sentence explicitly establishes the institution location or the announcement event location.",
+      "finding": "AP dateline present in the source article; primary_location retained by explicit author adjudication as a reasonable inference; extraction and generation inputs retained",
+      "quote_sha256": "369bcc628493f76efd584e05f87772d0c0ea947bae3f725e9a986d0977ca73b6"
+    }
+  ],
+  "author_location_rationale": {
+    "retained_value": "New York, New York, United States",
+    "decision": "retained as a reasonable inference based on the dateline and institution location",
+    "basis_type": "explicit author adjudication",
+    "direct_source_fact": "NEW YORK (AP) dateline",
+    "institution_location_directly_established_by_cited_source": false,
+    "announcement_location_directly_established_by_cited_source": false,
+    "claude_original_factual_fidelity_justification": "Nearly all facts are faithful to the article. One minor issue: the primary_location is listed as 'New York, New York, United States' but the article does not explicitly state this as the primary location of the event — it mentions New York State in the context of a law and 'New York' appears to be an AP dateline reference in the SIP. The article doesn't clearly establish a primary location for the announcement itself. Also, the article describes Omidyar Network as one of the 'best-financed technology organizations' looking to loosen Silicon Valley's grip, not necessarily headquartered in New York. This is a minor inferential stretch rather than a factual error.",
+    "claude_exact_characterization": "This is a minor inferential stretch rather than a factual error."
+  },
+  "preserved_review_assessments": {
+    "claude": {
+      "review_path": "archive_working/audits/reference_corpus_step3/A4/parsed/judge_claude/SAT_003.json",
+      "review_sha256": "a116bf0fe0acdfbbe3b9b19d3fc855babc04b8ef8aa83c638dbbc5436cf1b070",
+      "accepted_path": "archive_working/audits/reference_corpus_step3/A4/accepted/SAT_003/claude.json",
+      "accepted_sha256": "2681052c572a6832643536f87aac8a80f33a2a4b701e8feed141944073fe214b",
+      "dimensions": {
+        "noise_contamination": {
+          "score": 5,
+          "justification": "No web artifacts, UI elements, share labels, or other non-article content was absorbed into the extraction."
+        },
+        "factual_fidelity": {
+          "score": 4,
+          "justification": "Nearly all facts are faithful to the article. One minor issue: the primary_location is listed as 'New York, New York, United States' but the article does not explicitly state this as the primary location of the event — it mentions New York State in the context of a law and 'New York' appears to be an AP dateline reference in the SIP. The article doesn't clearly establish a primary location for the announcement itself. Also, the article describes Omidyar Network as one of the 'best-financed technology organizations' looking to loosen Silicon Valley's grip, not necessarily headquartered in New York. This is a minor inferential stretch rather than a factual error."
+        },
+        "completeness": {
+          "score": 5,
+          "justification": "All major actors, developments, key numbers ($30M, $500M), quotes from Jawando, Kubzansky, and Farley, and unresolved tensions are captured. The extraction covers the Anthropic context, Model Alliance, Fallon Wilson, data centers, and the broader philanthropic landscape comprehensively."
+        },
+        "coherence": {
+          "score": 5,
+          "justification": "The skeleton and SIP together provide a clear, logically structured narrative. A journalist could reconstruct a coherent article from these materials without difficulty."
+        },
+        "inverted_pyramid": {
+          "score": 5,
+          "justification": "The headline event and trigger correctly capture the lead-level news (Jawando becoming CEO). Background details about the AI landscape, coalition work, specific partnerships, and outside commentary are appropriately placed in the SIP and later key_developments."
+        }
+      },
+      "overall_verdict": "minor_fixes",
+      "notes": "The extraction is thorough and well-organized. The only notable issue is the primary_location being set to 'New York, New York, United States' when the article doesn't clearly establish this as the event's location — it's likely inferred from an AP dateline. All facts, quotes, numbers, and actors are accurately captured with no contamination from non-article content."
+    },
+    "gemini": {
+      "review_path": "archive_working/audits/reference_corpus_step3/A4/parsed/judge_gemini/SAT_003.json",
+      "review_sha256": "ec07b8a910bb85499aac32ea468ba4e70129f1dd9d55318c91804a08a28aaeda",
+      "accepted_path": "archive_working/audits/reference_corpus_step3/A4/accepted/SAT_003/gemini.json",
+      "accepted_sha256": "183c991316510830699b46b109083986b0c5eef82612d92a6807fba8afad65e8",
+      "dimensions": {
+        "noise_contamination": {
+          "score": 5,
+          "justification": "No web artifacts, UI elements, or newsletter prompts were extracted."
+        },
+        "factual_fidelity": {
+          "score": 4,
+          "justification": "Mostly faithful, but hallucinates an 'AP report' dateline for New York that is absent from the source text."
+        },
+        "completeness": {
+          "score": 5,
+          "justification": "Captures all key actors, financial figures, quotes, and policy context comprehensively."
+        },
+        "coherence": {
+          "score": 5,
+          "justification": "The extracted information is logically organized and easily readable, allowing for full article reconstruction."
+        },
+        "inverted_pyramid": {
+          "score": 5,
+          "justification": "The skeleton contains the core news of the leadership change and AI focus, while the SIP holds detailed quotes and background."
+        }
+      },
+      "overall_verdict": "minor_fixes",
+      "notes": "The extraction is highly detailed, coherent, and complete. However, it hallucinates an Associated Press dateline for New York City, likely an artifact of the LLM's training data or assumptions about news wire formatting, which needs to be corrected."
+    }
+  },
+  "retained_extraction_files": {
+    "event_skeleton": {
+      "path": "data/extractions/event_skeletons/SAT_003.json",
+      "sha256": "80bfbc75217b58d4a23c194ca60c4633ece6b076a9d2f5776e2c6584e45ffd8f"
+    },
+    "shared_information_package": {
+      "path": "data/extractions/shared_information_packages/SAT_003.json",
+      "sha256": "d670016e4c9177787c198b120255468990857b3b272b959f3bd1529684cbffb3"
+    }
+  },
+  "generation_inputs_retained": true,
+  "superseded_adjudication": {
+    "path": "archive_working/audits/reference_corpus_step3/superseded/results/extraction_review/adjudication_notes/SAT_003.json",
+    "sha256": "a3942cc2a6ac98469bdb7324feacdc009b1ea38cc03ea64f69032570bceba21b"
+  },
+  "input_sha256": {
+    "archive_early/audit_results/replacement_backups/raw_final90_before_replacement/SAT/SAT_003.txt": "28ddb1053868e77e991f302fd1265235a225f5243d3d99ce8faf79c5abaf1057",
+    "archive_early/data/fulltexts/ap/SAT_AP_009.txt": "0a090428eba574c6cb5531530cd18766795ab530f4819302b5db59295f706969",
+    "data/extractions/event_skeletons/SAT_003.json": "80bfbc75217b58d4a23c194ca60c4633ece6b076a9d2f5776e2c6584e45ffd8f",
+    "data/extractions/shared_information_packages/SAT_003.json": "d670016e4c9177787c198b120255468990857b3b272b959f3bd1529684cbffb3",
+    "archive_working/audits/reference_corpus_step3/A4/parsed/judge_claude/SAT_003.json": "a116bf0fe0acdfbbe3b9b19d3fc855babc04b8ef8aa83c638dbbc5436cf1b070",
+    "archive_working/audits/reference_corpus_step3/A4/parsed/judge_gemini/SAT_003.json": "ec07b8a910bb85499aac32ea468ba4e70129f1dd9d55318c91804a08a28aaeda",
+    "archive_working/audits/reference_corpus_step3/A4/accepted/SAT_003/claude.json": "2681052c572a6832643536f87aac8a80f33a2a4b701e8feed141944073fe214b",
+    "archive_working/audits/reference_corpus_step3/A4/accepted/SAT_003/gemini.json": "183c991316510830699b46b109083986b0c5eef82612d92a6807fba8afad65e8",
+    "archive_working/audits/reference_corpus_step3/A4/adjudication_evidence/SAT_003_pending.json": "65776d9fb4a5c4b33c48851bf5d7fcba9a8c9cb686bcf6830366dc77dfae0610"
+  }
+}

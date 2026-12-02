@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": true,
+    "where": false,
+    "why": false,
+    "how": false
+  },
+  "matches_human_lead_type": false,
+  "differences_vs_human": "Human lead is a soft, narrative opening set in 1953 depicting Watson's discovery process. Generated lead is a hard obituary lead announcing Watson's death, including his age and legacy controversy.",
+  "quality_0_to_100": 45,
+  "notes": "Generated lead assumes Watson has died, which may be fabricated. It's a standard obit format but diverges entirely from the human's narrative approach.",
+  "_meta": {
+    "article_id": "SAT_002",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

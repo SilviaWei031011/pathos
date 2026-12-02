@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Critics say the structure of such markets can create a troubling overlap between forecasting and profiting from bloodshed.",
+      "why": "Editorializing language not directly supported by sources, though the general sentiment is present."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "States including Montana have challenged the platforms",
+      "why": "Montana is listed as a secondary location but the source doesn't specifically say Montana challenged the platforms."
+    },
+    {
+      "category": "embellishment",
+      "claim": "A contract about whether a leader will leave office...may be framed as a political question but can become inseparable from the prospect of death or violent overthrow.",
+      "why": "Editorial analysis not directly stated in sources, though consistent with the Khamenei market discussion."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Markets on military strikes or nuclear escalation may be defended as information tools, yet they sit close to categories regulators have historically treated as off-limits.",
+      "why": "Narrative embellishment synthesizing themes from the source but not a direct claim in it."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Those disclosures suggest the firms recognize the reputational and regulatory danger posed by questionable trading patterns",
+      "why": "Inference about firms' motivations not explicitly stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "prediction markets' growth has unfolded during a period of broader deregulatory pressure and legal challenges to agency authority",
+      "why": "General political context not explicitly stated in sources, though consistent with the described Trump-era regulatory posture."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "EBF_009",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

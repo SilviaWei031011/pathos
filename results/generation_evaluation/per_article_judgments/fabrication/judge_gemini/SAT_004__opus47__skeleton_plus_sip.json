@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "They organize... weekend sports outings, school runs",
+      "why": "The source mentions coordinating a night out, a kid's birthday party, and work projects, but does not specifically mention sports outings or school runs."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a flurry of 'thanks' or thumbs-up emoji",
+      "why": "The source mentions typing out a reply to say 'thanks', but does not specifically mention thumbs-up emojis in this context."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "They can be screenshotted.",
+      "why": "The source explicitly warns that messages can be forwarded, making screenshotting a highly plausible and related inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "SAT_004",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

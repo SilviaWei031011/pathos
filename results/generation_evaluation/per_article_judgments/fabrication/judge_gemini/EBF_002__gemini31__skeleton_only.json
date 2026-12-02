@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "investors braced for the inflationary pressures of sustained triple-digit oil prices",
+      "why": "The source notes a stock market sell-off due to surging oil prices, but does not explicitly mention 'inflationary pressures', which is a standard economic inference."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "authorities in Dhaka are bringing forward the Eid al-Fitr holidays",
+      "why": "The source attributes this action to 'Bangladesh'. Referring to the government via its capital, Dhaka, is a standard journalistic metonymy."
+    },
+    {
+      "category": "embellishment",
+      "claim": "set its primary refinery ablaze",
+      "why": "The source states that an attack set Bahrain's 'refinery' ablaze, but does not specify that it was the 'primary' facility."
+    },
+    {
+      "category": "embellishment",
+      "claim": "shipping companies that are willing to brave the perilous waters of the Persian Gulf",
+      "why": "The source mentions extending insurance to shipping companies, but the dramatic phrasing about braving perilous waters is added narrative flavor."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "EBF_002",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

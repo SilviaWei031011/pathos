@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Deezer, the French music streaming platform",
+      "why": "The source describes Deezer as a 'European-based player' but does not specify that it is French."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The infrastructure of recommendation algorithms... and the imperfect state of AI-detection technology all combine to make complete avoidance effectively impossible",
+      "why": "The source does not cite recommendation algorithms or imperfect detection technology as the specific reasons avoiding AI content is difficult."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the royalty pool is diluted",
+      "why": "The source mentions uploaders seeking revenue from fraudulent streams, making diluted royalties a plausible consequence."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "human-made work may occasionally be flagged incorrectly",
+      "why": "The source mentions 'mislabeled' music uploads, making it a reasonable inference that human work could be incorrectly flagged as AI."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "content that costs almost nothing to produce at scale",
+      "why": "The source notes artists are affected by a flood of low-quality AI content, implying it is cheap and easy to produce at scale."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 3,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "SAT_006",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

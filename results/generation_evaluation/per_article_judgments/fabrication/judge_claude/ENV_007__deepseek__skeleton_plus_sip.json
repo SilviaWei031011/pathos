@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Popular in Europe and parts of Asia",
+      "why": "The source only mentions Europe as a region where bidets are popular; 'parts of Asia' is not mentioned in any source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Paper is one of the most recyclable products we have,\" said Gary Bull",
+      "why": "Bull's actual quote was paper is 'one of the easiest materials on the planet to recycle,' not 'most recyclable products we have.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Using paper that's already been used is a great step in terms of improving sustainability.\"",
+      "why": "This quote attributed to Bull does not appear in the source article; it appears to be fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"They're taking steps that are evidence-based,\" he said",
+      "why": "This quote attributed to Bull does not appear in the source article; Bull said the labels indicate 'scientifically-proven efforts.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Sustainability is a central priority for the paper industry,\" said Mark Pitts",
+      "why": "The actual statement was that sustainability is 'a core industry focus,' not 'a central priority for the paper industry.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"It does tend to cost more,\" said Kory Russel",
+      "why": "This specific quote is not in the source article; the article states sustainable brands 'typically cost more' but doesn't quote Russel saying this."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Buying sustainable products signals demand to companies and can encourage them to offer more environmentally friendly options,\" Russel added.",
+      "why": "This is a paraphrased fabricated quote; Russel's actual quote was about economies of scale and prices falling."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Pollution from manufacturing can offset bamboo's advantages,\" Gonzalez explained",
+      "why": "This exact quote is not in the source; Gonzalez said 'pollution from manufacturing processes can reduce the benefits of using bamboo.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Bidets are a sustainable alternative because they avoid logging and use only a small amount of household water,\" Russel said.",
+      "why": "Russel's actual quote was different: 'you're not using any sort of logging, it's water that's already coming to your household and it's very little water.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "emphasizing a hierarchy of choices: first, selecting toilet paper with verified recycled content; second, understanding credible sustainability certifications; and third, considering a reduction in paper use altogether through alternatives like bidets",
+      "why": "This 'hierarchy' framing is not explicitly stated in sources but is a reasonable editorial synthesis of the expert advice presented."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the reduction in paper consumption is significant",
+      "why": "No quantification of paper reduction from bidet use is provided in the sources; this is an unsupported characterization."
+    }
+  ],
+  "counts": {
+    "fabrication": 7,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 42,
+  "_meta": {
+    "article_id": "ENV_007",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

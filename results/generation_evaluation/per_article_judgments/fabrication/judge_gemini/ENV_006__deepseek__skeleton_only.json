@@ -1,0 +1,88 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "application of millions of tons of salt",
+      "why": "The specific quantity 'millions of tons' is not mentioned in the source texts, though it adds plausible narrative flavor."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“It’s the most common and least expensive deicer,” said Martin Tirado",
+      "why": "This is a fabricated quote. The source states this fact but does not attribute it as a direct quote to Tirado."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“They work better in colder conditions,” Tirado noted, but with a major caveat: “they cost substantially more.”",
+      "why": "These are fabricated quotes. The source paraphrases Tirado on these points but does not use these exact words."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Chloride-based products can… harm shrubs, trees, and grass, and damage concrete surfaces,” experts cautioned.",
+      "why": "This is a fabricated quote. The source contains similar text but not as a direct quote from 'experts'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Rock salt harms plants through both soil absorption and airborne spray from roads,” she [Pamela Bennett] said",
+      "why": "This is a fabricated quote. The source paraphrases Bennett's explanation but does not provide this exact quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Heavy salt exposure can dry or cut dogs' paw pads, and ingestion can cause vomiting,” she [Alison Manchester] said.",
+      "why": "This is a fabricated quote summarizing Manchester's points from the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "increased advisories for pet owners to wipe paws after walks",
+      "why": "Plausible inference based on the source's mention of paw injuries and dogs licking salt off their paws."
+    },
+    {
+      "category": "fabrication",
+      "claim": "David Orr... pointed out that these materials “may harm freshwater ecosystems and soil conditions when they wash away or accumulate.”",
+      "why": "Fabricated quote and misattributed; the source attributes the point about sand harming freshwater to Tirado, not Orr."
+    },
+    {
+      "category": "embellishment",
+      "claim": "silt up streams, degrade water quality, and simply move the problem of cleanup from the road to the storm drain",
+      "why": "Adds narrative flavor about the consequences of using abrasives, not explicitly detailed in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "calcium magnesium acetate",
+      "why": "The source and scaffold specifically name 'calcium manganese acetate', making this a factual contradiction of the provided text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the Nashville Department of Transportation applied salt brine to roads... “The goal is to be proactive...”",
+      "why": "The Nashville Department of Transportation, the specific event, and the quote are entirely invented."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The mindset of ‘more is better’ is not only wasteful but actively harmful,” said Orr. “We need to think in terms of effective rates...”",
+      "why": "These are fabricated quotes attributed to David Orr."
+    },
+    {
+      "category": "fabrication",
+      "claim": "some research has indicated they [beet-based additives] may contribute to nutrient pollution in waterways.",
+      "why": "This drawback of beet-based additives is not mentioned in the source or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Cities like Portland, Oregon... have grappled with policies that limit salt use to protect watersheds",
+      "why": "Portland, Oregon and its specific policies regarding salt use are not mentioned in the source texts."
+    }
+  ],
+  "counts": {
+    "fabrication": 11,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "ENV_006",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

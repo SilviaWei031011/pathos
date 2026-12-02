@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Political analyst Lok Raj Baral notes that the election results reflect a structural shift in Nepali politics.",
+      "why": "The source shows Baral emphasizing that the bureaucracy remains the same, contradicting the claim that he noted a structural shift."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The long-dominant parties, which have historically relied on extensive patronage networks and historical loyalties...",
+      "why": "The provided texts do not mention the traditional parties relying on extensive patronage networks."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Ramesh Paudyal... helped steer a campaign that capitalized on the public's demand for a clean break from the past.",
+      "why": "The source identifies Paudyal as a senior leader but does not specify that he actively helped steer the campaign."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "turning a movement about digital access into a broader uprising against state violence and systemic impunity.",
+      "why": "The source states the broader frustration was about a lack of opportunities, though state violence did occur during the crackdown."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "POL_001",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

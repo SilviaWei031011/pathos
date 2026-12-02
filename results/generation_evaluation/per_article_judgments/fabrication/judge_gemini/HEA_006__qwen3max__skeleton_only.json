@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“The first time I felt my heart racing uncontrollably, I thought I was having a panic attack,” said Daniel Moore... “But when it didn’t stop after 20 minutes, I went to the ER—and that’s when I learned I had atrial fibrillation.”",
+      "why": "Fabricated quote and facts. The source states Moore knew immediately it was A-fib and does not mention a panic attack or going to the ER after 20 minutes."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“My heart was pounding so hard I could feel it in my throat,” she [Amy Stahley] recalled. “I couldn’t catch my breath. It was terrifying.”",
+      "why": "Fabricated quote. The source only quotes Stahley saying, 'If you're feeling a little off, get it checked out.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Wearable devices are raising awareness, which is a good thing,” said Dr. Jose Joglar... “But they can also cause anxiety if people don’t understand what the alerts mean.”",
+      "why": "Fabricated quote. The source only quotes Dr. Joglar regarding the lack of a link between COVID-19 shots and A-fib."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Ablation has come a long way,” said Dr. T. Jared Bunch... “Success rates are higher, recovery times are shorter, and we’re seeing better long-term outcomes.”",
+      "why": "Fabricated quote. The source quotes Dr. Bunch saying, 'Even though we see more of the disease, we're better at treating it.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Treating AFib isn’t just about fixing the rhythm—it’s about addressing the whole patient,” he [Dr. Laurence Epstein] said. “We look at comorbidities, mental health, activity levels.”",
+      "why": "Fabricated quote. The source quotes Dr. Epstein saying, 'We're miles beyond where we used to be' and 'The technology has really evolved.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "An estimated 12.1 million Americans are projected to have the condition by 2030, according to AHA estimates",
+      "why": "Fabricated statistic. The source only mentions that some researchers believe more than 10 million Americans have it."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“There’s still a lot of confusion about what AFib is and why it matters,” said Stahley... “People think, ‘Oh, it’s just an irregular heartbeat’...”",
+      "why": "Fabricated quote. This statement is not present in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "At UT Southwestern, Moore now participates in educational initiatives aimed at demystifying the condition for both colleagues and the public.",
+      "why": "Fabricated detail. The source does not mention Moore participating in educational initiatives."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We’ve made tremendous progress,” said Dr. Joglar. “But the key is getting people informed, engaged, and into care before a stroke...”",
+      "why": "Fabricated quote. This statement is not present in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Smartwatches from Apple, Fitbit, and others now feature electrocardiogram (ECG) capabilities",
+      "why": "The source mentions smartwatches generally, but naming specific brands and ECG capabilities is an embellishment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The procedure uses radiofrequency energy or cryotherapy to destroy small areas of heart tissue",
+      "why": "The source mentions using 'heat, cold or electric pulses', making radiofrequency and cryotherapy reasonable medical inferences."
+    }
+  ],
+  "counts": {
+    "fabrication": 9,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "HEA_006",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "prompting a targeted vaccination programme at the University of Kent and a government review of national vaccine eligibility",
+      "why": "Combining these two as jointly prompted by the outbreak is a slight narrative embellishment but not contradicted."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "allowing the bacteria to spread through close contact—such as in university halls of residence",
+      "why": "The source says bacteria can spread but doesn't specifically mention 'close contact in halls' as the mechanism; this is a plausible inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "anxiety has driven a surge in demand for private vaccinations",
+      "why": "The source reports a surge in demand but does not attribute it specifically to 'anxiety'; this is narrative embellishment."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"At the current time, there is no evidence of spread beyond the region,\" she said.",
+      "why": "This is presented as a direct quote from Amirthalingam but the actual quote was 'no evidence of wider spread at the current time' — this is a paraphrase presented as a direct quote."
+    },
+    {
+      "category": "embellishment",
+      "claim": "She subsequently died from the infection.",
+      "why": "The source says Meg died from meningitis B but doesn't describe the timeline between the 111 call and death; 'subsequently' implies a direct sequence."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "unless a targeted public health intervention is triggered, as is now happening at the University of Kent",
+      "why": "The framing that the targeted programme is an exception to the private-only route is a reasonable inference from the facts provided."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "HEA_009",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

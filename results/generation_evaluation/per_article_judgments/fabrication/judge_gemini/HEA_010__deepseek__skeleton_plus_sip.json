@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“By then it was clearly unusual and alarming,” a public health source said",
+      "why": "Turns a narrative timeline description from the scaffold into a direct quote falsely attributed to a public health source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "hundreds of students and contacts have received preventive antibiotics.",
+      "why": "The source materials mention preparations to distribute antibiotics but do not state that 'hundreds' of people actually received them."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Professor Hunter emphasised the urgency: “A single suspected case should still be notified immediately.”",
+      "why": "Turns a paraphrased expert viewpoint from the scaffold into a fabricated direct quote from Professor Hunter."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Dr Amirthalingam supported this, stating the agency acted “as quickly and as comprehensively as possible.”",
+      "why": "Turns a general agency paraphrase into a direct quote falsely attributed specifically to Dr Amirthalingam."
+    },
+    {
+      "category": "fabrication",
+      "claim": "because “there are always lessons to draw.”",
+      "why": "Turns a paraphrased statement by Wes Streeting from the scaffold into a fabricated direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The UKHSA said its teams “worked rapidly and continuously over the weekend.”",
+      "why": "Turns a paraphrased statement from the scaffold into a fabricated direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "clinicians effectively “operating without needed information.”",
+      "why": "Turns a paraphrased statement regarding Dr Frost's views into a fabricated direct quote."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The human cost of the outbreak is stark.",
+      "why": "Adds dramatic narrative flavor that is supported by the facts but not explicitly stated in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "As Kent begins to recover",
+      "why": "Narrative framing that assumes the area is recovering, which is plausible but not explicitly detailed in the source text."
+    }
+  ],
+  "counts": {
+    "fabrication": 7,
+    "reasonable_inference": 0,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "HEA_010",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

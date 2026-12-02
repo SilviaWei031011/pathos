@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "a raft of economic data released Friday that painted a sobering picture",
+      "why": "\"Raft\" and \"sobering picture\" are editorial embellishments not in the source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Americans were earning more but spending very little of it — a sign of caution rather than confidence",
+      "why": "The interpretation of caution vs. confidence is an inference not explicitly stated in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Rising fuel costs hit these households disproportionately hard, since a larger share of their budgets goes toward gasoline and energy",
+      "why": "The source says lower-income families are squeezed but doesn't explicitly state the budget-share reasoning."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the rate cuts many had hoped for earlier this year",
+      "why": "The source mentions uncertainty about rate cuts but doesn't say 'many had hoped for' them."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the margin for absorbing new shocks was already thin",
+      "why": "Editorial characterization not directly stated in the source, though consistent with the data presented."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Even before the first bombs fell on Iran",
+      "why": "Dramatic phrasing not in the source; the source says 'attacked Iran' without this specific language."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a market that has barely recovered from years of affordability pressure",
+      "why": "Source says housing has been in a slump since 2022 but doesn't characterize it as 'barely recovered from affordability pressure.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The economy didn't just slow — it stumbled at year-end,\" said Jim Baird",
+      "why": "Baird's actual quote was longer and different: 'the economy not only slowed but stumbled into the finish line.' This is a misquote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Sentiment had improved before the military action in Iran, but weaker readings in the following nine days reversed those gains,\" said Joanne Hsu",
+      "why": "Hsu's actual quote used 'Interviews completed prior to' and 'completely erased those initial gains.' This is paraphrased as a direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Some Federal Reserve officials might favor a rate hike next week,\" she said",
+      "why": "Swonk's actual words were 'could even push for a hike'; this rephrases her statement as a direct quote."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a consequence of changes to tax withholding rules under President Donald Trump's tax cut law",
+      "why": "Source says 'tax withholding fell because of 2025 tax changes' and Trump's tax cut law; calling it 'changes to withholding rules' is a slight inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 5,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 25,
+  "_meta": {
+    "article_id": "EBF_005",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

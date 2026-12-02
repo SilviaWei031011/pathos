@@ -1,0 +1,93 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "a protection rooted in Fifth Amendment rights against self-incrimination",
+      "why": "Neither the scaffold nor the source article mentions the Fifth Amendment as the basis for not compelling passcodes."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Introduced by Apple in 2022 with iOS 16 and macOS Ventura",
+      "why": "The year 2022 is not stated in the scaffold or source article; only the OS versions are mentioned."
+    },
+    {
+      "category": "fabrication",
+      "claim": "such as journalists, activists, or government officials targeted by state-sponsored hackers",
+      "why": "The source/scaffold do not list specific categories like activists or government officials as example users."
+    },
+    {
+      "category": "fabrication",
+      "claim": "disabling complex JavaScript",
+      "why": "Neither source nor scaffold mentions JavaScript specifically; they refer to 'certain complex web technologies.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "Syed Rizwan Farook, one of the perpetrators of the San Bernardino terrorist attack",
+      "why": "The name Syed Rizwan Farook does not appear in the scaffold or source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "That case ended without Apple's cooperation after the FBI reportedly paid a third party to unlock the phone.",
+      "why": "Neither the scaffold nor the source article mentions the FBI paying a third party to unlock the phone."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"It would be wrong to weaken our products by building a government-mandated backdoor,\" Apple said in 2016",
+      "why": "Misquotes Apple. Actual quote: 'It would be wrong to intentionally weaken our products with a government-ordered backdoor.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Courts have generally held that compelling someone to provide a fingerprint or face scan does not violate the Fifth Amendment, whereas forcing disclosure of a memorized passcode may constitute testimonial communication",
+      "why": "Not in source/scaffold but is a reasonable legal inference from the expert viewpoint about passcodes vs biometrics."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The Washington Post confirmed that Natanson is one of its reporters but declined to comment further on the ongoing investigation.",
+      "why": "No such statement from the Washington Post appears in the scaffold or source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The Pentagon contractor at the center of the probe has not been publicly named, and details about the alleged mishandling of classified information remain sealed.",
+      "why": "Neither source nor scaffold states the contractor hasn't been named or that details are sealed."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Lockdown Mode wasn't built for everyday users—it was built for people who are genuine targets,\" said one cybersecurity analyst familiar with mobile forensics, speaking on condition of anonymity.",
+      "why": "This quote from an anonymous cybersecurity analyst is entirely fabricated; no such source in scaffold or article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"If a journalist enables it, they're essentially saying, 'You'll need more than a warrant—you'll need a zero-day exploit.'\"",
+      "why": "Continuation of the fabricated anonymous analyst quote not found in any source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a conflict that echoes a high-profile legal battle nearly a decade ago",
+      "why": "Narrative framing not in source, though the 2016 case is mentioned in both."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the balance of power in digital investigations may increasingly tilt toward those who understand and deploy advanced security settings",
+      "why": "Editorial commentary/analysis not present in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Natanson's decision to forgo biometric locks on her iPhone likely contributed to the FBI's inability to access it",
+      "why": "Plausible inference from the facts provided about biometrics and Lockdown Mode."
+    }
+  ],
+  "counts": {
+    "fabrication": 10,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 52,
+  "_meta": {
+    "article_id": "SAT_005",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

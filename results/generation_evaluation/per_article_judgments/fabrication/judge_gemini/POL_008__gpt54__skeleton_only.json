@@ -1,0 +1,28 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "suggesting an attempt to prevent the upper chamber from simply growing larger... That issue has long shadowed Lords reform debates, as governments of different stripes have added members to an already large chamber",
+      "why": "The source mentions the retirement of life peers as part of the deal, but the broader context about preventing chamber growth is inferred."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Crossbench peers, who do not take a party whip, are often presented as a source of specialist knowledge and independence in the Lords.",
+      "why": "The source notes crossbenchers are not affiliated with political parties, but the detail about them providing specialist knowledge is added flavor."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "POL_008",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

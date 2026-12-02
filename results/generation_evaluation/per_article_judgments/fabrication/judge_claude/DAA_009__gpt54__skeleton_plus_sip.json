@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "the investigation is still in an early and sensitive phase",
+      "why": "The scaffold says investigation is ongoing but doesn't characterize it as 'early and sensitive phase' specifically."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The involvement of the ATF reflects the nature of the site and the complexity of examining a destroyed explosives facility",
+      "why": "Editorial commentary not directly stated in sources, though reasonable context."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Accurate Energetic Systems' destruction has also focused attention on the risks associated with facilities that manufacture and handle explosives",
+      "why": "No source mentions broader attention on risks of explosives facilities."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The deaths span a wide range of ages and life stages... reflected a cross-section of the area's working and civic life",
+      "why": "Editorial narration not in sources, though factually consistent with the ages listed."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "16 people went to work at an explosives plant on the morning of 10 October, and none survived",
+      "why": "Sources say 16 killed and no survivors but don't explicitly say all 16 arrived that morning for work."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a grim step in a disaster that has shaken Bucksnort and surrounding communities",
+      "why": "Narrative color not directly quoted from sources, though consistent with community grief described."
+    },
+    {
+      "category": "fabrication",
+      "claim": "According to reporting cited by The Tennessean",
+      "why": "The Tennessean did the reporting; the article says 'according to local newspaper, The Tennessean' — not 'reporting cited by'."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "DAA_009",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

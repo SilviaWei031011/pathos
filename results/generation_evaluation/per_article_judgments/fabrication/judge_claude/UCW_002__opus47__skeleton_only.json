@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The discord — whether deliberate or a sign of genuine disagreement inside the administration",
+      "why": "Speculation about whether the contradictory messages were deliberate or genuine disagreement is not in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "set off fires visible across the skyline",
+      "why": "Source mentions fires but does not describe them as 'visible across the skyline'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "highways clogged with cars as families fled the capital",
+      "why": "Source says many people fled Tehran but does not mention clogged highways."
+    },
+    {
+      "category": "embellishment",
+      "claim": "many sheltering in basements or interior rooms as strikes continued",
+      "why": "Source says people stayed home/indoors but does not specifically mention basements or interior rooms."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The agency said the fallout from burning petrochemical infrastructure could have lasting public health consequences, particularly for children, the elderly and those with existing lung conditions",
+      "why": "WHO spokesperson only mentioned respiratory danger; no mention of 'lasting consequences' or specific vulnerable groups in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a signal that the authorities were bracing not only for external attack but for internal unrest",
+      "why": "Interpretive framing not explicitly stated in the source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "which adds to mounting concerns about attacks on medical personnel in the conflict",
+      "why": "Source does not mention broader 'mounting concerns' about attacks on medical personnel."
+    },
+    {
+      "category": "embellishment",
+      "claim": "sheltering behind taped windows",
+      "why": "Source mentions shattered windows but not taping windows."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "hinting that Iran's capacity to resist was close to being broken",
+      "why": "Trump said 'the war is very complete' but did not explicitly say Iran's capacity to resist was nearly broken."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a reminder that the region's large foreign labour population is among those most exposed to the spillover of the conflict",
+      "why": "Editorial commentary not present in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the Lebanese front could expand even as the campaign against Iran continues at full tempo",
+      "why": "Source says Israel reportedly considering widened offensive; 'full tempo' is inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 8
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "UCW_002",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

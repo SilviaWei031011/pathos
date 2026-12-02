@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "a persistent and growing gap between the benefits households report receiving",
+      "why": "The source says the under-accounting has been 'broadly stable over the years,' not growing."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The scale of this discrepancy has become too large to ignore",
+      "why": "Editorializing not present in source material; the source doesn't characterize it this way."
+    },
+    {
+      "category": "embellishment",
+      "claim": "artificially depressed measured household incomes at the lower end of the economic spectrum",
+      "why": "The source doesn't specifically say incomes were depressed 'at the lower end'; this is an inference with added specificity."
+    },
+    {
+      "category": "embellishment",
+      "claim": "By anchoring the data in hard administrative facts rather than human memory—which is prone to forgetting or misunderstanding complex benefit payments",
+      "why": "Source says 'respondent misreporting'; the elaboration about memory and misunderstanding is added color."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Statisticians will not know the final adjusted figures until the new method is fully implemented and published in March",
+      "why": "Source says it's unclear how much the figure will change but doesn't say statisticians won't know until publication."
+    },
+    {
+      "category": "embellishment",
+      "claim": "family hardship has been demonstrably worsening in recent years",
+      "why": "Source says 'hardship among families with children has been getting worse' — 'demonstrably' is added emphasis."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "adding £44 billion in unrecorded benefits to the bottom end of the income distribution will push some families above that threshold on paper",
+      "why": "Reasonable inference from the data but not explicitly stated in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "one of the most significant overhauls of UK poverty statistics in decades",
+      "why": "Not stated in source; editorial characterization."
+    },
+    {
+      "category": "embellishment",
+      "claim": "as the welfare system has evolved, asking households to accurately recall and report every strand of state support they receive has become an increasingly flawed methodology",
+      "why": "Source says under-accounting has been 'broadly stable,' not increasingly flawed."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "it does not mean those families have escaped the root causes of poverty",
+      "why": "Reasonable inference from CSJ's argument but not a direct quote or explicit claim in source."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 8
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "SOC_007",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

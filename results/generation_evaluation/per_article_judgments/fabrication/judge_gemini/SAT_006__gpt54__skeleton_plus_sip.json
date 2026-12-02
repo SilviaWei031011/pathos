@@ -1,0 +1,28 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "Its pitch suggests that concern about AI-generated junk content is no longer only a moderation issue for existing platforms but also a market opportunity for new ones.",
+      "why": "Infers that the emergence of anti-AI platforms represents a 'market opportunity,' which is a plausible analytical conclusion not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Cara, a portfolio-sharing platform popular with artists...",
+      "why": "The source states Cara is a platform for artists, but adding 'popular with artists' is a slight narrative embellishment."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "SAT_006",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

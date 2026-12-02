@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Introduced by Apple in 2022",
+      "why": "The year 2022 is not mentioned in the provided source materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "That case ended without Apple’s cooperation after the FBI reportedly paid a third party to unlock the phone.",
+      "why": "The source text does not mention the FBI paying a third party to unlock the San Bernardino shooter's phone."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a protection rooted in Fifth Amendment rights against self-incrimination... Courts have generally held that compelling someone to provide a fingerprint...",
+      "why": "The sources mention passcodes offering better legal protection than biometrics, but do not explicitly cite the Fifth Amendment or specific court holdings."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The Washington Post confirmed that Natanson is one of its reporters but declined to comment further on the ongoing investigation.",
+      "why": "The sources do not state that the Washington Post was contacted for or declined to comment."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The Pentagon contractor at the center of the probe has not been publicly named, and details about the alleged mishandling of classified information remain sealed.",
+      "why": "The sources do not state whether the contractor was publicly named or if the investigation details remain sealed."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Lockdown Mode wasn’t built for everyday users... If a journalist enables it, they’re essentially saying, ‘You’ll need more than a warrant—you’ll need a zero-day exploit.’”",
+      "why": "This is a completely fabricated quote from an invented anonymous cybersecurity analyst."
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 0,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "SAT_005",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

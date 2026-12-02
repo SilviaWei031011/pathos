@@ -1,0 +1,88 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"These are deeply concerning figures,\" said Melanie Simmonds... \"Child poverty in Wales is not only higher than in any other part of the UK—it's getting worse. Without urgent intervention from both the Welsh and UK governments, we risk condemning another generation of children to hardship.\"",
+      "why": "This quote is fabricated. Simmonds' actual quote was about families cutting back on essentials, debt, and stress/anxiety."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The idea that employment is a guaranteed route out of poverty no longer holds true,\" said Ellie Harwood... \"Many families are working multiple jobs just to keep food on the table, yet they're still falling short. That's a systemic failure.\"",
+      "why": "This quote is fabricated. Harwood's actual quotes were about figures speaking for themselves and unacceptable numbers of children in poverty."
+    },
+    {
+      "category": "fabrication",
+      "claim": "according to the Trussell Trust",
+      "why": "The source article does not attribute the 54,000 food bank parcels figure to the Trussell Trust. The attribution is fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The £20-a-week uplift introduced during the pandemic has been credited with keeping hundreds of thousands of children above the poverty line, but it is scheduled to end later this year unless reversed.",
+      "why": "Neither the scaffold nor the source article mentions the £20-a-week uplift amount or its credited impact on hundreds of thousands of children."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"These figures, while shocking, are unfortunately not surprising,\" he said. \"We are committed to tackling inequality in our city, but local authorities cannot do this alone. We need sustained investment and policy support from both Cardiff Bay and Westminster.\"",
+      "why": "This is a fabricated expanded quote. The actual quote said figures were 'no surprise' and council was 'determined to fight inequality'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Poverty isn't inevitable. It's a policy choice. And right now, too many children in Wales are paying the price for choices that weren't theirs to make.\"",
+      "why": "This quote attributed to Huw Thomas is entirely fabricated; it does not appear in the source article or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "limited economic opportunities in those areas",
+      "why": "The source mentions 'stagnating family incomes' but does not reference 'limited economic opportunities' as a factor."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "This trend underscores the inadequacy of current wages and social safety nets in shielding families from financial insecurity",
+      "why": "A plausible editorial inference from the rising in-work poverty data, though not explicitly stated in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "critics argue that these measures, while welcome, are reactive rather than transformative",
+      "why": "No specific critics are cited making this argument in the source; this is editorial narration."
+    },
+    {
+      "category": "fabrication",
+      "claim": "experts fear a 'poverty spike' as job retention schemes wind down",
+      "why": "No experts are quoted or referenced using the term 'poverty spike' in the source article or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "They propose expanding access to affordable childcare, increasing the real value of benefits, and investing in skills and employment programs tailored to low-income communities.",
+      "why": "These specific proposals are not mentioned in the source article or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "With elections looming and public attention increasingly focused on post-pandemic recovery",
+      "why": "Elections are not mentioned in the source article or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "20 May 2021",
+      "why": "The scaffold explicitly states 'exact publication date not stated in article'; this date is fabricated."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The fact that child poverty rates in Wales failed to improve between 2015 and 2020—despite devolved powers over areas like education, health, and social services—has raised questions about the effectiveness of existing strategies.",
+      "why": "Reasonable inference from the source's mention of targets being 'made and scrapped' and rates not dropping."
+    }
+  ],
+  "counts": {
+    "fabrication": 8,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 62,
+  "_meta": {
+    "article_id": "SOC_008",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

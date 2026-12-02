@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Early symptoms can resemble those of flu, and patients can deteriorate within hours",
+      "why": "General medical description of meningitis not stated in the source or scaffold, though not contradicted."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a decision that in a fast-moving outbreak can mean the difference between early intervention and playing catch-up",
+      "why": "Editorial commentary not present in source material, though a plausible characterization."
+    },
+    {
+      "category": "embellishment",
+      "claim": "news spread informally through social networks",
+      "why": "Source says panic set in and students made 999 calls, but does not specifically mention social networks."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "whether more cases could have been prevented had the connection between the first two patients been identified sooner",
+      "why": "Not explicitly stated in source but a reasonable inference from the criticism about delayed response."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "officials have not detailed what further information was or was not shared between the hospital trust, UKHSA and counterparts in France during those early hours",
+      "why": "Source doesn't explicitly say this, but it's a reasonable inference from the lack of detail provided."
+    },
+    {
+      "category": "embellishment",
+      "claim": "That dual message — defending those working on the ground while promising a retrospective examination — reflects the political difficulty of commenting on an unfolding public health emergency",
+      "why": "Editorial analysis/narration not in the source, though not contradicted by it."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the pressure that an outbreak of this kind places on local emergency services even before the full clinical picture becomes clear",
+      "why": "Editorial commentary not present in source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Invasive meningococcal disease, the form of illness at the centre of the outbreak, is feared by clinicians precisely because of the speed with which it can kill otherwise healthy young people",
+      "why": "Source mentions meningococcal septicaemia but this specific framing is editorial embellishment."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 6
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "HEA_010",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

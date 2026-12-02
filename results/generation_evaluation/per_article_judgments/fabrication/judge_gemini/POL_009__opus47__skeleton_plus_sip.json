@@ -1,0 +1,28 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "A second tranche is expected in the coming weeks and months, once the Metropolitan Police's concerns have been addressed.",
+      "why": "The sources say a second release is expected in coming weeks/months, but do not explicitly state it is contingent on police concerns being addressed."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the documentary record of one of the most politically damaging diplomatic appointments in recent memory remains incomplete",
+      "why": "Describing the appointment as 'one of the most politically damaging... in recent memory' is narrative flavor not explicitly stated in the sources."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "POL_009",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

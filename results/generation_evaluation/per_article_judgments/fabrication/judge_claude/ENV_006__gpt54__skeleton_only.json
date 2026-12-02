@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "That tension is playing out this winter in places from Nashville, Tennessee, where the transportation department applied salt brine ahead of an expected storm",
+      "why": "Nashville and its transportation department's salt brine application are not mentioned in the source article or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "In Nashville, the Department of Transportation applied salt brine to roads before an expected winter storm",
+      "why": "This specific Nashville DOT action is repeated and entirely fabricated — not in the source article or scaffold."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Pretreatment is commonly used because it can help prevent snow and ice from bonding as strongly to pavement",
+      "why": "Plausible general knowledge about pretreatment but not stated in the source article or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the debate over deicers is also a debate over expectations",
+      "why": "Editorial framing not present in the source but not contradicted either."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Ground temperature, which can differ from air temperature and affect how well a deicer works",
+      "why": "Source mentions ground temperature matters but doesn't explicitly say it differs from air temperature, though this is a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Those effects are familiar in roadside landscapes, where repeated winter applications can create a pattern of damage that emerges during and after the cold season",
+      "why": "Narrative elaboration consistent with source but not directly stated in those terms."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The article highlighted calcium magnesium acetate",
+      "why": "The source says 'calcium manganese acetate,' not 'calcium magnesium acetate' — wrong chemical name."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "ENV_006",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

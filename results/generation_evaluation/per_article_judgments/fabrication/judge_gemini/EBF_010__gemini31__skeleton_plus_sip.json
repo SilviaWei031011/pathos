@@ -1,0 +1,28 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Yellen’s standing in Beijing appears unique among current U.S. officials.",
+      "why": "The source notes she has a 'particularly high level of credibility,' but does not state her standing is unique compared to all other current U.S. officials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "allowing her to deliver difficult messages without inflaming diplomatic tensions.",
+      "why": "The source says she focuses on economics and speaks dispassionately; inferring this prevents inflaming tensions is a plausible editorial addition."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "EBF_010",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

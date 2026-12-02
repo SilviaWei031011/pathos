@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "She said she intended to pursue progressive health care, wage, immigration, and anti-Trump positions",
+      "why": "Presented as a direct quote in the article but is actually a paraphrase from the scaffold's affected_people section, not a real quote."
+    },
+    {
+      "category": "embellishment",
+      "claim": "He said his life story showed the country's opportunities",
+      "why": "Presented as a quote-like statement but is a paraphrase from the scaffold, not Krishnamoorthi's actual words."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The episode drew attention in the final hours of the campaign, though it did not appear to derail Stratton's path to victory",
+      "why": "The inference that it 'drew attention in the final hours' is not explicitly stated in sources, though plausible."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Her comments reflected a broader sentiment that surfaced repeatedly across Chicago-area Democratic contests",
+      "why": "Sources mention AIPAC was contentious in multiple races, but don't explicitly say this voter's sentiment was 'broader' or 'repeated.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "making Tracy a significant underdog in a state that leans heavily Democratic",
+      "why": "Sources say Illinois is a Democratic stronghold and most Dem nominees are favored, but 'significant underdog' is an inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Democrats have not lost an Illinois Senate seat in a decade, and holding it would be central to any effort to maintain or expand their presence in the chamber",
+      "why": "The first part is supported; the second part about maintaining/expanding chamber presence is editorial framing not in sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the question is what role — if any — a five-term congressman who gave up his seat to run will play in the fights ahead",
+      "why": "Speculative framing not in sources, though a reasonable editorial observation."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the criticism dogged him through the final weeks of the campaign",
+      "why": "Sources mention the attacks but don't specifically say they 'dogged him through the final weeks.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "Voters were looking for change and a functioning Congress",
+      "why": "Bean's actual quote was 'People are ready for change, they want to see a functional Congress.' This is a misquote presented in quotation marks."
+    },
+    {
+      "category": "embellishment",
+      "claim": "drew national attention",
+      "why": "Sources don't explicitly state the race drew 'national attention,' though it's plausible."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 3,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "POL_005",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

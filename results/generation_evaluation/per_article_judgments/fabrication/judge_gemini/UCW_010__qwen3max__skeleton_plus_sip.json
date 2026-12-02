@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"The combination of weapons transfers to Ukraine and intensified domestic exercises has significantly reduced available materiel,\" Wuestner said. \"We’re running on fumes.\"",
+      "why": "Fabricated direct quote. The source provides an indirect statement for the first part and does not contain the phrase \"running on fumes\"."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"A 5% target, as suggested by Donald Trump, would consume more than 40% of total government spending,\" Pistorius cautioned last month.",
+      "why": "Fabricated direct quote. The source only provides this information as an indirect statement from Pistorius."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Joe Weingarten... acknowledged the strain: \"Any European role in securing a Ukraine truce would be an additional burden beyond our existing NATO obligations.\"",
+      "why": "Fabricated direct quote. The source quotes Weingarten saying: \"This would come on top of everything.\""
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"More remains to be done, but the direction is clear,\" the spokesperson said.",
+      "why": "Fabricated direct quote attributed to a NATO spokesperson. The source only provides an indirect statement."
+    },
+    {
+      "category": "fabrication",
+      "claim": "As Wuestner put it: \"We made promises we haven’t kept. And the clock is ticking.\"",
+      "why": "Fabricated direct quote. This statement does not appear anywhere in the provided materials."
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 0,
+    "embellishment": 0
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 50,
+  "_meta": {
+    "article_id": "UCW_010",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

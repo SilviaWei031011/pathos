@@ -1,0 +1,28 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "These devices are catching the disorder in people who might otherwise remain undiagnosed until a major cardiac event occurs.",
+      "why": "The source notes that many are unaware of the condition before diagnosis and that it can lead to strokes, making this a plausible logical extension."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "ventricular fibrillation, a more serious and potentially fatal rhythm disorder.",
+      "why": "The source calls ventricular fibrillation 'a more serious condition' but does not explicitly state it is 'potentially fatal,' though this is medically accurate."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 0
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "HEA_006",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "five athletes on Iran’s women’s national football team, who are currently in Brisbane",
+      "why": "The source notes Tony Burke held a press conference in Brisbane and said 'they are safe here', making it plausible the athletes are in Brisbane."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Independent MP Zali Steggall described the measure as “deeply concerning”",
+      "why": "The quote 'deeply concerning' is fabricated; the source quotes her calling it 'racist' and saying it 'undermines our visa system'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Andrew Wilkie questioned the fairness of granting discretionary powers that could be applied selectively, potentially leading to discriminatory outcomes.",
+      "why": "The source only states Wilkie wanted his objection registered in Hansard, without detailing these specific arguments."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Greens Senator David Shoebridge called the bill “a dangerous expansion of executive power”... “This isn’t about managing migration—it’s about pre-emptively denying people the chance to even knock on our door,” he said.",
+      "why": "These quotes are completely fabricated. The source provides different quotes from Shoebridge about war parties and cruelty."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Kon Karapanagiotidis... condemned the move as “punitive and short-sighted”",
+      "why": "The quote 'punitive and short-sighted' is fabricated. The source quotes him calling the bill 'truly appalling'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Paul Power... added that the legislation “risks turning Australia’s visa system into a political tool rather than a humanitarian one.”",
+      "why": "This quote is fabricated. The source provides different quotes from Power about subverting Australian values and international law."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The five Iranian footballers... are understood to have faced persecution in Iran due to their public defiance of the country’s mandatory hijab laws. Their presence in Australia stems from a recent tournament",
+      "why": "The details about mandatory hijab laws and a recent tournament are entirely invented and not present in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We cannot wait for crises to unfold before we act,” Hill said... “This is about ensuring we have the right settings in place to protect both our migration integrity and our humanitarian commitments.”",
+      "why": "These quotes attributed to Julian Hill are fabricated. The source provides different quotes from his introduction of the bill."
+    }
+  ],
+  "counts": {
+    "fabrication": 7,
+    "reasonable_inference": 1,
+    "embellishment": 0
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "SOC_001",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"We know the math,\" one senior Republican aide acknowledged. \"This is about the debate itself.\"",
+      "why": "This quote from a \"senior Republican aide\" does not appear in the source article or scaffold. It is a fabricated quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The House had already passed the SAVE America Act earlier in 2026",
+      "why": "The specific year \"2026\" is not mentioned in the source article or scaffold. The scaffold says \"earlier in the year\" without specifying."
+    },
+    {
+      "category": "embellishment",
+      "claim": "What unfolded on the Senate floor Tuesday was, by most accounts, as much a political performance as a legislative proceeding — a reality that neither side disputed.",
+      "why": "\"By most accounts\" and \"neither side disputed\" are unsupported editorial characterizations not found in the sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Party strategists said Democratic senators were preparing procedural tactics",
+      "why": "The source says Democrats were expected to use procedural tactics, but \"party strategists said\" attributes this to specific unnamed sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Murkowski's vote against opening debate was notable, though not entirely surprising. The Alaska senator has frequently broken with her party on procedurally and substantively contested votes",
+      "why": "Her history of breaking with her party is general knowledge/embellishment not stated in the sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Democrats were working to ensure that their own messaging about the bill's impact on voters was sharp enough to counter that framing in competitive races",
+      "why": "Plausible inference but not directly stated in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The final strategy adopted by Republican leaders was seen as a compromise between Lee's instincts and the more cautious preferences of members",
+      "why": "Characterizing it as a \"compromise\" is editorial framing not explicitly stated in the sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Schumer...and his caucus have framed their opposition...arguing the bill is not about election security but about making voting harder for specific groups of Americans who tend to support Democrats",
+      "why": "The \"tend to support Democrats\" part is not in the source; Schumer's quote focused on purging voter rolls."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 3,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "POL_006",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

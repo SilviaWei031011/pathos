@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "millions resolve to get healthier",
+      "why": "The source says 'many' try to start new habits; 'millions' is an embellishment not stated in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a deafening cacophony of advice",
+      "why": "Dramatic language not present in the source material; embellishment for narrative effect."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a clear, expert-backed counter-narrative",
+      "why": "The term 'counter-narrative' is editorial framing not used in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "simple, gentle cleansing and moisturizing regimen",
+      "why": "The source says showers should be 'simple and short' but does not specifically mention a 'moisturizing regimen.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "without financial barrier",
+      "why": "The source implies accessibility but does not explicitly say 'without financial barrier.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "eroding trust",
+      "why": "The source mentions 'doubts have been raised' but does not characterize it as 'eroding trust.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "such as undiagnosed high blood pressure",
+      "why": "Source says high blood pressure 'often goes undiagnosed'; linking it as a neglected metric is a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a call for clarity and confidence",
+      "why": "Editorial characterization not present in the source article."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "legumes",
+      "why": "Source says 'beans'; legumes is a broader category but beans are legumes, so this is a reasonable inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 7
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "HEA_007",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

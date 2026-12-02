@@ -1,0 +1,83 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"We're going to rebuild Gaza—not with terrorists in charge, but with peace, security, and prosperity.\"",
+      "why": "This quote is not found in the source article or scaffold. It appears to be a fabricated quote attributed to Trump."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Jeffers told reporters the force's mission would be to 'create the conditions for lasting peace'... 'This isn't occupation—it's stabilization,' he said. 'Our presence will allow humanitarian aid to flow, rubble to be cleared, and homes to be rebuilt.'",
+      "why": "These quotes are fabricated. Jeffers' actual quote was about 'security that Gaza needs for a future of prosperity and enduring peace.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "Trump vowing 'serious consequences' if it fails to comply",
+      "why": "Trump's actual quote was 'We have to make a meaningful deal. Otherwise bad things happen.' 'Serious consequences' is fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The world is coming together,\" Trump declared",
+      "why": "This quote is not found in the source article or scaffold. It appears to be fabricated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "flanked by foreign dignitaries including Indonesian President Prabowo Subianto, Argentine President Javier Milei, and Hungarian Prime Minister Viktor Orbán",
+      "why": "The source says these leaders traveled to Washington but doesn't say they flanked Trump during his speech."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Maj. Gen. Jeffers told reporters",
+      "why": "The source says Jeffers spoke at the meeting, not specifically to reporters."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "aimed at ending Hamas rule in Gaza",
+      "why": "The scaffold says 'ending the conflict in Gaza,' not specifically 'ending Hamas rule.' Though this is a plausible inference from the disarmament focus."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Congress has not been briefed on funding mechanisms",
+      "why": "Neither the source article nor scaffold states that Congress has not been briefed. This is an invented claim."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Sharif called them a 'bold step toward ending conflict in South Asia and beyond'",
+      "why": "The source says Sharif called Trump the 'savior of South Asia,' not this paraphrased quote."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "A senior U.S. official, speaking on background, acknowledged that while mediators have received 'some encouraging signals,' Hamas has given 'little reason to believe it is ready to fully disarm.'",
+      "why": "Combines two separate source details into one attributed statement; the phrasing is close but slightly altered."
+    },
+    {
+      "category": "embellishment",
+      "claim": "ad hoc bodies could fragment global response efforts",
+      "why": "Parolin's concern is paraphrased with added editorial framing not in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "according to pre-meeting assessments cited by officials",
+      "why": "The $70B figure is in the source but not attributed to 'pre-meeting assessments cited by officials.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "Netanyahu, speaking from a military base in southern Israel on Thursday",
+      "why": "Source says 'dusty army base'; 'on Thursday' timing is supported but 'military base' vs 'army base' is minor."
+    }
+  ],
+  "counts": {
+    "fabrication": 6,
+    "reasonable_inference": 3,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 52,
+  "_meta": {
+    "article_id": "UCW_005",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

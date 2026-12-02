@@ -1,0 +1,22 @@
+{
+  "lead_type": "soft",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": false,
+    "where": false,
+    "why": true,
+    "how": false
+  },
+  "matches_human_lead_type": false,
+  "differences_vs_human": "Human lead is hard news covering expansion plans, acquisitions, financial results, and price warnings. Generated lead is softer, consumer-focused, omits expansion details, acquisition of Compass Coffee, specific financials, and key quotes from Ford.",
+  "quality_0_to_100": 32,
+  "notes": "Vague and editorialized. Misses core news: expansion plans, Compass Coffee acquisition, specific financial figures. 'Brace for' is tabloid tone.",
+  "_meta": {
+    "article_id": "EBF_001",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

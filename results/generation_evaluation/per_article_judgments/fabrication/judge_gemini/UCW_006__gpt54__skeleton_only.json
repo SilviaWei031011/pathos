@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "The agency’s inability to inspect the bombed sites is likely to weigh on the next round of technical discussions in Vienna...",
+      "why": "It is a logical deduction that the lack of access to bombed sites will be a topic at the upcoming technical discussions, though not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Technical talks often do not carry the political visibility of leader-level statements, but they can determine whether negotiators can build a framework...",
+      "why": "This is standard journalistic context and flavor explaining the nature of technical talks, not directly sourced from the input."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Every public statement from Washington, Tehran, Muscat or the United Nations is being read not only for what it says about a possible nuclear agreement...",
+      "why": "Narrative flavor emphasizing the high stakes and tension surrounding the diplomatic communications."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "UCW_006",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

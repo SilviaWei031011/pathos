@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "people experiencing homelessness in Lansing will face at least two more winters without this particular option",
+      "why": "Sources say pods won't be ready THIS winter, with June 2026 target. That's one more winter, not two."
+    },
+    {
+      "category": "embellishment",
+      "claim": "case management and site security",
+      "why": "The sources say 'pod service contractors' but do not specify case management or site security as the services to be provided."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Lansing Bets on Modular Pods",
+      "why": "The word 'Bets' is editorial framing not present in sources, though not factually wrong."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The selection of a service provider is considered crucial to the project's success",
+      "why": "Nevárez Martínez said success depends on who is chosen to lead housing support, making this a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "This juxtaposition of enforcement and new shelter investment underscores the difficult balance cities are trying to strike",
+      "why": "Editorial narration not directly stated in sources but not contradicted."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Lansing officials, who had been exploring responses to homelessness, seized the opportunity to buy the lot at a reduced cost",
+      "why": "Sources confirm reduced price ($640K vs $1M) but 'seized the opportunity' and 'exploring responses' are inferred framing."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 25,
+  "_meta": {
+    "article_id": "SOC_005",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

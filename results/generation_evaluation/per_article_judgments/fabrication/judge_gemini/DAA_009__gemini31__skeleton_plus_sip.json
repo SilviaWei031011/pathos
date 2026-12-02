@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The total destruction of the plant has left federal investigators with a challenging scene to analyze.",
+      "why": "The source materials do not explicitly state that the scene is challenging to analyze, though it is a plausible narrative addition given the total destruction."
+    },
+    {
+      "category": "embellishment",
+      "claim": "painting a picture of a diverse workforce drawn from surrounding towns like Waverly and McEwen.",
+      "why": "While the sources mention victims from these towns, describing the workforce as 'diverse' is a narrative flourish not explicitly supported by the text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "how a routine early morning at the explosives plant turned into a catastrophic event.",
+      "why": "The text adds narrative flavor by describing the morning as 'routine' before the explosion, which is not explicitly stated in the source materials."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 0,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "DAA_009",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"Calling it contract trading doesn't change what it is,\" he said.",
+      "why": "The actual quote is: \"[reference text withheld: 27 words, sha256 62c2d32f20ae9703b91a1cf00678d9edcc67f897471057a54abe83360b7b4be8].\""
+    },
+    {
+      "category": "embellishment",
+      "claim": "The contract settled, he figured, on a handful of plausible outcomes — and the pizza-delivery reports suggested something was afoot.",
+      "why": "The 'something was afoot' narration and his figuring about outcomes at the time of the bet are not stated in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "He never found out whether his read was right.",
+      "why": "Narrative embellishment not directly stated in the source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "attracted millions of new users",
+      "why": "The source says apps 'caught fire' and 'exploded in popularity' but does not specify 'millions of new users.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the most sustained challenge to its expansion yet",
+      "why": "Plausible editorial inference but not explicitly stated in the source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The industry's defenders argue that prediction markets aggregate information efficiently",
+      "why": "The source mentions 'legitimate economic functions' and hedging but not 'aggregate information efficiently' specifically."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the platforms' surveillance systems are not equipped to catch it",
+      "why": "Implied by the criticism but not explicitly stated in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "publicly announced sanctions in two cases",
+      "why": "Source says 'punishments' not 'sanctions'; minor word substitution but not contradicted."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "allowing markets to price the probability of...a nuclear strike introduces risks that go well beyond consumer protection",
+      "why": "Reasonable inference from the national security concerns mentioned, but not directly stated."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 4,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "EBF_009",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

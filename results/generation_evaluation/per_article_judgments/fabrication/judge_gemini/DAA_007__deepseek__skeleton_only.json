@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“The scale of the missing persons across the devastated communities is making it difficult to identify affected British nationals,” said David Warren",
+      "why": "The article turns a paraphrase from the scaffold into a fabricated direct quote that does not match the ambassador's actual quotes in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We stand ready to help in any way we can,” Mr Cameron stated over the weekend",
+      "why": "This direct quote attributed to Prime Minister David Cameron is entirely invented and does not appear in the provided source material or scaffold."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "released radiation following the tsunami’s impact on cooling systems",
+      "why": "The source mentions explosions, broken cooling systems, and exposed fuel rods at the nuclear plant, making radiation release a highly plausible inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "mobilising to provide shelter, clean water, food, and medical supplies",
+      "why": "The source notes that charities launched humanitarian appeals, but the specific list of relief supplies is added narrative detail not explicitly stated."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "DAA_007",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

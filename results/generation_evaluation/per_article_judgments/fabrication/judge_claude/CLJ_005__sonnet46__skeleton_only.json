@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Murdaugh was convicted of fatally shooting his wife, Maggie, and their son Paul at the family's Islandton hunting lodge",
+      "why": "The source says 'outside their home' — calling it an 'Islandton hunting lodge' is not stated in the source or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "He was sentenced to life in prison without the possibility of parole",
+      "why": "Neither the source article nor the scaffold states 'without the possibility of parole.' The scaffold says 'life sentences.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "one of the most closely watched criminal proceedings in recent American memory",
+      "why": "The source says 'the case continues to captivate' but doesn't call it one of the most watched in American memory."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "he killed his wife and son to distract from the imminent exposure of his years-long theft scheme",
+      "why": "The source discusses motive as financial pressure/boiling point, not specifically 'distract from imminent exposure.' Close but slightly reframed."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the case could be sent back to the trial level for a new proceeding, potentially in a different county",
+      "why": "Neither source nor scaffold mentions a different county; this is a plausible legal inference but not stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "reading too much into appellate court questioning is a notoriously unreliable exercise",
+      "why": "Editorial commentary not found in the source or scaffold."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "If they uphold the convictions, Murdaugh's legal options at the state level would be largely exhausted",
+      "why": "Not stated in source or scaffold; a reasonable legal inference but not explicitly supported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The Murdaugh saga has already reshaped public understanding of the family's long influence over Hampton County's legal and political institutions",
+      "why": "The source mentions the family 'dominated and controlled the legal system' but doesn't say the saga 'reshaped public understanding.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "now in his mid-fifties",
+      "why": "Source says he is 57, which is technically 'late fifties,' not 'mid-fifties.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "prompted scrutiny of the court system in which Becky Hill's misconduct occurred",
+      "why": "Not stated in source; editorial inference/embellishment."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 4,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "CLJ_005",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

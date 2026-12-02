@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"We would have paid for it,\" Lee Draper said... \"If we had known she wasn't covered, we would have paid.\"",
+      "why": "The direct quote is fabricated. The source states they would have paid the £220 'in a heartbeat', but does not contain this exact phrasing."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Around one in four teenagers and young people are estimated to carry meningitis-causing bacteria...\" Sir Andrew noted",
+      "why": "This statistic is presented as a background fact in the source material, not as a direct quote from Sir Andrew Pollard."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"There has been a significant rise in people coming in asking for the MenB vaccine,\" she [Dr Leyla Hannbeck] said",
+      "why": "The direct quote is fabricated. The source paraphrases Dr Hannbeck reporting a surge in demand, but does not provide this exact quote."
+    },
+    {
+      "category": "embellishment",
+      "claim": "symptoms of meningitis — including a spreading rash, severe headache, stiff neck, sensitivity to light, and fever",
+      "why": "The specific symptoms of severe headache, stiff neck, sensitivity to light, and fever are not listed in the provided source text."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Unlike an NHS-run programme, private vaccine supply is not centrally coordinated or stockpiled for surge demand.",
+      "why": "This is a plausible explanation for the stock shortages, but it is not explicitly stated in the source material."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "HEA_009",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

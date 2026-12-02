@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Le Pen served as a Member of the European Parliament from 2004 to 2017.",
+      "why": "The source states she served as a member of the EU legislature between 2004 and 2016, not 2017."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Le Pen told the court, \"I never had the feeling of committing the slightest offense\" and \"I believed in good faith that we could have assistants in France.\"",
+      "why": "These quotes are entirely fabricated and do not appear in the provided source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Bosselut argued, \"We are in the realm of interpretation, of appreciation\" and mentioned a \"dispute over the nature of the work\".",
+      "why": "These quotes are invented and are not attributed to Bosselut in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Le Pen has been defeated in the run-off round of the last three presidential elections.",
+      "why": "The source explicitly states she was a contender in the runoff twice (2017 and 2022), not three times."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Dassa-Le Deist said, \"To seek a sentence of ineligibility against Marine Le Pen is to seek to politically neutralize the leading opposition party in France\".",
+      "why": "This quote is completely fabricated and absent from the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The case is part of a broader investigation that has previously implicated other French EU lawmakers.",
+      "why": "The source does not mention any broader investigation involving other French EU lawmakers."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The July 7 ruling falls just after the conclusion of the upcoming European Parliament elections.",
+      "why": "The source makes no mention of upcoming European Parliament elections."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The case is often referred to as the \"European Parliament assistants affair.\"",
+      "why": "This specific moniker is not in the source text, though it adds narrative flavor."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Le Pen's refusal to speak is \"sometimes interpreted as a display of defiance or a rejection of the judicial process.\"",
+      "why": "The source notes she declined to speak, but the interpretation of defiance is added commentary."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Le Pen left the courthouse \"leaving her legal team to face the media.\"",
+      "why": "The source says she left without stopping for reporters, but does not mention her legal team facing the media."
+    }
+  ],
+  "counts": {
+    "fabrication": 7,
+    "reasonable_inference": 0,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "CLJ_004",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

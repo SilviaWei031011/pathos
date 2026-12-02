@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "hundreds of kilometres to the north",
+      "why": "The distance between Bundaberg and Darwin is not specified in the source materials; this is an added geographic detail."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Hayes said, warning that some areas not yet inundated could still be affected even without further significant rainfall",
+      "why": "The source says areas could flood 'even though the sky has largely cleared' — 'without further significant rainfall' is a reasonable paraphrase."
+    },
+    {
+      "category": "embellishment",
+      "claim": "communities across a wide area needed to remain alert to rapidly changing conditions",
+      "why": "The source doesn't use the phrase 'rapidly changing conditions'; this is narrative embellishment of the general warning."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Prioritise your safety,\" he said, adding that governments at all levels would continue to work together to support those affected.",
+      "why": "Presented as a direct quote from Albanese, but the source article does not contain this exact quote in this form."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Scientists note that for each degree of warming, the atmosphere can hold approximately 7% more moisture",
+      "why": "Source states this as a fact, not attributed to 'scientists' specifically, but this is a reasonable attribution."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Katherine, a town further south in the Northern Territory, was still recovering from its worst flooding in decades",
+      "why": "The source says Katherine experienced its worst flooding in decades on Saturday but doesn't explicitly say it was 'still recovering'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "A large part of Queensland is already flooding, and most of the rest of the state remains under flood watch",
+      "why": "Presented as a direct quote from Hayes; source has similar wording from Hayes but slightly different phrasing ('A very large portion')."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 3,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "DAA_001",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

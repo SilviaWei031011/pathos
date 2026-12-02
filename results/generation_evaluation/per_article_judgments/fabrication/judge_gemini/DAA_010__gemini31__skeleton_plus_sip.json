@@ -1,0 +1,28 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "From the pine forests of south-west France",
+      "why": "The source material mentions forest fires in south-west France but does not specify that they are pine forests."
+    },
+    {
+      "category": "fabrication",
+      "claim": "BBC weather forecaster Ben Rich explained the meteorological patterns trapping the extreme heat over Europe",
+      "why": "Ben Rich is not mentioned in either the input scaffold or the human source article."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 0,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "DAA_010",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

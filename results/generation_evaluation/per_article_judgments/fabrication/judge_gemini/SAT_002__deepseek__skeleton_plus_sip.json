@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "working at the University of Cambridge",
+      "why": "The provided text does not mention the University of Cambridge."
+    },
+    {
+      "category": "fabrication",
+      "claim": "shared the 1962 Nobel Prize",
+      "why": "The year 1962 for the Nobel Prize is not mentioned in the source text."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "targeted cancer therapies",
+      "why": "The text mentions treating disease by inserting genes, making cancer therapies a plausible specific inference, though not explicitly stated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "His 1968 memoir",
+      "why": "The text mentions his memoir but does not state it was published in 1968 (1968 was the year he became lab director)."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Watson made occasional public appearances",
+      "why": "The text does not mention his public appearances during the period between his 2007 retirement and 2019."
+    },
+    {
+      "category": "fabrication",
+      "claim": "revoking those honorary titles—chancellor emeritus, honorary trustee, and professor emeritus",
+      "why": "The specific honorary titles revoked are not listed in the provided text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Dr. Watson’s statements are reprehensible, unsupported by science, and in no way represent the views of CSHL,” the institution stated.",
+      "why": "The quote is fabricated; the source only quotes 'reprehensible' and 'unsupported by science' without the added clause."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“I wish that Watson’s understanding of society and humanity had been equal to his scientific insight,” Collins said.",
+      "why": "This is a fabricated quote created by putting quotation marks around the scaffold's indirect paraphrase of Collins's actual quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "developing mRNA vaccines",
+      "why": "mRNA vaccines are not mentioned in the source text as an application of the DNA discovery."
+    }
+  ],
+  "counts": {
+    "fabrication": 7,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "SAT_002",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

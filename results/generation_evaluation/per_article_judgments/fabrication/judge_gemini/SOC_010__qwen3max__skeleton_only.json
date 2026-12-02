@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "February 14, 2024",
+      "why": "The specific year 2024 is not provided in the source text or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Valentine’s Day often reinforces a fairy-tale version of love,” said Viren Swami... “But the notion of a singular soulmate is a relatively modern construct...”",
+      "why": "The article invents a direct quote for Viren Swami that does not appear in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“They interpret conflict as evidence that the relationship wasn’t ‘meant to be,’” Knee explained. “But conflict is inevitable in any long-term partnership...”",
+      "why": "The article invents a direct quote for C. Raymond Knee, who is not quoted in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Vicki Pavitt, a London-based love coach with decades of experience counseling clients",
+      "why": "The source text does not state that Vicki Pavitt has 'decades of experience'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“People often confuse obsession with love,” she said. “When someone is hot and cold, it creates a neurological rollercoaster that feels like passion...”",
+      "why": "The article invents a direct quote for Vicki Pavitt that does not match her actual quotes in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "intermittent reinforcement triggered powerful neurochemical responses akin to addiction.",
+      "why": "Plausible psychological explanation for trauma bonding, though not explicitly detailed in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "particularly regarding scent-based cues linked to immune system compatibility.",
+      "why": "The source mentions hormonal contraception altering attraction, but does not mention scent-based cues or immune system compatibility."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The math doesn’t support the idea of a lone soulmate,” Leo said. “In realistic scenarios, most people could form fulfilling, lasting bonds...”",
+      "why": "The article invents a direct quote for Greg Leo, who is not quoted in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Falling in love might feel effortless,” said Carroll. “But staying in love requires work. And that’s okay. In fact, it’s normal.”",
+      "why": "The article invents a direct quote for Jason Carroll that does not appear in the source text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "from candlelit dinners in London to quiet gestures in Houston",
+      "why": "Flavor text adding narrative detail about Valentine's Day celebrations not found in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 7,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "SOC_010",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

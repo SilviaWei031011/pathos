@@ -1,0 +1,23 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "Switching to an electric vehicle, for example, requires a major purchase and access to charging... Replacing a home heating system can involve large upfront costs",
+      "why": "The source material does not discuss the costs, accessibility, or charging requirements of the alternative choices, though it is a plausible contextual addition."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 0
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "ENV_005",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

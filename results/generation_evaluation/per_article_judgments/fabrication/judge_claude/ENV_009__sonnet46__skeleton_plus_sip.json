@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The transition will be closely watched by meteorologists, agricultural planners, disaster risk agencies and governments around the world",
+      "why": "Not stated in sources; plausible but unsupported editorial narration."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Droughts can reduce hydroelectric output in regions that rely on river flows for power generation",
+      "why": "Source mentions ENSO affects 'energy systems' but does not specifically mention hydroelectric output."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Harvests failed across multiple continents, livestock died, and communities already living close to the margins were pushed into crisis",
+      "why": "Source only says food security of 60M+ people was affected; these specific details are not provided."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "extreme rainfall events can damage roads, bridges and agricultural land",
+      "why": "Source mentions effects on 'infrastructure' generally but doesn't specify roads or bridges."
+    },
+    {
+      "category": "embellishment",
+      "claim": "compounding the very climate pressures that make extreme weather more likely",
+      "why": "Editorial framing not directly stated in sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Scientists have also found that El Niño episodes can reduce global economic growth",
+      "why": "This claim from the human source is not in the scaffold but is in the original article, so it is supported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "governments, aid agencies and farmers across dozens of countries will be watching the Pacific closely",
+      "why": "Speculative narration not supported by source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "empty harvests, depleted fisheries, and communities struggling to cope with the consequences",
+      "why": "Dramatic closing language not directly supported by sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Droughts intensified by El Niño are occurring in regions already stressed by reduced rainfall",
+      "why": "Plausible inference but not explicitly stated in sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Flooding events are unfolding in landscapes made more vulnerable by changing precipitation patterns",
+      "why": "Plausible inference but not explicitly stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "in northern Australia",
+      "why": "Source says 'Darwin, Australia' without specifying 'northern'; though factually correct, it's added detail."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 4,
+    "embellishment": 6
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "ENV_009",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

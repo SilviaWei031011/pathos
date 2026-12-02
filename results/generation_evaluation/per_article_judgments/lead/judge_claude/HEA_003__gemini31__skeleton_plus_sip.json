@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": false,
+    "where": true,
+    "why": true,
+    "how": false
+  },
+  "matches_human_lead_type": true,
+  "differences_vs_human": "Human lead is much more detailed with specific quotes and named experts. Generated lead is a concise summary capturing the main themes (messaging, funding cuts, surveillance) but lacks specific names, quotes, and granular details.",
+  "quality_0_to_100": 72,
+  "notes": "Solid summary lead that captures the three main pillars of criticism. Lacks specificity, named sources, and the CDC quote that anchors the human lead.",
+  "_meta": {
+    "article_id": "HEA_003",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

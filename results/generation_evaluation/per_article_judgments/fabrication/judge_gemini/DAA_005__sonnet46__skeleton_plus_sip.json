@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "His 14-year-old son was discovered nearby, injured but alive.",
+      "why": "The source explicitly states the father was found dead \"while embracing his 14-year-old son,\" contradicting the claim that the son was found \"nearby.\""
+    },
+    {
+      "category": "embellishment",
+      "claim": "Its epicenter hit hardest in Bogo",
+      "why": "The source notes Bogo was heavily damaged, but does not specify the exact location of the epicenter or that it \"hit hardest\" there."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The shallow depth of the fault's movement amplified the destructive energy felt at the surface",
+      "why": "The source mentions a shallow fault line but does not explain the physics of how its depth amplified the destructive energy."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "disaster officials and humanitarian organizations face the challenge of providing... psychological support",
+      "why": "The source mentions residents were \"traumatized,\" making the need for psychological support a plausible inference."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The Philippine Red Cross, despite losing one of its own volunteers, continued its work in the affected areas.",
+      "why": "It is a reasonable inference that the Red Cross continued its broader humanitarian response despite the loss of a volunteer."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "DAA_005",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

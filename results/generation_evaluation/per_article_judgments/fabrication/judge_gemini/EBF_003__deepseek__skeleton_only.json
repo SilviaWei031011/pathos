@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“We are entering these talks with a clear mandate to secure a better deal for American workers and industries,” a U.S. official involved in the preparations said.",
+      "why": "This quote attributed to a U.S. official is completely invented and does not appear in the provided text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Our focus is on strengthening the treaty, not starting over,” Secretary Ebrard said in a statement ahead of the talks.",
+      "why": "This quote attributed to Secretary Ebrard is fabricated; the source provides completely different quotes from him."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“They want a system that can limit the risk of sudden tariffs,” said Lori Wallach... “The USMCA’s dispute panels were supposed to provide stability...\"",
+      "why": "The quote attributed to Lori Wallach is fabricated. The source contains a completely different quote from her regarding high-wage manufacturing."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "In December, the U.S. Trade Representative stated publicly...",
+      "why": "The source mentions 'the top U.S. trade negotiator'; identifying this official role as the U.S. Trade Representative is a valid inference."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "...tighter rules of origin—particularly for auto manufacturing...",
+      "why": "The source mentions auto parts and rules of origin; inferring that rules of origin apply particularly to auto manufacturing is a reasonable connection."
+    },
+    {
+      "category": "embellishment",
+      "claim": "...mandatory review every six years...",
+      "why": "The specific detail that the review is mandatory 'every six years' is external knowledge not stated in the source text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "...U.S. agricultural exports like corn and pork to Mexico...",
+      "why": "Corn and pork are not mentioned in the source text, which only lists avocados and tomatoes as specific agricultural products."
+    },
+    {
+      "category": "embellishment",
+      "claim": "...a tense and protracted process that concluded in 2018...",
+      "why": "The detail that the original USMCA negotiations concluded in 2018 is external knowledge not provided in the source text."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "EBF_003",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

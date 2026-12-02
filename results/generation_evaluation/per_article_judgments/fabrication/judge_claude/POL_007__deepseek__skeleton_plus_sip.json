@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"DHS has major management issues,\" said Senator John Kennedy (R-La.), who added that he told Mullin a full audit of the department would be necessary. \"He's got his work cut out for him.\"",
+      "why": "The quote \"He's got his work cut out for him\" is not attributed to Kennedy in the source. The source attributes similar phrasing to the narrator, not Kennedy."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"That's the tension he's going to have to manage,\" Sandweg said.",
+      "why": "This quote is not in the source article. Sandweg's actual quote was about \"numbers or quality\" and pressure to deliver on numbers."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Current policies are delaying disaster-related support,\" Langdon said.",
+      "why": "This is not a direct quote from Langdon in the source article. The source paraphrases her views but does not attribute this exact quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Trust in the system must be rebuilt,\" Labowitz said.",
+      "why": "Labowitz's actual quote was \"There's a lot of work to be done to reearn trust.\" This is a fabricated rewording presented as a direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Mullin \"did not appear to understand the urgency of reform\"",
+      "why": "Blumenthal's actual quote was he \"failed to realize how important reform is and how absolutely necessary change is.\" The article presents a paraphrase as a quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The core dispute is about legal and policy requirements rather than the personality of the secretary,\" said Senator Brian Schatz",
+      "why": "Schatz's actual quote was \"I don't think it's a question of who is at the helm, it's a question of law.\" This is a fabricated rewording presented as direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the nomination constitutes \"the leadership change Democrats had been asking for.\"",
+      "why": "Thune's actual quote was \"They wanted a new change and shake-up in the leadership, and it's now happening.\" This is a fabricated rewording as a quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Karen Langdon...said states want Noem's spending-approval requirement \"quickly rescinded\"",
+      "why": "The word \"quickly rescinded\" is presented as a direct quote from Langdon but the source article paraphrases this; no such direct quote exists."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The strain has contributed to reported callouts, side jobs, and departures, which some airports say have led to longer security lines",
+      "why": "Source says \"raising concerns that screeners are calling out sick\" etc. - the generated text says \"some airports say\" which slightly overstates attribution."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For immigrant communities living under the threat of arrest, for unpaid DHS workers, for states awaiting disaster recovery dollars...",
+      "why": "Rhetorical flourish in the closing paragraph not directly supported by source but consistent with reported facts."
+    }
+  ],
+  "counts": {
+    "fabrication": 8,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 42,
+  "_meta": {
+    "article_id": "POL_007",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

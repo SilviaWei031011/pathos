@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "a neighborhood WhatsApp group coordinating a street party",
+      "why": "The specific example of coordinating a street party is added for flavor and is not in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a committee organizing a charity fundraiser",
+      "why": "This specific example of a task-focused group is an invented scenario used for illustration."
+    },
+    {
+      "category": "embellishment",
+      "claim": "answered in thirty seconds with a search engine, or by scrolling back through the previous day's messages",
+      "why": "The specific timeframes ('thirty seconds', 'previous day's') are added for narrative flavor."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "messages can be forwarded, screenshotted, and in disputed situations, produced as evidence",
+      "why": "The source mentions messages being forwarded and used in tribunals; screenshotting is a highly plausible inference of how this occurs."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Introducing a work grievance into a family group or sharing personal complaints in a team channel",
+      "why": "The source advises against mixing work and personal content, but 'work grievance' and 'personal complaints' are specific invented examples."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "SAT_004",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

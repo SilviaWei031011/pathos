@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The model has become widely associated with Iranian long-range drone operations.",
+      "why": "Adds general context about the Shahed 136 drone's reputation that is not explicitly mentioned in the source texts."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The sequence illustrates a central weakness in cloud systems that are marketed as resilient but can still suffer cascading failures...",
+      "why": "Draws a plausible broader conclusion about cloud system vulnerabilities based on the specific failure of the AWS regional centres."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "That may prove difficult for some customers, especially those whose operations are designed around low-latency regional hosting or who depend on local cloud...",
+      "why": "Plausibly infers technical and regulatory reasons why Amazon's advice to move data outside the region might be challenging for clients."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "SAT_001",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

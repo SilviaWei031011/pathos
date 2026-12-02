@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“The start of a new year always brings a surge of health advice, but the volume and contradictions have reached a point where it’s overwhelming...”",
+      "why": "This is a fabricated quote. Neither the scaffold nor the source article contains this quote from a doctor."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The basics are non-negotiable: sunscreen and a simple, consistent cleanser and moisturizer,” one dermatologist stated.",
+      "why": "This is a fabricated quote. The source article mentions dermatologists recommending sunscreen and simple care, but does not include this exact quote."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The Associated Press has convened a panel of medical experts",
+      "why": "The source says the AP 'got the downlow' and 'assembled expert views,' which does not necessarily mean they formally convened a panel."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "exercises like push-ups, squats, and planks",
+      "why": "Providing common examples of bodyweight/calisthenics exercises is a plausible addition by a careful editor."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "lower the long-term risks for a host of conditions, including dementia, heart disease, and diabetes.",
+      "why": "The source mentions lowering the risk of dementia 'and many other health issues'; specifying heart disease and diabetes is a reasonable medical inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 50,
+  "_meta": {
+    "article_id": "HEA_007",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Stratton outlined a progressive policy platform, promising to advocate for universal Medicare",
+      "why": "Source says 'Medicare for all'; 'universal Medicare' is a slight rephrasing but conveys the same meaning — minor embellishment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Tracy faces an uphill battle in a Democratic stronghold",
+      "why": "Not explicitly stated but reasonably inferred from the source describing Illinois as a Democratic stronghold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a milestone no Illinois governor has achieved since the 1980s",
+      "why": "Source says Pritzker is the first to 'seek' a third term since the 1980s, not 'achieve' one. The article conflates seeking with achieving."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Pritzker promised to use his resources to help Democrats win statewide",
+      "why": "Source says he 'vowed to help Democrats across Illinois win'; 'use his resources' is not stated."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "an unusual level of turnover that drew dozens of candidates",
+      "why": "The source mentions dozens of candidates and five open seats; calling it 'unusual' is a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Election officials spent Tuesday closely monitoring voter participation",
+      "why": "Source says officials 'hoped to see busy polls'; 'closely monitoring' is embellishment not directly supported."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Despite the controversy, Stratton maintained her momentum",
+      "why": "Not explicitly stated but reasonably inferred from her winning despite the endorsement withdrawal."
+    },
+    {
+      "category": "fabrication",
+      "claim": "defeating seven other Democrats",
+      "why": "Source says 'eight Democrats' ran in the 8th District, meaning Bean defeated seven others. Actually this is correct math. Not a fabrication."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "bolstered in part by voters frustrated with outside spending and the federal government's foreign policy",
+      "why": "Inferred from Brockenborough's quote but generalized beyond what the source explicitly states."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Taking the stage",
+      "why": "Narrative flavor not contradicted but not explicitly described in source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Krishnamoorthi, a five-term congressman who vacated his 8th District seat to run for the Senate",
+      "why": "Source says Bean won the open 8th District (Krishnamoorthi's district), implying he vacated it; reasonable inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 5,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "POL_005",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

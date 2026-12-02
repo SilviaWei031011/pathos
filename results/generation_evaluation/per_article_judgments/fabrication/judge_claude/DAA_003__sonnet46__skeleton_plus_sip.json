@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "one of the busiest in the United Kingdom",
+      "why": "The sources say it is Scotland's busiest station but do not explicitly rank it within the UK."
+    },
+    {
+      "category": "embellishment",
+      "claim": "sent shockwaves through the city's transport network",
+      "why": "Figurative language not directly stated in sources, though disruption is well-supported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The question of whether the lithium batteries stored in vape shops pose a particular fire and explosion risk has become more pressing in recent years as the number of such retailers has grown rapidly across British high streets",
+      "why": "No source material discusses the growth of vape shops across British high streets or a broader trend."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Authorities have not yet made formal recommendations arising from Sunday's fire, but investigators are expected to examine the role of battery storage as part of their inquiry",
+      "why": "Sources say investigation is needed but don't specifically say investigators are 'expected to examine battery storage'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "which retains much of its original commercial architecture",
+      "why": "Not stated in any source material; added descriptive context about Glasgow's Victorian centre."
+    },
+    {
+      "category": "embellishment",
+      "claim": "one of the most damaging urban fires Scotland has seen in years",
+      "why": "No source material makes this comparative claim."
+    },
+    {
+      "category": "fabrication",
+      "claim": "more than £100,000 raised within hours",
+      "why": "Sources say more than £100,000 was raised but do not specify the timeframe as 'within hours'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the money, however welcome, cannot replace the months or years it will take to rebuild",
+      "why": "Editorial commentary not supported by any source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "other traders faced a similarly abrupt end to businesses they had built over years",
+      "why": "Sources don't specify how long other traders had been operating."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 7
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "DAA_003",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

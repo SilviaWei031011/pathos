@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "The state of Wales’s roads has become a focal point for political argument ahead of the next Senedd election.",
+      "why": "Neither the input scaffold nor the human source article mentions the upcoming Senedd election."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Water seeps into cracks in the road surface, freezes, expands, and then thaws, weakening the structure until it collapses under traffic.",
+      "why": "The source does not contain this specific technical explanation of the freeze-thaw cycle attributed to the RAC."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We want to see a guarantee introduced so we can improve safety on our roads,” he said.",
+      "why": "This is a fabricated quote. The source provides a different quote for Sam Rowlands."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“People across Wales have had to put up with deteriorating transport infrastructure because Labour has failed to give councils a sustainable funding settlement to get on with the job,” he argued.",
+      "why": "This is a fabricated quote. The source provides a different quote for Peredur Owen Griffiths."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The roads are getting worse and more dangerous,” Mr Dafydd said.",
+      "why": "This is a fabricated quote for Sion Dafydd, altering his actual words from the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The roads are just crumbling away,” he said.",
+      "why": "This is a fabricated quote for Julian Morgan, altering his actual words from the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“I went face first and hit my head on the road,” Ms Williams told BBC Radio Wales Phone In.",
+      "why": "This is a fabricated quote that combines a paraphrase and a different quote from the source into a new, invented quotation."
+    },
+    {
+      "category": "embellishment",
+      "claim": "His concern is amplified when driving with his young son in the car.",
+      "why": "The source mentions his son, but does not specify that he is 'young'."
+    }
+  ],
+  "counts": {
+    "fabrication": 7,
+    "reasonable_inference": 0,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "SOC_009",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"The central weakness was not the models' ability to identify conditions from complete written cases,\" Mahdi said, \"but the failure of real user-chatbot interactions to produce better decisions.\"",
+      "why": "This is a fabricated direct quote. Mahdi's actual quotes in the source are different from this."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"They can provide useful information when used responsibly,\" Wachter said",
+      "why": "Wachter's actual quote was: \"if you use these tools responsibly, I think you can get useful information.\" This is a reworded fabricated quote."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a general web search that returns a flood of unranked, decontextualized results",
+      "why": "The source says the alternative is \"nothing, or the patient winging it\" — not a characterization of web search results as unranked/decontextualized."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the ability to incorporate context — a user's age, prescriptions, doctors' notes — allows these systems to offer more individualized responses",
+      "why": "Specific examples (age, prescriptions, doctors' notes) are not in the source but are reasonable inferences from 'personal medical information.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "The tools are not designed for triage, and relying on them in urgent situations could delay care that matters.",
+      "why": "The source says to skip chatbots for emergencies but doesn't explicitly say they're 'not designed for triage' or mention delayed care."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Minor said patients and physicians alike should maintain what he called a healthy skepticism",
+      "why": "The source attributes 'healthy skepticism' to Minor but doesn't specifically say he 'called' it that — minor embellishment of attribution framing."
+    },
+    {
+      "category": "embellishment",
+      "claim": "to reliably flag when it is out of its depth",
+      "why": "This characterization of Minor's view is not directly supported by any quote or paraphrase in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 1,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "HEA_004",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

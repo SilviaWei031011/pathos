@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Wuestner, Weingarten, and Kiesewetter are pressing for simpler, faster procurement rules alongside Wadephul and the CDU.",
+      "why": "The source texts only attribute the call for simpler procurement rules to Wadephul and the CDU, not to Wuestner, Weingarten, or Kiesewetter."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Scholz called for easing Germany's 'constitutionally enshrined' debt restrictions.",
+      "why": "The source mentions 'tight restrictions on debt'; that they are constitutionally enshrined (the debt brake) is a widely known factual context."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "NATO sets tougher targets 'at its summit' this summer.",
+      "why": "The source says NATO is set to agree on targets 'in summer'; inferring this will happen at a summit is highly plausible."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The decline stems from a paradox of the current geopolitical crisis.",
+      "why": "This is a narrative flourish added by the writer to frame the situation, neither supported nor contradicted by the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "UCW_010",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

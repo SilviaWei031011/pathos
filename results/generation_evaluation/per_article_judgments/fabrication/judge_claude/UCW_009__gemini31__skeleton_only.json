@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Following a direct request from US President Donald Trump, the UK government agreed to authorize the use of two British military bases",
+      "why": "The source says UK agreed to a US request, not specifically from Trump personally. Trump was critical UK hadn't been more active."
+    },
+    {
+      "category": "embellishment",
+      "claim": "collectively known as the E3",
+      "why": "The term 'E3' is not mentioned in the scaffold or source article, though it is a real-world term for these three countries."
+    },
+    {
+      "category": "embellishment",
+      "claim": "cementing the UK's role as a primary facilitator of the US-led military architecture",
+      "why": "Characterization not supported by source; source notes Trump was critical UK hadn't been more active."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The strike on the UAE facility transformed the conflict from a regional dispute into a direct security threat to French overseas assets",
+      "why": "Narrative framing not present in source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "US aircraft were seen departing from Spanish bases, a highly visible symbol of the logistical and political hurdles",
+      "why": "Source says US aircraft left Spain but doesn't describe them as 'seen departing' or characterize it as a 'highly visible symbol'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "In a meeting of EU member states' foreign ministers, overseen by EU foreign policy chief Kaja Kallas",
+      "why": "Source doesn't say Kallas 'oversaw' a meeting; it mentions her tweets. The scaffold mentions foreign ministers' statement but not a specific meeting."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a region rapidly becoming a widespread conflict zone",
+      "why": "Dramatic characterization not directly supported by source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The spike in gas prices threatens to trigger a renewed wave of inflation",
+      "why": "Source mentions rising gas prices and impact on consumers but doesn't explicitly mention inflation."
+    },
+    {
+      "category": "embellishment",
+      "claim": "As the first week of this new Middle Eastern war unfolds",
+      "why": "Source says three days, not 'first week'; this slightly mischaracterizes the timeline."
+    },
+    {
+      "category": "fabrication",
+      "claim": "While stopping just short of using the phrase 'regime change,' von der Leyen's call for a political transition",
+      "why": "Von der Leyen said 'credible transition,' and the source says she 'did just that' (advocated regime change). The article misrepresents the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "requiring coordination of airspace, chartered flights, and secure transit routes",
+      "why": "Specific logistical details (airspace, chartered flights, transit routes) not mentioned in source."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 1,
+    "embellishment": 8
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 22,
+  "_meta": {
+    "article_id": "UCW_009",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

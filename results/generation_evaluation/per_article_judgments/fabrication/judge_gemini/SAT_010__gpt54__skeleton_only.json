@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "A chatbot could summarize a school circular, help draft a response, suggest a meal from pantry items and support a piece of branded content, all within the same day.",
+      "why": "The source mentions these tasks being done, but does not state they were all done 'within the same day'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The appeal of these tools is especially understandable in India’s urban professional households, where digital services have already become embedded in everyday life.",
+      "why": "The embedding of digital services in everyday life is a narrative addition not explicitly stated in the source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "A summary tool may flatten the tone or context of a school message. A drafting assistant may produce language that sounds generic or culturally off.",
+      "why": "Plausible examples of how AI might struggle with cultural context and nuance, inferred from the general limitations mentioned in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "SAT_010",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"We are taking a pause,\" the company indicated",
+      "why": "This is presented as a direct quote but does not appear in the source article. The source has Ford speaking differently about the topic."
+    },
+    {
+      "category": "fabrication",
+      "claim": "rising employer National Insurance contributions and a higher minimum wage have added to the wage bill",
+      "why": "The source mentions higher staffing costs and business rates but does not specifically mention National Insurance contributions or minimum wage."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Coffee prices are unlikely to fall,\" Mr Ford said",
+      "why": "This exact quote is not in the source. Ford discussed prices going up not down but the specific wording is fabricated as a direct quote."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Turkey and Poland...have been among its faster-growing international markets",
+      "why": "Source mentions Turkey (112 outlets) and Poland (93 outlets) as largest non-UK markets but doesn't call them 'faster-growing'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "its Brazilian and Colombian sourcing arrangements...give it some direct exposure to the commodity market",
+      "why": "Source mentions Brazil and Colombia as growing regions affected by climate crisis, not as places where Nero has 'sourcing arrangements'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a market where Starbucks is dominant but where regional and speciality chains have been gaining ground",
+      "why": "Source doesn't discuss the US competitive landscape in these terms."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Refinancing or repaying that tranche will be watched closely by lenders and suppliers",
+      "why": "Speculative editorial commentary not supported by the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "consumers have become more price-conscious",
+      "why": "Not stated in the source but a plausible inference from the cost/pricing discussion."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Coffee#1, Harris +Hoole and 200 Degrees have, in the main, been left to operate under their own banners",
+      "why": "Source says brands are kept above the door but doesn't specifically confirm all three operate this way."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the price of a flat white or a cappuccino is more likely to rise than fall",
+      "why": "Source uses 'cup of coffee' and 'latte' but flat white and cappuccino are embellishments for color."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 2,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "EBF_001",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

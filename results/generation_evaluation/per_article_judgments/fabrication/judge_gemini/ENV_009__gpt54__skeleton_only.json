@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "helps determine how strongly ocean and atmosphere are coupled",
+      "why": "The source mentions air pressure differences but does not discuss them determining ocean-atmosphere coupling."
+    },
+    {
+      "category": "embellishment",
+      "claim": "making forecasts of the cycle especially important for governments and industries that rely on seasonal planning",
+      "why": "The source does not mention governments, industries, or seasonal planning, though it is a plausible narrative addition."
+    },
+    {
+      "category": "embellishment",
+      "claim": "increasing the potential for damaging heat and heavy rainfall",
+      "why": "The source mentions human-caused climate change but does not explicitly detail its effects on damaging heat and heavy rainfall."
+    },
+    {
+      "category": "embellishment",
+      "claim": "monsoon-sensitive regions",
+      "why": "The source mentions South Asia but does not explicitly describe it or other areas as monsoon-sensitive regions."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 0,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "ENV_009",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

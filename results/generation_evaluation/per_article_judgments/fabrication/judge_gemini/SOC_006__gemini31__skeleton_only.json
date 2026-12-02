@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The Dutch refugee council points to poor urban planning as an actual culprit for the housing emergency.",
+      "why": "The source only mentions insufficient home construction, not poor urban planning."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Palwasha Hamzad deals directly with the realities of community integration, youth development, and social policy on the ground.",
+      "why": "The source notes she is an elementary education worker and municipal representative, but does not specify these exact daily duties."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Léonie de Jonge observes how far-right actors capitalize on local grievances by redirecting public frustration over housing toward marginalized groups.",
+      "why": "The source quotes her discussing immigration as a 'cultural threat,' but the generation infers she also specifically commented on housing grievances."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "SOC_006",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

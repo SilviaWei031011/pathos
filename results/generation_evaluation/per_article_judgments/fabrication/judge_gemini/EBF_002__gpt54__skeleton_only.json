@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "a conflict already centered on military and political targets",
+      "why": "Adds narrative detail about the prior focus of the conflict, which is plausible but not mentioned in the provided text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the attacks on facilities in Kuwait and Bahrain",
+      "why": "The source states Kuwait reduced output as a precaution amid attacks, not that its own facilities were attacked (only Bahrain's refinery was hit)."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "especially where power systems and public budgets are vulnerable to swings in imported energy costs",
+      "why": "A logical deduction explaining why Bangladesh would close universities to save electricity and fuel."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "EBF_002",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

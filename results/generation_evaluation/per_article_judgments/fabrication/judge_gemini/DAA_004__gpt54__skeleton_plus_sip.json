@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "...adding to panic in an area where homes are often built from materials that are especially vulnerable to collapse.",
+      "why": "The sources do not explicitly mention panic, though it is a natural narrative addition for an earthquake."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "...where residents described homes collapsing onto sleeping families.",
+      "why": "The earthquake occurred just before midnight, making it highly plausible that families were sleeping."
+    },
+    {
+      "category": "fabrication",
+      "claim": "...while civil defense workers and army soldiers worked to pull out the injured and carry bodies from the debris.",
+      "why": "The source materials mention rescuers and medical teams, but do not specify the involvement of civil defense workers or army soldiers."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Images released by the Nangarhar Media Center showed preparations to receive earthquake victims at the airport, while photographs from the Ministry of Public Health showed blood donations being collected...",
+      "why": "The release of images by the Nangarhar Media Center and photographs of blood donations by the Ministry of Public Health are entirely invented."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "...restoring road access to communities cut off by landslides or debris.",
+      "why": "The sources mention blocked roads and rubble, making landslides or debris a reasonable inference for the cause of the blockages."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "DAA_004",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

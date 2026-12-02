@@ -1,0 +1,73 @@
+{
+  "inputs": [
+    {
+      "path": "results/robustness/quote_audit/generated_quote_fragments.csv",
+      "sha256": "221995d5fe746c94dc3b8c726d4bf31c3c38a86720a7f774060e0f804000d4cb"
+    },
+    {
+      "path": "results/distance_evaluation/scores/distance_scores_final.csv",
+      "sha256": "32a5b3f54a9df82a103437cfc0f0ebc8e06ae5a97db157a8cf31d901a345a770"
+    },
+    {
+      "path": "results/generation_evaluation/aggregates/paragraph_structure.csv",
+      "sha256": "4b419bd1165467442edf3f40a48114ea19a7fc4fe344ff79299fc1d814ddee50"
+    },
+    {
+      "path": "results/distance_evaluation/scores/gpt54_items_median.csv",
+      "sha256": "4a24fd5c24c8de4e9f7963f2fcfed6b355b6707cce3c715dde656285f3f894f7"
+    },
+    {
+      "path": "results/distance_evaluation/scores/sonnet46_items_median.csv",
+      "sha256": "2cb1c1b7cdb48b71c3701624490352df290314565332f35118c98dbc767557ba"
+    },
+    {
+      "path": "results/distance_evaluation/scores/deepseek_v4_pro_items_median.csv",
+      "sha256": "b19ebdb2076521ef0610d85c05834928683a1a90ff1a1cc0d3ca39cafe6a33de"
+    }
+  ],
+  "script": {
+    "path": "scripts/robustness/quotation_sensitivity.py",
+    "sha256": "6a388597d589e387ae4220f6a6a1994db0a3db973372aa70a733d8b8829fc9ca"
+  },
+  "started_at_utc": "2026-11-27T18:56:38.172876+00:00",
+  "completed_at_utc": "2026-11-27T18:56:40.612553+00:00",
+  "dimension_coding": "D1 = mean(Q1, 6-Q2, Q3); D2 = mean(6-Q4, Q5, Q6); D3 = mean(6-Q7, Q8, Q9); D4 = mean(Q10, 6-Q11, Q12); three-rater mean",
+  "recomputed_vs_saved_max_abs_difference": 0.0,
+  "reduced_scores": "D1_without_Q2 = mean(Q1, Q3); D3_without_Q7 = mean(Q8, Q9)",
+  "quoted_passage": "passage of 25 characters or more inside quotation marks, from quote_audit.py",
+  "regression": "ordinary least squares with generation-model and reference-article fixed effects and one quotation covariate; 6 models x 90 reference articles per condition",
+  "adjusted_mean": "model mean score minus slope x model mean covariate (fitted mean at zero quotation)",
+  "covariates": [
+    "count",
+    "log1p_count",
+    "per_1000_words"
+  ],
+  "bootstrap": "percentile 95% interval; linear 2.5th/97.5th percentiles; reference articles resampled with replacement together with their six generated articles; one shared index matrix",
+  "seed": 20261128,
+  "n_resamples": 10000,
+  "random_generator": "numpy.random.RandomState (MT19937)",
+  "within_model": "scipy.stats.spearmanr, default two-sided p value; n = 90 articles",
+  "rank": "1 = lowest mean among the six models (closest to the reader)",
+  "models": [
+    "gpt54",
+    "gemini31",
+    "sonnet46",
+    "opus47",
+    "deepseekchat",
+    "qwen3max"
+  ],
+  "conditions": [
+    "skeleton_only",
+    "skeleton_plus_sip"
+  ],
+  "model_aliases": {
+    "deepseek": "deepseekchat"
+  },
+  "reference_count": 90,
+  "environment": {
+    "python": "3.9.6",
+    "numpy": "2.0.2",
+    "scipy": "1.13.1",
+    "platform": "macOS-26.5.1-arm64-arm-64bit"
+  }
+}

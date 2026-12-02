@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "At a hearing in Stockholm in March, committee chair Chi Onwurah MP pressed UKRI...",
+      "why": "The UK parliamentary hearing did not take place in Stockholm; Stockholm was only mentioned as the location of the 2013 Nobel Prize announcement."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We’re talking about a generation of researchers who may have to leave the country... simply wither,” said Dr Simon Williams",
+      "why": "This is a completely invented quote. The source provides different quotes for Dr Williams."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“If we pull back or are forced to take a minor role, we lose our seat at the table,” said Prof Butterworth. “The cost isn’t just one year’s budget...”",
+      "why": "This is a fake quote. The source only quotes Prof Butterworth describing the cuts as 'existentially threatening'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We are not moving money out of curiosity‑driven research,” he [Prof Sir Ian Chapman] told MPs",
+      "why": "This is a fabricated quote. The source has him telling the journalist, 'Across the piece, we are protecting curiosity driven research'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "...such as the High‑Luminosity upgrade of the Large Hadron Collider, as well as major astronomical facilities like the European Southern Observatory and the Laser Interferometer Gravitational‑Wave Observatory (LIGO).",
+      "why": "These specific named entities (High-Luminosity upgrade, ESO, LIGO) are fabricated and not mentioned in the source text."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "...unfavourable exchange‑rate movements, particularly with the Swiss franc, which affects contributions to CERN.",
+      "why": "The source mentions currency fluctuations and CERN; inferring the Swiss franc is a plausible deduction."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The UK government has consistently stated its ambition to be a “science superpower,”",
+      "why": "While a known political slogan, this specific phrase is not in the source text, adding flavor to the narrative."
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "SAT_007",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

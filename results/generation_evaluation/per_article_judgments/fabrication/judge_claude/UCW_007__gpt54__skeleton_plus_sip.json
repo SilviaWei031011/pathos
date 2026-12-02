@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Those talks suggested that the Paris summit was not only political theater but also part of a more detailed planning effort.",
+      "why": "Editorial characterization ('political theater') not found in sources; interpretive embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The juxtaposition was striking: while officials in Paris discussed the shape of a future ceasefire regime, the war itself continued to expand across borders and infrastructure.",
+      "why": "Narrative framing/editorializing not present in source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For Europe, the meeting was also a test of whether it could maintain momentum on Ukraine despite shifting U.S. attention and new strains in transatlantic politics.",
+      "why": "Interpretive framing not explicitly stated in sources, though loosely supported by background facts."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "rather than replacing Ukraine's armed forces with an international presence, the allies appear to be planning around a heavily armed and extensively supported Ukrainian military as the core deterrent",
+      "why": "Reasonable inference from the joint statement and Macron's 800,000 troop figure, though not explicitly stated this way."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Starmer said the meeting had achieved 'strong progress'",
+      "why": "The human source article quotes Starmer as saying 'excellent progress,' not 'strong progress.' The scaffold uses 'strong progress' but the actual quote differs."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the system still exists largely on paper",
+      "why": "Editorial characterization not found in source materials."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "UCW_007",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

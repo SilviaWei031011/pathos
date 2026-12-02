@@ -1,0 +1,28 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "next to one of Scotland’s busiest railway hubs",
+      "why": "The source mentions Glasgow Central railway station but does not explicitly state it is one of Scotland's busiest hubs, though this is true."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "These batteries are now widespread in consumer devices and products",
+      "why": "The source mentions lithium-ion batteries in vape shops, and it is a reasonable inference that they are widespread in consumer devices."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "DAA_002",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

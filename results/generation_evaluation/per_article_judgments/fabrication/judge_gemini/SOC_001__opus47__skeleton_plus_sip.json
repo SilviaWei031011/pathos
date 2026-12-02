@@ -1,0 +1,28 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "who had declared they could not go home",
+      "why": "Inferred from the fact that they sought asylum and were praised for standing up to the Iranian regime."
+    },
+    {
+      "category": "embellishment",
+      "claim": "quietly legislating",
+      "why": "Adds a narrative flavor ('quietly') to the introduction of urgent amendments, which is not explicitly stated in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "SOC_001",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

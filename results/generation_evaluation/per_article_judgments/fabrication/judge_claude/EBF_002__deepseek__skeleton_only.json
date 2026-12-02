@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"The market is pricing in a severe and prolonged disruption to physical supply,\" said one European oil trader",
+      "why": "This quote from a 'European oil trader' does not appear in the source article or scaffold. It is a fabricated quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Brent crude futures skyrocketed to $119.50 a barrel, a gain of over 20%",
+      "why": "The source article states the gain was 29%, not 'over 20%'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "as the geopolitical risk premium exploded",
+      "why": "Dramatic editorializing not found in source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "creating a maritime logjam and halting the flow of millions of barrels per day to global consumers",
+      "why": "Source says hundreds of tankers halted and 20m bpd deficit; 'millions of barrels' is a reasonable inference."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Iraq...rely on the Strait—so far have not reported production cuts",
+      "why": "Iraq is not mentioned in the source or scaffold; its reliance on the Strait is inferred but not stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "with major indexes opening deep in the red",
+      "why": "Source says about 1% decline at open; 'deep in the red' is an embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a move that underscores how soaring global energy prices can force painful trade-offs in developing economies",
+      "why": "Editorial commentary not present in source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the major exporters Saudi Arabia, the United Arab Emirates, Iraq, and Qatar—all of which rely on the Strait—so far have not reported production cuts",
+      "why": "Source mentions Saudi Arabia, UAE, and Qatar in context of potential shutdowns but doesn't explicitly say no production cuts reported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The events of the past week have demonstrated with brutal clarity that the geography of energy, concentrated in the volatile Middle East, remains the most critical single factor in the global economic equation",
+      "why": "Editorial opinion/narration not in source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a scenario many had thought was consigned to the past",
+      "why": "Narrative embellishment not supported by source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "reflecting fears that soaring energy costs would stifle economic growth and fuel inflation",
+      "why": "Plausible inference but not explicitly stated in source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Analysts say the market's violent reaction reflects a fundamental fear",
+      "why": "No specific analysts are cited making this claim in the source; generic attribution."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 4,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "EBF_002",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

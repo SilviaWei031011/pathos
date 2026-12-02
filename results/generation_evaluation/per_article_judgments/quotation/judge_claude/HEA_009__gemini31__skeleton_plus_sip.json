@@ -1,0 +1,109 @@
+{
+  "source_quotes": [
+    {
+      "quote": "in a heartbeat",
+      "handling": "omitted",
+      "note": "The phrase 'in a heartbeat' from the Drapers' quote is not present in the generated article."
+    },
+    {
+      "quote": "[reference text withheld: 27 words, sha256 ac020ae1a70c0a63758a8e2b43141df0be4d88e105b965286ab9050054549cf4].",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as narrative: 'Meg told her parents she felt lethargic and chose not to go out.'"
+    },
+    {
+      "quote": "That rang alarm bells with us because Megan always wanted to go out and socialise so that was the first point.",
+      "handling": "omitted",
+      "note": "This quote is not present in the generated article."
+    },
+    {
+      "quote": "She'd gone to bed, she'd woken up in the morning and she was nauseous and she had a rash on her stomach.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased as narrative: 'she woke up nauseous with a rash on her stomach.'"
+    },
+    {
+      "quote": "She'd contacted me and then said I'm going back to sleep to try and sleep it off...",
+      "handling": "omitted",
+      "note": "This portion of Helen's quote is not included in the generated article."
+    },
+    {
+      "quote": "That's where I think the communication's been really, really poor over the years",
+      "handling": "omitted",
+      "note": "Lee's quote about poor communication is not present in the generated article."
+    },
+    {
+      "quote": "We assumed that Megan had had a meningitis vaccination and to us, we sent her off to university thinking that...",
+      "handling": "converted_indirect",
+      "note": "Paraphrased: 'The Drapers stated they were not properly informed of this gap in coverage.'"
+    },
+    {
+      "quote": "re-examine eligibility for meningitis vaccines",
+      "handling": "converted_indirect",
+      "note": "Used without direct quotation marks; paraphrased into narrative about Streeting's request."
+    },
+    {
+      "quote": "On the question of wider eligibility, we obviously follow the expert independent advice.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased: 'Streeting emphasized that the government follows expert clinical advice.'"
+    },
+    {
+      "quote": "In light of this latest outbreak, I will be asking them to re-examine eligibility for meningitis vaccines.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased into indirect speech about Streeting's announcement."
+    },
+    {
+      "quote": "I will do so without prejudicing their decision because we have to follow the clinical advice on this.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased: 'the JCVI would re-examine the policy without political interference in their judgment.'"
+    },
+    {
+      "quote": "[reference text withheld: 40 words, sha256 b41eb4996ecef664a6796f36ba799e54858004b4cafe4fa4ab14a9f53a1a0d15].",
+      "handling": "converted_indirect",
+      "note": "Paraphrased: '\"MenB\" refers to many different strains, and the current vaccine does not cover all of them.'"
+    },
+    {
+      "quote": "[reference text withheld: 25 words, sha256 7bc65b1e8a06413353e292b032a47d0d8a832a61315519edf30a4c64f27448ff].",
+      "handling": "converted_indirect",
+      "note": "Paraphrased: 'Vaccination...is not the fastest tool...takes a couple of weeks to provide maximum protection.'"
+    },
+    {
+      "quote": "at a fair price",
+      "handling": "converted_indirect",
+      "note": "Used without direct quotation in: 'vaccines should be sold at a fair price.'"
+    },
+    {
+      "quote": "I think it's important to stress that the cases have all been linked to a particular geographical area, in the Kent area.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased: 'described the outbreak as unusual but noted it currently appears confined to...Kent.'"
+    },
+    {
+      "quote": "We have no evidence of any wider spread.",
+      "handling": "altered",
+      "note": "Rendered as: '\"At the current time, there is no evidence of spread beyond the region\"' — wording changed."
+    },
+    {
+      "quote": "So it's really important to reassure people across the country that there's no evidence of wider spread at the current time...",
+      "handling": "converted_indirect",
+      "note": "Merged into the altered quote and surrounding paraphrase."
+    }
+  ],
+  "invented_quotes": [
+    {
+      "quote": "At the current time, there is no evidence of spread beyond the region",
+      "why_flagged": "This exact wording does not appear in the source; it combines/rephrases multiple Amirthalingam statements."
+    }
+  ],
+  "counts": {
+    "preserved_direct": 0,
+    "converted_indirect": 13,
+    "omitted": 4,
+    "altered": 0,
+    "invented": 1
+  },
+  "_meta": {
+    "article_id": "HEA_009",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "quotation"
+  }
+}

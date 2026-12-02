@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "after more than eight centuries in which bloodline alone could secure a place in the British legislature",
+      "why": "The source notes a title dating back almost 900 years, from which the 8+ centuries of legislative presence is plausibly inferred."
+    },
+    {
+      "category": "embellishment",
+      "claim": "quietly negotiated between the government and the Conservative opposition",
+      "why": "The source mentions a compromise deal was struck but does not characterize the negotiations as 'quietly' conducted."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "A smaller number of crossbench hereditary peers... are also expected to be retained",
+      "why": "The source says 'some' crossbench peers will be saved, but does not explicitly state the number is smaller than the 15 Conservatives."
+    },
+    {
+      "category": "embellishment",
+      "claim": "what some around Westminster have begun to call the 'hereditary lifeboat'",
+      "why": "The source attributes the phrase 'hereditary lifeboat' to 'one outgoing peer,' rather than 'some around Westminster.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "The party's defenders would note that the primary pledge... is being delivered. Critics counter...",
+      "why": "This specific rhetorical framing of defenders versus critics is added for narrative flavor, though it reflects the underlying facts."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "POL_008",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

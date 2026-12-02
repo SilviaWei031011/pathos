@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "With less than a month until Dutch voters return to the polls",
+      "why": "The provided text does not specify the current date relative to the Oct. 29 election, making the timeframe an added narrative detail."
+    },
+    {
+      "category": "fabrication",
+      "claim": "in the Catholic south",
+      "why": "The source text does not mention that Sint Willebrord is in the 'Catholic south.' This is an externally introduced geographic and demographic fact."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Roughly a hundred kilometers to the north",
+      "why": "The distance between Sint Willebrord and Haarlem is not provided in the source material, making this an invented external fact."
+    },
+    {
+      "category": "embellishment",
+      "claim": "has become shorthand for a broader sense that the country is full",
+      "why": "Adds narrative flavor to explain the slogan's popularity, which is not explicitly stated but aligns with the anti-migration sentiment described."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Asylum-seekers are only a fraction of the total",
+      "why": "The text notes total migration was 316,000 'including' accepted asylum seekers, making it a safe inference that they are a fraction of the total."
+    },
+    {
+      "category": "fabrication",
+      "claim": "promises that carried him to victory two years ago",
+      "why": "The source states Wilders' victory was in 2023. Calling it 'two years ago' contradicts the timeline implied by the June collapse of that same government."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "SOC_006",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

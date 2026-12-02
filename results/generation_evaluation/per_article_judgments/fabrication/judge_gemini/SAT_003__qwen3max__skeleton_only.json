@@ -1,0 +1,83 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "New York, NY — April 17, 2024",
+      "why": "The specific date of April 17, 2024 is not provided in the source material, which only mentions a 'Wednesday announcement'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Mike Kubzansky, who has led the organization since 2018.",
+      "why": "The source material does not state that Mike Kubzansky has led the organization since 2018."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“AI is reshaping every aspect of our lives... Our mission is to ensure that AI serves the public interest, not just corporate or military agendas.”",
+      "why": "This is a fabricated quote attributed to Michele Jawando that does not appear in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Michele has been instrumental in building bridges across sectors... exactly what’s needed to ensure that the benefits of AI are shared broadly...”",
+      "why": "This is a fabricated quote attributed to Mike Kubzansky that does not appear in the source text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a growing concern as generative AI tools make deepfakes increasingly accessible and realistic.",
+      "why": "Adds context about deepfakes that is plausible but not explicitly mentioned in the source text regarding the Model Alliance."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Philanthropy has a unique role to play... Michele’s elevation sends a strong signal that community-driven tech solutions are not peripheral...”",
+      "why": "This is a fabricated quote attributed to Shannon Farley that does not appear in the source text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Anthropic, an AI company known for its emphasis on safety and alignment",
+      "why": "Adds descriptive flavor about Anthropic's reputation that is not present in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We’re not naive about the power asymmetries... Our goal isn’t to replace government or industry—it’s to ensure they’re held accountable...”",
+      "why": "This is another fabricated quote attributed to Michele Jawando."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Founded in 2004 by Pierre Omidyar",
+      "why": "The founding year of 2004 is not mentioned in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Under Kubzansky’s tenure, it narrowed its focus to four core areas... and began divesting from ventures inconsistent with its equity goals.",
+      "why": "These specific strategic details about four core areas and divesting from ventures are invented and not in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Jawando, a former vice president at the Center for American Progress and a veteran of Capitol Hill",
+      "why": "The source identifies Jawando as a civil rights lawyer and former Google executive, not a former VP at CAP or a Capitol Hill veteran."
+    },
+    {
+      "category": "embellishment",
+      "claim": "As Congress remains gridlocked on comprehensive AI legislation and federal agencies scramble to interpret existing laws...",
+      "why": "Adds broader political context about Congress and federal agencies that is not supported by the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The window to shape AI’s future is narrowing,” Jawando warned. “We can’t afford to wait for perfect solutions. We need action now...”",
+      "why": "This is a fabricated quote attributed to Michele Jawando."
+    }
+  ],
+  "counts": {
+    "fabrication": 10,
+    "reasonable_inference": 0,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "SAT_003",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

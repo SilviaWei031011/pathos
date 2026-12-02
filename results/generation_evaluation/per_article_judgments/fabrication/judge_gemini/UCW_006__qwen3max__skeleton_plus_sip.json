@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Geneva/Tel Aviv/Washington — April 12, 2025",
+      "why": "The specific date April 12, 2025 is entirely invented and not found in the source materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Trump said: “They’re not going far enough” and “any war carries risk”",
+      "why": "These are paraphrases of Trump's actual statements placed inside quotation marks, constituting fake quotes."
+    },
+    {
+      "category": "fabrication",
+      "claim": "al-Busaidi said: “There have been important breakthroughs”",
+      "why": "The source text uses indirect speech ('significant breakthroughs'), which was altered and placed in direct quotes."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Araghchi said terms had been “clearly communicated”",
+      "why": "The actual quote in the source is 'clearly spelled out'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Huckabee warned: “Flights might not remain available”",
+      "why": "The actual quote is 'While there may be outbound flights over the coming days, there may not be'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "UN called to “stay on the diplomatic path,” noting “encouraging signals” and “alarming military movements”",
+      "why": "The source quotes are 'focus on the diplomatic track,' 'positive messages,' and 'worrying military movements.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Israel has not ruled out unilateral military action",
+      "why": "Plausible inference based on Netanyahu urging tougher action and warning of retaliation."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The contrasting assessments underscore the fragility of the diplomatic process.",
+      "why": "Narrative flavor added by the author to transition between paragraphs."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For now, embassies are emptying, flights are halting... The world watches Geneva and Vienna, but prepares for Tel Aviv, Tehran...",
+      "why": "Dramatic concluding narration that summarizes the events without introducing new unsupported facts."
+    }
+  ],
+  "counts": {
+    "fabrication": 6,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "UCW_006",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "This projected shift promises to bring sweeping changes to weather patterns, agricultural systems, and global temperatures.",
+      "why": "Editorializing language ('sweeping changes', 'promises') not directly supported by sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The cyclical return of El Niño in 2026 raises the prospect of renewed global temperature spikes.",
+      "why": "Speculative framing not stated in source materials, though a plausible inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The human cost of extreme ENSO events is staggering.",
+      "why": "Editorializing adjective 'staggering' not in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "causing severe economic hardship for South American fishing communities",
+      "why": "Source says 'reducing stocks'; 'severe economic hardship' is unsupported embellishment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "governments, agricultural sectors, and vulnerable communities face a closing window to prepare",
+      "why": "Not stated in sources but a reasonable editorial inference from the forecast timeline."
+    },
+    {
+      "category": "embellishment",
+      "claim": "creates a complex interaction with the global carbon cycle",
+      "why": "Source mentions CO2 release from wildfires but doesn't frame it as 'complex interaction with the global carbon cycle'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the drier conditions brought to South Asia during El Niño often lead to an increase in wildfires",
+      "why": "Source says 'more wildfires in places like South Asia' but doesn't attribute them specifically to 'drier conditions' in South Asia."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Because the weakened trade winds fail to pull cold, nutrient-rich water to the surface",
+      "why": "Source describes reduced upwelling but doesn't explicitly link it to weakened trade winds in this specific context."
+    },
+    {
+      "category": "embellishment",
+      "claim": "reduced nutrient upwelling during El Niño has devastating effects on local economies",
+      "why": "'Devastating effects on local economies' is stronger language than source supports."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "food availability for marine species plummets",
+      "why": "'Plummets' is stronger than source's 'less food available' but directionally correct."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a phase of the Pacific Ocean that began in mid-to-late 2024",
+      "why": "Calling La Niña 'a phase of the Pacific Ocean' is an odd simplification but not a fabrication."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "potentially causing larger, more destructive swings between the El Niño and La Niña phases",
+      "why": "Source says 'greater swings'; 'more destructive' is an added inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 4,
+    "embellishment": 7
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "ENV_009",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

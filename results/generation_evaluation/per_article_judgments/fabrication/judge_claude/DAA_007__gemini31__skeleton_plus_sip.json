@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The Foreign Office has defended its response",
+      "why": "The source says the FO stated embassies were working 'around the clock' but doesn't frame this as a 'defense' against criticism."
+    },
+    {
+      "category": "embellishment",
+      "claim": "British rescue personnel are confronting the physical aftermath of the tsunami",
+      "why": "Dramatic framing not present in source material, though not factually wrong."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The UK's physical contribution to the relief effort is expanding",
+      "why": "Reasonable editorial characterization based on multiple teams being deployed, but not explicitly stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Back in London, the political response is accelerating as the crisis unfolds",
+      "why": "Characterization of 'accelerating' political response is editorial flavor not supported by source text."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "leaving the ultimate severity of the reactor damage highly uncertain",
+      "why": "Reasonable inference from operators saying they could not rule out meltdown, but this exact phrasing is editorial."
+    },
+    {
+      "category": "embellishment",
+      "claim": "There was profound relief for the family of 34-year-old Brian Hickebottom",
+      "why": "The word 'profound relief' is narrative embellishment; the source simply states he was confirmed safe."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the agonizing wait continues for others",
+      "why": "Emotional characterization not present in source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Compounding the humanitarian and infrastructural crisis is an escalating emergency at the Fukushima nuclear plant",
+      "why": "Characterizing Fukushima as 'escalating' is a reasonable inference from the described events but not explicitly stated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"We will move quickly to locations where there is still a realistic chance of finding survivors and continue until those prospects are gone,\" Crook said.",
+      "why": "This is presented as a direct quote but is a paraphrase/rewording of the actual quote which used different phrasing."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 3,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "DAA_007",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

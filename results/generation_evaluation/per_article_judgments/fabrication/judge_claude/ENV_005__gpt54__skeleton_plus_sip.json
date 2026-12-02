@@ -1,0 +1,28 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Switching to an electric vehicle, for example, requires a major purchase and access to charging, while buying secondhand jeans or changing one meal a week may be more immediately accessible for many households. Replacing a home heating system can involve large upfront costs, even if it cuts emissions over time.",
+      "why": "This paragraph about relative difficulty/cost of each behavior change is not stated in the source materials; it is editorial commentary."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The AP's exercise was a calculation, not a forecast. It did not claim that these shifts will happen, only that current data can be used to estimate what would happen if they did.",
+      "why": "Characterizing the analysis as 'not a forecast' is reasonable framing but not explicitly stated in the source materials."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 0,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 5,
+  "_meta": {
+    "article_id": "ENV_005",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

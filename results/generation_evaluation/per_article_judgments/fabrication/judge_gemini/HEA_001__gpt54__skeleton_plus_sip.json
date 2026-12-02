@@ -1,0 +1,23 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "When providers misunderstand sex and gender, she said, trans patients can receive care that is less effective or even harmful.",
+      "why": "The source material explicitly states that Jess McLaughlin uses they/them pronouns, but the generated article incorrectly uses the pronoun 'she'."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 0,
+    "embellishment": 0
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "HEA_001",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

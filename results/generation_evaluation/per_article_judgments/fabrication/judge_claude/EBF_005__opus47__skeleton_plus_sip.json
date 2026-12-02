@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "an expansion running on fumes at the close of last year",
+      "why": "Colorful metaphor not in source material, though consistent with the data described."
+    },
+    {
+      "category": "embellishment",
+      "claim": "have moved closer to $4 a gallon in some parts of the country during the conflict",
+      "why": "Source says prices 'raced closer to $4 per gallon' nationally, not specifically 'in some parts of the country.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a striking reversal of the rate-cut trajectory many investors had penciled in for this year",
+      "why": "The scaffold mentions 'related headlines referenced uncertainty over whether rate cuts will occur this year' but doesn't say investors 'penciled in' cuts."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "higher fuel and food costs",
+      "why": "Food costs are not mentioned in the source article or scaffold; only fuel/gasoline/energy costs are discussed."
+    },
+    {
+      "category": "embellishment",
+      "claim": "which account for a disproportionate share of consumption",
+      "why": "Source says wealthier households 'helped prop up overall consumer spending' but doesn't quantify their share as 'disproportionate.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "on top of already elevated home prices",
+      "why": "Source mentions housing slump and rising mortgage rates but does not specifically mention elevated home prices."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "EBF_005",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

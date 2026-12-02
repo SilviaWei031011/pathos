@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Senator Ron Johnson (R-Wis.)",
+      "why": "The provided text does not mention Senator Johnson's political party or state."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The authors were afraid of losing their jobs if this paper was published,” Siri testified.",
+      "why": "This is a fabricated quote. The source paraphrases this claim but does not provide this exact quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "saying the report “was not published because it failed to satisfy its scientific standards.”",
+      "why": "This is a fabricated quote. The generation puts a paraphrase from the scaffold into quotation marks."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The institution reiterated that “evidence consistently shows vaccines are safe and effective.”",
+      "why": "This is a fabricated quote. The generation puts a paraphrase from the scaffold into quotation marks."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“If you see the doctor more, you’re more likely to be diagnosed,” Scott said.",
+      "why": "This is a fabricated quote. The source explains this concept but does not provide this exact quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Senator Richard Blumenthal (D-Conn.)",
+      "why": "The provided text does not mention Senator Blumenthal's political party or state."
+    },
+    {
+      "category": "embellishment",
+      "claim": "which Rogers did not directly answer.",
+      "why": "The source notes the audience applauded after the question but does not state whether Rogers answered it or not."
+    }
+  ],
+  "counts": {
+    "fabrication": 6,
+    "reasonable_inference": 0,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 45,
+  "_meta": {
+    "article_id": "HEA_002",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

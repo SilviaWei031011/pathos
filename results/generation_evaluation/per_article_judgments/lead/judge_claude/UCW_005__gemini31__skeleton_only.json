@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": true,
+    "where": true,
+    "why": false,
+    "how": false
+  },
+  "matches_human_lead_type": true,
+  "differences_vs_human": "Omits specific figures ($7B, 9 members, 5 countries); adds analytical framing about Hamas disarmament dependency; uses vague 'billions' instead of precise amount; includes WASHINGTON dateline.",
+  "quality_0_to_100": 68,
+  "notes": "Lacks key specifics (dollar amount, number of countries/members). Adds editorial framing about Hamas which, while relevant, dilutes the lead's factual core.",
+  "_meta": {
+    "article_id": "UCW_005",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

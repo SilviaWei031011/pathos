@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "BrewDog had once presented as central to its environmental ambitions",
+      "why": "Scaffold/source say it was part of carbon-neutral plans, but 'central' is editorializing."
+    },
+    {
+      "category": "fabrication",
+      "claim": "plans to become carbon negative",
+      "why": "Source says 'carbon neutral', not 'carbon negative'. The article later says 'carbon-neutral or carbon-negative' hedging it."
+    },
+    {
+      "category": "embellishment",
+      "claim": "underlining how land values in parts of the Highlands have become increasingly tied not only to sporting, agricultural or residential uses, but to the potential to generate tradeable environmental units",
+      "why": "General editorial commentary not directly stated in source or scaffold."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Kinrara did not sell at a discount to BrewDog's original purchase price, at least on the face of the land transaction",
+      "why": "Source notes it sold for slightly more nominally but would be worth ~£11.3m in real terms, so this is misleading but technically true."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Estates once marketed primarily for scenery, sport or agricultural potential are increasingly discussed in terms of woodland carbon units, peatland restoration and biodiversity value",
+      "why": "General editorial narration not directly supported by source or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Scotland's natural capital boom",
+      "why": "Phrase not used in source; editorial characterization."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Scotland's green land rush",
+      "why": "Phrase not used in source; editorial characterization."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Oxygen Conservation, founded by Rich Stockdale, has positioned itself around acquiring land and building nature-based carbon projects",
+      "why": "Reasonable inference from source describing multiple estate purchases and carbon work, but not explicitly stated."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "ENV_002",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

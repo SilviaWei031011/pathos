@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "On a Wednesday in mid-February, customers at the Lufka Refillable Zero Waste store in Tampa, Florida, carried empty bottles and jars to the counter.",
+      "why": "No specific day of week or time period (mid-February) is mentioned in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "At the Tampa store on Feb. 18, 2026, customers such as Aaralyn Holt could be seen refilling detergent and essential oil containers",
+      "why": "The date 'Feb. 18, 2026' and the person 'Aaralyn Holt' are entirely fabricated; neither appears in any source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "pumping in hand soap, laundry detergent, and essential oils",
+      "why": "Source mentions soap, shampoo, and cleaning supplies. Laundry detergent and essential oils are not mentioned in the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "illustrating the hands-on nature of the refill system",
+      "why": "Narrative embellishment not found in source material."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 0,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 52,
+  "_meta": {
+    "article_id": "ENV_004",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

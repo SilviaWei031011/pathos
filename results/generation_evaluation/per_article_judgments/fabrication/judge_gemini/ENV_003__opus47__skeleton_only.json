@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "after decades of campaigning by environmental groups who argued its mosaic of endangered ecosystems deserved formal protection",
+      "why": "Neither the scaffold nor the source mentions decades of campaigning or a mosaic of endangered ecosystems regarding the Gardens of Stone."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"It's a resort in a protected area,\" said Keith Muir",
+      "why": "This is a fabricated direct quote. The source and scaffold state he described it as a resort, but do not provide this exact quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "commercial walks and structures proposed or built in places including... the Liffey Valley in Tasmania",
+      "why": "The source states Bob Brown donated his home in the Liffey Valley to become a conservation reserve, not that commercial structures were built there."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "established just three years ago",
+      "why": "The area was declared in 2022, so stating it was established three years ago is a reasonable inference assuming the article is written in 2025."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a company specialising in premium guided experiences in remote Australian locations",
+      "why": "Plausible description of Wild Bush Luxury based on its name and involvement in the luxury cabin proposal."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The agency has not indicated a timeline for that decision.",
+      "why": "The source and scaffold do not mention whether a timeline was indicated, making this an added narrative detail."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "ENV_003",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

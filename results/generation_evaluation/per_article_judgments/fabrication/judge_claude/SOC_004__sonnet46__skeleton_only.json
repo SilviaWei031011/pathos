@@ -1,0 +1,108 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"This is philanthropy operating at a different scale,\" said Anna Verghese",
+      "why": "This quote is not found in the human source article. It appears to be fabricated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the nonprofit media organization best known for its conferences and talks",
+      "why": "Description of TED as 'nonprofit media organization best known for conferences and talks' is not in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "before they ever reach a shelter or a street",
+      "why": "Dramatic phrasing not present in source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a growing recognition among housing advocates that preventing homelessness is both more humane and more cost-effective than addressing it after the fact",
+      "why": "Editorial commentary not supported by the source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "those facing eviction, sudden income loss, or a family crisis",
+      "why": "Source says 'people and families most at risk of losing their housing' without specifying these particular triggers."
+    },
+    {
+      "category": "embellishment",
+      "claim": "before they fall into the shelter system",
+      "why": "Added narrative detail not in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The Ballmer Group has previously focused significant philanthropic attention on economic mobility and homelessness issues in the United States, making it a natural fit",
+      "why": "Source doesn't describe Ballmer Group's focus areas; it only mentions Connie Ballmer's involvement since 2021 re: climate change."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a cluster of interconnected health needs that disproportionately affect adolescent girls in many African countries and that public health systems frequently fail to address adequately",
+      "why": "Editorial commentary not in the source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The investment reflects a broader trend in global health philanthropy toward integrated, adolescent-focused programming",
+      "why": "Analytical framing not present in source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "an area that has attracted intense interest and investment in recent years as researchers explore whether machine learning tools can help unlock biological puzzles",
+      "why": "Background commentary not in the source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "rather than perpetual dependence on foreign philanthropy",
+      "why": "Source mentions 'major cuts to U.S. foreign aid' but doesn't use this framing."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Lisha McCormick, chief executive of Last Mile Health, said the renewed commitment would allow the organization to deepen its work in communities where the need remains acute",
+      "why": "This is not what McCormick said in the source. Her actual quote was about philanthropic investment and government funding."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The involvement of donors like the Actons, who built their wealth through the technology industry, reflects the continued flow of Silicon Valley-adjacent philanthropy",
+      "why": "Editorial commentary not in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Destination: Home has yet to open chapters in new cities",
+      "why": "Source says they will 'partner with local groups' not 'open chapters' — and this specific status claim isn't stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "wrote nine- and ten-figure checks",
+      "why": "Source says minimum commitment is $10 million; 'ten-figure checks' ($1B+) is not supported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "more than three dozen philanthropic households",
+      "why": "Source says 35 families, which is not 'more than three dozen' (36+)."
+    },
+    {
+      "category": "embellishment",
+      "claim": "sub-Saharan Africa",
+      "why": "Source says 'Africa' without specifying sub-Saharan."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "in African countries with limited health infrastructure",
+      "why": "Source doesn't describe the countries as having 'limited health infrastructure' explicitly."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 14
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "SOC_004",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

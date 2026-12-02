@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Hegseth said 'We did not start this war… we are finishing it.'",
+      "why": "Actual quote per source: 'didn't start this war, but under President Trump, we are finishing it.' The generated version omits 'under President Trump' and alters wording."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Retired Russian diplomat Vladimir Frolov responded that Citrinowicz's analysis 'closely resembled lessons from Russia's war experience.'",
+      "why": "Frolov's actual quote was 'Sounds familiar.' The generated article fabricates a longer, different quote and presents it as his words."
+    },
+    {
+      "category": "embellishment",
+      "claim": "In the days following the launch of airstrikes against Iran",
+      "why": "The source doesn't specify the article was written 'in the days following' the launch; this temporal framing is added."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the Kremlin's publicly stated aims narrowed",
+      "why": "Source says aims 'shifted' rather than explicitly 'narrowed'; the shift from broad ideological to territorial could be seen as narrowing but isn't stated that way."
+    },
+    {
+      "category": "embellishment",
+      "claim": "warnings about 'mission creep' in Iran",
+      "why": "The term 'mission creep' does not appear in the source article or scaffold; it's editorial shorthand added by the generated article."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Putin's expectations in 2022 were likely shaped by Russia's swift and bloodless seizure of Crimea in 2014",
+      "why": "Source says 'swift seizure' but doesn't use the word 'bloodless'; this is a plausible inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the echoes of Ukraine will grow from analytical observation into operational reality",
+      "why": "Rhetorical flourish not present in source materials."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "UCW_001",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

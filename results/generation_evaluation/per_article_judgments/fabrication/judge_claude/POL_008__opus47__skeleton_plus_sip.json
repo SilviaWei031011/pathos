@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "After more than eight centuries in which bloodline alone could secure a place in the British legislature",
+      "why": "The scaffold/source don't explicitly state 'eight centuries' of bloodline-based seating, though it's a reasonable historical framing."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a compromise quietly negotiated between the government and the Conservative opposition",
+      "why": "The word 'quietly' is not supported by the source; the source doesn't characterize the negotiation's manner."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The arrangement marks the most significant change to the composition of the upper house since 1999",
+      "why": "Not stated in source or scaffold, but a plausible editorial inference given the 1999 reform context."
+    },
+    {
+      "category": "embellishment",
+      "claim": "one that has endured for a quarter of a century",
+      "why": "Accurate math (1999 to ~2025) but this phrasing is editorial color not in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Labour's defenders would note that the primary pledge — abolishing the hereditary seats themselves — is being delivered. Critics counter that recycling hereditary peers into life peerages preserves in substance what is being removed in form.",
+      "why": "This framing is not directly in the source but is a reasonable editorial inference from the competing positions described."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "it will remain an entirely appointed chamber",
+      "why": "Not explicitly stated in source/scaffold, but a reasonable inference since no elected element is mentioned."
+    },
+    {
+      "category": "embellishment",
+      "claim": "some around Westminster have begun to call the 'hereditary lifeboat'",
+      "why": "Source attributes 'hereditary lifeboat' to Lord Bethell specifically, not to broader Westminster circles."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "for the first time in the long history of the English Parliament, no one will sit in its upper chamber solely by right of birth",
+      "why": "Not explicitly stated in source but a reasonable inference from the reform described."
+    },
+    {
+      "category": "fabrication",
+      "claim": "singling out Earl Howe as someone whose continued contribution he would value",
+      "why": "Source has Lord Salisbury mentioning both Lord Howe AND Lord Strathclyde; omitting Strathclyde and saying he 'singled out' Howe misrepresents the quote."
+    },
+    {
+      "category": "embellishment",
+      "claim": "precisely because they arrived without owing their seats to a party leader",
+      "why": "Source says some hereditary peers were more effective than politically appointed ones but doesn't give this specific reason."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 4,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "POL_008",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

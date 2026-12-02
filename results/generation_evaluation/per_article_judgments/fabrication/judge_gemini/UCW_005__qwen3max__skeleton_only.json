@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "former President Donald Trump",
+      "why": "The source and scaffold explicitly refer to him as 'President Donald Trump', not 'former President'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Speaking at the U.S. Department of State",
+      "why": "The specific venue of the U.S. Department of State is invented; the source only mentions a meeting in Washington."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Trump said, 'Today, we take a historic step toward peace... Hamas must lay down its arms.'",
+      "why": "This quote is completely fabricated and does not appear in the provided source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Rubio said, 'Rafah will be our beachhead for recovery... Security must precede reconstruction...'",
+      "why": "This quote is fabricated. The source provides a completely different quote for Secretary of State Marco Rubio."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Saar told reporters in Jerusalem, 'Demilitarization is not a phase—it is the foundation'",
+      "why": "The quote is fabricated, and the source states Saar spoke during the gathering in Washington, not to reporters in Jerusalem."
+    },
+    {
+      "category": "fabrication",
+      "claim": "A French diplomat said, 'Humanitarian and peacekeeping operations... should remain under multilateral frameworks...'",
+      "why": "This quote and the anonymous French diplomat are fabricated. The source only quotes French Foreign Minister Jean-Noël Barrot from a post on X."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Turkey... did not announce new commitments.",
+      "why": "This contradicts the source, which explicitly states that Turkish Foreign Minister Hakan Fidan said Turkey was prepared to contribute troops."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Trump said, 'Tehran must understand: if it continues to destabilize the region... it will face overwhelming military response'",
+      "why": "This quote is fabricated. The source provides a different quote from Trump regarding Iran."
+    },
+    {
+      "category": "embellishment",
+      "claim": "basic infrastructure—water, electricity, healthcare—either damaged or nonfunctional, aid workers stress that immediate relief is needed",
+      "why": "Adds specific details about water, electricity, healthcare, and aid workers that are plausible but not mentioned in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "A senior State Department official said, 'You don’t wait for perfect conditions to build peace...'",
+      "why": "This quote and the anonymous senior State Department official are entirely fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Maj. Gen. Jeffers said, 'Plans are paper without implementation. Our work begins the day boots hit the ground.'",
+      "why": "This quote is fabricated. The source provides a different quote for Maj. Gen. Jeffers."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Analysts caution that the group... may view demilitarization as tantamount to surrender.",
+      "why": "Adds analytical flavor about Hamas viewing demilitarization as surrender, which is not supported by the source text."
+    }
+  ],
+  "counts": {
+    "fabrication": 10,
+    "reasonable_inference": 0,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "UCW_005",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

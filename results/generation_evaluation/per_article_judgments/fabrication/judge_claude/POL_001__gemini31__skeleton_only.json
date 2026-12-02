@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "fundamentally redrawn the country's political map",
+      "why": "Editorializing language not directly supported by sources, though the landslide is documented."
+    },
+    {
+      "category": "fabrication",
+      "claim": "he dismantled Oli's local stronghold",
+      "why": "The source does not describe Jhapa-5 as Oli's 'local stronghold'; this characterization is invented."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Aditya Karna, a resident of Jhapa-5 who cast his ballot in this historic race",
+      "why": "Source says Karna is 23 and quotes him, but does not say he 'cast his ballot' — only that he commented on the result."
+    },
+    {
+      "category": "embellishment",
+      "claim": "turning a movement about digital access into a broader uprising against state violence and systemic impunity",
+      "why": "Source says protests were 'driven by a larger frustration at lack of opportunities,' not specifically 'digital access' framing."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Shah emerged as a central figure, channeling the frustrations and demands of a disillusioned generation",
+      "why": "Source says protests 'elevated Shah to national prominence' and he was favored by gen Z leaders; this is a plausible inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Ramesh Paudyal, a senior leader within the RSP, helped steer a campaign",
+      "why": "Source only quotes Paudyal celebrating the result; it does not say he 'helped steer' the campaign."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Political analyst Lok Raj Baral notes that the election results reflect a structural shift in Nepali politics",
+      "why": "Baral is quoted on challenges and governance, but 'structural shift' is an inference from his comments, not a direct quote."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The long-dominant parties, which have historically relied on extensive patronage networks and historical loyalties",
+      "why": "Source mentions 'veteran parties' losing seats but does not specifically reference 'patronage networks.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "the math is insurmountable",
+      "why": "Editorial characterization not in source, though the margin strongly implies this."
+    },
+    {
+      "category": "fabrication",
+      "claim": "creating a power vacuum in Kathmandu",
+      "why": "Source does not describe the situation as a 'power vacuum'; Shah was offered interim PM role, suggesting continuity mechanisms existed."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 2,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "POL_001",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

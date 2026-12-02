@@ -1,0 +1,83 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“Tonight, Illinois Democrats made a clear choice,” Stratton told supporters",
+      "why": "This is a fabricated quote attributed to Juliana Stratton that does not appear in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Outlining a platform focused on protecting abortion rights, lowering prescription drug costs",
+      "why": "The source states her platform was Medicare for all, higher wages, and abolishing ICE, not abortion rights and prescription drugs."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We will take the fight directly to Donald Trump and his enablers,” she said",
+      "why": "This alters the source's direct quote (“bring this fight straight to Donald Trump’s door”) and invents the addition of “and his enablers.”"
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Illinois families are struggling under the weight of one-party rule, from rising crime to unchecked spending,” he said.",
+      "why": "This is a completely fabricated quote attributed to Don Tracy that is not found in the provided text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a state that has not sent a Republican to the Senate since 1998",
+      "why": "This is factually incorrect and contradicts the source, which explicitly states Illinois last had a Republican in the Senate a decade ago (Mark Kirk)."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Krishnamoorthi, known for his focus on national security and China",
+      "why": "The source does not mention Krishnamoorthi's political focus on national security and China."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Kelly had built a strong base in Chicago’s South Side and suburbs.",
+      "why": "The source notes Kelly's 2nd district spans the South Side and suburbs, making this a plausible inference about her political base."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The work of defending our democracy, strengthening our middle class, and protecting our rights is far more important than any one candidate,” he said.",
+      "why": "This is a fabricated quote attributed to Raja Krishnamoorthi; his actual concession speech quote in the source is completely different."
+    },
+    {
+      "category": "embellishment",
+      "claim": "He has positioned himself as a national defender of abortion access and LGBTQ+ rights",
+      "why": "The source mentions Pritzker opposing federal immigration crackdowns, but does not mention abortion or LGBTQ+ rights."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Bailey campaigns on a platform of cutting taxes, bolstering law enforcement, and opposing progressive education curricula.",
+      "why": "These specific campaign platform details for Bailey are invented and not supported by the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "challenges of engaging voters in a non-presidential election year.",
+      "why": "The source notes this is the 2024 primary, which is a presidential election year, making this claim factually incorrect."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Stratton, if elected, would be the first Black woman to represent Illinois in the U.S. Senate.",
+      "why": "This is factually incorrect (Carol Moseley Braun was the first) and is not supported by the source text."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "national Republican groups are likely to invest if polling shows an opportunity to flip the seat.",
+      "why": "This is a plausible political inference about national party strategy, though not explicitly stated in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 9,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "POL_005",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

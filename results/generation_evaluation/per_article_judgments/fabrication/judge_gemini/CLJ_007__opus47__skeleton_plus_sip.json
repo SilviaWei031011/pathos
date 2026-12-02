@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "the deadliest school shooting in the state's history",
+      "why": "Neither the scaffold nor the human source states that this was the deadliest school shooting in Georgia's history; this is external knowledge."
+    },
+    {
+      "category": "embellishment",
+      "claim": "after being warned repeatedly that the teenager could hurt others",
+      "why": "The sources mention 'sufficient warning' and 'warnings and signs', but do not specify that the warnings occurred 'repeatedly'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "who killed 17 people at Marjory Stoneman Douglas High School",
+      "why": "The specific death toll of 17 people in the Parkland shooting is external knowledge not provided in the source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "reasoning it struck the right balance",
+      "why": "The sources state the judge selected Hall County despite defense objections, but do not provide the judge's specific reasoning about striking a balance."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 0,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "CLJ_007",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

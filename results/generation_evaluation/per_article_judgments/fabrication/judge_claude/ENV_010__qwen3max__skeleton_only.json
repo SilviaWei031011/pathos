@@ -1,0 +1,98 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "from around 10 million credits annually today to nearly 200 million",
+      "why": "Specific figures of 10 million current credits and 200 million target are not in the source article or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "These include reforestation, renewable energy, and community-based conservation efforts across multiple African countries",
+      "why": "The source does not specify what types of projects Climate Asset Management's $200M investment covers."
+    },
+    {
+      "category": "embellishment",
+      "claim": "redirecting debt repayments toward locally led green initiatives—a model increasingly seen as a way to ease fiscal pressure while advancing climate goals",
+      "why": "The characterization as 'locally led' and 'increasingly seen as a way to ease fiscal pressure' is editorial embellishment."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Africa holds immense potential to lead the world in nature-based solutions...But we cannot do it alone. We need predictable, accessible, and scaled-up finance—and we need it now.\"",
+      "why": "This quote is fabricated. Ruto's actual quote in the source is about green growth and multi-billion dollar economic opportunities."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Carrying signs reading \"Polluters Pay\" and \"Debt Cancellation Now\"",
+      "why": "Specific protest sign slogans are not mentioned in the source article or scaffold."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Africa receives less than 12% of global climate finance despite contributing only about 3% of historical greenhouse gas emissions",
+      "why": "The 12% figure is supported but the source says 12% of money needed, not global climate finance. The 3% emissions figure is not in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "from prolonged droughts in the Horn of Africa to devastating floods in West and Southern Africa",
+      "why": "Specific regional climate impacts not mentioned in the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Bogolo Kenewendo...emphasized that \"innovative finance mechanisms are not optional—they are essential\"",
+      "why": "This quote is fabricated. Her actual quote was about no success for African countries in attracting climate finance."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Patricia Scotland...calling for \"a fundamental reset in how climate finance is structured, accessed, and delivered.\"",
+      "why": "This quote is fabricated. Her actual quotes were about the private sector and Africa's energy potential."
+    },
+    {
+      "category": "fabrication",
+      "claim": "She pointed to the Debt Relief for Green and Inclusive Recovery Project...as a promising template for linking debt relief to climate action",
+      "why": "The source does not attribute this to Patricia Scotland. The Project is mentioned separately as releasing a working paper."
+    },
+    {
+      "category": "embellishment",
+      "claim": "ACMI has developed principles for high-integrity credits—including requirements for additionality, permanence, and community benefit",
+      "why": "Specific ACMI principles (additionality, permanence, community benefit) are not mentioned in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Sultan Al Jaber...attended parts of the Nairobi summit",
+      "why": "The source does not say Al Jaber attended the summit; he is quoted but his physical presence is not confirmed."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the unresolved nature of carbon market governance under Article 6 of the Paris Agreement",
+      "why": "Article 6 of the Paris Agreement is not mentioned in the source article or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "totaling over $700 million in combined commitments",
+      "why": "This specific total is not stated in the source. While $450M + $200M = $650M plus UK/Germany amounts could approach this, the exact figure is fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Africa is not asking for charity. We are offering partnership—but on terms that recognize our rights, our resources, and our rightful place in the global climate economy.\"",
+      "why": "This Ruto quote is entirely fabricated; not found in the source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Africa receives less than 12% of global climate finance",
+      "why": "Source says 12% of the money it NEEDS, not 12% of global climate finance. This changes the meaning significantly."
+    }
+  ],
+  "counts": {
+    "fabrication": 9,
+    "reasonable_inference": 1,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 62,
+  "_meta": {
+    "article_id": "ENV_010",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

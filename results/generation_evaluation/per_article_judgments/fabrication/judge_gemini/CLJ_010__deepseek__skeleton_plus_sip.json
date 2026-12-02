@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“Sending it to the plenary slows it down, and with elections approaching, that could threaten its approval,” said Silvia Claveria",
+      "why": "The article invents a direct quote for Silvia Claveria based on a paraphrase in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We’re talking about hundreds of years of feminist struggle to achieve the protections we have,” said the group’s spokesperson, Laura Redondo.",
+      "why": "The article invents a direct quote for Laura Redondo that differs from her actual quote provided in the source text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The proposed “Trans Law,” a flagship initiative...",
+      "why": "The specific name 'Trans Law' and its description as a 'flagship initiative' are not mentioned in the provided text."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The legislation would dismantle current requirements, which vary by region...",
+      "why": "The source mentions the current law for the autonomous region of Madrid; inferring that requirements vary by region is a plausible deduction."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Legal experts are divided on whether this safeguard is sufficient.",
+      "why": "The source attributes the claim that loopholes remain to activist Laura Redondo, not to a broader division among 'legal experts.'"
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "CLJ_010",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

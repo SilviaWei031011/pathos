@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Just hours after Rubio’s visit was announced, the U.S. Embassy in Jerusalem put nonessential personnel and family members on authorized departure status",
+      "why": "The source states the announcement of Rubio's visit came just hours AFTER the embassy implemented authorized departure, reversing the timeline."
+    },
+    {
+      "category": "embellishment",
+      "claim": "governments across the Middle East moved to prepare for possible escalation",
+      "why": "The source describes foreign governments taking precautionary steps for their staff and citizens in the region, not Middle Eastern governments themselves."
+    },
+    {
+      "category": "embellishment",
+      "claim": "From Muscat, the Omani mediator is saying the remaining issues can still be resolved.",
+      "why": "The mediator had just met with the U.S. VP and was likely not in Muscat; the city is used here as a rhetorical metonymy for the Omani government's position."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 0,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "UCW_006",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

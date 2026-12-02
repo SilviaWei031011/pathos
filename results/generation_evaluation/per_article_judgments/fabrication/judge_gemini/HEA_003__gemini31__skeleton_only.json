@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "In the absence of a robust, highly visible national campaign, local officials have had to shoulder the primary burden of outbreak management and public communication.",
+      "why": "Infers that local officials are bearing the primary burden due to the lack of national messaging, which is a plausible deduction from the provided text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "highlighting them as a model for localized outbreak response",
+      "why": "The source notes Rivkees praised Spartanburg County for doing everything it should, but does not explicitly state he highlighted them as a 'model'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "According to experts, clear, consistent communication is vital to preventing the spread of measles, a virus known for its extreme transmissibility among unprotected populations.",
+      "why": "Adds general public health truisms about measles transmissibility and the necessity of clear communication that are not explicitly stated in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "HEA_003",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

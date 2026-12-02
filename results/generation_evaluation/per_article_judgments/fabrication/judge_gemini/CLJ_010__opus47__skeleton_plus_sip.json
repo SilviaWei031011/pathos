@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"Sending the bill to the full chamber slows it down, and that could threaten its approval before elections,\" said Silvia Claveria",
+      "why": "The generated article turns a paraphrased statement from the source material into a direct quote."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Unidas Podemos is the \"junior partner that has driven the legislation through the Equality Ministry\"",
+      "why": "The source material does not state that Unidas Podemos is the junior partner or that it controls the Equality Ministry."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The reduced sentences outcome \"has been seized upon by the opposition and has rattled lawmakers in the governing bloc.\"",
+      "why": "The source notes the outcome could cause caution, but does not mention the opposition seizing upon it or lawmakers being rattled."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Pushing the bill through quickly risks reigniting accusations that the measure has not been sufficiently scrutinized.",
+      "why": "A plausible inference since the opposition specifically requested a full plenary debate instead of a fast-track committee route."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "CLJ_010",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

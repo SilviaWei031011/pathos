@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Their advice, reported in January 2026",
+      "why": "No date of 'January 2026' is mentioned in the scaffold or human source. The scaffold references 2025 as the report period."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Whether those commitments translate into meaningful change at scale remains a subject of scrutiny. The NRDC's annual scorecard exists precisely because advocates believe independent, consumer-facing evaluations provide accountability that industry self-reporting alone does not.",
+      "why": "This editorial commentary about accountability vs. self-reporting is not stated in the source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The broader market is moving in a more sustainable direction, but not uniformly or quickly enough to make every product on a store shelf a good environmental choice.",
+      "why": "Reasonable inference from the existence of F-graded products and the emergence of sustainable brands, but not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Common in Europe and parts of Asia",
+      "why": "Europe is mentioned in sources, but 'parts of Asia' is not mentioned anywhere in the scaffold or human source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "produced without chlorine bleaching",
+      "why": "The NRDC report grades on bleaching methods and the top brands scored A+, but it's not explicitly stated they use no chlorine bleaching."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Buying sustainable products signals demand to companies and can encourage them to offer more environmentally friendly options",
+      "why": "This is presented as a direct quote from Russel but is a paraphrase/composite not found verbatim in the source article."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "ENV_007",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

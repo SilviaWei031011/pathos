@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "When Scholz stood before the Bundestag in February 2022 and declared a 'Zeitenwende'",
+      "why": "The scaffold/source say Scholz announced the Zeitenwende but don't specify he stood before the Bundestag; this is common knowledge though."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The speech was widely praised as a historic break with decades of post-Cold War underinvestment in defence",
+      "why": "The source doesn't describe the speech as 'widely praised'; this is a reasonable inference from context but not stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "That era of deep cuts has proven difficult to reverse",
+      "why": "Editorializing language not directly stated in source, though consistent with the facts presented."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "figures that would represent a near-doubling of current effective strength",
+      "why": "The source says 460,000 wartime force would be 'nearly double' current capacity; applying this to Wadephul's 250,000 is an inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "two smaller parties at the radical ends of the political spectrum",
+      "why": "Source says 'smaller, radical parties' but doesn't say 'at the radical ends of the political spectrum.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "that require a two-thirds parliamentary majority",
+      "why": "Source mentions blocking minority of one-third; the two-thirds requirement is implied but not explicitly stated."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "UCW_010",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

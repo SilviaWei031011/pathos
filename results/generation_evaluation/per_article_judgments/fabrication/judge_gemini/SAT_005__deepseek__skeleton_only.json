@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“The FBI’s CART team was unable to perform a full data extraction from the iPhone due to Lockdown Mode being enabled,” the agency stated in its court filing.",
+      "why": "Invents a direct quote from the court filing. The source only quotes \"could not extract\"."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The legal standoff was ultimately circumvented when the FBI paid a third-party vendor to find a way into that specific phone model.",
+      "why": "Introduces external knowledge about the FBI paying a third-party vendor, which is not mentioned in the provided text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“While Lockdown Mode is designed for the very few users... It puts the power to radically enhance security directly in the hands of the user,” a technology security analyst noted.",
+      "why": "Fabricates a direct quote and invents a 'technology security analyst' source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "marketed by Apple for users at high risk of targeted cyberattacks, such as journalists, activists, and diplomats.",
+      "why": "Infers specific professions (journalists, activists, diplomats) from the source's description of 'very few individuals who could be targeted'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The episode arrives amid ongoing legal and political debates over “going dark”—the phenomenon where law enforcement contends that strong encryption hampers...",
+      "why": "Adds broader political and legal context about the 'going dark' debate not present in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "News organizations have increasingly advised reporters, especially those covering sensitive topics, to use tools like Lockdown Mode...",
+      "why": "Adds unverified context about news organizations advising reporters to use Lockdown Mode."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The FBI and the U.S. Attorney’s office... have not commented publicly... Apple... has also not commented on this specific case.",
+      "why": "Adds standard journalistic boilerplate about entities not commenting, which is not supported by the source text."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "SAT_005",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

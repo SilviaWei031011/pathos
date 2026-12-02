@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "just as her political momentum appeared at its peak",
+      "why": "Editorializing not supported by source materials; sources say she led polls but don't characterize momentum as 'at its peak'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "has taken on an increasingly visible leadership role within the party",
+      "why": "Source says Bardella's popularity surged but does not specifically describe an 'increasingly visible leadership role'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "at the expense of European taxpayers",
+      "why": "Ramonatxo said 'at the expense of the European Parliament'; 'European taxpayers' is a reasonable inference but not the exact wording."
+    },
+    {
+      "category": "embellishment",
+      "claim": "force a historic changing of the guard at the top of France's far right",
+      "why": "Dramatic characterization not present in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Le Pen's third consecutive presidential runoff",
+      "why": "Plausible inference from her 2017 and 2022 runoffs, but sources don't predict a third runoff, only that she could run."
+    },
+    {
+      "category": "embellishment",
+      "claim": "leaving her political fate in the hands of the appellate judges",
+      "why": "Narrative embellishment not directly stated in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "is positioned to become the far right's standard-bearer in 2027 if Le Pen is disqualified",
+      "why": "Reasonable inference from Le Pen saying Bardella would run, but 'standard-bearer' language is editorial."
+    },
+    {
+      "category": "embellishment",
+      "claim": "engaged in a deliberate and systematic effort to defraud the European Union",
+      "why": "Paraphrasing prosecution arguments with slightly stronger language than source quotes provide."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Bosselut...challenging the lower court's finding that his client orchestrated a fraudulent mechanism",
+      "why": "Source only quotes Bosselut's emotional appeal about 'the work of her life'; no specific mention of him challenging the fraud finding."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 3,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "CLJ_004",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

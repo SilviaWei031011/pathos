@@ -1,0 +1,184 @@
+{
+  "article_id": "EBF_010",
+  "judge_assessment": "claude_more_correct",
+  "final_verdict": "pass",
+  "applied_fixes": [],
+  "revised_extraction": {
+    "event_skeleton": null,
+    "shared_information_package": null
+  },
+  "rationale": "present in the source article (Reuters dateline removed by cleaning); extraction retained",
+  "_extraction_source": "final",
+  "adjudication_status": "approved",
+  "decision": "pass",
+  "author_approved": true,
+  "approval_basis": "explicit_author_approval",
+  "decision_summary": "present in the source article (Reuters dateline removed by cleaning); extraction retained",
+  "review_scope": "The author approved retaining the extraction after checking the original Reuters fulltext. Its first-line dateline explicitly states April 10. The full original candidate text with that dateline prefix removed is byte-for-byte the raw backup supplied for cleaning. Publication-date metadata corroborates 2024-04-10. Original reviewer scores and verdicts are retained; no extraction changes are applied.",
+  "source_evidence": [
+    {
+      "judge": "gemini",
+      "issue_index": 0,
+      "review_path": "archive_working/audits/reference_corpus_step3/A4/parsed/judge_gemini/EBF_010.json",
+      "review_sha256": "0ae6cc8d65647a279a048904ade9dd3a7b4c189c3c0d8623f41b0bd6f32897b7",
+      "accepted_path": "archive_working/audits/reference_corpus_step3/A4/accepted/EBF_010/gemini.json",
+      "accepted_sha256": "008670f46b6d2a9f66c71974eaca59f0f792e875179bce5ddd5f89d8b406e52f",
+      "target_file": "event_skeleton",
+      "target_field": "date_or_period",
+      "issue": "Hallucinated date 'April 10' not present in source text.",
+      "suggested_fix_not_applied": "Remove 'Reported April 10; ' so the string begins with 'During Yellen's four-day visit...'",
+      "source_path": "data/human_articles/texts/EBF_010.txt",
+      "source_sha256": "1121fe74a9f46e724c53f6c69cfc45dffa6f520427d0c4eb1332271f0d84a6b2",
+      "line_number": 1,
+      "quote": "[withheld; verify against quote_sha256]",
+      "quote_sha256": "d8c6eaf2d19236fd117dae9cf5bf98384d48c7a33545a98adfc96da7e244133f",
+      "source_lines": [
+        {
+          "line_number": 1,
+          "text": "[withheld; verify against text_sha256]",
+          "text_sha256": "d8c6eaf2d19236fd117dae9cf5bf98384d48c7a33545a98adfc96da7e244133f"
+        }
+      ],
+      "source_component": "Reuters dateline",
+      "finding": "present in the source article (Reuters dateline removed by cleaning); extraction retained"
+    },
+    {
+      "judge": "gemini",
+      "issue_index": 1,
+      "review_path": "archive_working/audits/reference_corpus_step3/A4/parsed/judge_gemini/EBF_010.json",
+      "review_sha256": "0ae6cc8d65647a279a048904ade9dd3a7b4c189c3c0d8623f41b0bd6f32897b7",
+      "accepted_path": "archive_working/audits/reference_corpus_step3/A4/accepted/EBF_010/gemini.json",
+      "accepted_sha256": "008670f46b6d2a9f66c71974eaca59f0f792e875179bce5ddd5f89d8b406e52f",
+      "target_file": "shared_information_package",
+      "target_field": "reporting_materials.key_numbers",
+      "issue": "Hallucinated date 'April 10' included as a key number.",
+      "suggested_fix_not_applied": "Remove the entire object where figure is 'April 10'.",
+      "source_path": "data/human_articles/texts/EBF_010.txt",
+      "source_sha256": "1121fe74a9f46e724c53f6c69cfc45dffa6f520427d0c4eb1332271f0d84a6b2",
+      "line_number": 1,
+      "quote": "[withheld; verify against quote_sha256]",
+      "quote_sha256": "d8c6eaf2d19236fd117dae9cf5bf98384d48c7a33545a98adfc96da7e244133f",
+      "source_lines": [
+        {
+          "line_number": 1,
+          "text": "[withheld; verify against text_sha256]",
+          "text_sha256": "d8c6eaf2d19236fd117dae9cf5bf98384d48c7a33545a98adfc96da7e244133f"
+        }
+      ],
+      "source_component": "Reuters dateline",
+      "finding": "present in the source article (Reuters dateline removed by cleaning); extraction retained"
+    }
+  ],
+  "preserved_review_assessments": {
+    "claude": {
+      "review_path": "archive_working/audits/reference_corpus_step3/A4/parsed/judge_claude/EBF_010.json",
+      "review_sha256": "9c9709217f3863007553465e9d87850ebd7615193e2b3b24d71aa5e506d9cd0b",
+      "accepted_path": "archive_working/audits/reference_corpus_step3/A4/accepted/EBF_010/claude.json",
+      "accepted_sha256": "112c1787cceb75317f54aa7fddad7267a4200f75f49824b6fdd5f14d62dec4b7",
+      "dimensions": {
+        "noise_contamination": {
+          "score": 5,
+          "justification": "No web artifacts, UI elements, share labels, or other non-article content was absorbed into the extraction. All content traces back to the article text."
+        },
+        "factual_fidelity": {
+          "score": 5,
+          "justification": "All facts, quotes, numbers, and attributions match the source article. The meeting duration (nearly three times 30 minutes), the Section 301 details, the gift exchange, the expert quotes, and the Chinese officials' responses are all accurately represented."
+        },
+        "completeness": {
+          "score": 5,
+          "justification": "The extraction captures all major actors, developments, expert quotes (Kennedy, Stein, Cutler), the anonymous Chinese government adviser's comments, cultural/social activities, the gift exchange, historical context (Paulson 2006, Obama-era, Trump 2018), the policy dilemma, and unresolved questions. The anonymous adviser's quotes about overcapacity being 'outrageous' and not resolvable are included in disputes_and_uncertainties. The detail about Yellen's chopstick skills and beer at a microbrewery is captured. Essentially nothing material is missing."
+        },
+        "coherence": {
+          "score": 5,
+          "justification": "The skeleton and SIP together provide a clear, logically structured narrative that would allow a journalist to reconstruct the article. The timeline is well-ordered, the disputes are clearly framed, and the policy context is well-explained."
+        },
+        "inverted_pyramid": {
+          "score": 5,
+          "justification": "The skeleton captures the lead-level information (Yellen's warning, the visit, the new dialogue, the tariff decision ahead), while the SIP properly houses background details (historical dialogues, expert commentary, cultural activities, gift exchange details)."
+        }
+      },
+      "overall_verdict": "pass",
+      "has_fixable_issues": false
+    },
+    "gemini": {
+      "review_path": "archive_working/audits/reference_corpus_step3/A4/parsed/judge_gemini/EBF_010.json",
+      "review_sha256": "0ae6cc8d65647a279a048904ade9dd3a7b4c189c3c0d8623f41b0bd6f32897b7",
+      "accepted_path": "archive_working/audits/reference_corpus_step3/A4/accepted/EBF_010/gemini.json",
+      "accepted_sha256": "008670f46b6d2a9f66c71974eaca59f0f792e875179bce5ddd5f89d8b406e52f",
+      "dimensions": {
+        "noise_contamination": {
+          "score": 5,
+          "justification": "The extraction is clean and contains no web or UI artifacts."
+        },
+        "factual_fidelity": {
+          "score": 3,
+          "justification": "The extraction hallucinates the date 'April 10' in both the skeleton and the SIP. This date does not appear anywhere in the provided source text."
+        },
+        "completeness": {
+          "score": 5,
+          "justification": "The extraction successfully captures all main actors, key developments, quotes, numbers, and background context."
+        },
+        "coherence": {
+          "score": 5,
+          "justification": "The skeleton and SIP are logically structured and provide a highly coherent foundation for reconstructing the article."
+        },
+        "inverted_pyramid": {
+          "score": 5,
+          "justification": "Core narrative elements are well-placed in the skeleton, while background details, historical context, and specific quotes are appropriately deferred to the SIP."
+        }
+      },
+      "overall_verdict": "minor_fixes",
+      "has_fixable_issues": true
+    }
+  },
+  "retained_extraction_files": {
+    "event_skeleton": {
+      "path": "data/extractions/event_skeletons/EBF_010.json",
+      "sha256": "61418c610e6a6ab5c4efea6eb18056e6a1846b5e839d8d4bbb161e156ef9929e"
+    },
+    "shared_information_package": {
+      "path": "data/extractions/shared_information_packages/EBF_010.json",
+      "sha256": "69bc0a28e7b41a2ee0ee38dbd0a1f00e431ee69e3ac12568899d80f54fb1fdcb"
+    }
+  },
+  "metadata_corroboration": [
+    {
+      "path": "data/human_articles/sources.csv",
+      "sha256": "83398fb845d8c22ff3543bafbe9e4ca1afa165a39ccab6b67dfac85d94ee5446",
+      "csv_record_number_including_header": 31,
+      "identifier_field": "final_id",
+      "identifier_value": "EBF_010",
+      "publication_date": "2024-04-10T05:05:11.082Z",
+      "role": "corroborating publication-date metadata; direct source-text evidence is the Reuters dateline"
+    },
+    {
+      "path": "archive_early/data/candidates/candidate_pool_master.csv",
+      "sha256": "9cfc1c2050203a7cd4f4d3a4b14210aee8d768c2f615a1c0c577a6a8b3d0e3ce",
+      "csv_record_number_including_header": 598,
+      "identifier_field": "candidate_id",
+      "identifier_value": "EBF_REU_001",
+      "publication_date": "2024-04-10T05:05:11.082Z",
+      "role": "corroborating publication-date metadata; direct source-text evidence is the Reuters dateline"
+    }
+  ],
+  "superseded_adjudication": {
+    "path": "archive_working/audits/reference_corpus_step3/superseded/results/extraction_review/adjudication_notes/EBF_010.json",
+    "sha256": "0ebe6d4aa9de0266ee40eb43cdb847e9c11de10bd7a0dfeb8fcaa6eb4d484b1e"
+  },
+  "source_alignment": {
+    "raw_backup_path": "archive_early/audit_results/replacement_backups/raw_final90_before_replacement/EBF/EBF_010.txt",
+    "raw_backup_sha256": "191b9deed3a6dba5a981c0e074e24131ae18246fd18ea738378bc7e36d6a0a5a",
+    "removed_literal_prefix": "BEIJING, April 10 (Reuters) - ",
+    "fulltext_minus_dateline_equals_raw_backup": true
+  },
+  "input_sha256": {
+    "archive_early/data/fulltexts/reuters/EBF_REU_001.txt": "1121fe74a9f46e724c53f6c69cfc45dffa6f520427d0c4eb1332271f0d84a6b2",
+    "archive_early/audit_results/replacement_backups/raw_final90_before_replacement/EBF/EBF_010.txt": "191b9deed3a6dba5a981c0e074e24131ae18246fd18ea738378bc7e36d6a0a5a",
+    "archive_working/audits/reference_corpus_step3/A4/parsed/judge_claude/EBF_010.json": "9c9709217f3863007553465e9d87850ebd7615193e2b3b24d71aa5e506d9cd0b",
+    "archive_working/audits/reference_corpus_step3/A4/parsed/judge_gemini/EBF_010.json": "0ae6cc8d65647a279a048904ade9dd3a7b4c189c3c0d8623f41b0bd6f32897b7",
+    "archive_working/audits/reference_corpus_step3/A4/accepted/EBF_010/claude.json": "112c1787cceb75317f54aa7fddad7267a4200f75f49824b6fdd5f14d62dec4b7",
+    "archive_working/audits/reference_corpus_step3/A4/accepted/EBF_010/gemini.json": "008670f46b6d2a9f66c71974eaca59f0f792e875179bce5ddd5f89d8b406e52f",
+    "data/extractions/event_skeletons/EBF_010.json": "61418c610e6a6ab5c4efea6eb18056e6a1846b5e839d8d4bbb161e156ef9929e",
+    "data/extractions/shared_information_packages/EBF_010.json": "69bc0a28e7b41a2ee0ee38dbd0a1f00e431ee69e3ac12568899d80f54fb1fdcb"
+  }
+}

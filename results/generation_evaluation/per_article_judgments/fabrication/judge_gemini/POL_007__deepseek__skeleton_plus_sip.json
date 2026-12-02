@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“DHS has major management issues,” said Senator John Kennedy... “He’s got his work cut out for him.”",
+      "why": "Fabricated direct quotes. The first turns a scaffold paraphrase into a quote; the second attributes the source text's narration to Kennedy."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“the leadership change Democrats had been asking for.”",
+      "why": "Fabricated direct quote. The text turns an indirect paraphrase from the scaffold into a direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“did not appear to understand the urgency of reform”",
+      "why": "Fabricated direct quote. The text turns an indirect paraphrase from the scaffold into a direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The core dispute is about legal and policy requirements rather than the personality of the secretary,”",
+      "why": "Fabricated direct quote. The text turns an indirect paraphrase from the scaffold into a direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“That’s the tension he’s going to have to manage,”",
+      "why": "Fabricated direct quote. This quote does not appear in the scaffold or the human source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Current policies are delaying disaster-related support,”",
+      "why": "Fabricated direct quote. The text turns an indirect paraphrase from the scaffold into a direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Trust in the system must be rebuilt,”",
+      "why": "Fabricated direct quote. The text turns an indirect paraphrase from the scaffold into a direct quote."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "including airport security screeners with the Transportation Security Administration",
+      "why": "The source mentions airport security screeners working for DHS, so inferring they are with the TSA is accurate and reasonable."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "according to recent polling",
+      "why": "The source mentions \"most Americans saying Trump has 'gone too far,'\" which implies polling data was used."
+    }
+  ],
+  "counts": {
+    "fabrication": 7,
+    "reasonable_inference": 2,
+    "embellishment": 0
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "POL_007",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

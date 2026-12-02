@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "sprawling suburbs of Cincinnati, Ohio, to the winter-chilled neighborhoods of Salt Lake City",
+      "why": "Adds descriptive flavor to the locations provided in the scaffold without contradicting the source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "consumers do not need to adopt strict vegetarian or vegan diets to see this benefit",
+      "why": "Plausible deduction from the source stating that swapping just one beef meal a week for chicken yields significant benefits."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Leah Stokes... has extensively researched the electrification of the American economy and the policy mechanisms required to decarbonize residential buildings",
+      "why": "Extrapolates specific research topics from her title as an associate professor of environment politics."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the environmental savings rival those of major industrial regulations",
+      "why": "The source compares the savings to taking 1 million cars off the road, not to the impact of major industrial regulations."
+    },
+    {
+      "category": "embellishment",
+      "claim": "from growing the cotton to dyeing",
+      "why": "Adds specific steps to the jeans life-cycle not explicitly listed in the source, which only mentions manufacturing, packaging, transportation, and retail."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "ENV_005",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

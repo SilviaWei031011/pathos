@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "marks a pivotal moment for the organization",
+      "why": "Editorial characterization not stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "laying the groundwork for the expanded initiatives Jawando is now tapped to lead",
+      "why": "Narrative framing not explicitly stated in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Jawando steps into the CEO role with a mandate",
+      "why": "The word 'mandate' is editorial characterization not found in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "aggressive coalition-building",
+      "why": "The word 'aggressive' is not used in sources; editorial embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "desperately need funders who understand AI",
+      "why": "'Desperately' is added flavor not present in Farley's actual quote."
+    },
+    {
+      "category": "embellishment",
+      "claim": "advancing at a breakneck pace",
+      "why": "Source says 'rapidly accelerating'; 'breakneck pace' is embellishment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "mandate active community engagement for those living near the expanding facilities",
+      "why": "Source says 'community engagement' but 'mandate' is stronger than what Jawando stated."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Jawando maintains that the nonprofit sector possesses unique advantages that corporations lack",
+      "why": "Jawando contrasted shareholder pressures but didn't explicitly frame it as 'unique advantages.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "These advocacy efforts are unfolding in an increasingly fraught national policy environment",
+      "why": "Editorial characterization; 'fraught' is not used in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "could serve as a catalyst for broader philanthropic engagement",
+      "why": "'Catalyst' is editorial language not in sources, though the idea is supported."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "successfully bringing organizations like the Doris Duke Foundation and the Lumina Foundation into the fold",
+      "why": "'Successfully' and 'into the fold' are inferred but consistent with Kubzansky's statements."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 8
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "SAT_003",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

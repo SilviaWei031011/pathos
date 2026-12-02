@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "warned of “serious consequences” if it did not pass",
+      "why": "The scaffold mentions Trump warned of serious consequences without quotes; the generation puts the phrase in direct quotes."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a bipartisan housing measure backed by his own White House",
+      "why": "The source says 'backed by the White House'. Since Trump is President in this context, 'his own White House' is a logical deduction."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Murkowski’s opposition underscored that there is at least some discomfort within the party",
+      "why": "Infers that a single dissenting vote from a Republican senator indicates some level of internal party discomfort."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 5,
+  "_meta": {
+    "article_id": "POL_006",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

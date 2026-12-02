@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"If the People's Party wins, this law is finished,\" said Sara Laguna",
+      "why": "This is presented as a direct quote from Sara Laguna, but the source article says she 'said that victory by the conservative People's Party... would spell the end of the law' — not this exact quote."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The proposed national law would remove those requirements entirely for people aged 14 and over.",
+      "why": "The source says the bill removes medical/psychological appraisals; saying it removes 'those requirements entirely' for 14+ is a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "moved a step closer to becoming law on Thursday evening — and simultaneously further away from it",
+      "why": "Rhetorical framing not directly stated in sources but not contradicted."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Supporters say this clause is designed to ensure that a person's legal history — including any criminal proceedings — is not erased by a gender marker change.",
+      "why": "The clause is quoted in the source; the interpretation about criminal proceedings is a reasonable inference from context."
+    },
+    {
+      "category": "embellishment",
+      "claim": "supporters described as a blow to the legislation's prospects",
+      "why": "The source says activists are 'concerned time is running out' but doesn't use the word 'blow' or attribute that specific characterization."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The Socialists have not publicly accepted that characterisation",
+      "why": "Neither source nor scaffold mentions the Socialists' response to the sabotage accusation, but this is a cautious inference."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The bill's supporters argue that the existing patchwork of regional rules, some more permissive than others, underscores the need for a uniform national standard.",
+      "why": "Not explicitly stated in sources but reasonably inferred from the discussion of regional vs. national law."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Opponents counter that the pace of the legislation's advance has outrun proper scrutiny of its implications.",
+      "why": "Not directly stated in sources; a narrative embellishment summarizing opposition sentiment."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Men accused of gender violence might use self-identification as women to avoid justice,\" said Laura Redondo",
+      "why": "This is presented as a direct quote from Redondo, but the source article does not contain this exact quote — it's a paraphrase from the scaffold presented as spoken words."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Moving the bill from committee to a full parliamentary debate will slow it down,\" she said",
+      "why": "Presented as a direct quote from Claveria, but the source article paraphrases her views rather than quoting these exact words."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 4,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "CLJ_010",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

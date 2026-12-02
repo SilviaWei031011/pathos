@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "prompting urgent calls for tighter regulation of battery-powered devices",
+      "why": "Source says 'vape shops' regulation, not 'battery-powered devices' broadly. Minor embellishment in scope."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Driven by the blasts and intense heat, the fire spread rapidly from the shop floor into the adjacent Forsyth building",
+      "why": "Source says fire 'spread quickly' but doesn't specifically attribute spread to 'blasts and intense heat' as causal mechanism."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The flames tore through the 175-year-old architecture",
+      "why": "Dramatic narration not directly stated in sources, though consistent with facts provided."
+    },
+    {
+      "category": "embellishment",
+      "claim": "utilizing 18 appliances and specialist vehicles to bring the inferno under control",
+      "why": "Sources say 18 appliances at the height of the blaze; 'bring the inferno under control' is added narration."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the paralysis would not be resolved quickly",
+      "why": "Editorializing language not in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "As firefighters monitor the site and investigators prepare to probe the exact cause",
+      "why": "Sources don't specifically say firefighters are 'monitoring' or investigators are 'preparing to probe'; reasonable but unsupported detail."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "cafes",
+      "why": "Source mentions 'a salon and a cafe' (singular); article pluralizes to 'cafes'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "forcing the indefinite closure of Scotland's busiest rail hub",
+      "why": "Sources say 'at least two days' not 'indefinite'; slightly exaggerated framing."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 7
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "DAA_003",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

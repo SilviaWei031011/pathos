@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "a shattered sense of security for its owners",
+      "why": "Dramatic framing not directly stated in source, though consistent with the tone of the article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "as families weigh the risks of dropping off their children in a hostile environment",
+      "why": "Source says customers were lost due to unidentified people outside; the specific reasoning about families is inferred."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "For decades, Somali Americans have established businesses, community centers, and schools across Ohio",
+      "why": "Source says refugees fled in the 1990s and mentions businesses/associations, but 'for decades' and 'across Ohio' is a slight generalization."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a sharp drop in economic activity",
+      "why": "Source mentions fewer customers and business struggles but doesn't quantify it as a 'sharp drop in economic activity.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "Columbus is home to one of the largest Somali diasporas in the United States, alongside other major hubs like Minneapolis, Minnesota",
+      "why": "Source mentions Columbus has ~60,000 Somalis and references Minneapolis, but doesn't call Columbus 'one of the largest' Somali diasporas."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The legislative move sets up a stark jurisdictional clash between the city of Columbus and Ohio state lawmakers advancing ICE-cooperation mandates",
+      "why": "Not stated in source but is a reasonable inference from the contrasting city and state legislative actions described."
+    },
+    {
+      "category": "embellishment",
+      "claim": "which offers protection from deportation and grants work authorization to individuals from countries experiencing ongoing armed conflict or environmental disasters",
+      "why": "General description of TPS not in the source article, though factually accurate; added as explanatory context."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the financial toll extended beyond the cost of cameras and alarms",
+      "why": "Source mentions new security system and lost customers but doesn't frame it as 'beyond cameras and alarms.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "while families remain wary of sending their children to schools and daycares that have been targeted by rightwing influencers",
+      "why": "Source mentions school closures due to low attendance and daycare targeting; combining these is a reasonable inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 3,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "SOC_002",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

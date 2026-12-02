@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "The NRDC's 2025 ratings awarded top grades to several brands made entirely from recycled materials and produced without chlorine bleaching",
+      "why": "The article omits the specific brand names (Aria, Green Forest, Natural Value, Trader Joe's, Whole Foods 365) and adds chlorine-free bleaching as a grading criterion for top brands, which is not stated in the source for those specific top-graded brands."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Critics, however, have argued that the pace of change has been insufficient given the scale of the industry's environmental impact",
+      "why": "No source mentions critics arguing the pace of change is insufficient. This is editorializing not supported by the scaffold or source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The tension between industry self-reporting and independent evaluation is one reason organizations like the NRDC have invested in external scorecards",
+      "why": "This framing of tension and NRDC's motivation is not stated in the source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Bamboo grows rapidly without the need for replanting and does not require the same level of pesticide use as many conventional crops",
+      "why": "Neither the scaffold nor the source article mentions bamboo's replanting or pesticide characteristics."
+    },
+    {
+      "category": "embellishment",
+      "claim": "driven in part by pandemic-era toilet paper shortages that introduced many Americans to the devices for the first time",
+      "why": "Neither the scaffold nor the source article mentions pandemic-era shortages driving bidet adoption."
+    },
+    {
+      "category": "embellishment",
+      "claim": "have long been common in parts of Europe and Asia",
+      "why": "Source mentions Europe but not Asia as a region where bidets are popular."
+    },
+    {
+      "category": "fabrication",
+      "claim": "For residents of Alexandria, Virginia, Arlington, Virginia, and other communities with relatively straightforward bathroom configurations",
+      "why": "These specific locations are completely fabricated; they appear nowhere in the source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "particularly if an electrical outlet is not already nearby",
+      "why": "The source mentions some bidets require a plumber/contractor but does not mention electrical outlet proximity."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The United States is among the world's largest consumers of toilet paper",
+      "why": "Not stated in the source materials, though plausible."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "reduces the pressure on forests that serve as critical carbon sinks and wildlife habitats",
+      "why": "Source mentions conserving wildlife and biodiversity but does not explicitly call forests 'carbon sinks'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "they are not always easy to find in mainstream retail outlets",
+      "why": "Not stated in source but a plausible inference from the discussion of sustainable brands."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Conventional chlorine bleaching can produce harmful chemical byproducts",
+      "why": "Source says chlorine 'can hurt the environment' but doesn't specifically mention 'chemical byproducts'."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 8
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 28,
+  "_meta": {
+    "article_id": "ENV_007",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

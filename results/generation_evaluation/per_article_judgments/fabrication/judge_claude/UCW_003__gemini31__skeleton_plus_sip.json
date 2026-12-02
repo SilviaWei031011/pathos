@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "ending without an agreement late Thursday night",
+      "why": "The source says talks stalled on the night of Nov. 7 but does not specify it was a Thursday. Nov. 7, 2025 is actually a Friday."
+    },
+    {
+      "category": "embellishment",
+      "claim": "just hours before fresh cross-border clashes killed four Afghan civilians",
+      "why": "The source says overnight clashes were reported Friday; the temporal proximity 'just hours before' is not stated in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The overnight violence reported Friday underscores the extreme fragility of a weeks-long ceasefire",
+      "why": "Editorializing language ('extreme fragility') not directly from source, though the fragility is implied."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Afghanistan's Taliban-led government immediately blamed Pakistan",
+      "why": "The word 'immediately' is not supported by the source; the source just says Afghanistan blamed Pakistan."
+    },
+    {
+      "category": "embellishment",
+      "claim": "As threats of a broader war mounted",
+      "why": "The source mentions threats of escalation but 'mounted' adds dramatic flavor not explicitly stated."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "in an effort to secure a lasting peace",
+      "why": "The source describes talks aimed at preventing conflict and creating a framework; 'lasting peace' is a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Pakistani negotiators accusing Kabul of refusing to crack down on the TTP",
+      "why": "Source says 'Pakistan accusing Kabul of refusing to act against the TTP'; 'crack down' is a slight embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Kabul has flatly rejected these demands",
+      "why": "'Flatly' is editorial emphasis not in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The Afghan government vehemently disputed Pakistan's account",
+      "why": "'Vehemently' is editorial emphasis not in the source; the source says Mujahid 'rejected' the claims."
+    },
+    {
+      "category": "embellishment",
+      "claim": "issued a stark ultimatum",
+      "why": "'Stark ultimatum' is editorial characterization; the source describes demands and a warning."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "adding layers of complexity to any potential security agreement",
+      "why": "Reasonable editorial inference from the source's mention of international concern about broader instability."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the reality on the ground tells a different story",
+      "why": "Editorial narration not directly from the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 9
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "UCW_003",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

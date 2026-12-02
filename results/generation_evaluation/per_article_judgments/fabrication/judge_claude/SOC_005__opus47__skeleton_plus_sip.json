@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "the tiny, 8-by-8-foot shelters",
+      "why": "Calling them 'tiny' is editorial flavor not in the source, though the size is accurate."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "That sequencing has shaped the local debate.",
+      "why": "The source doesn't explicitly say the timing of enforcement shaped the debate, but it's a plausible inference from the juxtaposition."
+    },
+    {
+      "category": "embellishment",
+      "claim": "even as the clock ticks toward cold weather",
+      "why": "Narrative flavor not directly stated in sources, though the winter unavailability is supported."
+    },
+    {
+      "category": "fabrication",
+      "claim": "50 small steel structures",
+      "why": "No source mentions the pods are made of steel. The material is not specified in any provided information."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Lansing bought the inventory at a steep discount",
+      "why": "Buying $1M pods for $640K is a discount, but 'steep' is an editorial characterization; the source doesn't use that term."
+    },
+    {
+      "category": "embellishment",
+      "claim": "That Burlington pattern — lengthening stays, sustained demand, uncertain exits — is exactly what some experts warn Lansing must avoid.",
+      "why": "This framing/narrative bridge is not explicitly stated in sources but connects supported facts editorially."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Because the city owns sizable parcels of property",
+      "why": "Source says city-owned land removes a barrier but doesn't describe the parcels as 'sizable'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"It's one option among many,\" Cook said of the pods.",
+      "why": "This is presented as a direct quote from Cook, but the source quote is different: 'just another tool in the tool bag.'"
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 3,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 25,
+  "_meta": {
+    "article_id": "SOC_005",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

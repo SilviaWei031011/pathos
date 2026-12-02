@@ -1,0 +1,28 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "A user asking for help with... a travel plan or a meal plan tied to allergies may be entering identifiable personal data",
+      "why": "The sources mention sharing details about health and location; travel plans and allergies are plausible specific examples added for narrative flavor."
+    },
+    {
+      "category": "embellishment",
+      "claim": "these tools are being folded into the invisible labor of remembering, planning, organizing and anticipating needs",
+      "why": "The sources mention 'mental load' and 'cognitive tasks'; this phrasing is a stylistic expansion of those concepts."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 0,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "SAT_010",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "Murdaugh, a former lawyer from Hampton County, was convicted in Colleton County in 2023.",
+      "why": "The source mentions his family dominated Hampton County and the clerk was from Colleton County, making it a reasonable inference the trial was held there."
+    },
+    {
+      "category": "embellishment",
+      "claim": "In criminal trials, evidence of other misconduct can be powerful, and appellate courts often examine whether such evidence was relevant...",
+      "why": "Adds general legal commentary about appellate courts and misconduct evidence that is not in the source texts."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The justices’ questions suggested they are not treating the appeal as routine.",
+      "why": "Adds narrative flavor interpreting the justices' mindset and the routine nature of the appeal."
+    },
+    {
+      "category": "embellishment",
+      "claim": "That federal sentence underscores the extraordinary collapse of a once-prominent South Carolina lawyer whose criminal cases have exposed... institutional failures.",
+      "why": "Adds dramatic narrative flavor about his collapse and institutional failures not explicitly detailed in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "CLJ_005",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

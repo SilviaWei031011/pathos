@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "sent for a CT scan intended simply to rule out concussion or skull injury",
+      "why": "The source explicitly states the CT scan was to check if she had fractured her spine, not to rule out concussion or skull injury."
+    },
+    {
+      "category": "fabrication",
+      "claim": "vorasidenib... has shown promise in slowing the progression of low-grade gliomas carrying specific genetic mutations",
+      "why": "The specific medical details about targeting genetic mutations in low-grade gliomas are external knowledge not provided in the source or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Brain Tumour Research... has long argued that... access to newer therapies is too often dictated by geography and timing",
+      "why": "The source only notes the charity's statistic on research spending; the specific argument about geography and timing is invented here."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "since the drug is likely to affect her ability to have children later",
+      "why": "A plausible deduction from the provided fact that she is undergoing fertility treatment before starting the medication."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "as the train travelled west",
+      "why": "A correct geographic deduction since the train was travelling from London to Cardiff."
+    },
+    {
+      "category": "embellishment",
+      "claim": "she expected a tired journey home",
+      "why": "Narrative flavor added to describe her state of mind after attending a music festival."
+    },
+    {
+      "category": "embellishment",
+      "claim": "If the guidance changes, thousands of patients could benefit.",
+      "why": "Narrative phrasing to emphasize the potential scale and impact of the NICE guidance change."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "HEA_008",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

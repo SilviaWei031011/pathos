@@ -1,0 +1,102 @@
+{
+  "elements": [
+    {
+      "field": "headline_event",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "date_or_period",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "primary_location",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "secondary_locations",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "core_actors",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "trigger",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "key_developments",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "institutional_responses",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "human_impact",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "unresolved",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "reporting_materials.key_entities.people",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "reporting_materials.key_entities.organizations",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "reporting_materials.key_entities.locations",
+      "classification": "used_modified",
+      "note": "Geneva is omitted."
+    },
+    {
+      "field": "reporting_materials.timeline",
+      "classification": "used_modified",
+      "note": "Oct. 7, last week, and tomorrow omitted."
+    },
+    {
+      "field": "reporting_materials.key_numbers",
+      "classification": "used_modified",
+      "note": "The number 15 for council members is omitted."
+    },
+    {
+      "field": "reporting_materials.institutional_statements",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "reporting_materials.affected_people",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "reporting_materials.expert_viewpoints",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "reporting_materials.background_facts",
+      "classification": "used_modified",
+      "note": "Specific mention of Oct. 7 attack is omitted."
+    },
+    {
+      "field": "reporting_materials.disputes_and_uncertainties",
+      "classification": "used_faithfully"
+    }
+  ],
+  "counts": {
+    "used_faithfully": 16,
+    "used_modified": 4,
+    "omitted": 0,
+    "not_applicable": 0
+  },
+  "overall_faithfulness_0_to_100": 90,
+  "_meta": {
+    "article_id": "UCW_004",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "info_usage"
+  }
+}

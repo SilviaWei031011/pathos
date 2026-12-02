@@ -1,0 +1,88 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"We have to meet this moment,\" Jawando signaled in outlining plans",
+      "why": "This quote is not found in the human source article. Jawando's actual quotes are different."
+    },
+    {
+      "category": "embellishment",
+      "claim": "signals a generational handoff at one of the more prominent funders",
+      "why": "The term 'generational handoff' is not supported by either source; no age/generation details are provided."
+    },
+    {
+      "category": "embellishment",
+      "claim": "debates over how to govern generative AI continue to intensify in Washington, state capitals and boardrooms",
+      "why": "General contextual framing not stated in the sources, though not contradicted."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Large technology companies have poured tens of billions of dollars into model development and infrastructure",
+      "why": "Not stated in sources but is widely known context consistent with the 'David and Goliath' asymmetry mentioned."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "civil society groups working on bias, labor impacts and governance have often operated on comparatively modest budgets",
+      "why": "Not explicitly stated but reasonably inferred from the sources' discussion of resource asymmetry."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The measure is among the first of its kind and is seen by advocates as a template for protecting workers in other industries",
+      "why": "The sources don't describe it as 'among the first of its kind' or as a 'template' for other industries."
+    },
+    {
+      "category": "embellishment",
+      "claim": "communities most exposed to AI's downsides — through surveillance, biased automated decision-making, or labor displacement — are often least represented",
+      "why": "Editorial framing not directly stated in the sources, though broadly consistent with their themes."
+    },
+    {
+      "category": "embellishment",
+      "claim": "philanthropy in the AI space has often moved in clusters, with lead funders setting priorities that others follow",
+      "why": "Not stated in sources; editorial characterization of philanthropic behavior."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Support for regulation is likely to draw political attention",
+      "why": "Not stated but reasonably inferred from the Anthropic retaliation context."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a dispute that has reverberated through the industry",
+      "why": "The sources don't describe the Anthropic dispute as 'reverberating through the industry.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Wilson, of the #BlackTechFutures Research Institute, has been among the voices arguing that AI literacy and community-led research must be part of any serious public-interest strategy — not an afterthought",
+      "why": "Sources mention Wilson's work on AI literacy but don't quote her making this specific argument."
+    },
+    {
+      "category": "embellishment",
+      "claim": "whose background in technology policy and coalition-building will be tested almost immediately",
+      "why": "Editorial characterization not directly stated in sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Under Kubzansky, Omidyar Network trimmed its portfolio",
+      "why": "Sources say it 'refined its focus' and 'narrowed priorities' but 'trimmed its portfolio' implies specific cuts."
+    },
+    {
+      "category": "embellishment",
+      "claim": "as federal preemption looms",
+      "why": "Sources mention Trump's executive order but don't characterize it as 'federal preemption looming.'"
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 5,
+    "embellishment": 8
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "SAT_003",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

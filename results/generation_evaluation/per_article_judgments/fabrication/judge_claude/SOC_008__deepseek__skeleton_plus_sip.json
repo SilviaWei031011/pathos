@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"These figures are a devastating reminder that child poverty in Wales is not only persistent but growing,\" said Melanie Simmonds",
+      "why": "This quote is fabricated. The actual quotes from Simmonds in the source article are different and do not include this phrasing."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Huw Thomas said the figures were \"a stark reminder of the scale of the challenge.\"",
+      "why": "Fabricated quote. The source says Thomas said the figures were \"no surprise\" and the council was \"determined to fight inequality.\""
+    },
+    {
+      "category": "fabrication",
+      "claim": "Huw Thomas emphasised that \"meaningful change will require support from both the Welsh and UK governments.\"",
+      "why": "Fabricated quote. The source says he \"added they needed help from both UK and Welsh governments\" but not in these words as a direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Ellie Harwood called the figures \"severe and unacceptable\"",
+      "why": "Fabricated direct quote. Harwood said \"the situation for children couldn't be starker\" and \"an unacceptable number\" but not \"severe and unacceptable.\""
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the £20 weekly uplift in Universal Credit, a temporary pandemic measure then under review",
+      "why": "The £20 figure and description as a temporary pandemic measure are not in the source or scaffold, though this is widely known public information."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Wales has now moved to the top of a UK-wide league table of child deprivation",
+      "why": "The 'league table' metaphor is editorial embellishment not present in the source, though the underlying fact is supported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the fear among charities is that a generation of children in Wales faces a future constrained by a poverty that existing policies have failed to prevent",
+      "why": "Narrative embellishment not directly stated in the source, though broadly consistent with the tone of charity statements."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "This surge in emergency aid occurred after the period covered by the poverty data, suggesting the pandemic's economic shocks have intensified the crisis.",
+      "why": "Reasonable inference consistent with the source's analysis that the picture is now worse, though not stated in exactly this way."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 52,
+  "_meta": {
+    "article_id": "SOC_008",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

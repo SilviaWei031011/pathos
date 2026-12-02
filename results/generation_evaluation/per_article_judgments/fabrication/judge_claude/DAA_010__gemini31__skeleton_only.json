@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "As of July 18, 2022",
+      "why": "The specific date 'July 18, 2022' is not stated in either the scaffold or the human source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "stretched emergency services to their limits",
+      "why": "Not stated in sources; editorial embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "displacing tens of thousands of residents and tourists",
+      "why": "While large numbers were evacuated, 'tens of thousands' slightly exaggerates the combined totals given (~20,500)."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The threat in Gironde became so acute that local authorities were forced to clear out regional campsites entirely.",
+      "why": "Source says guards were evacuated after tourists left; 'forced to clear out entirely' is a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a massive logistical operation",
+      "why": "Characterization not in sources; editorial embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The crisis is not confined to the European continent; it has also heavily impacted North Africa",
+      "why": "Framing language not in sources but factually consistent."
+    },
+    {
+      "category": "embellishment",
+      "claim": "an immense, transnational firefighting operation",
+      "why": "Characterization not directly stated in sources; editorial embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the crisis remains largely unresolved",
+      "why": "Reasonable summary but 'largely unresolved' is editorial framing."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a mass casualty event in its own right",
+      "why": "Characterization not in sources; editorial embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "overwhelms vulnerable populations across the peninsula",
+      "why": "Not directly stated in sources; editorial embellishment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Spanish firefighters are currently deployed across these diverse and geographically distant fronts",
+      "why": "Sources mention fires in multiple Spanish regions; deployment across them is a reasonable inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 8
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "DAA_010",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

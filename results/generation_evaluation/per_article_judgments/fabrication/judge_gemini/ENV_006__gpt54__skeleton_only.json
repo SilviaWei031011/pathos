@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "in places from Nashville, Tennessee, where the transportation department applied salt brine ahead of an expected storm",
+      "why": "Nashville, Tennessee, and its transportation department's use of salt brine are not mentioned in the source or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "works by lowering the freezing point of water",
+      "why": "The source does not explain the scientific mechanism of rock salt lowering the freezing point of water."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Forecasts, he [David Orr] said, matter.",
+      "why": "The source mentions watching forecasts but does not attribute this advice to David Orr."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Pretreatment is commonly used because it can help prevent snow and ice from bonding as strongly to pavement",
+      "why": "The source does not discuss pretreatment or its mechanism of preventing snow and ice from bonding to pavement."
+    },
+    {
+      "category": "fabrication",
+      "claim": "calcium magnesium acetate",
+      "why": "The source and scaffold specifically name 'calcium manganese acetate,' not calcium magnesium acetate."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 0,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "ENV_006",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

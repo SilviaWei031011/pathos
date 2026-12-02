@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The case also drew attention because of the brothers' stature before their arrests.",
+      "why": "General editorial narration not directly stated in sources, though implied by the context."
+    },
+    {
+      "category": "embellishment",
+      "claim": "That sentiment echoed a broader theme in the prosecution's case: that the proceedings were not simply about individual incidents, but about whether men with money and standing could continue to evade accountability.",
+      "why": "Interpretive narration not directly stated in sources, though a plausible editorial inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The answer from the Manhattan jury on Monday was no.",
+      "why": "Rhetorical flourish not directly from source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "one of the most consequential federal sex-crimes convictions involving high-profile real estate figures in New York",
+      "why": "Characterization not stated in sources; editorial superlative without direct support."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "prosecutors argued that the same aura of wealth and exclusivity that helped define their public image also helped create opportunities for abuse",
+      "why": "Reasonable inference from prosecution's described pattern, but not a direct quote or explicit claim in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Several described accepting invitations into glamorous settings only to find themselves unable to resist or fully understand what was happening.",
+      "why": "Paraphrase adds narrative color ('glamorous settings', 'fully understand') beyond exact source wording."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 5
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "CLJ_003",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

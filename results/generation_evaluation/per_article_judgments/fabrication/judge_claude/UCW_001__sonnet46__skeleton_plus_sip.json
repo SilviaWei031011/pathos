@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "What began as a publicly stated mission to prevent Tehran from acquiring nuclear weapons has, in a matter of weeks, expanded",
+      "why": "The timeframe 'in a matter of weeks' is not specified in the source materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the early attempt to use elite airborne forces to seize a key airport near Kyiv — the Kremlin's stated objectives shifted",
+      "why": "The article implies the airport seizure failure caused the shift in objectives; the source doesn't establish this causal link."
+    },
+    {
+      "category": "fabrication",
+      "claim": "failed to achieve its objective",
+      "why": "The source says the airport operation 'ended in heavy losses' but does not explicitly say it failed to achieve its objective."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Regime change is the most fraught of those objectives. History offers few examples of externally imposed regime change that produced stable, favorable outcomes",
+      "why": "This historical generalization is not in the source materials; it is editorial commentary added by the generator."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Unconditional surrender, as a concept, belongs to the vocabulary of total war between major powers — it describes outcomes achieved after years of grinding industrial-scale conflict",
+      "why": "This characterization of 'unconditional surrender' is editorial commentary not found in the source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The lesson — that elite forces capable of swift, specialized operations are not a reliable instrument for the kind of large-scale, sustained presence that securing a country's territory would require",
+      "why": "This analytical lesson is not drawn in the source materials; it is the generator's own editorial inference."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a country of far greater size, military capacity, and strategic depth",
+      "why": "Comparing Iran to Venezuela in these terms is a reasonable inference but not stated in the source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "According to reporting on the article, mocked that phrase with a literary joke — a reference to Leo Tolstoy",
+      "why": "The source says The New Yorker posted an image of Tolstoy's War and Peace with 'War' replaced; the article's phrasing is vague/awkward but not wrong."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the instinct to support one's own forces in a conflict is real, even when the strategic logic of the conflict itself is murky",
+      "why": "Editorial interpretation of McFaul's statement, plausible but not directly stated in sources."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 2,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 22,
+  "_meta": {
+    "article_id": "UCW_001",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

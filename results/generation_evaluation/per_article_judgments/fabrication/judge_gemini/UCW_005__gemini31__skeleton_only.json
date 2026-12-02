@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "Egypt and Jordan have committed to training a newly established Palestinian police force.",
+      "why": "The source mentions training police for Gaza; inferring that this refers to a newly established Palestinian police force is a plausible deduction."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the southern city of Rafah, located on the border with Egypt",
+      "why": "The geographical detail that Rafah is located on the border with Egypt is accurate world knowledge but was not provided in the source texts."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Rafah, once a primary refuge for displaced civilians",
+      "why": "The historical context of Rafah being a primary refuge for displaced civilians is accurate world knowledge but absent from the provided sources."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "UCW_005",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

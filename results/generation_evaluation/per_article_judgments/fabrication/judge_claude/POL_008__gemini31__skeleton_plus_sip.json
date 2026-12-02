@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "The only time the House of Lords faced a more severe reckoning was in the 17th century",
+      "why": "The source doesn't rank the severity of threats to the Lords; this is an editorial inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a political compromise is paving the way for a select few to remain in the chamber as life peers, sparking both quiet relief and fierce criticism",
+      "why": "\"quiet relief\" is not explicitly stated in the sources, though it is loosely implied by some peers welcoming the deal."
+    },
+    {
+      "category": "embellishment",
+      "claim": "behind closed doors, Labour and the Conservative Party have brokered a transitional deal",
+      "why": "\"behind closed doors\" is narrative embellishment; the sources don't describe the negotiations this way."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The mechanics of who will stay and who will go are currently being hammered out",
+      "why": "\"hammered out\" is colorful language not directly from the sources, though the substance is supported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For many of the 92, the transition remains a fraught and highly delicate subject",
+      "why": "\"fraught\" is editorial characterization, though sensitivity is supported by peer quotes."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "electoral reform advocates are fiercely critical of the backroom compromise",
+      "why": "Only one advocate (Dr Garland) is quoted; generalizing to plural \"advocates\" is a minor inference."
+    },
+    {
+      "category": "fabrication",
+      "claim": "He specifically cited Earl Howe as an example of a peer who could continue making significant contributions",
+      "why": "Lord Salisbury cited both Earl Howe AND Lord Strathclyde; omitting Strathclyde isn't fabrication, but attributing only Howe is incomplete. However the claim itself is accurate."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "POL_008",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

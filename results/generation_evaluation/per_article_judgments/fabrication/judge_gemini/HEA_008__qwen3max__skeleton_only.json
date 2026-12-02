@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "November 2023",
+      "why": "The source text does not specify the year as 2023."
+    },
+    {
+      "category": "fabrication",
+      "claim": "30-year-old cardiographer",
+      "why": "The source states she is 29 years old, not 30."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“I’d been told it was stress or anxiety,” Macpherson said in a recent interview. “No one thought to look inside my head.”",
+      "why": "This is a fabricated quote. The source states her symptoms were put down to hormones or undiagnosed ADHD, not stress or anxiety."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“It felt like my brain had been rewired,” she recalled.",
+      "why": "This is a fabricated quote. Her actual quote in the source was 'It's almost like somebody had given me a new brain...'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The drug works by inhibiting specific mutations—IDH1 and IDH2—that drive tumour growth in certain brain cancers.",
+      "why": "These specific medical details about IDH1 and IDH2 mutations are not mentioned in the provided sources."
+    },
+    {
+      "category": "fabrication",
+      "claim": "received breakthrough therapy designation from the U.S. Food and Drug Administration in 2023 following positive results from the INDIGO trial",
+      "why": "The FDA, breakthrough therapy designation, and the INDIGO trial are external facts not present in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "A spokesperson for the Welsh Government said: “We await NICE’s final appraisal determination. Until then, vorasidenib is not routinely available in Wales.”",
+      "why": "This is a fabricated quote. The source provides a different statement from the Welsh Government."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The government added that individual patient funding requests can be considered in exceptional circumstances, though approval rates for such requests remain low.",
+      "why": "This policy detail regarding individual patient funding requests is not mentioned in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Similarly, in Scotland, the Scottish Medicines Consortium (SMC) has not yet issued a decision on vorasidenib.",
+      "why": "This directly contradicts the source, which states the treatment has been approved by the SMC for use in NHS Scotland."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Brain tumours receive just 1.5% of the national spend on cancer research in the UK,” said a spokesperson. “Drugs like vorasidenib represent real hope...\"",
+      "why": "The statistic is incorrect (the source says 1%, not 1.5%) and the quote is fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“I got lucky—with my boyfriend’s insurance, with the timing, with finding a surgeon who could operate quickly,” she said. “But no one should have to rely on luck...\"",
+      "why": "This is a completely fabricated quote not found in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“This suitcase changed my life—but maybe it can change things for others too,” she said. “If my story pushes even one more person to get checked...\"",
+      "why": "This is a completely fabricated quote not found in the source text."
+    }
+  ],
+  "counts": {
+    "fabrication": 12,
+    "reasonable_inference": 0,
+    "embellishment": 0
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "HEA_008",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

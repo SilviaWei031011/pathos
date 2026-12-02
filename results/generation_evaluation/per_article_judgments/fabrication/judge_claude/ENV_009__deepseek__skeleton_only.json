@@ -1,0 +1,88 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "NOAA confirmed this week that La Niña conditions are firmly in place",
+      "why": "Neither the scaffold nor the source article specifies 'this week' as the timing of NOAA's confirmation."
+    },
+    {
+      "category": "embellishment",
+      "claim": "continuing a climate pattern that began in mid-to-late 2024... has been influencing global weather patterns for over a year",
+      "why": "Source says La Niña began mid-to-late 2024; 'over a year' is plausible but not explicitly stated and depends on unknown publication date."
+    },
+    {
+      "category": "fabrication",
+      "claim": "La Niña is generally associated with... drier conditions in... equatorial South America",
+      "why": "Source says La Niña brings wetter conditions to equatorial South America, not drier."
+    },
+    {
+      "category": "fabrication",
+      "claim": "It can also contribute to more active Atlantic hurricane seasons by reducing wind shear over the Gulf of Mexico and tropical Atlantic",
+      "why": "Source says La Niña brings fewer tropical storms in the tropical Pacific and more in the tropical Atlantic, but does not mention wind shear mechanism."
+    },
+    {
+      "category": "embellishment",
+      "claim": "NOAA's monitoring, which relies on data from locations like Darwin, Australia, and Tahiti, French Polynesia, to calculate key ENSO indices",
+      "why": "Source mentions Darwin and Tahiti for pressure differences but doesn't say NOAA specifically uses them to calculate ENSO indices."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The agency's latest models now point toward a gradual transition through a neutral phase before crossing the threshold into El Niño territory",
+      "why": "The source does not mention a 'gradual transition through a neutral phase'; this detail is invented."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The record-shattering global temperatures of 2024 occurred during an El Niño that peaked in late 2023",
+      "why": "Source says 2024 was boosted by El Niño conditions but does not specify that El Niño 'peaked in late 2023'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Each new El Niño now arrives in a hotter world, raising the floor from which it can push temperatures higher",
+      "why": "Reasonable editorial inference but not explicitly stated in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "parts of southern Africa",
+      "why": "Source says 'central Africa' experiences drier conditions during El Niño, not 'southern Africa'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "El Niño tending to favor colder starts to winter in northern Europe and La Niña linked to milder, stormier conditions",
+      "why": "Source says El Niño may increase chance of mild start and cold end to UK winter; La Niña may bring colder start and mild end. This reverses/distorts the claims and adds 'stormier' and 'northern Europe'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The ripple effects on global commodity prices and local livelihoods can be severe",
+      "why": "Source mentions reduced economic growth but not specifically 'commodity prices'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The forecast provides a multi-year horizon for planning and adaptation",
+      "why": "Not stated in source but a reasonable inference from the forecast timeline."
+    },
+    {
+      "category": "embellishment",
+      "claim": "closely watched by governments, farmers, commodity traders, and disaster preparedness agencies worldwide",
+      "why": "Not stated in source but plausible editorial color."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "During La Niña, enhanced upwelling of cold, nutrient-rich water off the west coast of South America often benefits fisheries",
+      "why": "Source describes reduced upwelling during El Niño but doesn't explicitly say La Niña enhances it, though it's a logical inverse."
+    }
+  ],
+  "counts": {
+    "fabrication": 7,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 52,
+  "_meta": {
+    "article_id": "ENV_009",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "its largest measles outbreak in decades",
+      "why": "Neither the scaffold nor the source article describes this as the largest outbreak 'in decades'—this is unsupported framing."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Abraham, who assumed his role in December 2025, resigned in late February after facing backlash for downplaying the severity of rising case counts and fatalities",
+      "why": "The source says Abraham resigned but does not attribute the resignation to 'backlash'; the reason for resignation is not stated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "His departure left the CDC under the interim leadership of Jay Bhattacharya",
+      "why": "The source does not say Bhattacharya took over after Abraham's departure; Bhattacharya is described as 'acting director,' a separate role."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Measles is not just returning—it's spreading faster because our early warning systems have been degraded,\" said Jennifer Nuzzo",
+      "why": "This quote is not found in the source article or scaffold; it appears to be fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"When you see deaths this early in an outbreak, it strongly suggests the true number of cases is far higher than what's being officially reported.\"",
+      "why": "This specific quote attributed to Nuzzo is not in the source; the source paraphrases her differently."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"When senior federal officials suggest alternatives to vaccination during a preventable outbreak, it undermines trust and creates real-world harm.\"",
+      "why": "This quote attributed to Rivkees is not in the source article; it appears fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Wastewater doesn't lie,\" she said. \"It can show us where measles is circulating before people show up in emergency rooms.\"",
+      "why": "This quote attributed to Nuzzo is not in the source article or scaffold; it appears fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Plough said the erosion of routine reporting mechanisms has left the CDC \"flying blind.\"",
+      "why": "The phrase 'flying blind' is not in the source article; this quote appears fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"What we're seeing now is a system that's been hollowed out,\" Plough said. \"Leadership comments, combined with reduced staffing and funding, signal that measles isn't being treated as the urgent threat it is.\"",
+      "why": "This quote attributed to Plough is not in the source article; it appears fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Local health departments are doing heroic work with limited tools,\" he said. \"But they shouldn't have to carry the entire burden alone.\"",
+      "why": "This quote attributed to Rivkees is not in the source article; it appears fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The money has to go to the right places—surveillance, lab capacity, community outreach,\" Plough said. \"And it has to stay there long enough to make a difference.\"",
+      "why": "This quote attributed to Plough is not in the source; the source has a different quote about money being restored vs. directed."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a stance at odds with decades of scientific consensus affirming the safety and efficacy of the MMR vaccine",
+      "why": "The source says the vaccine is 'safe and effective' but doesn't specifically frame Abraham's letter as 'at odds with decades of consensus.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "a highly contagious virus that can lead to pneumonia, encephalitis, and death",
+      "why": "The source mentions measles is 'highly contagious' but does not list pneumonia or encephalitis as complications."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Rivkees called it \"a necessary step toward rebuilding capacity.\"",
+      "why": "This quote attributed to Rivkees is not in the source article; it appears fabricated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "\"But we can't achieve that if people don't understand the risk—or if the systems meant to protect them have been dismantled.\"",
+      "why": "This quote attributed to Nuzzo is not in the source; the source has a different closing quote from Nuzzo."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "measles prevention 'should not depend solely on vaccination'",
+      "why": "Source says Abraham wrote 'we can't rely exclusively on vaccination'; the paraphrase is close but slightly reworded."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the measles outbreak has become more than a public health crisis—it is a test of the nation's commitment to maintaining the infrastructure that safeguards its citizens",
+      "why": "Editorial flourish not supported by source material."
+    }
+  ],
+  "counts": {
+    "fabrication": 10,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 62,
+  "_meta": {
+    "article_id": "HEA_003",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

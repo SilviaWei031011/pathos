@@ -1,0 +1,83 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The announcement in New York marks the culmination of an intensive, months-long vetting and development phase.",
+      "why": "The scaffold lists New York as primary location but the source doesn't specify where the Tuesday announcement was made."
+    },
+    {
+      "category": "embellishment",
+      "claim": "meticulously selecting nonprofit finalists from a broad pool of candidates",
+      "why": "\"Broad pool of candidates\" and \"meticulously\" are not stated in the source or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Rather than simply evaluating existing grant applications, the collaborative actively provided proposal-development support",
+      "why": "The contrast with 'simply evaluating existing grant applications' is editorial framing not in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "represents a massive mobilization of private wealth directed toward structural change",
+      "why": "Editorial characterization not found in source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "contributions from heavyweight philanthropic organizations and prominent figures in the tech and business sectors",
+      "why": "\"Heavyweight\" and \"prominent figures in the tech and business sectors\" is embellished framing."
+    },
+    {
+      "category": "embellishment",
+      "claim": "This sophisticated technological tool is intended to support and accelerate research...providing researchers with new avenues to understand cellular behavior and disease progression",
+      "why": "\"Cellular behavior and disease progression\" detail is embellished beyond what the source states."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Tiko focuses on the health and well-being of young women",
+      "why": "Source says teenage girls specifically; \"young women\" is a slight recharacterization, and \"focuses on\" is broader than stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "This shift signals a willingness among the donors to provide sustained, long-term capital to proven models rather than exclusively seeking out new grantees",
+      "why": "Editorial interpretation not directly stated in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Last Mile Health, a nonprofit organization dedicated to extending medical care to remote and underserved communities",
+      "why": "Source doesn't describe Last Mile Health as focused on 'remote and underserved communities' — it trains community health workers."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The grant will support the organization's ongoing efforts to advocate for and increase domestic health funding",
+      "why": "Source says 'coordinate and mobilize more domestic funding'; 'advocate for' is a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "As the announcement reverberates through the philanthropic sector",
+      "why": "Narrative embellishment not supported by source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "translating unprecedented financial support into tangible solutions",
+      "why": "\"Unprecedented\" is not stated in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "advance its work in computational biology and disease modeling",
+      "why": "Source mentions 'virtual model of a cell'; 'computational biology and disease modeling' is an embellished characterization."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 11
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "SOC_004",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

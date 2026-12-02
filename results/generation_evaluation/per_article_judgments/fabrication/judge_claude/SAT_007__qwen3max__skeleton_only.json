@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "June 2024",
+      "why": "No specific date of 'June 2024' is supported by the scaffold or source article."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the Square Kilometre Array (SKA) radio telescope—a multinational effort with core sites in South Africa and Australia—and the Euclid space mission led by the European Space Agency",
+      "why": "SKA and Euclid are not mentioned in the scaffold or source article as projects at risk. These are fabricated specifics."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"If you're part of a 20-year experiment and suddenly pull out or reduce your input, it doesn't just hurt your own scientists—it undermines trust with partners who rely on consistent commitment,\" Butterworth said.",
+      "why": "This quote is not in the source article. Butterworth is quoted only as calling cuts 'existentially threatening' to UK particle physics."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"This isn't just about budgets—it's about people,\" Williams said. \"These are talented scientists who trained for years to contribute to cutting-edge questions about the universe. Now they're being told there's no place for them in the UK.\"",
+      "why": "This quote is fabricated. Williams's actual quotes in the source are different ('killing the tree by removing the roots')."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Curiosity-driven science is the seed corn of future innovation,\" she said. \"You can't schedule a breakthrough.\"",
+      "why": "This quote attributed to Catherine Heymans is not in the source article. Her actual quote calls cuts 'genuinely catastrophic'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "As Prof Dougherty noted in her testimony, \"Once you step back from these projects, it's extremely difficult to step back in.\"",
+      "why": "This quote attributed to Dougherty is not in the source article. Her actual quote references 'an overabundance of ambition'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a veteran of CERN collaborations",
+      "why": "Butterworth's involvement with CERN is not described in the scaffold or source article, though it may be true in reality."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The UK government has increasingly emphasized 'strategic priorities' such as artificial intelligence, clean energy, and life sciences",
+      "why": "AI and quantum computing are mentioned as government priorities; clean energy and life sciences are not explicitly stated but are plausible."
+    },
+    {
+      "category": "embellishment",
+      "claim": "decisions about staffing, instrumentation, and data analysis must be made well in advance",
+      "why": "Reasonable context but not stated in the source or scaffold."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "its findings could influence whether the Treasury intervenes to restore funding",
+      "why": "The Treasury is not mentioned in the source; this is a plausible inference about UK government process."
+    },
+    {
+      "category": "fabrication",
+      "claim": "STFC leadership defended the cuts as necessary... as well as past commitments to projects without sufficient long-term funding. Prof Michele Dougherty... told MPs the council had been 'overcommitted'",
+      "why": "Dougherty used the phrase 'overabundance of ambition', not 'overcommitted'. The word is fabricated as a direct quote."
+    }
+  ],
+  "counts": {
+    "fabrication": 7,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 62,
+  "_meta": {
+    "article_id": "SAT_007",
+    "model": "qwen3max",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

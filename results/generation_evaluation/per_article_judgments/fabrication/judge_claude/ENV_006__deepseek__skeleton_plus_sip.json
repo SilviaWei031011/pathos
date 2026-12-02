@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "the Nashville Department of Transportation deployed trucks to apply salt brine to roadways ahead of an expected weekend storm",
+      "why": "No mention of Nashville DOT or any specific deployment event in the source article or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "a file photo from Ankeny Hardware in Portland, Oregon, from two winters prior",
+      "why": "No mention of Ankeny Hardware, Portland, Oregon, or any file photo in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Municipalities like Nashville's DOT must weigh budgets against safety and regulatory pressures",
+      "why": "Nashville DOT is not mentioned anywhere in the source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The challenge was underscored this week",
+      "why": "No specific week or timing is referenced in the source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Starting early and clearing in phases reduces the packed, icy base that requires more chemical treatment later",
+      "why": "Not explicitly stated but a reasonable inference from Tirado's advice about proactive shoveling."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Some jurisdictions use deicers treated with beet juice or other agricultural byproducts, which can enhance performance and allow for less salt use",
+      "why": "Source mentions beet juice coatings exist but doesn't specify jurisdictions using them or that they allow less salt use."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a chorus of experts from horticulture, veterinary medicine, and infrastructure management",
+      "why": "Characterizing the experts as a 'chorus' is narrative embellishment not in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "widespread adoption and cost remain hurdles",
+      "why": "Scaffold notes commercial viability is uncertain; 'hurdles' is a reasonable paraphrase."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Calcium magnesium acetate (CMA)",
+      "why": "Source says 'calcium manganese acetate,' not 'calcium magnesium acetate.' Wrong chemical name and abbreviation."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 3,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 45,
+  "_meta": {
+    "article_id": "ENV_006",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

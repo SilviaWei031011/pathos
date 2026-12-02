@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "making the two countries the largest export markets for U.S. farm products",
+      "why": "The source materials state that Mexico and Canada are \"major\" export markets, but do not claim they are the \"largest\" export markets."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "He contended that the three countries need to advance together if the United States is to remain competitive against China and the European Union.",
+      "why": "The source notes previous administrations viewed the bloc as crucial to competing with China and the EU, which the AI reasonably synthesized with Ebrard's quote."
+    },
+    {
+      "category": "embellishment",
+      "claim": "supply chains running through those borders touch nearly every sector of the American economy",
+      "why": "The source provides specific examples of affected industries but does not state that the supply chains touch nearly every sector of the economy."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "EBF_003",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

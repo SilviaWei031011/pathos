@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "In a momentous and legally unprecedented escalation... an independent counsel formally asked a Seoul court on Tuesday to impose the death penalty on former President Yoon",
+      "why": "The human source explicitly states that former president Chun Doo-hwan was sentenced to death in 1996, making this event not legally unprecedented."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Yoon shocked the nation and the international community by suddenly declaring martial law.",
+      "why": "The sources do not explicitly mention the shock of the international community, though it adds plausible narrative flavor."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the protests remained largely peaceful",
+      "why": "This is a plausible inference drawn from the source text stating that no major injuries were reported during the mass gatherings."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "CLJ_006",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

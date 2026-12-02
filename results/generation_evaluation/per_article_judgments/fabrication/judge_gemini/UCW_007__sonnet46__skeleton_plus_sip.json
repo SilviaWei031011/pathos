@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Macron called the declaration \"an important move toward ending Russia's invasion.\"",
+      "why": "The source quotes Macron saying it is a \"significant step,\" not \"an important move.\" The generated text alters the quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Zelenskyy said, \"National commitments still need ratification before implementation\"",
+      "why": "The source paraphrases Zelenskyy saying commitments need to be ratified, but does not provide this as a direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Starmer said, \"Putin is not demonstrating readiness for peace\"",
+      "why": "The source quotes Starmer saying \"Putin is not showing that he is ready for peace.\" The generated text alters the direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Kushner called the meeting \"a major milestone\"",
+      "why": "The source quotes Kushner calling the meeting \"a very, very, big milestone.\" The generated text alters the direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "participants described the meeting as the \"most consequential\" yet",
+      "why": "The source states it was the largest meeting, but does not say participants described it as the \"most consequential.\""
+    },
+    {
+      "category": "embellishment",
+      "claim": "the Trump administration has at times signaled a desire to reduce its foreign entanglements",
+      "why": "The source mentions the administration's focus shifting to Venezuela, but does not discuss a broader desire to reduce foreign entanglements."
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 0,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "UCW_007",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

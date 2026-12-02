@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": true,
+    "where": true,
+    "why": false,
+    "how": true
+  },
+  "matches_human_lead_type": true,
+  "differences_vs_human": "Generated lead omits the why (Middle East war context), doesn't mention specific mechanism ('arrival control determination'), and emphasizes the ironic juxtaposition with the football team more prominently than the human lead.",
+  "quality_0_to_100": 68,
+  "notes": "Captures core tension well but lacks critical context about Middle East motivations and specific countries. Slightly editorializes with 'sweeping' and 'exact same day' framing.",
+  "_meta": {
+    "article_id": "SOC_001",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

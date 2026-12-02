@@ -1,0 +1,103 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "the national debate has been entirely consumed by two deeply intertwined issues",
+      "why": "\"Entirely consumed\" is editorializing not supported by sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The downfall of the Cabinet was engineered by Geert Wilders, the firebrand leader",
+      "why": "\"Firebrand\" is an unsupported characterization/embellishment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "By collapsing the government over this specific issue, Wilders signaled his intent to make immigration the defining battleground of the autumn campaign.",
+      "why": "Plausible inference but not explicitly stated in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "it has immediately collided with the realities of international law",
+      "why": "Dramatic framing not directly in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the professional legal body representing the nation's legal practitioners",
+      "why": "Source says it was an \"analysis of parties' election manifestos\" by the Order, not that they \"issued a stark assessment\" as a representative body."
+    },
+    {
+      "category": "embellishment",
+      "claim": "rendering the core of Wilders' campaign platform legally untenable",
+      "why": "Editorial judgment not stated in source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "In extreme cases, people have been forced to sleep in their cars due to a lack of available shelter",
+      "why": "Source mentions sleeping in cars but doesn't characterize these as \"extreme cases\" or attribute it to \"lack of available shelter\" specifically."
+    },
+    {
+      "category": "fabrication",
+      "claim": "poor urban planning as the actual culprits",
+      "why": "Source says \"not enough houses being built\" — poor urban planning is not mentioned."
+    },
+    {
+      "category": "embellishment",
+      "claim": "meaning the direct competition for social housing is frequently overstated in populist rhetoric",
+      "why": "Editorial conclusion not stated in source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "stretching from the cosmopolitan streets of Amsterdam to smaller, regional municipalities",
+      "why": "Amsterdam is mentioned only as near Haarlem in source; no claim about its streets or reverberations there."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the Netherlands has transformed from a quiet sanctuary into a hostile political battleground",
+      "why": "Dramatic characterization not supported by source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "By redirecting public frustration over issues like the chronic lack of housing toward marginalized groups, extremist politics can gain a foothold",
+      "why": "De Jonge's actual quote is about politicizing immigration as cultural threat; this paraphrase adds housing redirection framing."
+    },
+    {
+      "category": "embellishment",
+      "claim": "his path to the Prime Minister's office is fraught with systemic obstacles",
+      "why": "Source says coalition unlikely; \"Prime Minister's office\" and \"systemic obstacles\" are embellishments."
+    },
+    {
+      "category": "fabrication",
+      "claim": "his willingness to collapse the previous government",
+      "why": "Presented as a reason parties ruled him out; source doesn't cite this as the reason parties refuse to work with him."
+    },
+    {
+      "category": "embellishment",
+      "claim": "promising swift, legally questionable border closures as a panacea for domestic woes",
+      "why": "\"Border closures\" is not the term used; Wilders pledged a halt to asylum-seekers, not border closures per se."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The Dutch parliamentary system relies entirely on consensus and coalition-building",
+      "why": "\"Entirely\" is an overstatement; source doesn't describe the system this way."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "dealing directly with the realities of community integration, youth development, and social policy on the ground",
+      "why": "Source says she works in elementary education and is a municipal rep; \"youth development\" and \"community integration\" are inferred."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 3,
+    "embellishment": 10
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 25,
+  "_meta": {
+    "article_id": "SOC_006",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

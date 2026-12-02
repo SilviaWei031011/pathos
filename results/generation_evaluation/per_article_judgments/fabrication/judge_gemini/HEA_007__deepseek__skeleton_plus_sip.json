@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "millions resolve to get healthier",
+      "why": "The source material notes that 'many' try to start new habits, but does not quantify the number as 'millions'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "friends endorsing extreme diets",
+      "why": "The source mentions friends giving advice and influencers selling serums, but does not specifically state that friends endorse extreme diets."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a simple, gentle cleansing and moisturizing regimen",
+      "why": "The source mentions simple care and skipping 'double cleansing,' but does not explicitly mention a moisturizing regimen."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "at-home microbiome test kits",
+      "why": "The source mentions microbiome testing kits but does not explicitly specify that they are 'at-home' kits, though this is a plausible inference."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "HEA_007",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

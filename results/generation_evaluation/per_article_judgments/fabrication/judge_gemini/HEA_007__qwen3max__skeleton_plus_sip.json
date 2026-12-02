@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "speaking on condition of anonymity like others due to institutional policies",
+      "why": "The source states experts were unnamed, but inventing a specific reason (institutional policies) for their anonymity is a fabrication."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The biggest mistake people make is thinking they need something new, flashy, or expensive to be healthy,” said one physician cited in the AP report",
+      "why": "This is a completely fabricated quote not present in the provided source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“You don’t need beef tallow, snail mucin, or a cabinet full of toners and essences,” one dermatologist told the AP.",
+      "why": "Fabricated quote that invents specific products (snail mucin, toners, essences) not mentioned in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The rise of “skin cycling”, multi-masking",
+      "why": "These specific skincare trends are invented and do not appear in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“You don’t need a $30-a-month app or a fancy gym membership,” said a sports medicine specialist. “Push-ups, squats, lunges, and brisk walking are free...\"",
+      "why": "Fabricated quote that invents specific details ($30-a-month app, push-ups, squats, lunges) not provided in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "just 150 minutes of moderate activity per week significantly lowers risks for heart disease, diabetes, and depression.",
+      "why": "Invented specific medical statistics and outcomes that are not supported by the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“These tools can create anxiety rather than clarity,” one internist explained. “A CGM might show your blood sugar spikes after eating a banana...”",
+      "why": "Fabricated quote that invents specific examples (eating a banana, restricting diets) not found in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“If you’re worried about a symptom, don’t Google it and spiral,” advised a primary care physician. “Write down your questions and bring them...”",
+      "why": "Fabricated quote. While the advice matches the source, the direct quote and attribution to a primary care physician are invented."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Medicine evolves, but it evolves through evidence... Fluoride prevents cavities. Hepatitis B vaccine prevents liver cancer.”",
+      "why": "Fabricated quote that invents specific medical facts (e.g., preventing liver cancer) not mentioned in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "millions of people around the world set New Year’s resolutions",
+      "why": "Adds narrative flavor about the scale of resolutions; not strictly supported but harmless."
+    },
+    {
+      "category": "embellishment",
+      "claim": "often sold in boutique clinics",
+      "why": "Adds descriptive flavor about where IV therapy is sold, which is not in the source but fits the context."
+    }
+  ],
+  "counts": {
+    "fabrication": 9,
+    "reasonable_inference": 0,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "HEA_007",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

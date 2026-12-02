@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“We’re picking it up more,” said Dr. T. Jared Bunch",
+      "why": "This is a fabricated quote not found in the provided source materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Treatment has improved,” Bunch said",
+      "why": "The generation turned a paraphrased statement from the scaffold into a direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The technology for treating A-fib has advanced markedly,” he [Epstein] said.",
+      "why": "This is a fabricated quote created by putting quotation marks around a paraphrase from the scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Amy Stahley... was one of them [who were unfamiliar with the condition beforehand].",
+      "why": "The sources do not state Stahley was unfamiliar with A-fib; as a nurse, this is highly unlikely."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“It went above 150 beats per minute,” she recalled.",
+      "why": "The generation fabricated a direct quote out of a paraphrased detail from the scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "For Moore... management has involved medications and procedures over the years",
+      "why": "The source materials do not provide details about Moore's specific medical treatments."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“It’s expected to become more common,” Bunch said",
+      "why": "This is a fabricated quote; the source states this as a general fact from experts, not a quote from Bunch."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "This rise is driven partly by an aging population",
+      "why": "The source notes the condition mostly hits older adults and cases are rising, making this a plausible inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a new front-line detective: the smartwatch",
+      "why": "Adds narrative flavor to the supported fact that smartwatches help detect the condition."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The human impact of A-fib is measured in constrained lives and constant vigilance.",
+      "why": "Narrative phrasing that summarizes the human impact without adding unsupported facts."
+    }
+  ],
+  "counts": {
+    "fabrication": 7,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "HEA_006",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

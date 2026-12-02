@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Abraham was cited for characterizing rising measles cases and some deaths in dismissive terms. In a letter to the Wall Street Journal promoted by a CDC social media post, he argued that measles prevention 'should not depend solely on vaccination.'",
+      "why": "The dismissive 'cost of doing business' quote and the WSJ letter are two separate things. The article conflates them, and the actual quote was 'can't rely exclusively on vaccination' not 'should not depend solely on vaccination'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "marking a grim milestone",
+      "why": "Editorializing language not present in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "communities are facing a resurgent, vaccine-preventable disease whose true scope may not be fully known until long after it has spread",
+      "why": "Speculative narrative flourish not directly supported by sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The outbreaks, concentrated in communities with low vaccination rates",
+      "why": "Not explicitly stated in sources, though 94% unvaccinated/unknown status makes this a reasonable inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The messaging has created major confusion",
+      "why": "Presented as a direct quote from Rivkees; the source says 'tremendous confusion to the public' — close but not exact, and scaffold says 'major confusion'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "slowing the flow of data and the government's ability to communicate about outbreaks in real time",
+      "why": "'In real time' is an inference not explicitly stated, though consistent with the described delays."
+    },
+    {
+      "category": "embellishment",
+      "claim": "This communications record stands in stark contrast to past practice",
+      "why": "Editorializing framing, though the underlying fact about past CDC practice is supported."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The three measles deaths we know about imply the true number of infections is likely much higher than the roughly 1,100 officially tracked cases,\" Nuzzo said.",
+      "why": "This is presented as a direct quote from Nuzzo, but the source article does not contain this exact quote. It paraphrases her view as a direct quotation."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"It's a relatively inexpensive way to fill information gaps,\" she noted",
+      "why": "Presented as a direct quote from Nuzzo but this exact phrasing appears only in the scaffold summary, not as an actual quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Herd immunity is what ends measles transmission,\" she said. \"If vaccination rates do not improve, the virus will continue to find susceptible individuals.\"",
+      "why": "The second sentence is fabricated as a direct quote. Source says 'the only thing that ends this is immunity' — the 'find susceptible individuals' phrasing is invented."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The cuts to core CDC staffing have badly damaged routine reporting on illness and death,\" Plough added.",
+      "why": "Presented as a direct quote from Plough, but this exact phrasing comes from the scaffold paraphrase, not from an actual quote in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"The administration has sought other ways to pull money from state and local health departments since Congress replenished the CDC's funding package,\" Plough said.",
+      "why": "Presented as a direct quote but this exact phrasing is from the scaffold, not the source article's actual quotes."
+    }
+  ],
+  "counts": {
+    "fabrication": 6,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 42,
+  "_meta": {
+    "article_id": "HEA_003",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "source_quotes": [
+    {
+      "quote": "anti-state activities",
+      "handling": "altered",
+      "note": "Changed to 'anti-state conduct' inside quotation marks."
+    },
+    {
+      "quote": "a self-coup",
+      "handling": "converted_indirect",
+      "note": "Integrated into the text without quotation marks."
+    },
+    {
+      "quote": "frenzied",
+      "handling": "omitted",
+      "note": "The word was completely omitted from the generated text."
+    },
+    {
+      "quote": "manipulation",
+      "handling": "altered",
+      "note": "Combined and changed to 'distorted and manipulative manner' inside quotes."
+    },
+    {
+      "quote": "distortion",
+      "handling": "altered",
+      "note": "Combined and changed to 'distorted and manipulative manner' inside quotes."
+    },
+    {
+      "quote": "excessive",
+      "handling": "omitted",
+      "note": "The specific quoted word was omitted from the generated text."
+    }
+  ],
+  "invented_quotes": [
+    {
+      "quote": "anti-state conduct",
+      "why_flagged": "Altered from the original source quote 'anti-state activities'."
+    },
+    {
+      "quote": "distorted and manipulative manner",
+      "why_flagged": "Altered and combined from the original source quotes 'manipulation' and 'distortion'."
+    }
+  ],
+  "counts": {
+    "preserved_direct": 0,
+    "converted_indirect": 1,
+    "omitted": 2,
+    "altered": 3,
+    "invented": 2
+  },
+  "_meta": {
+    "article_id": "CLJ_006",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "quotation"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "stating its purpose was to retaliate against the UAE for its perceived cooperation with Israeli security operations",
+      "why": "The source says IRGC stated purpose was 'to identify the role of these centres in supporting the enemy's military and intelligence activities', not specifically retaliation for Israeli cooperation."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The UAE has recently normalized diplomatic relations with Israel as part of the Abraham Accords",
+      "why": "Neither the scaffold nor the source article mentions the Abraham Accords or UAE-Israel normalization as context for the attack."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The IRGC has previously launched missile and drone attacks against UAE targets it alleges are linked to Israel",
+      "why": "No prior IRGC attacks on UAE targets are mentioned in the source or scaffold. This is invented context."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Bahrain, home to a major U.S. naval base",
+      "why": "While factually true in real life, this detail is not in the source article or scaffold and is introduced as contextual framing."
+    },
+    {
+      "category": "fabrication",
+      "claim": "popular apps like Careem or Uber",
+      "why": "Neither Careem nor Uber are mentioned in the source article or scaffold. These are fabricated specific examples."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a scenario known as a 'region failure'",
+      "why": "The term 'region failure' is not used in the source or scaffold; this is added technical jargon."
+    },
+    {
+      "category": "embellishment",
+      "claim": "these often-vast, window-filled facilities",
+      "why": "Data centres being 'window-filled' is not mentioned in the source and is likely inaccurate (most data centres have few windows)."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Iran has been accused of waging persistent cyberattacks against regional rivals, targeting government websites, banks, and industrial control systems",
+      "why": "The source mentions Iranian cyber operations as a risk but does not describe past cyberattacks on banks, government websites, or industrial control systems."
+    },
+    {
+      "category": "fabrication",
+      "claim": "its development and proliferation of cheap, effective drone technology to proxies in Yemen and Iraq has posed a constant low-altitude threat to airports, oil facilities, and military installations",
+      "why": "Yemen, Iraq proxies, airports, oil facilities are not mentioned in the source or scaffold."
+    },
+    {
+      "category": "embellishment",
+      "claim": "hosting everything from streaming services and corporate websites to essential government functions and stock exchanges",
+      "why": "The source does not describe AWS's client base in this detail."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Amazon advised its corporate and government clients to 'move or secure their data away from the region'",
+      "why": "Source says 'advised its clients to secure their data away from the region'; adding 'corporate and government' and 'move' is a slight expansion."
+    },
+    {
+      "category": "embellishment",
+      "claim": "brazen escalation of regional cyber-physical conflict",
+      "why": "Editorializing language not present in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "pitting billion-dollar infrastructures against thousand-dollar threats",
+      "why": "Cost framing not in the source article."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the operation served a dual purpose: as a punitive measure against the UAE and a dramatic proof-of-concept to deter Gulf nations from further deepening security ties with Israel and the United States",
+      "why": "Source discusses deterrence of investment but does not frame it as dual-purpose punitive/proof-of-concept re Israel ties."
+    }
+  ],
+  "counts": {
+    "fabrication": 7,
+    "reasonable_inference": 2,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 52,
+  "_meta": {
+    "article_id": "SAT_001",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

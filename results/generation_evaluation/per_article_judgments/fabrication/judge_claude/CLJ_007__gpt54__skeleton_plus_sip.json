@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "opening a closely watched case that tests how far prosecutors can go in holding a parent criminally responsible for a child's school attack",
+      "why": "The characterization as 'closely watched' and 'tests how far prosecutors can go' is editorial framing not in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "one of the deadliest school shootings in Georgia in recent years",
+      "why": "Neither the scaffold nor the source article characterizes it as 'one of the deadliest school shootings in Georgia in recent years.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "That evidence is likely to be central as jurors weigh whether the father recognized a serious risk",
+      "why": "Reasonable editorial inference about trial strategy, not stated in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The case will revisit, in courtroom detail, the evidence investigators have already outlined",
+      "why": "Narrative framing about what the trial will do; not stated in source but not contradicted."
+    },
+    {
+      "category": "embellishment",
+      "claim": "an unsettled national legal question: when a child carries out a mass shooting, under what circumstances can a parent be held criminally accountable too",
+      "why": "Editorial characterization as 'unsettled national legal question' is not in the source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "That makes jury selection especially significant, because the panel will be asked to consider not only the horror of the school shooting itself but also a broader question of foreseeability",
+      "why": "Analytical framing about jury selection significance; reasonable inference but not stated in source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the killings reverberated across the community",
+      "why": "Narrative embellishment; source says the shooting 'had an impact on the community' but 'reverberated' adds color."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "an increasingly prominent legal strategy: prosecuting parents after children are accused of mass violence",
+      "why": "Source describes it as uncommon but doesn't explicitly call it 'increasingly prominent.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "drew intense public attention across northeast Georgia",
+      "why": "Source mentions publicity concerns but doesn't specifically say 'intense public attention across northeast Georgia.'"
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 6
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "CLJ_007",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

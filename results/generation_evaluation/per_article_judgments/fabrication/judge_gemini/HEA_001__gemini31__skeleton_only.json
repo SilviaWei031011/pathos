@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The threat of losing access to federal healthcare dollars—a financial lifeline for modern medical institutions—has prompted swift compliance",
+      "why": "The source notes clinics ended programs due to the payment block, but describing federal dollars as a 'financial lifeline' is added narrative flavor."
+    },
+    {
+      "category": "embellishment",
+      "claim": "items that advocates and medical professionals consider standard components of social transition and basic psychological well-being",
+      "why": "The source mentions the removal of gender-aligned clothing and toiletries but does not explicitly describe them with this specific psychological terminology."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The international body maintains that conflating the biological attributes of sex with the socially constructed roles of gender misrepresents both medical science and human sociology.",
+      "why": "The source notes the WHO warns against conflating gender with sex, but does not explicitly mention 'socially constructed roles' or 'human sociology'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Because medical coding and billing systems are deeply intertwined, broad federal bans on specific hormone treatments or procedures can inadvertently flag and block other essential care.",
+      "why": "The source states cisgender men had trouble getting breast cancer treatment due to the rules, but does not explicitly attribute this to coding/billing systems."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "HEA_001",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "arguing it was essential to presenting the prosecution's theory of motive",
+      "why": "Waters said it was critical to the 'big picture' but the specific phrase 'theory of motive' is a reasonable paraphrase of the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The murders of Maggie and Paul Murdaugh initially presented a complex puzzle for investigators",
+      "why": "The source does not describe the case as a 'complex puzzle'; this is narrative embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "That alibi was ultimately dismantled by a video recovered from Paul Murdaugh's phone",
+      "why": "The word 'dismantled' is editorial flavor; the source says the story 'went unchallenged until investigators cracked the passcode.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "They argued that the sheer volume of financial evidence was improperly used to overcome these evidentiary gaps",
+      "why": "The defense argued both points separately; linking them as 'overcoming evidentiary gaps' is a plausible inference."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Hill improperly influenced jurors during the trial by directing them to closely scrutinize Murdaugh's body language and testimony",
+      "why": "The source says a juror reported Hill urged jurors to watch body language/testimony; the article attributes this to the defense team's claim, not a juror."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Waters also vigorously defended the admission of the financial-crime evidence",
+      "why": "'Vigorously' is an editorial characterization but reasonably inferred from the source's description of Waters' arguments."
+    },
+    {
+      "category": "embellishment",
+      "claim": "placing Murdaugh at the scene shortly before the murders and undermining his earlier account",
+      "why": "The source implies this but the explicit phrase 'placing Murdaugh at the scene' is an editorial addition."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 3,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "CLJ_005",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

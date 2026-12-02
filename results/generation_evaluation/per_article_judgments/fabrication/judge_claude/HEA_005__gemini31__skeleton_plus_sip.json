@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "debilitating side effects",
+      "why": "The source says 'side effects' without characterizing them as 'debilitating'; this adds unsupported severity."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "This includes individuals with inherited genes that cause dangerously elevated levels, who are genetically predisposed to high cholesterol",
+      "why": "The scaffold mentions people with inherited high cholesterol genes as affected, but doesn't explicitly say they are in the current trials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The prospect of a permanent intervention has resonated strongly with patients",
+      "why": "The source mentions patient interest via Laffin's comments but 'resonated strongly' is editorial embellishment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the precise population currently serving as the testing ground for these novel CRISPR therapies",
+      "why": "Linking very-high-risk cholesterol patients to the AHA's 70-or-lower LDL target group is a plausible inference, not explicitly stated."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "HEA_005",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

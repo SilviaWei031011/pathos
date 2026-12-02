@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The session offered a window into how vaccine skepticism has moved from the political margins into a congressional forum",
+      "why": "Editorial framing/narration not directly stated in source materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The subcommittee heard no testimony from anyone who had reviewed them",
+      "why": "Not explicitly stated in source but reasonably inferred from the fact that sensitivity analyses are not public and authors didn't testify."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The subcommittee did not address the parallel: the unpublished American study...has released no data at all",
+      "why": "Source notes both data issues but doesn't explicitly say the subcommittee failed to address the parallel."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a line of questioning that underscored the distance between the hearing's most extreme claims and mainstream scientific and public health consensus",
+      "why": "Editorial characterization not directly stated in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "What the hearing did make visible was the machinery by which an unpublished, unverified document...can be treated as meaningful scientific evidence",
+      "why": "Editorial/analytical framing not present in source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Neither response is likely to settle a debate that, as the measles figures suggest, carries real consequences for public health",
+      "why": "Editorial conclusion not stated in source materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Rogers told the subcommittee that vaccination represents one of the greatest crimes in history",
+      "why": "Source says Rogers said 'one of the greatest crimes in human history' — minor but the word 'human' is dropped; however the scaffold also omits it. Borderline."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a resurgence tied to declining vaccine uptake in parts of the country",
+      "why": "Source implies this connection but doesn't explicitly call the 35 outbreaks a 'resurgence tied to' declining uptake in one sentence."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The witnesses who promoted the study's significance could not produce it",
+      "why": "Reasonable summary but phrased more dramatically than source; source says study is not publicly available."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The truncation was significant",
+      "why": "Analytical judgment not explicitly in source, though strongly implied."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 4,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 5,
+  "_meta": {
+    "article_id": "HEA_002",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

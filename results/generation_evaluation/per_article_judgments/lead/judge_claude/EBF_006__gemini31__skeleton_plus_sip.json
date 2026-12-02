@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": false,
+    "where": true,
+    "why": true,
+    "how": true
+  },
+  "matches_human_lead_type": true,
+  "differences_vs_human": "Generated lead adds specific details (Strait of Hormuz closure, U.S./Israeli strikes) and a dateline; human lead is broader, listing more downstream effects (food shortages, Pakistan, Fed). Both convey economic damage from Iran conflict.",
+  "quality_0_to_100": 72,
+  "notes": "Solid hard lead capturing key facts, but adds specifics (Strait closure, strikes) that may overstate or assume details not in the article's framing.",
+  "_meta": {
+    "article_id": "EBF_006",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

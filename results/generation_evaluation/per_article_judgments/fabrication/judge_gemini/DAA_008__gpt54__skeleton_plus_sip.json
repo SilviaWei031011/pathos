@@ -1,0 +1,28 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "with communications patchy and conditions still unstable",
+      "why": "Inferred from the fact that climbers were cut off, had no power, and were relying on sporadic tweets, texts, and brief calls."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Even where satellite messages and brief phone calls got through, many accounts pointed to confusion over who had survived...",
+      "why": "Adds narrative flavor about the types of communication and general confusion, which is plausible but not explicitly detailed in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "DAA_008",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

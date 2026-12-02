@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“We want Afghanistan to hand over TTP members and leaders to Pakistan, or prevent them from using Afghan soil for attacks against us,”",
+      "why": "The generation turns an indirect paraphrase from the source text into a fabricated direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Trump said he intended to “resolve it quickly.”",
+      "why": "The source only puts \"very quickly\" in direct quotes; the generation alters the quote to \"resolve it quickly.\""
+    },
+    {
+      "category": "embellishment",
+      "claim": "The United States spent \"two decades\" fighting the Afghan Taliban.",
+      "why": "The source notes the U.S. fought the Taliban but does not specify the \"two decades\" timeframe."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Pakistani and Afghan troops remain deployed in strength.",
+      "why": "The source does not detail the current deployment status or strength of troops on the border."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Pakistan and the Afghan Taliban are \"former allies\" who now find their guns pointed at each other.",
+      "why": "The source does not mention a past alliance between Pakistan and the Afghan Taliban."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 0,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "UCW_003",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

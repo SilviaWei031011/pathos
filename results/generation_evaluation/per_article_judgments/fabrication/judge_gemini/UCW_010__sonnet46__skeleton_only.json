@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "a formation of roughly 15,000 to 20,000 troops",
+      "why": "The source states that two divisions are typically around 40,000 troops, making 15,000 to 20,000 a logical deduction for a single division."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Recruitment has struggled in a tight labour market",
+      "why": "The source mentions troop shortages and the need for more reservists, but does not attribute the recruitment struggles to a 'tight labour market'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "constitutionally enshrined debt restrictions — the so-called Schuldenbremse",
+      "why": "The source mentions 'tight restrictions on debt', but adding that they are 'constitutionally enshrined' and calling them the 'Schuldenbremse' is external context."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Kiesewetter, who has been one of the most vocal advocates for stronger German military engagement, has consistently argued...",
+      "why": "The source quotes Kiesewetter's warning about casualty rates, but does not detail his background as a consistent, vocal advocate for military engagement."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "UCW_010",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

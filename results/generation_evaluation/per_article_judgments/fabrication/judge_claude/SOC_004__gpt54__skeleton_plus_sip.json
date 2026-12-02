@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "In San Jose, where the model has already secured significant public funding, Destination: Home has argued for prevention as a more effective response than waiting until households become homeless.",
+      "why": "The source says the approach 'has won significant public funding' but doesn't explicitly say they argued prevention is 'more effective than waiting.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "the announcement also highlights a central tension in big philanthropy: the appeal of large commitments is clearest when they can unlock action that would otherwise take years to finance, but the impact often depends on how well organizations translate those commitments into durable systems",
+      "why": "Editorial commentary/analysis not present in the source material, though not contradicted by it."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For donors, the collaborative offers a way to share diligence while still making independent decisions.",
+      "why": "Analytical framing not directly stated in source, though consistent with described process."
+    },
+    {
+      "category": "embellishment",
+      "claim": "communities depending on overstretched health systems",
+      "why": "The word 'overstretched' is not used in the source; it's an embellishment of the described situation."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "SOC_004",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

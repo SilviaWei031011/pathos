@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "a season of expensive, ideological and at times bitter intraparty fights",
+      "why": "Characterization not directly stated in sources, though consistent with described clashes and spending."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a Senate seat that had not been seriously in play for either party in recent cycles",
+      "why": "Not explicitly stated but reasonably inferred from Illinois being a Democratic stronghold and Kirk's loss a decade ago."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the departures of Kelly, Krishnamoorthi, Schakowsky, Danny Davis and Jesus Garcia created an unusually large number of open House races",
+      "why": "Supported by the facts but the characterization as 'unusually large' is an inference, though reasonable given five open seats."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For voters, Tuesday's primaries determined the shape of that fall ballot. For Illinois Democrats, they also clarified which version of the party will carry its banner into November",
+      "why": "Narrative framing not directly from sources but not contradicted either."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 5,
+  "_meta": {
+    "article_id": "POL_005",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

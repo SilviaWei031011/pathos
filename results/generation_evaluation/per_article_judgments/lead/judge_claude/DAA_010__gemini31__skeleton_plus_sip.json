@@ -1,0 +1,22 @@
+{
+  "lead_type": "soft",
+  "five_w_one_h": {
+    "who": false,
+    "what": true,
+    "when": true,
+    "where": true,
+    "why": true,
+    "how": true
+  },
+  "matches_human_lead_type": false,
+  "differences_vs_human": "Generated lead is broader and softer, focusing on the heatwave context rather than the specific France evacuation figure. It mentions 1,000+ deaths (heatwave) and Morocco, adding details not in the human lead. Lacks the specific 16,000 evacuees figure.",
+  "quality_0_to_100": 52,
+  "notes": "Too broad and editorialized. Mixes heatwave deaths with wildfire story. Lacks the specific hard-news hook of 16,000 evacuations in France.",
+  "_meta": {
+    "article_id": "DAA_010",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

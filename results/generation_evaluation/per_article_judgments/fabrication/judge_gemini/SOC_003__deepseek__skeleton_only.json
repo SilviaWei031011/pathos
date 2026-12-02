@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "deadliest U.S. wildfire in over a century",
+      "why": "External fact added for flavor, not present in the provided source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We’re all just waiting,” said Kukui Keahi... “The uncertainty is its own kind of trauma.”",
+      "why": "The quote is completely invented; the source provides different quotes for Keahi."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "pace of rebuilding hampered by debris removal, insurance complexities, and infrastructure challenges",
+      "why": "Plausible reasons for slow rebuilding that a careful editor might allow, though not explicitly detailed in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The housing inventory simply isn’t there,” said James Barros... “People cannot return home because their homes do not yet exist.”",
+      "why": "The quote is entirely fabricated; Barros did not say this in the source text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "190 families living in modular units at sites like the Kilohana complex... and the Ka La’i Ola community",
+      "why": "Conflates FEMA's 190 modular households with Ka La'i Ola, which is a separate state-philanthropic project not facing the FEMA deadline."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The fear is that we will see a spike in homelessness and that more local families will be pushed to leave the island entirely,” said Nicole Huguenin",
+      "why": "The quote is fabricated. The source has a different quote from Huguenin about the rental market."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“FEMA is working closely with the state and county to determine the best path forward... promoting resilience and recovery,” said... Daniel Llargues.",
+      "why": "The quote is fabricated. The source only quotes Llargues saying the request is 'currently under review.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "“We are working collaboratively with the state and our federal partners and remain hopeful for a positive decision,” said... Laksmi Abraham.",
+      "why": "The quote is fabricated, altering the source's paraphrase/partial quote into a new direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "manages 88 modular homes at Ka La’i Ola",
+      "why": "The source states Ka La'i Ola is a community of 450 modular units, not 88."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Our role is to bridge the gap, but the gap is a chasm if this federal support disappears,” said Kimo Carvalho... “Uprooting people again would be devastating.”",
+      "why": "The quote is completely fabricated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "She [Kukui Keahi] lives in one of the modular units",
+      "why": "The source explicitly states Keahi 'rents an apartment through FEMA,' not a modular unit."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“This isn’t just about aid; it’s about time,” she said. “Time to heal, time to plan, time to rebuild a life... It’s another disaster.”",
+      "why": "The quote is completely fabricated."
+    }
+  ],
+  "counts": {
+    "fabrication": 10,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 85,
+  "_meta": {
+    "article_id": "SOC_003",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

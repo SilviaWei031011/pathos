@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Among those present were Lucy White... and Steve Laws",
+      "why": "The source materials state that Steve Laws backed Lowe on social media, but they do not state that he was present at the event."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Duncan Bannatyne and the actor John Cleese also signaled their approval of Lowe’s new initiative online.",
+      "why": "The sources state they signaled approval but do not specify it was 'online', though this is a highly plausible inference given the context of social media."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the anti-immigration populist vote is now facing a concerted, well-funded campaign of division",
+      "why": "Describing the campaign as 'well-funded' is a reasonable editorial characterization based on the £700,000 raised by Advance UK."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 0
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 25,
+  "_meta": {
+    "article_id": "POL_004",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

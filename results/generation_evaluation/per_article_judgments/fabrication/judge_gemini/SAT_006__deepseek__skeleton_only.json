@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "diVine, a forthcoming short-form video app founded by Jack Dorsey",
+      "why": "The source states diVine is a reboot of Vine (which was founded by Dorsey), not that Dorsey founded diVine itself."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Pinterest's tuner allows users to reduce AI-generated content in their home feeds and search results.",
+      "why": "The source and scaffold only mention adjusting AI content in users' feeds, not in search results."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Fraudulent streams on Deezer is a practice that devalues the work of human musicians and complicates royalty distributions.",
+      "why": "The source mentions fraudulent streams for money, but does not explicitly discuss devaluing human musicians or complicating royalty distributions."
+    },
+    {
+      "category": "embellishment",
+      "claim": "AI content is clogging feeds with synthetic faces, robotic voices, and uncanny art.",
+      "why": "The source mentions cartoonish videos, creepy images, and synthetic tunes; this is a stylistic narration of the same idea."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "SAT_006",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

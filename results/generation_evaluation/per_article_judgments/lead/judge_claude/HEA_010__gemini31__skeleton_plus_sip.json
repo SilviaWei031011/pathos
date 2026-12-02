@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": false,
+    "where": true,
+    "why": false,
+    "how": true
+  },
+  "matches_human_lead_type": true,
+  "differences_vs_human": "Generated lead omits the health secretary's defense of UKHSA response; adds detail about preventive antibiotics rollout. Does not mention parents/students as accusers. Slightly more dramatic tone.",
+  "quality_0_to_100": 72,
+  "notes": "Solid lead covering key facts but misses the political dimension (health secretary's defense) and specific accusers (parents/students).",
+  "_meta": {
+    "article_id": "HEA_010",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

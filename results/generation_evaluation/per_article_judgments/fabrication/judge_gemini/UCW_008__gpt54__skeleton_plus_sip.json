@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "Fars News Agency, a semi-official outlet",
+      "why": "The source text explicitly identifies Fars as a 'hardline' news agency and Mehr as the 'semi-official' one; the generation mixed up these labels."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The report was not independently confirmed in the materials provided",
+      "why": "The phrase 'in the materials provided' breaks the fourth wall by referencing the AI's prompt, which is an artifact and inappropriate for a news article."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Some said the security presence has altered daily behavior, from how they travel to how they dress in public.",
+      "why": "The text notes a woman changed her dress and a man was anxious in a taxi, making altered travel behavior a plausible deduction."
+    },
+    {
+      "category": "embellishment",
+      "claim": "For ordinary residents, the result is a city under layered pressure.",
+      "why": "This is a stylistic, narrative summary of the situation that adds flavor without contradicting the provided facts."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "UCW_008",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "according to the reporting materials",
+      "why": "Self-referential framing ('according to the reporting materials') is an editorial device not in the source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "At the time, that appeared to many as a speculative warning",
+      "why": "The source says Lehdonvirta suspected 'no one actually believed' it, but 'appeared to many as speculative' is an embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Facilities once marketed mainly in terms of power costs, land, cooling and connectivity are now also being discussed in terms of air defence, strategic deterrence and wartime resilience",
+      "why": "'Land' and 'cooling' are not mentioned in the source as marketing factors; 'strategic deterrence' and 'wartime resilience' are added framing."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "For now, there has been no reported strike on those cables",
+      "why": "Not explicitly stated in source, but reasonably inferred from the absence of any such report in the materials."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Additional physical security requirements would likely add further complexity to projects",
+      "why": "Plausible inference from expert comments about missile defence costs, but not directly stated in source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the outage was not a technical inconvenience but a broad interruption to everyday life",
+      "why": "Characterization/framing not directly in the source, though consistent with the described impact."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the challenge after Sunday's strikes is not only to restore services but to reassure customers, investors and partners that its digital future can be protected",
+      "why": "Narrative summary/editorializing not directly stated in source, though broadly consistent with expert quotes."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 5
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "SAT_001",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

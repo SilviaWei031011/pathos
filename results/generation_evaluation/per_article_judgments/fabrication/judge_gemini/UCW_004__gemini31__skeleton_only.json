@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "seeking to solidify an international consensus ahead of the Washington talks",
+      "why": "The source states Arab and Islamic countries requested the meeting before heading to Washington, but does not explicitly state their motive was to solidify consensus."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a tenuous but holding ceasefire in Gaza",
+      "why": "The source mentions the ceasefire took effect Oct. 10, but describing it as 'tenuous but holding' adds narrative flavor not explicitly in the text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the international community remains divided on the exact mechanisms of peace but largely united on the urgency of the moment",
+      "why": "This is a concluding narrative summary that adds flavor about the international community's general stance, which is not directly stated in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 0,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "UCW_004",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

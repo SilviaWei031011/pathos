@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "a roughly 21-mile-wide chokepoint between Iran and the Arabian Peninsula",
+      "why": "Adds specific geographic details (21-mile width, Arabian Peninsula) that are not provided in the source text or scaffold."
+    },
+    {
+      "category": "fabrication",
+      "claim": "liquefied natural gas piped from Qatar",
+      "why": "The source mentions LNG from Qatar, but claims it is 'piped,' which is factually incorrect (LNG is shipped via vessels) and absent from the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "wrestling inflation down from multi-decade highs",
+      "why": "Adds historical context about inflation being at multi-decade highs, which is not mentioned in the provided text."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 0,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 25,
+  "_meta": {
+    "article_id": "EBF_006",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

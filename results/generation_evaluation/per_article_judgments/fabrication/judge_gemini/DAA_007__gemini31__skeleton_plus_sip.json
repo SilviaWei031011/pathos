@@ -1,0 +1,28 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"We will move quickly to locations where there is still a realistic chance of finding survivors and continue until those prospects are gone,\" Crook said.",
+      "why": "The generation turned a paraphrase from the scaffold into a direct quote, altering the exact words Crook used in the original source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "There was profound relief for the family of 34-year-old Brian Hickebottom...",
+      "why": "The emotional state of 'profound relief' is added flavor; while highly plausible, it is not explicitly stated in the source material."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 0,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "DAA_007",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

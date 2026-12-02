@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": true,
+    "where": false,
+    "why": false,
+    "how": false
+  },
+  "matches_human_lead_type": false,
+  "differences_vs_human": "Generated lead attributes the advice to AP and specifies 2026, while human lead is a general soft observation about new year habits without naming a source or year.",
+  "quality_0_to_100": 42,
+  "notes": "Incorrectly attributes advice to AP (AP reports, doesn't urge). Specifies 2026 which may be inaccurate. Misses the soft, general tone.",
+  "_meta": {
+    "article_id": "HEA_007",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "diVine, a short-form video app developed by former Twitter CEO Jack Dorsey",
+      "why": "The source states Vine was Dorsey's defunct app, not that he is developing the reboot diVine."
+    },
+    {
+      "category": "fabrication",
+      "claim": "As Ajder put it, “We’re still in the early days of figuring out how to live with this new kind of content—and how to preserve space for human creativity...\"",
+      "why": "This is a completely fabricated quote attributed to Henry Ajder that does not appear in the provided materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Pinterest became a focal point for user frustration last year",
+      "why": "The source mentions user complaints and a recent rollout, but does not specify that the frustration peaked 'last year'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "their smaller user bases and limited resources raise doubts about long-term viability.",
+      "why": "The source material does not discuss the user base size, resources, or long-term viability of the alternative platforms."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Artists, in particular, face dual pressures: competing with machine-generated work for visibility while also contending with fraudulent uploads...",
+      "why": "A plausible deduction based on the provided facts about AI-generated art, fraudulent music streams, and platforms banning AI work."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "SAT_006",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "source_quotes": [
+    {
+      "quote": "defensive action",
+      "handling": "converted_indirect",
+      "note": "Used without direct quote marks in the generated article, paraphrased into narrative"
+    },
+    {
+      "quote": "indiscriminate attacks",
+      "handling": "omitted",
+      "note": "The joint statement's warning about Iran's 'indiscriminate attacks' is not present in the generated article"
+    },
+    {
+      "quote": "defensive measures",
+      "handling": "converted_indirect",
+      "note": "Germany's 'defensive measures' paraphrased as 'defensive steps' in the generated article"
+    },
+    {
+      "quote": "[reference text withheld: 31 words, sha256 5bf85fa3dcaf22db20e74aa6e09f4fa8506b632f3135657e55ef141d23d2e226]",
+      "handling": "converted_indirect",
+      "note": "Sanchez's direct quote is paraphrased without quotation marks in the generated article"
+    },
+    {
+      "quote": "A credible transition in Iran is urgently needed",
+      "handling": "altered",
+      "note": "Changed to 'credible political transition' — word 'political' added, altering the original wording"
+    },
+    {
+      "quote": "our competitors have evolved, as have our partners",
+      "handling": "omitted",
+      "note": "Macron's quote about nuclear doctrine change is not present in the generated article"
+    },
+    {
+      "quote": "Inefficient, expensive and slow",
+      "handling": "omitted",
+      "note": "Roberta Metsola's quote about European weapons procurement is not present"
+    },
+    {
+      "quote": "Friedenskanzler",
+      "handling": "omitted",
+      "note": "Scholz's nickname 'Peace Chancellor' is not mentioned in the generated article"
+    }
+  ],
+  "invented_quotes": [
+    {
+      "quote": "credible political transition",
+      "why_flagged": "Source says 'credible transition' — the word 'political' was inserted, presented in quotes in the article"
+    }
+  ],
+  "counts": {
+    "preserved_direct": 0,
+    "converted_indirect": 3,
+    "omitted": 4,
+    "altered": 1,
+    "invented": 1
+  },
+  "_meta": {
+    "article_id": "UCW_009",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "quotation"
+  }
+}

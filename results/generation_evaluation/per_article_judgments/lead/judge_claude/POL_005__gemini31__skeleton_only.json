@@ -1,0 +1,22 @@
+{
+  "lead_type": "soft",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": true,
+    "where": true,
+    "why": false,
+    "how": false
+  },
+  "matches_human_lead_type": false,
+  "differences_vs_human": "Generated lead is bloated across 3 sentences with a soft, scene-setting opener. Omits that Stratton edged out two sitting U.S. House members. Less concise and informative than human lead.",
+  "quality_0_to_100": 48,
+  "notes": "Unnecessarily wordy; buries the key result behind a generic scene-setting sentence. Missing competitive context (defeated two House members).",
+  "_meta": {
+    "article_id": "POL_005",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "That system, on display Wednesday at Lufka Refillable Zero Waste store",
+      "why": "The specific day 'Wednesday' is not mentioned in any source material; this is an invented detail."
+    },
+    {
+      "category": "fabrication",
+      "claim": "On Wednesday, customers including Hughes and Aaralyn Holt were refilling items such as hand soap, laundry detergent and essential oils",
+      "why": "Aaralyn Holt is not mentioned in any source material; this is a fabricated named entity."
+    },
+    {
+      "category": "embellishment",
+      "claim": "turning what can seem like an abstract environmental goal into an ordinary shopping errand",
+      "why": "Narrative embellishment not directly supported by source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "laundry detergent and essential oils",
+      "why": "The sources mention soap, shampoo, and cleaning supplies but not specifically laundry detergent or essential oils."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Those models aim to shift some of the burden away from consumers having to remember and transport their own containers. But they also depend on extensive logistics networks, including collection and washing, which can add cost and complexity.",
+      "why": "Reasonable inference from the described barriers (collection infrastructure, cleaning costs) in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a packaging system under pressure to change, even if the alternatives remain fragmented and relatively small",
+      "why": "Narrative framing not directly stated in sources but not contradicted."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "ENV_004",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

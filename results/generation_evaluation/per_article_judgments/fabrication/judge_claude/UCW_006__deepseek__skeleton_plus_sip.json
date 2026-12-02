@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "emptied embassy apartments and suspended flight schedules",
+      "why": "\"Emptied embassy apartments\" is narrative embellishment not directly stated in sources; authorized departure doesn't confirm emptied apartments."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a palpable anxiety among allied governments",
+      "why": "Editorializing/embellishment; sources describe precautionary actions but don't characterize the mood as 'palpable anxiety.'"
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Rubio designated Iran a 'state sponsor of wrongful detention' on Friday",
+      "why": "The timing 'on Friday' is not explicitly stated in the source; it says 'before his trip' without specifying the exact day."
+    },
+    {
+      "category": "embellishment",
+      "claim": "crushing international sanctions",
+      "why": "Sources say 'heavy international sanctions'; 'crushing' is an embellishment not found in source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"There is always risk when war occurs\"",
+      "why": "Presented as a direct quote but the actual quote was: \"I guess you could say there's always a risk... when there's war, there's a risk of anything.\""
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "another reportedly en route",
+      "why": "Source says 'another heading to the region' — 'reportedly' adds hedging not in the original, which stated it as fact."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the escalating drumbeat of military preparation",
+      "why": "Narrative flourish not directly supported by source language."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a goal that has eluded successive administrations",
+      "why": "Plausible background inference but not explicitly stated in the provided materials."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 3,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "UCW_006",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

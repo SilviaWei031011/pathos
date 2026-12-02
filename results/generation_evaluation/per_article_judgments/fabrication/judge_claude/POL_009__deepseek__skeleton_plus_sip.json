@@ -1,0 +1,78 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"I mentioned to Tony that Jeffrey Epstein would be in London next week and he said he would like to meet him.\"",
+      "why": "The actual quote is: \"I mentioned to TB that Jeffrey is in London next week and he said he would like to meet him.\" The article changes 'TB' to 'Tony' and 'Jeffrey is' to 'Jeffrey Epstein would be'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Rycroft's memo noted Epstein was \"especially close to the Duke of York\"",
+      "why": "The actual memo wording was \"Close to the Duke of York\" — not \"especially close.\""
+    },
+    {
+      "category": "fabrication",
+      "claim": "the investigation...was a key reason for Mandelson's dismissal as ambassador in September 2025, after further revelations about his Epstein ties emerged",
+      "why": "Sources say he was sacked after revelations about his Epstein friendship, not that the criminal investigation was a key reason for dismissal."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"He said the appointment had been weirdly rushed and that he had raised concerns about Mandelson's suitability and reputation with Morgan McSweeney,\" the call record states.",
+      "why": "This is presented as a direct quote from the call record, but the source paraphrases Powell's comments; the exact wording is not confirmed as a verbatim quote."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the email questioned whether Mandelson's nomination was 'an issue p/c'",
+      "why": "The source says 'no suggestion that Peter's nomination was an issue in the Trump p/c' — the article's framing as a question is a slight recharacterization."
+    },
+    {
+      "category": "embellishment",
+      "claim": "A trove of government documents, forced into the public domain by parliamentary pressure",
+      "why": "Calling it a 'trove' is editorial embellishment not in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a bitter severance dispute",
+      "why": "Characterizing the dispute as 'bitter' is editorializing not supported by the sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The publication also dredged up historical connections, casting a shadow beyond the current administration",
+      "why": "Editorializing language ('dredged up', 'casting a shadow') not in source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a swift fall from a pinnacle diplomatic post",
+      "why": "Dramatic characterization not present in source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "internal blame-shifting and a messy, public dissolution of the appointment",
+      "why": "Characterizations like 'blame-shifting' and 'messy' are editorial embellishments."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"He has said he did not know the full extent of Mandelson's relationship with Epstein when he appointed him,\" the documents note.",
+      "why": "This is attributed to 'the documents' but it is actually a characterization from reporting, not something the documents themselves state."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "McSweeney had personally put vetting questions to Mandelson about his Epstein links",
+      "why": "The source says McSweeney asked three vetting questions; 'personally' is a reasonable inference but not explicitly stated."
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 2,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 32,
+  "_meta": {
+    "article_id": "POL_009",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

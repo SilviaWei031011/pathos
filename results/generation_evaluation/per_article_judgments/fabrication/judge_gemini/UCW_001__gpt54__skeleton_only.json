@@ -1,0 +1,28 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "That framing placed the operation within a long-running US and Israeli concern over Iran’s nuclear program",
+      "why": "It is a plausible inference that the nuclear prevention framing aligns with historical US and Israeli concerns, though not explicitly stated in the inputs."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The shifting explanations have drawn attention because stated objectives often shape both domestic political debate and international expectations.",
+      "why": "This is analytical flavor added by the model to explain why shifting objectives matter, which is not directly in the source text."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "UCW_001",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

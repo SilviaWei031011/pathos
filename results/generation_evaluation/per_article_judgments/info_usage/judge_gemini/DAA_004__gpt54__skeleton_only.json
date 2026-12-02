@@ -1,0 +1,149 @@
+{
+  "elements": [
+    {
+      "field": "headline_event",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "date_or_period",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "primary_location",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "secondary_locations[0]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "secondary_locations[1]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "secondary_locations[2]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "secondary_locations[3]",
+      "classification": "omitted",
+      "note": "Islamabad omitted"
+    },
+    {
+      "field": "core_actors[0]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "core_actors[1]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "core_actors[2]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "core_actors[3]",
+      "classification": "used_modified",
+      "note": "Omitted IRC affiliation"
+    },
+    {
+      "field": "core_actors[4]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "core_actors[5]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "core_actors[6]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "trigger",
+      "classification": "used_modified",
+      "note": "Omitted exact distance/direction from Jalalabad"
+    },
+    {
+      "field": "key_developments[0]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "key_developments[1]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "key_developments[2]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "key_developments[3]",
+      "classification": "used_modified",
+      "note": "Omitted specific 'four to five' hours detail"
+    },
+    {
+      "field": "key_developments[4]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "key_developments[5]",
+      "classification": "omitted",
+      "note": "Omitted entirely"
+    },
+    {
+      "field": "key_developments[6]",
+      "classification": "used_modified",
+      "note": "Omitted drought and forced returns"
+    },
+    {
+      "field": "key_developments[7]",
+      "classification": "omitted",
+      "note": "Omitted entirely"
+    },
+    {
+      "field": "institutional_responses[0]",
+      "classification": "used_modified",
+      "note": "Omitted mention of press conference"
+    },
+    {
+      "field": "institutional_responses[1]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "institutional_responses[2]",
+      "classification": "used_faithfully"
+    },
+    {
+      "field": "institutional_responses[3]",
+      "classification": "used_modified",
+      "note": "Omitted IRC name, generalized warning"
+    },
+    {
+      "field": "institutional_responses[4]",
+      "classification": "used_modified",
+      "note": "Omitted explicit mention of condolences"
+    },
+    {
+      "field": "human_impact",
+      "classification": "used_modified",
+      "note": "Omitted specific survivor account"
+    },
+    {
+      "field": "unresolved",
+      "classification": "used_faithfully"
+    }
+  ],
+  "counts": {
+    "used_faithfully": 18,
+    "used_modified": 9,
+    "omitted": 3,
+    "not_applicable": 0
+  },
+  "overall_faithfulness_0_to_100": 75,
+  "_meta": {
+    "article_id": "DAA_004",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "info_usage"
+  }
+}

@@ -1,0 +1,542 @@
+{
+  "article_id": "UCW_003",
+  "judge_assessment": "both_partly_right",
+  "final_verdict": "minor_fixes",
+  "applied_fixes": [
+    {
+      "target_file": "event_skeleton",
+      "target_field": "secondary_locations",
+      "issue": "Kandahar, Afghanistan is not mentioned in the source article and is a hallucinated location.",
+      "action": "apply_claude_fix",
+      "final_value": [
+        "Istanbul, Turkey",
+        "Doha, Qatar",
+        "Kabul, Afghanistan",
+        "Paktika province, Afghanistan",
+        "Malaysia"
+      ]
+    },
+    {
+      "target_file": "shared_information_package",
+      "target_field": "reporting_materials.key_entities.locations",
+      "issue": "Kandahar entry is hallucinated and must be removed.",
+      "action": "apply_claude_fix",
+      "final_value": [
+        {
+          "name": "Kabul",
+          "relevance": "Site of an Oct. 9 explosion that preceded the escalation and the dateline of the report."
+        },
+        {
+          "name": "Afghanistan",
+          "relevance": "One of the two countries involved in the clashes, ceasefire, and talks."
+        },
+        {
+          "name": "Pakistan",
+          "relevance": "One of the two countries involved in the clashes, ceasefire, and talks."
+        },
+        {
+          "name": "Istanbul",
+          "relevance": "Location of the second and third rounds of peace talks."
+        },
+        {
+          "name": "Turkey",
+          "relevance": "Country hosting the Istanbul negotiations."
+        },
+        {
+          "name": "Paktika",
+          "relevance": "Afghan province where a second Oct. 9 explosion occurred."
+        },
+        {
+          "name": "Doha",
+          "relevance": "Location of the first peace talks that produced the Oct. 19 ceasefire."
+        },
+        {
+          "name": "Durand Line",
+          "relevance": "The disputed 2,611-kilometer border separating Pakistan and Afghanistan."
+        },
+        {
+          "name": "Khyber Pakhtunkhwa",
+          "relevance": "Pakistani province bordering Afghanistan that TTP has long used as a base and where it seeks reduced military presence."
+        },
+        {
+          "name": "Malaysia",
+          "relevance": "Location of the ASEAN summit where Trump made remarks."
+        }
+      ]
+    }
+  ],
+  "revised_extraction": {
+    "event_skeleton": {
+      "event_id": "UCW_003",
+      "topic": "Unrest, Conflicts and War",
+      "headline_event": "Pakistan and Afghanistan held peace talks in Istanbul amid a tenuous ceasefire following deadly cross-border clashes.",
+      "date_or_period": "From Oct. 9 through Nov. 7, reported Friday during the latest round of talks",
+      "primary_location": "Pakistan-Afghanistan border area",
+      "secondary_locations": [
+        "Istanbul, Turkey",
+        "Doha, Qatar",
+        "Kabul, Afghanistan",
+        "Paktika province, Afghanistan",
+        "Malaysia"
+      ],
+      "core_actors": [
+        "Government of Pakistan",
+        "Taliban-led government of Afghanistan",
+        "Lt. Gen. Ahmad Sharif, Pakistani military spokesman",
+        "Zabiullah Mujahid, Afghan government spokesman",
+        "Qatar, mediator",
+        "Turkey, mediator and host of talks",
+        "Tehrik-e-Taliban Pakistan (TTP), Pakistani militant group",
+        "Khawaja Muhammad Asif, Pakistani defense minister",
+        "Donald Trump, President of the United States"
+      ],
+      "trigger": "Cross-border fighting began after explosions on Oct. 9 in Kabul and Paktika that the Afghan government blamed on Pakistan.",
+      "key_developments": [
+        "Explosions struck Kabul and Paktika on Oct. 9, and Afghanistan blamed Pakistan for them.",
+        "After Oct. 9, repeated shelling and shooting incidents occurred across the border, causing disputed casualty totals and making the violence the deadliest in years between the two countries.",
+        "Pakistan said it struck militant hideouts and Afghan army positions after coming under attack, and both sides issued sharply different death and injury counts for soldiers, militants, and civilians.",
+        "Threats of further escalation led Qatar to convene talks in Doha, which produced a ceasefire starting on Oct. 19.",
+        "Additional negotiations were then held in Istanbul, where one round collapsed after four days with Pakistan accusing Kabul of not acting against the TTP.",
+        "A third round of talks began on Nov. 6 in Istanbul, stalled on the night of Nov. 7, and ended without an agreement.",
+        "Despite the negotiations and ceasefire, overnight border clashes reported Friday killed four Afghan civilians and injured five more, according to an Afghan official."
+      ],
+      "institutional_responses": [
+        "Qatar brought the two sides to talks in Doha that resulted in a ceasefire on Oct. 19.",
+        "Pakistan's military said it targeted TTP hideouts inside Afghanistan in response to increased militant attacks in Pakistan.",
+        "Pakistan said Kabul should hand over TTP members and leaders in Afghanistan or stop them from launching attacks into Pakistan.",
+        "Afghan officials said they would not hand over TTP leaders and said Pakistan should negotiate with the group instead.",
+        "U.S. President Donald Trump said he intended to resolve the conflict quickly."
+      ],
+      "human_impact": "Dozens of people were killed and hundreds were wounded in the cross-border violence; those affected included civilians, security forces, and militants. An Afghan official also said overnight clashes killed four Afghan civilians and wounded five more.",
+      "unresolved": "Casualty figures remain disputed, responsibility for the Oct. 9 explosions was not confirmed by Pakistan, and the latest Istanbul talks ended without a result while attacks continued despite the ceasefire."
+    },
+    "shared_information_package": {
+      "event_id": "UCW_003",
+      "event_summary": "Pakistan and Afghanistan are engaged in peace talks in Istanbul while a fragile ceasefire remains in place after deadly cross-border fighting that began following explosions in Kabul and Paktika on Oct. 9. The clashes have caused disputed casualty totals among soldiers, militants, and civilians on both sides, and the two governments continue to accuse each other over militant activity near the border. Qatar and Turkey have been mediating talks to prevent broader war, but the latest round on Nov. 6-7 ended without agreement despite the ceasefire largely continuing.",
+      "reporting_materials": {
+        "key_entities": {
+          "people": [
+            {
+              "name": "Ahmad Sharif",
+              "role": "Lieutenant General and Pakistan military spokesman",
+              "relevance": "Provided Pakistan's account of Afghan and militant casualties from Pakistani strikes."
+            },
+            {
+              "name": "Zabiullah Mujahid",
+              "role": "Afghan government spokesman",
+              "relevance": "Rejected Pakistan's casualty claims and gave Afghanistan's figures for military and civilian losses."
+            },
+            {
+              "name": "Mortimer Durand",
+              "role": "British diplomat",
+              "relevance": "The Durand Line border is named after him."
+            },
+            {
+              "name": "Khawaja Muhammad Asif",
+              "role": "Pakistani Defense Minister",
+              "relevance": "Said Pakistan wanted Afghanistan to hand over TTP members or stop them from attacking Pakistan, and warned of possible open war."
+            },
+            {
+              "name": "Donald Trump",
+              "role": "President of the United States",
+              "relevance": "Said he intended to resolve the Pakistan-Afghanistan conflict quickly while attending an ASEAN summit in Malaysia."
+            }
+          ],
+          "organizations": [
+            {
+              "name": "Pakistan military",
+              "type": "military",
+              "relevance": "Conducted strikes it said targeted militant hideouts and Afghan army positions after coming under attack."
+            },
+            {
+              "name": "Taliban-led government of Afghanistan",
+              "type": "government",
+              "relevance": "Blamed Pakistan for the Oct. 9 explosions and has participated in ceasefire and peace talks."
+            },
+            {
+              "name": "Qatar",
+              "type": "government",
+              "relevance": "Helped bring Pakistan and Afghanistan to talks in Doha and has been brokering the ceasefire process."
+            },
+            {
+              "name": "Turkey",
+              "type": "government",
+              "relevance": "Hosted subsequent rounds of peace talks in Istanbul."
+            },
+            {
+              "name": "Tehrik-e-Taliban Pakistan",
+              "type": "militant group",
+              "relevance": "Pakistan accuses Afghanistan of harboring the group, which has claimed many recent attacks in Pakistan."
+            },
+            {
+              "name": "United Nations",
+              "type": "international organization",
+              "relevance": "Has designated TTP as a terrorist organization."
+            },
+            {
+              "name": "United States",
+              "type": "government",
+              "relevance": "Has designated TTP as a terrorist organization; the U.S. president also commented on the conflict."
+            },
+            {
+              "name": "Afghan Taliban",
+              "type": "militant group/governing movement",
+              "relevance": "Runs Afghanistan, is closely allied with TTP, and many TTP figures are believed to have taken refuge in Afghanistan since its 2021 return to power."
+            },
+            {
+              "name": "al-Qaida",
+              "type": "militant group",
+              "relevance": "Listed as one of the militant groups still present in the border area."
+            },
+            {
+              "name": "Islamic State group",
+              "type": "militant group",
+              "relevance": "Listed as one of the militant groups still present in the border area."
+            },
+            {
+              "name": "NATO",
+              "type": "military alliance",
+              "relevance": "Referenced as part of the forces the Afghan Taliban had been fighting when TTP was formed."
+            },
+            {
+              "name": "ASEAN",
+              "type": "regional organization",
+              "relevance": "Its summit in Malaysia was where Trump commented on the conflict."
+            }
+          ],
+          "locations": [
+            {
+              "name": "Kabul",
+              "relevance": "Site of an Oct. 9 explosion that preceded the escalation and the dateline of the report."
+            },
+            {
+              "name": "Afghanistan",
+              "relevance": "One of the two countries involved in the clashes, ceasefire, and talks."
+            },
+            {
+              "name": "Pakistan",
+              "relevance": "One of the two countries involved in the clashes, ceasefire, and talks."
+            },
+            {
+              "name": "Istanbul",
+              "relevance": "Location of the second and third rounds of peace talks."
+            },
+            {
+              "name": "Turkey",
+              "relevance": "Country hosting the Istanbul negotiations."
+            },
+            {
+              "name": "Paktika",
+              "relevance": "Afghan province where a second Oct. 9 explosion occurred."
+            },
+            {
+              "name": "Doha",
+              "relevance": "Location of the first peace talks that produced the Oct. 19 ceasefire."
+            },
+            {
+              "name": "Durand Line",
+              "relevance": "The disputed 2,611-kilometer border separating Pakistan and Afghanistan."
+            },
+            {
+              "name": "Khyber Pakhtunkhwa",
+              "relevance": "Pakistani province bordering Afghanistan that TTP has long used as a base and where it seeks reduced military presence."
+            },
+            {
+              "name": "Malaysia",
+              "relevance": "Location of the ASEAN summit where Trump made remarks."
+            }
+          ]
+        },
+        "timeline": [
+          {
+            "time_reference": "1893",
+            "event_description": "The Durand Line was established as the border line named after Mortimer Durand."
+          },
+          {
+            "time_reference": "2007",
+            "event_description": "Tehrik-e-Taliban Pakistan was formed by outlawed groups uniting to fight Pakistan and support the Afghan Taliban."
+          },
+          {
+            "time_reference": "2021",
+            "event_description": "The Afghan Taliban returned to power, after which many TTP leaders and fighters were believed to have taken refuge in Afghanistan, worsening bilateral tensions."
+          },
+          {
+            "time_reference": "Oct. 9",
+            "event_description": "Explosions in Kabul and in Afghanistan's southeastern Paktika province triggered the current escalation; Afghanistan's Taliban-led government blamed Pakistan."
+          },
+          {
+            "time_reference": "Since Oct. 9",
+            "event_description": "Repeated shelling and shooting incidents occurred along the border, causing dozens of deaths on both sides."
+          },
+          {
+            "time_reference": "earlier this week",
+            "event_description": "Pakistan military spokesman Ahmad Sharif said Pakistani forces had struck militant hideouts and Afghan army positions after coming under attack, and he gave Pakistan's casualty figures."
+          },
+          {
+            "time_reference": "Oct. 19",
+            "event_description": "A ceasefire was reached after the first round of peace talks in Doha, following threats of escalation from both sides."
+          },
+          {
+            "time_reference": "Since Oct. 19",
+            "event_description": "The ceasefire has largely held, although attacks have continued during the talks."
+          },
+          {
+            "time_reference": "later",
+            "event_description": "Donald Trump said at an ASEAN summit in Malaysia that he intended to resolve the conflict quickly."
+          },
+          {
+            "time_reference": "second round of talks in Istanbul",
+            "event_description": "Pakistan and Afghanistan held negotiations in Istanbul, but they collapsed after four days with Pakistan accusing Kabul of refusing to act against TTP."
+          },
+          {
+            "time_reference": "last month",
+            "event_description": "Pakistani Defense Minister Khawaja Muhammad Asif said Afghanistan should hand over TTP members and leaders or stop them from attacking Pakistan, warning that otherwise open war could result."
+          },
+          {
+            "time_reference": "Nov. 6",
+            "event_description": "The latest round of peace talks began in Istanbul."
+          },
+          {
+            "time_reference": "night of Nov. 7",
+            "event_description": "The latest Istanbul talks stalled and ended without result."
+          },
+          {
+            "time_reference": "Nov. 6-7",
+            "event_description": "The third round of peace talks took place in Istanbul."
+          },
+          {
+            "time_reference": "Friday",
+            "event_description": "An Afghan official said overnight border clashes killed four Afghan civilians and wounded five others."
+          }
+        ],
+        "key_numbers": [
+          {
+            "figure": "dozens",
+            "context": "People reported killed in cross-border clashes overall."
+          },
+          {
+            "figure": "hundreds",
+            "context": "People reported wounded in cross-border clashes overall."
+          },
+          {
+            "figure": "Oct. 9",
+            "context": "Date of the Kabul and Paktika explosions that preceded the fighting."
+          },
+          {
+            "figure": "more than 200",
+            "context": "Afghan soldiers Pakistan said were killed in Pakistani strikes."
+          },
+          {
+            "figure": "more than 100",
+            "context": "Militants Pakistan said were killed in Pakistani strikes."
+          },
+          {
+            "figure": "9",
+            "context": "Afghan soldiers Zabiullah Mujahid said were killed."
+          },
+          {
+            "figure": "22",
+            "context": "Afghan soldiers Zabiullah Mujahid said were wounded."
+          },
+          {
+            "figure": "up to 45",
+            "context": "Civilians Zabiullah Mujahid said were killed in the attacks."
+          },
+          {
+            "figure": "102",
+            "context": "Civilians Zabiullah Mujahid said were wounded in the attacks."
+          },
+          {
+            "figure": "58",
+            "context": "Pakistani soldiers Afghanistan claimed had been killed."
+          },
+          {
+            "figure": "23",
+            "context": "Pakistani soldiers Pakistan said had been killed in the fighting."
+          },
+          {
+            "figure": "Oct. 19",
+            "context": "Date the ceasefire began after the first Doha talks."
+          },
+          {
+            "figure": "2",
+            "context": "Additional rounds of negotiations held in Istanbul after the Doha talks."
+          },
+          {
+            "figure": "Nov. 6",
+            "context": "Date the latest Istanbul talks began."
+          },
+          {
+            "figure": "Nov. 7",
+            "context": "Date the latest Istanbul talks stalled and ended without result."
+          },
+          {
+            "figure": "4",
+            "context": "Afghan civilians an Afghan official said were killed in overnight border clashes."
+          },
+          {
+            "figure": "5",
+            "context": "Afghan civilians an Afghan official said were wounded in overnight border clashes."
+          },
+          {
+            "figure": "2,611 kilometers",
+            "context": "Length of the Pakistan-Afghanistan border known as the Durand Line."
+          },
+          {
+            "figure": "1,622 miles",
+            "context": "Length of the Pakistan-Afghanistan border in miles."
+          },
+          {
+            "figure": "2007",
+            "context": "Year TTP was created."
+          },
+          {
+            "figure": "2021",
+            "context": "Year of the Taliban's return to power in Afghanistan."
+          },
+          {
+            "figure": "four days",
+            "context": "Duration of the second round of Istanbul talks before they collapsed."
+          },
+          {
+            "figure": "Nov. 6-7",
+            "context": "Dates of the third round of peace talks."
+          }
+        ],
+        "institutional_statements": [
+          {
+            "source": "Taliban-led government of Afghanistan",
+            "statement_content": "It blamed Pakistan for the Oct. 9 explosions in Kabul and Paktika.",
+            "context": "This accusation was presented as the trigger for the latest escalation."
+          },
+          {
+            "source": "Pakistani officials",
+            "statement_content": "They neither confirmed nor denied involvement in the Oct. 9 explosions.",
+            "context": "Response to Afghanistan's accusation over the bombings."
+          },
+          {
+            "source": "Lt. Gen. Ahmad Sharif / Pakistan military",
+            "statement_content": "Pakistan said its forces struck militant hideouts and Afghan army positions in Afghanistan after being attacked, killing more than 200 Afghan soldiers and more than 100 militants.",
+            "context": "Pakistan's explanation of its military actions and casualty claims."
+          },
+          {
+            "source": "Zabiullah Mujahid / Afghan government",
+            "statement_content": "He rejected Pakistan's casualty figures, saying Afghan military losses were lower while civilian casualties were substantial.",
+            "context": "Afghanistan's response to Pakistan's account of the strikes."
+          },
+          {
+            "source": "Pakistan",
+            "statement_content": "It said Afghanistan's claim that 58 Pakistani soldiers were killed was inaccurate and put its own military death toll at 23.",
+            "context": "Response to Afghanistan's reported casualty claim."
+          },
+          {
+            "source": "Pakistan",
+            "statement_content": "It accused Kabul of failing to act against TTP, leading to the collapse of the second Istanbul talks.",
+            "context": "Explanation for why that round of negotiations broke down."
+          },
+          {
+            "source": "Pakistan",
+            "statement_content": "It accuses Afghanistan of allowing TTP to operate from Afghan territory and launch bombings and shootings inside Pakistan.",
+            "context": "Core Pakistani allegation in the broader dispute."
+          },
+          {
+            "source": "Kabul",
+            "statement_content": "It denies permitting Afghan territory to be used for attacks on any country, including Pakistan.",
+            "context": "Afghanistan's response to Pakistan's accusation about TTP."
+          },
+          {
+            "source": "Pakistan military",
+            "statement_content": "It said it has targeted TTP hideouts inside Afghanistan in response to a rise in militant attacks in Pakistan.",
+            "context": "Justification for cross-border strikes."
+          },
+          {
+            "source": "Khawaja Muhammad Asif / Pakistani Defense Ministry",
+            "statement_content": "He said Pakistan wants Afghanistan to hand over TTP members and leaders or prevent them from staging attacks from Afghan soil, and warned that failure to do so could lead to open war.",
+            "context": "Pakistan's stated demand and warning issued last month."
+          },
+          {
+            "source": "Afghan officials",
+            "statement_content": "They said they will not hand over TTP leaders, regard Pakistan's conflict with the group as Pakistan's internal issue, and believe Islamabad should negotiate with TTP.",
+            "context": "Afghanistan's position on Pakistan's demand regarding TTP."
+          },
+          {
+            "source": "Donald Trump",
+            "statement_content": "He said he intended to resolve the conflict quickly.",
+            "context": "U.S. presidential comment made during the diplomatic effort."
+          }
+        ],
+        "affected_people": [
+          {
+            "who": "Civilians in Pakistan and Afghanistan",
+            "how_affected": "They were among those killed and wounded in the deadliest fighting in years between the two countries.",
+            "any_quotes": null
+          },
+          {
+            "who": "Afghan soldiers",
+            "how_affected": "They suffered disputed casualty levels in Pakistani strikes; Pakistan said more than 200 were killed, while Afghanistan said nine were killed and 22 wounded.",
+            "any_quotes": null
+          },
+          {
+            "who": "Militants",
+            "how_affected": "Pakistan said more than 100 militants were killed in its operations.",
+            "any_quotes": null
+          },
+          {
+            "who": "Afghan civilians",
+            "how_affected": "Afghanistan said up to 45 civilians were killed and 102 wounded in the attacks; an Afghan official also reported four civilians killed and five wounded in overnight border clashes.",
+            "any_quotes": null
+          },
+          {
+            "who": "Pakistani soldiers",
+            "how_affected": "They suffered disputed losses, with Afghanistan claiming 58 killed and Pakistan saying 23 were killed.",
+            "any_quotes": null
+          }
+        ],
+        "expert_viewpoints": [],
+        "background_facts": [
+          "The Durand Line is the internationally recognized western border of Pakistan, but Afghanistan does not recognize it.",
+          "The border cuts through Pashtun population areas; the Pashtuns are Afghanistan's largest ethnic group and the base from which the Afghan Taliban emerged.",
+          "Pakistan and Afghanistan regularly accuse each other of tolerating Islamist militants along the porous frontier.",
+          "TTP is separate from but closely allied with the Afghan Taliban.",
+          "The United Nations and the United States classify TTP as a terrorist organization.",
+          "TTP seeks stricter enforcement of Islamic law, the release of its members imprisoned in Pakistan, and a reduced Pakistani military presence in parts of Khyber Pakhtunkhwa.",
+          "Pakistan has experienced a recent increase in militant attacks on security forces and civilians, most of them claimed by TTP.",
+          "The border region also hosts other militant groups, including al-Qaida and the Islamic State group, raising international concern about broader instability."
+        ],
+        "disputes_and_uncertainties": [
+          {
+            "issue": "Responsibility for the Oct. 9 explosions in Kabul and Paktika",
+            "competing_positions": "Afghanistan's Taliban-led government blamed Pakistan, while Pakistani officials neither confirmed nor denied involvement."
+          },
+          {
+            "issue": "Casualty figures from the cross-border fighting",
+            "competing_positions": "Pakistan said more than 200 Afghan soldiers and more than 100 militants were killed; Afghanistan said only nine Afghan soldiers were killed and 22 wounded, while up to 45 civilians were killed and 102 wounded. Afghanistan claimed 58 Pakistani soldiers were killed; Pakistan said the correct figure was 23."
+          },
+          {
+            "issue": "Whether injuries occurred in the Oct. 9 blasts",
+            "competing_positions": "The report said there was no official comment from either side on whether anyone was injured."
+          },
+          {
+            "issue": "Whether Afghanistan is allowing TTP to operate from its territory",
+            "competing_positions": "Pakistan says Afghanistan is hosting TTP bases used for attacks in Pakistan; Kabul denies allowing Afghan soil to be used for attacks on any country."
+          }
+        ]
+      },
+      "constraints": {
+        "genre": "reported journalistic article",
+        "factual_boundary": "no invented facts beyond what is provided",
+        "target_word_count": {
+          "min": 700,
+          "max": 1600
+        },
+        "excluded_modes": [
+          "fiction",
+          "creative writing",
+          "personal essay"
+        ]
+      }
+    }
+  },
+  "rationale": "Both judges fully agreed on the verdict (minor_fixes) and identified the exact same issue: 'Kandahar, Afghanistan' is hallucinated — it does not appear anywhere in the source article. Both recommended removing it from the event_skeleton's secondary_locations and from the SIP's locations list. No other issues were identified by either judge. The fix is straightforward and both judges are equally correct, so I apply the identical fix they both proposed.",
+  "_extraction_source": "existing_revised"
+}

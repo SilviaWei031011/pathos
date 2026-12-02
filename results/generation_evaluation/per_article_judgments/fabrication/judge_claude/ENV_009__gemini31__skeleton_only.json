@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "governments, agricultural sectors, and international organizations are operating within a crucial window of preparation",
+      "why": "No source mentions any preparation activities by governments or organizations in response to the forecast."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The current La Niña conditions provide a temporary baseline, but the anticipated shift back to El Niño raises the prospect of renewed global disruptions",
+      "why": "Speculative framing not directly stated in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "This intensification over the last several decades coincides with a period of rapid global warming",
+      "why": "The source does not explicitly draw this temporal coincidence; the IPCC found no clear link."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The transition from those record-breaking temperatures into the current La Niña phase illustrates the powerful influence of the ENSO cycle",
+      "why": "Reasonable editorial inference from the facts about 2024 heat and subsequent La Niña, though not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the cycle dictates the success or failure of local economies",
+      "why": "Source mentions reduced fishing stocks but does not claim ENSO dictates success or failure of entire local economies."
+    },
+    {
+      "category": "embellishment",
+      "claim": "ENSO-related extreme weather can profoundly disrupt global agricultural output, making vulnerable populations highly susceptible",
+      "why": "Source mentions food security impact but does not specifically discuss 'global agricultural output' disruption in these terms."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the international community is reminded of the relentless, cyclical nature of the Pacific Ocean—and the immense power it holds over the global environment, economy, and human security",
+      "why": "Editorial/narrative flourish not supported by any specific source statement."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "when the warming phase of El Niño aligns with the baseline temperature increases driven by long-term climate change, the results push global temperatures to unprecedented heights",
+      "why": "Reasonable inference from the source stating 2024 was hottest year boosted by El Niño on top of climate change."
+    },
+    {
+      "category": "fabrication",
+      "claim": "whether the warming atmosphere will make these events more common, more severe, or largely leave their natural rhythm unchanged",
+      "why": "Source says some models suggest more frequent/intense El Niño; 'leave their natural rhythm unchanged' is not a stated possibility."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 2,
+    "embellishment": 6
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "ENV_009",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

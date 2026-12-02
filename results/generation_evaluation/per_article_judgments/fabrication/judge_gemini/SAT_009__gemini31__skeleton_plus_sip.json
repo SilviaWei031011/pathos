@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "The mission is designed to test the Orion spacecraft's life support and operational systems in deep space.",
+      "why": "Infers that the mission's purpose includes testing the mentioned life support and operational systems, which is highly plausible given the context."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "allowing the crew to test systems relatively close to home before committing to the deep-space transit.",
+      "why": "Infers the technical rationale for spending the first two days in Earth orbit before heading to the Moon, which is accurate but not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "unlike the Apollo missions, the Artemis program relies heavily on international partnerships to achieve its goals.",
+      "why": "Adds historical context about Apollo lacking international partnerships to contrast with Artemis's ESA contributions."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "SAT_009",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

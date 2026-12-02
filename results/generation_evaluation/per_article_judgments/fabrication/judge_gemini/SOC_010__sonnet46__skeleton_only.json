@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "greeting cards, florists, and romantic comedies conspire to reinforce one of humanity's most enduring beliefs",
+      "why": "The source mentions Valentine's Day, Hollywood, and romance novels, but greeting cards and florists are added for narrative flavor."
+    },
+    {
+      "category": "embellishment",
+      "claim": "exported globally through literature, film, and popular music",
+      "why": "The source mentions Hollywood and romance novels, but 'popular music' and 'exported globally' are added as stylistic flavor."
+    },
+    {
+      "category": "embellishment",
+      "claim": "compatibility is less like finding a single key for a single lock and more like finding a shoe size",
+      "why": "This is a creative analogy introduced by the writer to explain the mathematical model; it is not found in the source text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "It does not make for a particularly compelling Valentine's Day card.",
+      "why": "A stylistic flourish added to conclude the article, not based on any specific claim in the source."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 0,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 0,
+  "_meta": {
+    "article_id": "SOC_010",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Guided by the leadership of Gwendolyn Pang, Secretary-General of the Philippine Red Cross, the team found Ho's house entirely collapsed.",
+      "why": "The source indicates Pang reported the incident, but does not state she personally guided or led the search team on the ground."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "complicating the logistics of incoming maritime aid and regional transit",
+      "why": "A logical deduction from the fact that the seaport collapsed, though not explicitly stated in the source texts."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "cutting off neighborhoods and hindering the initial movement of first responders",
+      "why": "A plausible consequence of damaged roads and bridges, though not explicitly mentioned in the provided text."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Torrents of earth and debris swept down the slopes, burying hillside homes and claiming the lives of residents trapped inside.",
+      "why": "Adds dramatic narrative flavor to the scaffold's simpler statement that a landslide killed people in hillside homes."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "DAA_005",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

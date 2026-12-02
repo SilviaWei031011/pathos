@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"We need to take care of these families,\" Sheriff Craft said",
+      "why": "The source attributes the 'need to take care' sentiment to both sheriffs jointly, not specifically to Craft as a direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"My heart is broken,\" she wrote",
+      "why": "Ava Hinson's actual quote was different; the source quotes her saying 'Well, I heard it directly from Sheriff Davis's mouth...' No 'my heart is broken' quote exists."
+    },
+    {
+      "category": "embellishment",
+      "claim": "\"We're a very close-knit community,\" Story said. \"We all come together as one big family.\"",
+      "why": "The actual quote from Tiffany Story was different wording: 'Everybody knows everybody here... this whole community is family.' This is a paraphrase presented as a direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The company has not yet issued a public statement beyond earlier confirmations that it was cooperating with authorities.",
+      "why": "No source material mentions AES issuing any statement or confirming cooperation with authorities."
+    },
+    {
+      "category": "embellishment",
+      "claim": "In the quiet, rolling hills of Hickman County",
+      "why": "Descriptive embellishment not found in source materials."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The ATF's investigation will scrutinize operations at a facility dealing with inherently volatile materials.",
+      "why": "Speculative narration about the investigation's focus not stated in sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the plant was a significant local employer",
+      "why": "Not explicitly stated but reasonably inferred from 16 workers killed and the close-knit community descriptions."
+    },
+    {
+      "category": "embellishment",
+      "claim": "where cell service is spotty and a gas station...is the local watering hole",
+      "why": "Wait - this detail IS in the human source. Not an issue."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Newcombe told the BBC that Gillahan's children were suffering an unimaginable loss",
+      "why": "The 'unimaginable loss' phrase came from Rosalina Gillahan on Facebook, not from Newcombe. Newcombe said 'her babies are hurting.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "Standing before the ravaged facility",
+      "why": "The briefing was 'outside the plant' but 'ravaged' is descriptive embellishment."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Matt Reinhart, who worked alongside her for years",
+      "why": "Source says Reinhart worked with Clifton during his 30-year career but doesn't specify they worked together 'for years.'"
+    }
+  ],
+  "counts": {
+    "fabrication": 5,
+    "reasonable_inference": 1,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "DAA_009",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

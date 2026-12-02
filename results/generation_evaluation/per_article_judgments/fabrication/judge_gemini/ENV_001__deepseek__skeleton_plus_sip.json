@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "“Her focus regarding water services is universal affordability rather than specifying whether systems should be publicly or privately managed.”",
+      "why": "The article places a third-person paraphrase from the scaffold directly into quotation marks, creating a fake quote where the speaker refers to herself as 'Her'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“I am pressing for faster EU action on PFAS so that clearer guidance and direction can be issued within the year,”",
+      "why": "The article alters a third-person paraphrase from the scaffold ('She is pressing...') into the first person and presents it as a direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The EU is not retreating from efforts to reduce greenhouse gas emissions and protect nature, but is emphasizing implementation in a more efficient and simplified way,”",
+      "why": "The article presents a paraphrase from the scaffold as a direct quote. The human source article contains the actual, differently worded quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“European industries are pursuing the green transition because they see it as a major source of competitive advantage,”",
+      "why": "The article presents a paraphrase from the scaffold as a direct quote. The human source article contains the actual, differently worded quote."
+    },
+    {
+      "category": "embellishment",
+      "claim": "criticism that the bloc is weakening its green ambitions under pressure from right-wing political forces and industry lobbying.",
+      "why": "The source materials mention opposition from right-wing populists, but do not mention industry lobbying."
+    },
+    {
+      "category": "embellishment",
+      "claim": "where sewage pollution has provoked public outrage",
+      "why": "The source notes the UK's sewage pollution has received government attention, but does not explicitly mention public outrage."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the extent to which national defence ministries will embrace and fund ecological restoration as a security tool is untested.",
+      "why": "While not explicitly stated, it is a logical inference that defence ministries would be the entities to fund and embrace security and border defence tools."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 45,
+  "_meta": {
+    "article_id": "ENV_001",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

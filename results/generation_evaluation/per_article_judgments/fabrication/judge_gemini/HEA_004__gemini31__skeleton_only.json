@@ -1,0 +1,28 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The development has sparked a complex conversation here in the nation's capital...",
+      "why": "The scaffold lists Washington, D.C. as the dispatch origin but does not state that the capital itself is having a complex conversation about the topic."
+    },
+    {
+      "category": "embellishment",
+      "claim": "artificial intelligence often presents information with a tone of absolute authority",
+      "why": "The source notes AI can hallucinate or give bad advice, but does not mention its 'tone of absolute authority' or users taking it at face value."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 0,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "HEA_004",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "unprecedented new powers to dismiss chief constables",
+      "why": "The word 'unprecedented' is not supported by the source materials; it is editorial embellishment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "offences that most visibly impact communities—such as shoplifting and phone theft—have steadily risen",
+      "why": "The word 'steadily' is not in the source; the source says they 'have been going up' without specifying the pattern."
+    },
+    {
+      "category": "fabrication",
+      "claim": "merged eight regional police forces into a single national force, Police Scotland",
+      "why": "The name 'Police Scotland' does not appear in the scaffold or the human source article; it is an added named entity."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Police Scotland",
+      "why": "While technically the correct real-world name, it was not provided in any source material, so it is an added fact."
+    },
+    {
+      "category": "embellishment",
+      "claim": "one of the most contentious debates over law and order in recent political history",
+      "why": "This characterization is not stated in the sources; it is editorial dramatization."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The financial viability of such a massive restructuring also remains a critical backdrop",
+      "why": "Sources mention money as 'the elephant in the room' but don't specifically frame it as 'financial viability' of the restructuring."
+    },
+    {
+      "category": "embellishment",
+      "claim": "fierce pushback",
+      "why": "The sources describe opposition and criticism but 'fierce pushback' is editorial characterization."
+    },
+    {
+      "category": "embellishment",
+      "claim": "ignite constitutional and community concerns",
+      "why": "Dramatic framing not directly supported by the source language."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 3,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 12,
+  "_meta": {
+    "article_id": "CLJ_009",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

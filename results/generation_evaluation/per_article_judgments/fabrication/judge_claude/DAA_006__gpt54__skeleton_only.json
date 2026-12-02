@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "The flooding has cut across occupations and social groups",
+      "why": "Editorial interpretation not directly stated in source, though implied by the range of people affected."
+    },
+    {
+      "category": "embellishment",
+      "claim": "conditions there have become increasingly strained",
+      "why": "Source mentions food shortages but 'increasingly strained' is an editorial characterization not explicitly supported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "saturated ground",
+      "why": "Not mentioned in the source or scaffold; plausible but unsupported detail."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The interruption of road links has compounded the pressure on communities already struggling with displacement. For those in shelters, access to food and other essentials depends heavily on the same transport networks now under water.",
+      "why": "Logical inference connecting road closures to shelter supply issues, but not explicitly stated in source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Many evacuees left with little more than the clothes they were wearing",
+      "why": "Source says Mlau brought 'a change of clothes'; generalizing to 'many evacuees' is an embellishment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The national toll since October suggests a season of repeated weather shocks",
+      "why": "Reasonable inference from 125 deaths since October, but not explicitly stated in source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Flooding in southern and central Mozambique has displaced thousands",
+      "why": "Source says 642,122 affected and ~4,000 sheltered; 'displaced thousands' is vague but not contradicted."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Tete, showing how flooding in the south can ripple through supply chains across the country",
+      "why": "Reasonable inference from the reported shortages in Tete, but the 'ripple through supply chains' framing is editorial."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 3,
+    "embellishment": 5
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "DAA_006",
+    "model": "gpt54",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

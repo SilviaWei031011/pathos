@@ -1,0 +1,83 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "fire crews battling the flames into the evening",
+      "why": "The source does not specify how long firefighters battled the blaze or that it continued into the evening."
+    },
+    {
+      "category": "embellishment",
+      "claim": "witnessed by hundreds",
+      "why": "The source mentions 'a crowd gathering to watch' but does not specify hundreds of witnesses."
+    },
+    {
+      "category": "fabrication",
+      "claim": "These batteries can enter a state called thermal runaway, producing intense heat and reigniting even after initial extinguishment.",
+      "why": "The term 'thermal runaway' is not mentioned in the source article or scaffold. This is a technically accurate concept but fabricated as attributed content."
+    },
+    {
+      "category": "fabrication",
+      "claim": "He connected the incident directly to the perils of vacancy and poor upkeep, arguing that well-maintained and occupied buildings are inherently less vulnerable... 'When buildings are left empty, they deteriorate,' Murphy noted",
+      "why": "This quote is fabricated. Murphy's actual quotes in the source are about ownership responsibility and changing maintenance culture."
+    },
+    {
+      "category": "fabrication",
+      "claim": "the iconic but dilapidated Egyptian Halls on Union Street",
+      "why": "The source does not specify the Egyptian Halls are on Union Street. The actual location is not stated in the source."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Scottish Labour MSP for the Glasgow region",
+      "why": "The source identifies Sweeney as a Scottish Labour MSP but does not specify his constituency as 'the Glasgow region'."
+    },
+    {
+      "category": "fabrication",
+      "claim": "'This isn't about placing undue burden on owners,' Sweeney implied, 'but about recognising the unique risks inherent in these structures and proactively managing them to prevent loss.'",
+      "why": "This is a fabricated quote. The source contains no such statement from Sweeney."
+    },
+    {
+      "category": "embellishment",
+      "claim": "often constructed with hidden voids, timber linings, and different compartmentalisation standards than modern codes",
+      "why": "The source mentions lack of compartmentalisation but not 'hidden voids' or 'timber linings' specifically."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the protracted, slow-burn crisis of urban conservation",
+      "why": "Editorial embellishment not directly supported by source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the Scottish Fire and Rescue Service reported no casualties",
+      "why": "The source article does not mention casualties; the scaffold says none were reported. Attributing this to SFRS specifically is an inference."
+    },
+    {
+      "category": "fabrication",
+      "claim": "compulsory purchase action against a developer",
+      "why": "The source says the council sought to use compulsory purchase powers 'in tandem with a developer,' not against one."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a city that boasts one of the finest collections of Victorian architecture in the UK",
+      "why": "Not stated in the source; editorial embellishment."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a process that can exacerbate fire risks from faulty wiring, accumulated debris, or unauthorized entry",
+      "why": "These specific risk factors are not mentioned in the source article."
+    }
+  ],
+  "counts": {
+    "fabrication": 6,
+    "reasonable_inference": 1,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 52,
+  "_meta": {
+    "article_id": "DAA_002",
+    "model": "deepseek",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

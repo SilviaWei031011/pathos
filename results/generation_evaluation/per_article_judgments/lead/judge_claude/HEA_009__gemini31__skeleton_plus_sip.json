@@ -1,0 +1,22 @@
+{
+  "lead_type": "hard",
+  "five_w_one_h": {
+    "who": true,
+    "what": true,
+    "when": false,
+    "where": true,
+    "why": false,
+    "how": true
+  },
+  "matches_human_lead_type": true,
+  "differences_vs_human": "Generated lead adds details about vaccination programme and government review not in human lead. Uses 'deadly cluster' which adds dramatic tone. More comprehensive but potentially front-loads too much information.",
+  "quality_0_to_100": 78,
+  "notes": "Solid hard lead covering key facts. Slightly overloaded with secondary details. 'Deadly' adds editorializing not in human version.",
+  "_meta": {
+    "article_id": "HEA_009",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "lead"
+  }
+}

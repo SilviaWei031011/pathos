@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "Washington, March 2025",
+      "why": "The month of March is inferred from the source mentioning the cartel leader's death in 'late February' and talks starting on 'Monday'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Canada is expected to join the negotiations in the coming weeks",
+      "why": "The source materials state Canada is expected to join 'later,' but do not specify a timeframe of 'in the coming weeks.'"
+    },
+    {
+      "category": "fabrication",
+      "claim": "“The agreement needs stronger provisions if it’s going to meet those goals,” she said.",
+      "why": "This is a fabricated direct quote. The source provides a different direct quote for Lori Wallach, and the generated text turns a paraphrase into a quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "tariffs would snap back to World Trade Organization rates",
+      "why": "The World Trade Organization (WTO) and its tariff rates are external facts not mentioned in the provided source materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "its economy is deeply intertwined with America’s—particularly in autos and energy.",
+      "why": "The energy sector is not mentioned in the source materials as an area of economic integration between the U.S. and Canada."
+    },
+    {
+      "category": "fabrication",
+      "claim": "“Our immediate objective is to preserve free trade with the United States while negotiating,” Ebrard emphasized.",
+      "why": "The source attributes this sentiment as a paraphrase from 'Mexico's government,' not as a direct quote from Marcelo Ebrard."
+    }
+  ],
+  "counts": {
+    "fabrication": 4,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 45,
+  "_meta": {
+    "article_id": "EBF_003",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

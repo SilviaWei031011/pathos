@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "an institution that has remained largely unchanged in its basic structure for more than half a century",
+      "why": "The source says 'since the police was founded two centuries ago', not half a century. This understates the claim differently."
+    },
+    {
+      "category": "fabrication",
+      "claim": "officers who fail to meet the required standards could have their licences revoked, effectively ending their careers in policing regardless of whether a particular force chose to dismiss them",
+      "why": "The source says licences must be renewed every few years but does not describe revocation mechanics or overriding force decisions."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The proposal draws on a broader argument that policing, as a profession with significant powers over citizens, should be subject to the same kind of independent regulatory oversight",
+      "why": "Plausible inference from the analogy to doctors/lawyers, but not explicitly stated in the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the scale of the proposed change suggests the direction of travel is already firmly set",
+      "why": "Editorial interpretation not stated in the source; source says consultation is intended to find consensus."
+    },
+    {
+      "category": "fabrication",
+      "claim": "The Conservative Party, now in opposition after losing last year's general election",
+      "why": "The source does not state when the Conservatives lost the election; 'last year' is an unsupported specific temporal claim."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Commissioner Sir Mark Rowley has presided over a period of significant internal reform following a series of damaging scandals",
+      "why": "Source says Rowley argued for these changes but does not describe him presiding over 'significant internal reform'."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the previous government was accused of neglecting",
+      "why": "Not explicitly stated in the source but a plausible political inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Large-scale reorganisations of public services are notoriously difficult to execute, and the cooperation of the workforce is generally considered essential to their success",
+      "why": "General editorial commentary not found in the source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Critics will argue that restructuring bureaucratic boundaries is a displacement activity when the more pressing problems are funding, officer numbers, and culture",
+      "why": "Source mentions money and morale but does not frame restructuring as 'displacement activity'."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 2,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 28,
+  "_meta": {
+    "article_id": "CLJ_009",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

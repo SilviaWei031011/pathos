@@ -1,0 +1,79 @@
+{
+  "source_quotes": [
+    {
+      "quote": "excellent progress",
+      "handling": "omitted",
+      "note": "Starmer's exact phrase 'excellent progress' not used; article says 'substantial progress' generically"
+    },
+    {
+      "quote": "the hardest yards are still ahead",
+      "handling": "omitted",
+      "note": "Starmer's cautionary quote not present in generated article"
+    },
+    {
+      "quote": "Putin is not showing that he is ready for peace.",
+      "handling": "omitted",
+      "note": "Starmer's quote about Putin not present in generated article"
+    },
+    {
+      "quote": "will establish military hubs across Ukraine and build protected facilities for weapons and military equipment to support Ukraine's defensive needs.",
+      "handling": "converted_indirect",
+      "note": "Paraphrased without direct quotes; content conveyed but not as a direct quotation"
+    },
+    {
+      "quote": "[reference text withheld: 27 words, sha256 8002a2d38cda224c506c4660c7c026a0d3c3dc5cad7a24755fae77da5cf7d520]",
+      "handling": "converted_indirect",
+      "note": "Zelenskyy's quote paraphrased into indirect speech without quotation marks"
+    },
+    {
+      "quote": "We determined what forces are needed. We determined, how these forces will be operated and at what levels of command.",
+      "handling": "converted_indirect",
+      "note": "Zelenskyy's detailed quote paraphrased into indirect speech"
+    },
+    {
+      "quote": "strongly stands behind",
+      "handling": "omitted",
+      "note": "Witkoff's quote not present in generated article"
+    },
+    {
+      "quote": "a very, very, big milestone.",
+      "handling": "omitted",
+      "note": "Kushner's quote not present in generated article"
+    },
+    {
+      "quote": "This does not mean we will make peace, but peace would not be possible without the progress that we have made today",
+      "handling": "omitted",
+      "note": "Kushner's quote not present in generated article"
+    },
+    {
+      "quote": "significant step",
+      "handling": "omitted",
+      "note": "Macron's characterization not directly quoted in generated article"
+    },
+    {
+      "quote": "will remain the first line of defense and deterrence",
+      "handling": "omitted",
+      "note": "Joint statement quote not present in generated article"
+    },
+    {
+      "quote": "binding commitments",
+      "handling": "converted_indirect",
+      "note": "Phrase used without quotation marks: 'finalize binding commitments'"
+    }
+  ],
+  "invented_quotes": [],
+  "counts": {
+    "preserved_direct": 0,
+    "converted_indirect": 4,
+    "omitted": 8,
+    "altered": 0,
+    "invented": 0
+  },
+  "_meta": {
+    "article_id": "UCW_007",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "quotation"
+  }
+}

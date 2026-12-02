@@ -1,0 +1,63 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "a quiet but significant trend emerging across urban India",
+      "why": "Characterization as 'quiet but significant' is editorial embellishment not found in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "women managing the 'second shift' of household duties",
+      "why": "The term 'second shift' is not used in the source material; it is added editorial framing."
+    },
+    {
+      "category": "embellishment",
+      "claim": "they generate a trail of sensitive data",
+      "why": "Phrase 'trail of sensitive data' is embellishment; sources discuss risks but not this specific phrasing."
+    },
+    {
+      "category": "embellishment",
+      "claim": "data sovereignty",
+      "why": "The term 'data sovereignty' is not used in the source materials; editorial addition."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "creating a grey area when personal data is handed over to a third-party AI platform",
+      "why": "The 'grey area' characterization is a reasonable inference from Singh's comments but not explicitly stated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "OpenAI declined to comment on these specific issues when approached",
+      "why": "Source says 'OpenAI declined to comment' without specifying 'on these specific issues when approached.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "suggest a week's meals, or brainstorm a birthday party theme",
+      "why": "'Birthday party theme' is not mentioned in sources; only baking a cake for a birthday is referenced."
+    },
+    {
+      "category": "fabrication",
+      "claim": "still need significant improvement on tasks requiring knowledge of India's languages and cultural practices, including food traditions",
+      "why": "Source says 'still have substantial room for improvement' — the generated article changes the quote wording while presenting it in quotation marks."
+    },
+    {
+      "category": "embellishment",
+      "claim": "On a recent weekend",
+      "why": "Source says 'one weekend earlier this year'; 'recent' is an unsupported characterization."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 7
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "SAT_010",
+    "model": "deepseek",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

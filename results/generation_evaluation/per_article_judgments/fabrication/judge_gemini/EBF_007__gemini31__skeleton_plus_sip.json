@@ -1,0 +1,28 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "a state-backed push into electric vehicles... places immense pressure on legacy automakers in Europe and North America",
+      "why": "The source notes China's rise in the global auto industry, but does not specifically mention pressure on legacy automakers in Europe and North America."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The stakes of China's economic planning extend far beyond corporate boardrooms and geopolitical maneuvering.",
+      "why": "This is a stylistic, narrative flourish not directly supported by the provided text, though it fits the overall theme."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "EBF_007",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "gemini",
+    "task": "fabrication"
+  }
+}

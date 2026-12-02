@@ -1,0 +1,68 @@
+{
+  "issues": [
+    {
+      "category": "reasonable_inference",
+      "claim": "London, April 2025",
+      "why": "The source notes the session ends in May and Labour's manifesto was in 2024, making April 2025 a plausible dateline for an article written 'this week'."
+    },
+    {
+      "category": "embellishment",
+      "claim": "lose their automatic right to participate in legislative debates, committee work, and votes.",
+      "why": "The source mentions sitting, voting, and passing laws, but 'committee work' is an added flavor detail not explicitly stated."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Dr Jess Garland... 'This deal makes a mockery of the government’s own manifesto commitment...'",
+      "why": "The quote is a paraphrase of Dr. Garland's actual words presented as a direct quotation."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Those remaining peers were elected internally from among their ranks, with 90 representing political parties and two serving as royal officeholders.",
+      "why": "This specific breakdown of how the 92 peers were selected and categorized is external knowledge not found in the source texts."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Charles Courtenay... 'If the country has decided to reject the hereditary principle in Parliament, then it would be wrong to use that very privilege...'",
+      "why": "The quote is a paraphrase of the Earl of Devon's actual statements presented as a direct quotation."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Lord Bethell... 'I won’t be climbing aboard the so-called hereditary lifeboat... I’m looking forward to pursuing other interests...'",
+      "why": "The quote is a paraphrase of Lord Bethell's actual LinkedIn post presented as a direct quotation."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Speaking on BBC Radio 4’s Today in Parliament",
+      "why": "The source only mentions the BBC's 'Today in Parliament' programme; specifying 'Radio 4' is external knowledge."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Lord Salisbury... 'Some of these individuals have real knowledge and experience... It would be a loss not to retain them in some form.'",
+      "why": "The quote is a paraphrase of Lord Salisbury's actual remarks presented as a direct quotation."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Lord Forsyth... 'Many have contributed significantly to debate, scrutiny, and the institutional memory of this House...'",
+      "why": "The quote is a paraphrase of the Lord Speaker's actual statement presented as a direct quotation."
+    },
+    {
+      "category": "fabrication",
+      "claim": "briefly abolished in the 17th century during the English Civil War",
+      "why": "The source mentions a '17th-century revolution' but does not specifically name the 'English Civil War,' which is external knowledge."
+    }
+  ],
+  "counts": {
+    "fabrication": 8,
+    "reasonable_inference": 1,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "POL_008",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

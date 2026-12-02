@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "the long-stalled issue of the new Chinese embassy in London",
+      "why": "The source does not describe the embassy issue as 'long-stalled'; this characterization is not supported."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a controversial Chinese mega-embassy in London",
+      "why": "The word 'controversial' is not used in the source material to describe the embassy project."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Carney told reporters in Beijing that the global order was at a 'breaking point'",
+      "why": "The source says 'point of rupture,' not 'breaking point.' The scaffold uses both terms but the actual quote is 'point of rupture.'"
+    },
+    {
+      "category": "embellishment",
+      "claim": "stated unequivocally that the UK would not align exclusively with either the United States or China",
+      "why": "The word 'unequivocally' is an embellishment not supported by the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The Canadian rapprochement immediately drew the ire of Washington",
+      "why": "The source does not specify the timing as 'immediate' or use the phrase 'drew the ire'; this is narrative embellishment."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Subsequent encounters between UK leadership and Beijing, including prior meetings between former Prime Minister Theresa May and Xi, have only underscored how much China's power and Xi's own confidence have grown",
+      "why": "The source says Xi is more confident now than when he met May and Cameron, but doesn't say the meetings themselves 'underscored' this."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Wang tells me as he takes a sip in his Beijing establishment",
+      "why": "The source says 'Wang tells me as he takes a sip' but does not specify it was in his Beijing establishment specifically at that moment."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 1,
+    "embellishment": 5
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "POL_010",
+    "model": "gemini31",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"The reality is, there were no survivors,\" Sheriff Craft said. \"We are releasing these names with heavy hearts, knowing that for 16 families, life will never be the same.\"",
+      "why": "This direct quote from Sheriff Craft is not found in the source article or scaffold materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Tyler Bailey called her \"a bright light taken too soon.\"",
+      "why": "The source quotes Bailey calling Mays \"the sweetest soul in school, always smiling, laughing\" — \"bright light taken too soon\" is fabricated."
+    },
+    {
+      "category": "embellishment",
+      "claim": "\"we rally around each other like family\"",
+      "why": "Tiffany Story's actual quote was about the community being family; \"rally around each other\" is a paraphrase not matching the source quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"One victim was a teacher. Another was my neighbor's husband. And another was one of my best friends,\" he said",
+      "why": "These details are accurate but presented as a direct quote from Davis; the source says he \"said\" these things, not as a single direct quote."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"There's a real need to take care of these families—not just today, but in the weeks and months ahead,\" Davis said.",
+      "why": "The phrase \"not just today, but in the weeks and months ahead\" is not in the source; the source only says they emphasized a \"need to take care.\""
+    },
+    {
+      "category": "embellishment",
+      "claim": "Officials have not ruled out any potential causes, including equipment malfunction, human error, or other factors common in industrial accidents involving high-energy materials.",
+      "why": "The source only says the cause is unknown and ATF is investigating; specific potential causes listed are not mentioned anywhere."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The agency has not indicated whether the blast was accidental or intentional, and no timeline has been provided for when a determination might be reached.",
+      "why": "The accidental vs. intentional framing and timeline detail are not in the source materials."
+    },
+    {
+      "category": "fabrication",
+      "claim": "As Sheriff Craft put it during Monday's briefing: \"This isn't just a Hickman County tragedy. It's a Tennessee tragedy.\"",
+      "why": "This direct quote attributed to Sheriff Craft is not found in any source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Vigils have been held in Waverly, McEwen, and Bucksnort. Churches have opened their doors for counseling. Local organizations are coordinating aid for affected families.",
+      "why": "Only one weekend vigil is mentioned in the source; multiple vigils in multiple towns and counseling/aid coordination are unsupported."
+    },
+    {
+      "category": "fabrication",
+      "claim": "who worked alongside her for 30 years in the corrections system",
+      "why": "The source says Reinhart had a 30-year career in corrections, not that he worked alongside Clifton for 30 years."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Sheriff Chris Davis, visibly emotional during the briefing",
+      "why": "No source describes Davis as \"visibly emotional\" — this is an unsupported descriptive embellishment."
+    }
+  ],
+  "counts": {
+    "fabrication": 6,
+    "reasonable_inference": 0,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 52,
+  "_meta": {
+    "article_id": "DAA_009",
+    "model": "qwen3max",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

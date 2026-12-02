@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Rescue boats continued ferrying families to safety across inundated farmland in southern Mozambique on Saturday",
+      "why": "The source says rescue operations were ongoing but doesn't specifically describe boats ferrying on Saturday across farmland."
+    },
+    {
+      "category": "embellishment",
+      "claim": "where volunteers and international rescue teams have been working to bring stranded families to higher ground",
+      "why": "The source mentions international teams helping with rescue but does not specifically mention 'volunteers' in this context."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "\"Rescue operations are still under way,\" Sidat said",
+      "why": "This is a paraphrased/fabricated direct quote; the source doesn't contain these exact words from Sidat, though rescue was ongoing."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"Save your lives before your possessions,\" he said",
+      "why": "Fabricated direct quote. The source has Chivindzi saying 'We should value life more than the goods' — different wording presented as a quote."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "adding that he intended to rebuild \"from nothing\"",
+      "why": "The source says 'We'll restart life from scratch' — 'from nothing' is a paraphrase presented in partial quotes, close but not exact."
+    },
+    {
+      "category": "embellishment",
+      "claim": "With more rain forecast upstream",
+      "why": "The source mentions heavy rain in South Africa but doesn't explicitly say more rain is 'forecast' — it's a reasonable but unsupported detail."
+    },
+    {
+      "category": "embellishment",
+      "claim": "one of the worst disasters in living memory",
+      "why": "Reasonable inference from residents' statements but not explicitly stated as such in the source."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "No decision has yet been announced.",
+      "why": "Not explicitly stated in source, though implied since the cabinet was only 'considering' the postponement."
+    }
+  ],
+  "counts": {
+    "fabrication": 1,
+    "reasonable_inference": 3,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 18,
+  "_meta": {
+    "article_id": "DAA_006",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Early symptoms can resemble those of flu, and patients can deteriorate within hours",
+      "why": "The source text mentions patients becoming seriously ill with blood poisoning and brain inflammation, but does not mention flu-like early symptoms."
+    },
+    {
+      "category": "embellishment",
+      "claim": "news spread informally through social networks",
+      "why": "The source notes that panic set in and students made emergency calls, but does not specifically mention social networks as the medium for spreading news."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 0,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "HEA_010",
+    "model": "opus47",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

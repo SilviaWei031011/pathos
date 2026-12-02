@@ -1,0 +1,73 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "on Tuesday",
+      "why": "The source material does not specify the day of the week the rollout occurred."
+    },
+    {
+      "category": "fabrication",
+      "claim": "at little more than walking pace",
+      "why": "0.82 mph is significantly slower than a typical walking pace, making this characterization factually incorrect."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "NASA's most powerful rocket",
+      "why": "While not explicitly stated in the text, it is a widely known fact and a plausible inference for the Space Launch System."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "northern Germany",
+      "why": "Bremen is geographically located in northern Germany, making this a valid and accurate inference."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Originally conceived as the vehicle to return Americans to the Moon within a decade",
+      "why": "The original timeline and conception of the Artemis program are not mentioned in the provided text."
+    },
+    {
+      "category": "fabrication",
+      "claim": "cost overruns that have tested both public and political patience",
+      "why": "The source mentions years of delays and pressure, but does not mention cost overruns or public and political patience."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Artemis I, an uncrewed test flight of the Space Launch System and Orion, launched in November 2022 and completed a successful lunar flyby.",
+      "why": "Artemis I and its November 2022 launch date are entirely external facts not present in the source material."
+    },
+    {
+      "category": "fabrication",
+      "claim": "technical issues, safety reviews, and supply-chain challenges",
+      "why": "The source mentions 'years of delays' but does not specify these exact causes."
+    },
+    {
+      "category": "embellishment",
+      "claim": "political, budgetary, or reputational",
+      "why": "The source mentions NASA is 'under pressure,' and these are plausible types of pressure added for narrative flavor."
+    },
+    {
+      "category": "fabrication",
+      "claim": "including the development of a lunar lander",
+      "why": "The source does not mention the development of a lunar lander as part of the remaining work for Artemis III."
+    },
+    {
+      "category": "fabrication",
+      "claim": "evidence of water ice in permanently shadowed craters, a resource that could eventually support a sustained human presence on the Moon",
+      "why": "The source mentions the south pole but does not explain the presence of water ice or its use for a sustained human presence."
+    }
+  ],
+  "counts": {
+    "fabrication": 8,
+    "reasonable_inference": 2,
+    "embellishment": 1
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 65,
+  "_meta": {
+    "article_id": "SAT_009",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

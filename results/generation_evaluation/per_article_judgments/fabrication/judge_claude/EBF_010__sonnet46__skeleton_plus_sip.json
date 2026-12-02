@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "as she departed, the central policy question her trip was meant to clarify remained open",
+      "why": "The scaffold doesn't say the trip was 'meant to clarify' the policy question; this frames the visit's purpose beyond what sources state."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "both parties have shown appetite for a tougher trade posture",
+      "why": "Not explicitly stated in sources, but a reasonable inference from the election-year anti-China sentiment context described by Cutler."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The political dynamics create a narrow path for any outcome that looks like a concession to Beijing",
+      "why": "Editorial analysis not directly stated in sources, though consistent with Cutler's comments about election-year difficulty."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the optics of appearing to stand down after China's public rejection of the overcapacity argument would be difficult to manage domestically",
+      "why": "Analytical embellishment not directly stated in sources, though a plausible inference from the political context described."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "administration officials have also discussed the possibility of opening a new Section 301 investigation into Chinese clean-energy practices",
+      "why": "Sources mention Section 301 as a possible action but don't specifically say officials have 'discussed' it internally."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Whether this round will be different — or whether it will serve primarily as a diplomatic prelude to harder measures — is a question the coming weeks are likely to answer",
+      "why": "Speculative framing not in sources, though consistent with the unresolved nature of the situation."
+    },
+    {
+      "category": "embellishment",
+      "claim": "in the charged political language that often surrounds U.S.-China disputes",
+      "why": "Added characterization not present in sources; Stein said Yellen talks in a 'dispassionate way' but didn't contrast with 'charged political language.'"
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 5
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 10,
+  "_meta": {
+    "article_id": "EBF_010",
+    "model": "sonnet46",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "claude"
+  }
+}

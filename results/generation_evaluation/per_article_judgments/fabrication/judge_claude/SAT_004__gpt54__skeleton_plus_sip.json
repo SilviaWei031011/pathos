@@ -1,0 +1,38 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "an Associated Press report has turned to an old-fashioned source for modern advice: etiquette experts",
+      "why": "Characterizing etiquette experts as 'old-fashioned' is editorial flavor not present in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The AP's report suggests that the challenge is not simply learning new platform features, but adapting older social principles to a medium that encourages constant contact.",
+      "why": "This is an interpretive summary/editorial framing not explicitly stated in the source article."
+    },
+    {
+      "category": "embellishment",
+      "claim": "In that sense, the etiquette of group chats is not really about technology at all. It is about managing attention, boundaries and tone in a space where personal, social and professional lives increasingly overlap.",
+      "why": "Concluding editorial commentary not found in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The emphasis again is on proportionality: maintaining order without escalating conflict unnecessarily.",
+      "why": "Editorial characterization not explicitly stated in the source, though consistent with the advice given."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 0,
+    "embellishment": 4
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "SAT_004",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

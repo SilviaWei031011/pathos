@@ -1,0 +1,33 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "bringing a section of one of Britain's busiest transport hubs to a standstill",
+      "why": "The source mentions streets clogged with emergency vehicles, but does not state that the railway station itself was brought to a standstill."
+    },
+    {
+      "category": "embellishment",
+      "claim": "contemporary retail contents — ubiquitous in city-centre shops — may be as decisive a factor in modern urban fires as masonry, timber or ventilation shafts",
+      "why": "Adds narrative flavor and specific architectural examples (masonry, timber, ventilation shafts) to the expert's point about battery risks vs building design."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "a feature that can allow fires to spread upward with devastating speed",
+      "why": "A logical deduction from the source's mention that older buildings lack proper separation (compartmentalisation) between shops and upper floors."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 1,
+    "embellishment": 2
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 15,
+  "_meta": {
+    "article_id": "DAA_002",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "\"I'm concerned about the risks to pedestrians, cyclists, children and older people,\" Williams said.",
+      "why": "The article invents a direct quote by paraphrasing the source's indirect speech about her concerns for these groups."
+    },
+    {
+      "category": "fabrication",
+      "claim": "\"You're trying to avoid one and you hit another,\" he said",
+      "why": "The article invents a direct quote for Sion Dafydd that does not appear in the source material."
+    },
+    {
+      "category": "embellishment",
+      "claim": "accelerate the freeze-thaw cycle that breaks up road surfaces",
+      "why": "The specific mechanism of the freeze-thaw cycle is not mentioned in the source, though it adds plausible flavor to the winter conditions."
+    },
+    {
+      "category": "embellishment",
+      "claim": "Punctures, buckled wheels and damaged suspension components",
+      "why": "The source mentions the garage getting busier due to potholes, but does not list these specific types of vehicle damage."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "spread across all 22 Welsh councils",
+      "why": "The source mentions funding given to councils; specifying that there are exactly 22 councils in Wales is a factual addition an editor would allow."
+    },
+    {
+      "category": "embellishment",
+      "claim": "swerve and risk hitting another vehicle or a kerb, or drive straight through and risk damage or loss of control",
+      "why": "The source says Morgan's concern is unavoidable potholes; the specific dilemma of swerving vs driving through is added narrative flavor."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The RAC, which monitors road conditions and breakdown callouts across the UK, has consistently highlighted potholes as one of the most significant threats...",
+      "why": "The source only mentions the RAC noting a sudden spike in potholes; the broader context about their consistent highlighting of the issue is added flavor."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 1,
+    "embellishment": 4
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 40,
+  "_meta": {
+    "article_id": "SOC_009",
+    "model": "sonnet46",
+    "condition": "skeleton_only",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "the Conservatives have agreed to the retirement of an equivalent number of existing Conservative life peers",
+      "why": "The source says Labour offered the deal 'in return for the Conservatives agreeing to retire some of their existing life peers' — not an equivalent number."
+    },
+    {
+      "category": "embellishment",
+      "claim": "a newly brokered political compromise means that a select few of these aristocrats will not be banished from parliamentary life entirely",
+      "why": "The word 'banished' adds dramatic flavor not present in the source material."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "The Conservative Party leadership in the House of Lords has begun a formal process to evaluate and recommend candidates",
+      "why": "The scaffold says they 'began a process to recommend hereditary peers for nomination'; calling it 'formal' and adding 'evaluate' is a minor inference."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the institutional mood within the Palace of Westminster has begun to reflect the historic nature of the transition",
+      "why": "Narrative embellishment about 'institutional mood' not directly supported by sources."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "the ultimate authority over all peerage appointments remains with the Prime Minister of the United Kingdom, who must approve the final list before any life peerages are formally granted and sealed",
+      "why": "Source says PM has 'ultimate say'; 'formally granted and sealed' is a reasonable inference about the process."
+    },
+    {
+      "category": "embellishment",
+      "claim": "drawing a line under a constitutional arrangement that has defined the upper chamber of the Palace of Westminster for generations",
+      "why": "Narrative embellishment; the source discusses centuries of history but this specific phrasing adds unsupported flavor."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "By linking the retention of the hereditary members to the departure of older or retiring life peers, the agreement avoids inflating the Conservative ranks",
+      "why": "Characterizing the retiring life peers as 'older or retiring' and the purpose as 'avoiding inflating ranks' is inference."
+    },
+    {
+      "category": "fabrication",
+      "claim": "Lord Salisbury, a former Lords opposition leader and a hereditary peer. As a core figure in the history of the House of Lords, his automatic right to participate in the legislative process will be extinguished by the new law",
+      "why": "The source says Lord Salisbury 'retired from the house in 2017' — he already left, so his right is not being 'extinguished' now."
+    }
+  ],
+  "counts": {
+    "fabrication": 2,
+    "reasonable_inference": 3,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 30,
+  "_meta": {
+    "article_id": "POL_008",
+    "model": "gemini31",
+    "condition": "skeleton_only",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

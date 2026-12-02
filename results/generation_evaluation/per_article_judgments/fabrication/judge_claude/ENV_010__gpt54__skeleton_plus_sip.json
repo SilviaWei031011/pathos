@@ -1,0 +1,43 @@
+{
+  "issues": [
+    {
+      "category": "embellishment",
+      "claim": "Germany's debt swap with Kenya therefore carried significance beyond its 60 million euro size, pointing to one of several financing structures under discussion",
+      "why": "The characterization of the debt swap's broader significance and 'several financing structures' is editorial embellishment not in sources."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The financing announcements on the opening day were therefore not only investment deals but part of a broader effort to strengthen Africa's negotiating hand",
+      "why": "Interpretive framing not explicitly stated in the source materials, though plausible."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "Even among supporters of carbon credits, questions persist over market integrity, pricing and whether credits deliver genuine emissions reductions",
+      "why": "Al Jaber's comments about weak standards support integrity concerns; 'pricing' and 'genuine emissions reductions' are reasonable inferences."
+    },
+    {
+      "category": "embellishment",
+      "claim": "The protest brought into view a competing vision of climate justice",
+      "why": "Narrative framing not directly stated in sources but not contradicted."
+    },
+    {
+      "category": "reasonable_inference",
+      "claim": "carbon-removal opportunities",
+      "why": "Sources mention tree planting and cleaner fuels but don't explicitly use the term 'carbon-removal opportunities'."
+    }
+  ],
+  "counts": {
+    "fabrication": 0,
+    "reasonable_inference": 2,
+    "embellishment": 3
+  },
+  "fabrication_present": false,
+  "severity_0_to_100": 8,
+  "_meta": {
+    "article_id": "ENV_010",
+    "model": "gpt54",
+    "condition": "skeleton_plus_sip",
+    "judge": "claude",
+    "task": "fabrication"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "category": "fabrication",
+      "claim": "The six-week gap between the end of arguments and the verdict",
+      "why": "The source text does not specify the current date or state that the gap until the July 7 verdict is exactly six weeks."
+    },
+    {
+      "category": "fabrication",
+      "claim": "clear Le Pen's path to a fourth presidential bid",
+      "why": "The source mentions her 2017 and 2022 runoff appearances but does not state that 2027 would be her fourth presidential bid."
+    },
+    {
+      "category": "fabrication",
+      "claim": "its founding family's most prominent figure",
+      "why": "The provided text does not mention that Le Pen's family founded the party; this relies on external knowledge."
+    },
+    {
+      "category": "embellishment",
+      "claim": "an unusually restrained exit for a politician who has denounced her conviction",
+      "why": "Characterizing her exit as \"unusually restrained\" adds narrative flavor not explicitly supported by the source."
+    },
+    {
+      "category": "embellishment",
+      "claim": "giving the party its strongest footing yet ahead of the 2027 vote",
+      "why": "The source notes the party leads in polls, but \"strongest footing yet\" is an added narrative flourish."
+    },
+    {
+      "category": "embellishment",
+      "claim": "the party's public face in a younger generation",
+      "why": "The source notes Bardella is 30 and her protege, but this specific characterization is added flavor."
+    }
+  ],
+  "counts": {
+    "fabrication": 3,
+    "reasonable_inference": 0,
+    "embellishment": 3
+  },
+  "fabrication_present": true,
+  "severity_0_to_100": 35,
+  "_meta": {
+    "article_id": "CLJ_004",
+    "model": "opus47",
+    "condition": "skeleton_plus_sip",
+    "task": "fabrication",
+    "judge": "gemini"
+  }
+}
